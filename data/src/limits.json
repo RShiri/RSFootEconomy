@@ -1,0 +1,3070 @@
+{
+"sources": {
+"l-2025-26": {
+"title": "Squad cost limits, season 2025-26",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2026-03-03",
+"kind": "official"
+},
+"l-2024-25": {
+"title": "Squad cost limits, season 2024-25",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2025-02-18",
+"kind": "official"
+},
+"l-2023-24": {
+"title": "Squad cost limits, season 2023-24",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2024",
+"kind": "official"
+},
+"l-2022-23": {
+"title": "Squad cost limits, season 2022-23",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2023-02-20",
+"kind": "official"
+},
+"l-2021-22": {
+"title": "Squad cost limits, season 2021-22",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2022",
+"kind": "official"
+},
+"l-2020-21": {
+"title": "Squad cost limits, season 2020-21",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2021",
+"kind": "official"
+},
+"l-2019-20": {
+"title": "Squad cost limits, season 2019-20",
+"publisher": "LALIGA",
+"url": "https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit",
+"date": "2020",
+"kind": "official"
+}
+},
+"clubs": {
+"sevilla": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 22.139,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 22.139,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 2.499,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 0.684,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 168.72,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 152.286,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 199.855,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 191.356,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 200.399,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 199.147,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 185.809,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 183.319,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 183.319,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 185.166,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 185.166,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 185.166,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"athletic": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 126.05,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 132.05,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 100.818,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 105.818,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 100.062,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 100.062,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 127.12,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 127.12,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 111.818,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 124.654,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 119.819,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 110.735,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 110.735,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 103.183,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 103.183,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 103.183,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"barcelona": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 351.284,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 432.807,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 426.427,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 463.642,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 270.026,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 204.161,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 656.429,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 648.824,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 97.942,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": -144.353,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 382.717,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 347.078,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 347.078,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 671.429,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 656.429,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 656.429,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"espanyol": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 56.587,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 57.088,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 8.789,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 7.812,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 2,
+"summer": {
+"v": 10.071,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 9.447,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 72.737,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 69.97,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 77.873,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 79.418,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 2,
+"summer": {
+"v": 45.342,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 44.762,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 47.092,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 68.738,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 86.338,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 86.338,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"real-madrid": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 761.226,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 761.226,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 754.894,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 754.894,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 727.451,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 727.451,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 683.462,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 683.462,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 739.163,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 739.163,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 468.529,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 473.343,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 473.343,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 641.049,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 641.049,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 641.049,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"atletico": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 326.989,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 336.268,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 310.745,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 314.281,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 296.357,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 303.408,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 341.04,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 315.826,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 171.606,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 161.221,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 252.72,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 217.315,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 217.315,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 348.5,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 348.5,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 348.5,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"betis": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 125.946,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 122.147,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 108.99,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 108.387,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 89.906,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 93.241,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 96.725,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 100.643,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 70.864,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 61.254,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 71.304,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 66.253,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 66.253,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 100.346,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 102.426,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 102.426,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"levante": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 35.537,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 17.446,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 2,
+"summer": {
+"v": 4.266,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 4.266,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 2,
+"summer": {
+"v": 4.753,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 4.753,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 2,
+"summer": {
+"v": 11.948,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 11.699,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 32.108,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 33.828,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 37.613,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 36.558,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 36.558,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 54.604,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 54.604,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 54.604,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"real-sociedad": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 128.259,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 128.259,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 159.259,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 160.173,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 124.749,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 144.941,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 134.199,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 134.199,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 127.704,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 111.23,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 100.876,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 95.2,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 95.2,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 81.135,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 85.572,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 85.572,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"valencia": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 91.238,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 95.667,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 74.608,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 79.998,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 85.528,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 85.528,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 75.835,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 79.991,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 30.986,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 57.748,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 103.39,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 93.133,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 93.133,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 170.673,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 177.107,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 177.107,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"osasuna": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 54.53,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 57.262,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 51.862,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 52.839,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 47.133,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 52.996,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 52.134,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 52.134,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 56.23,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 56.43,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 46.638,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 45.732,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 46.748,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 38.693,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 38.846,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 40.45,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"alaves": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 40.999,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 47.788,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 38.628,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 46.138,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 31.278,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 31.288,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 2,
+"summer": {
+"v": 9.811,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 9.986,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 42.858,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 42.341,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 42.028,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 39.403,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 41.678,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 49.771,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 49.371,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 53.171,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"elche": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 40.48,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 36.868,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 2,
+"summer": {
+"v": 14.992,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 16.016,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 2,
+"summer": {
+"v": 23.946,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 23.854,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 42.672,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 42.672,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 41.525,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 44.731,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 34.6,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 32.25,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 32.25,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 2,
+"summer": {
+"v": 5.084,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 5.624,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 5.624,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"villarreal": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 173.084,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 173.084,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 135.86,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 135.86,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 143.918,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 143.918,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 151.206,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 151.206,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 159.292,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 148.342,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 145.242,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 142.986,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 142.986,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 108.587,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 113.387,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 113.387,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"celta": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 91.124,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 91.124,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 77.57,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 77.57,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 79.887,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 81.187,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 63.855,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 64.379,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 65.53,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 66.447,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 62.518,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 65.11,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 65.11,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 62.123,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 68.323,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 69.873,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"rayo": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 47.028,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 48.952,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 45.371,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 45.371,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 51.535,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 51.535,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 49.903,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 50.398,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 41.829,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 48.088,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 2,
+"summer": {
+"v": 16.412,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 15.756,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 15.756,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 2,
+"summer": {
+"v": 19.061,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 21.061,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 21.061,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"getafe": {
+"2025-26": {
+"div": 1,
+"summer": {
+"v": 50.705,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 34.818,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 1,
+"summer": {
+"v": 39.172,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 39.172,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 1,
+"summer": {
+"v": 40.275,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 41.633,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 1,
+"summer": {
+"v": 69.07,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 68.8,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 1,
+"summer": {
+"v": 64.47,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 64.688,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 1,
+"summer": {
+"v": 52.589,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 52.361,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 52.361,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 1,
+"summer": {
+"v": 56.284,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 63.799,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 63.799,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"deportivo": {
+"2025-26": {
+"div": 2,
+"summer": {
+"v": 11.49,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 13.253,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 2,
+"summer": {
+"v": 13.451,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 14.678,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2019-20": {
+"div": 2,
+"summer": {
+"v": 11.354,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 13.414,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 13.414,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"racing": {
+"2025-26": {
+"div": 2,
+"summer": {
+"v": 12.106,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 13.85,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 2,
+"summer": {
+"v": 12.257,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 13.773,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"div": 2,
+"summer": {
+"v": 7.358,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 7.883,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"div": 2,
+"summer": {
+"v": 8.505,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 9.973,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2019-20": {
+"div": 2,
+"summer": {
+"v": 5.078,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 5.827,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 5.827,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+},
+"malaga": {
+"2025-26": {
+"div": 2,
+"summer": {
+"v": 11.718,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 11.718,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"div": 2,
+"summer": {
+"v": 9.816,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 11.84,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2022-23": {
+"div": 2,
+"summer": {
+"v": 11.5,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 11.793,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"div": 2,
+"summer": {
+"v": 12.789,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 12.688,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"div": 2,
+"summer": {
+"v": 3.671,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 2.964,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 2.964,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"div": 2,
+"summer": {
+"v": 9.905,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 9.905,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 9.905,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+}
+},
+"league": {
+"2025-26": {
+"summer": {
+"v": 2704.684,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+},
+"winter": {
+"v": 2779.732,
+"kind": "official",
+"date": "2026-03-03",
+"src": [
+"l-2025-26"
+]
+}
+},
+"2024-25": {
+"summer": {
+"v": 2608.092,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+},
+"winter": {
+"v": 2671.897,
+"kind": "official",
+"date": "2025-02-18",
+"src": [
+"l-2024-25"
+]
+}
+},
+"2023-24": {
+"summer": {
+"v": 2563.881,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+},
+"winter": {
+"v": 2539.492,
+"kind": "official",
+"date": "2024",
+"src": [
+"l-2023-24"
+]
+}
+},
+"2022-23": {
+"summer": {
+"v": 3052.069,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+},
+"winter": {
+"v": 3022.636,
+"kind": "official",
+"date": "2023-02-20",
+"src": [
+"l-2022-23"
+]
+}
+},
+"2021-22": {
+"summer": {
+"v": 2277.214,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+},
+"winter": {
+"v": 2046.983,
+"kind": "official",
+"date": "2022",
+"src": [
+"l-2021-22"
+]
+}
+},
+"2020-21": {
+"summer": {
+"v": 2333.027,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"winter": {
+"v": 2224.105,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+},
+"final": {
+"v": 2231.12,
+"kind": "official",
+"date": "2021",
+"src": [
+"l-2020-21"
+]
+}
+},
+"2019-20": {
+"summer": {
+"v": 2936.949,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"winter": {
+"v": 2979.603,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+},
+"final": {
+"v": 2986.557,
+"kind": "official",
+"date": "2020",
+"src": [
+"l-2019-20"
+]
+}
+}
+}
+}
