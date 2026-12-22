@@ -1,0 +1,5049 @@
+{
+ "sources": {
+  "f-limit": {
+   "title": "LaLiga squad cost limits 2026-27 (table quoting LaLiga, 10 Sep 2026)",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/09/11/liga-costo-rose-limite-barcellona-real-madrid/",
+   "date": "2026-09-11",
+   "kind": "press"
+  },
+  "f-tv2526": {
+   "title": "LaLiga audiovisual distribution 2025-26, by club (quoting LaLiga)",
+   "publisher": "FútbolFantasy",
+   "url": "https://www.futbolfantasy.com/laliga/noticias/157573-el-barca-supera-al-real-madrid-por-90000-euros-en-el-reparto-televisivo-de-laliga",
+   "date": "2026-12-15",
+   "kind": "press"
+  },
+  "f-tv2425": {
+   "title": "LaLiga audiovisual distribution 2024-25, by club (EFE, quoting LaLiga)",
+   "publisher": "Vivir Ediciones",
+   "url": "https://vivirediciones.es/madrid/real-madrid-y-barcelona-encabezan-la-tabla-de-reparto-de-ingresos-audiovisuales-2024-2025/",
+   "date": "2025-12-22",
+   "kind": "press"
+  },
+  "f-tv2425b": {
+   "title": "LaLiga television distribution 2024-25",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/laliga-reparto-television-2024-2025-ranking-clubes/",
+   "date": "2025-12-22",
+   "kind": "press"
+  },
+  "f-del": {
+   "title": "Deloitte Football Money League (CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deloitte_Football_Money_League",
+   "date": "2026-12-23",
+   "kind": "encyclopedia"
+  },
+  "f-rm-annex": {
+   "title": "Annex: economic evolution 2025-26",
+   "publisher": "Real Madrid",
+   "url": "https://static.realmadrid.com/StaticFiles/RealMadrid/img/pdf/anexo-evolucion_economica.pdf",
+   "date": "2026-07-28",
+   "kind": "official"
+  },
+  "f-rm-cg": {
+   "title": "Real Madrid's wage bill 2025-26",
+   "publisher": "Crónica Global",
+   "url": "https://cronicaglobal.elespanol.com/culemania/palco/20260803/salarial-real-madrid-aumenta-millones-ultimos-barca/1003742784185_0.html",
+   "date": "2026-08-03",
+   "kind": "press"
+  },
+  "f-rm-ok": {
+   "title": "Real Madrid approves a record budget of 1,250 million",
+   "publisher": "OKDiario",
+   "url": "https://okdiario.com/diariomadridista/real-madrid/real-madrid-aprueba-presupuesto-record-1-250-millones-cuotas-sus-socios-678393",
+   "date": "2026-11-21",
+   "kind": "press"
+  },
+  "f-rm-ee": {
+   "title": "Real Madrid approves its accounts and budget",
+   "publisher": "El Español",
+   "url": "https://www.elespanol.com/deportes/futbol/20261121/real-madrid-aprueba-cuentas-ingresos-record-millones-euros-presupuesto/1003744467360_0.html",
+   "date": "2026-11-21",
+   "kind": "press"
+  },
+  "f-fcb": {
+   "title": "The assembly approves the 2025-26 accounts",
+   "publisher": "FC Barcelona",
+   "url": "https://www.fcbarcelona.es/es/club/noticias/4578647/la-asamblea-avala-unas-cuentas-de-record-que-confirman-la-recuperacion-economica-del-club",
+   "date": "2026-09-19",
+   "kind": "official"
+  },
+  "f-fcb25": {
+   "title": "The assembly approves the 2024-25 accounts",
+   "publisher": "FC Barcelona",
+   "url": "https://www.fcbarcelona.es/es/club/noticias/4385285/la-asamblea-general-ordinaria-dice-si-a-la-consolidacion-de-la-recuperacion-economica-del-fc-barcelona",
+   "date": "2025-10-19",
+   "kind": "official"
+  },
+  "f-fcb-fini": {
+   "title": "FC Barcelona finances from the consolidated accounts",
+   "publisher": "FiniFoot",
+   "url": "https://finifoot.com/clubs/barcelona",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-fcb-ara": {
+   "title": "Barça's numbers in detail",
+   "publisher": "Ara",
+   "url": "https://es.ara.cat/deportes/fc-barcelona/22-millones-desviacion-numeros-barca-descubierto_1_5842525.html",
+   "date": "2026-09-07",
+   "kind": "press"
+  },
+  "f-atm-acc": {
+   "title": "Annual accounts 2024-25 (audited)",
+   "publisher": "Atlético de Madrid",
+   "url": "https://www.atleticodemadrid.com/pdf/cuentas_anuales_2025.pdf",
+   "date": "2025-12-18",
+   "kind": "official"
+  },
+  "f-atm-2p": {
+   "title": "Atlético: loss of 41 million in 2025-26",
+   "publisher": "2Playbook",
+   "url": "https://www.2playbook.com/clubes/atletico-madrid-dispara-perdidas-hasta-41-millones-pese-elevar-11-su-negocio-en-2025-2026_24529_102.html",
+   "date": "2026-12-02",
+   "kind": "press"
+  },
+  "f-ath-acc": {
+   "title": "Accounting information 2024-25 (LaLiga format)",
+   "publisher": "Athletic Club",
+   "url": "https://cdn.athletic-club.eus/uploads/2025/12/informacion-contable-2425.pdf",
+   "date": "2025-11-28",
+   "kind": "official"
+  },
+  "f-ath-gol": {
+   "title": "Athletic's finances",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/athletic-club/el-athletic-quiere-convertirse-en-un-gigante-economico/",
+   "date": "2025-10-08",
+   "kind": "press"
+  },
+  "f-ath-bh": {
+   "title": "Athletic Club accounts 2025-26 and budget 2026-27",
+   "publisher": "Bilbao Hiria",
+   "url": "https://bilbaohiria.com/deportes/athletic-club-cuentas-2025-26-record-ingresos-presupuesto-2026-27",
+   "date": "2026-09-27",
+   "kind": "press"
+  },
+  "f-rso-efe": {
+   "title": "Real Sociedad general meeting (EFE)",
+   "publisher": "Infobae",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/17/aperribay-pide-perdon-por-el-documental-de-la-copa-y-niega-la-superliga/",
+   "date": "2026-12-17",
+   "kind": "press"
+  },
+  "f-rso-cope": {
+   "title": "Transfers held up Real Sociedad in the year without Europe",
+   "publisher": "COPE",
+   "url": "https://www.cope.es/emisoras/pais-vasco/deportes-guipuzcoa/noticias/traspasos-sostuvieron-real-ano-europa-20261119_3478113.html",
+   "date": "2026-11-19",
+   "kind": "press"
+  },
+  "f-rso-cope2": {
+   "title": "Real Sociedad approves its accounts",
+   "publisher": "COPE",
+   "url": "https://www.cope.es/emisoras/pais-vasco/deportes-guipuzcoa/noticias/junta-real-sociedad-2026-cuentas-traspasos-subida-cuotas-20261218_3496514.html",
+   "date": "2026-12-18",
+   "kind": "press"
+  },
+  "f-rso-2p": {
+   "title": "Real Sociedad closes 2024-25 with a profit of 16.9 million",
+   "publisher": "2Playbook",
+   "url": "https://www.2playbook.com/clubes/real-sociedad-cierra-2024-2025-con-beneficio-169-millones-euros_20853_102.html",
+   "date": "2025-12-08",
+   "kind": "press"
+  },
+  "f-bet25": {
+   "title": "Annual accounts and audit 2024-25",
+   "publisher": "Real Betis",
+   "url": "https://www.realbetisbalompie.es/media/files/rbetis/pdf/2025_ccaa_informeauditoria.pdf",
+   "date": "2025-11-12",
+   "kind": "official"
+  },
+  "f-bet26": {
+   "title": "Annual accounts and audit 2025-26",
+   "publisher": "Real Betis",
+   "url": "https://www.realbetisbalompie.es/media/files/rbetis/pdf/2026_ccaa_informeauditoria.pdf",
+   "date": "2026-10-20",
+   "kind": "official"
+  },
+  "f-bet-mb": {
+   "title": "Betis: record budget, accounts, general meeting",
+   "publisher": "Mundo Betis",
+   "url": "https://mundobetis.com/2026/12/10/betis-presupuesto-record-cuentas-junta-2026/",
+   "date": "2026-12-10",
+   "kind": "press"
+  },
+  "f-bet-mb2": {
+   "title": "Betis turns over more than ever but loses 15.2 million",
+   "publisher": "Mundo Betis",
+   "url": "https://mundobetis.com/2026/11/06/el-betis-factura-mas-que-nunca-pero-cierra-la-temporada-con-152-millones-de-perdidas/",
+   "date": "2026-11-06",
+   "kind": "press"
+  },
+  "f-cel25": {
+   "title": "Consolidated accounts and audit 2024-25",
+   "publisher": "RC Celta",
+   "url": "https://rccelta.es/app/uploads/2025/10/INFORME-CUENTAS-ANUALES-CONSOLIDADAS-INFORME-AUDITOR%C3%8DA.pdf",
+   "date": "2025-09-26",
+   "kind": "official"
+  },
+  "f-cel26": {
+   "title": "Consolidated accounts and audit 2025-26",
+   "publisher": "RC Celta",
+   "url": "https://rccelta.es/app/uploads/2026/09/CCAA-Consolidadas-RC-Celta-30.06.2026.pdf",
+   "date": "2026-09-11",
+   "kind": "official"
+  },
+  "f-cel-bud": {
+   "title": "Budget 2026-27",
+   "publisher": "RC Celta",
+   "url": "https://rccelta.es/app/uploads/2026/09/Presupuesto-T2627.pdf",
+   "date": "2026-09-11",
+   "kind": "official"
+  },
+  "f-osa-aud": {
+   "title": "Audit report 2025-26",
+   "publisher": "CA Osasuna",
+   "url": "https://www.osasuna.es/public/Attachment/2026/12/1796394228informeauditora30_06_2026ok.pdf",
+   "date": "2026-12-04",
+   "kind": "official"
+  },
+  "f-osa-rep": {
+   "title": "Accounts 2025-26 and proposed budget 2026-27",
+   "publisher": "CA Osasuna",
+   "url": "https://www.osasuna.es/public/Attachment/2026/12/1796394152cuentasosasuna25-26v8.pdf",
+   "date": "2026-12-04",
+   "kind": "official"
+  },
+  "f-osa-2p": {
+   "title": "Osasuna's assembly approves the accounts and rejects the budget",
+   "publisher": "2Playbook",
+   "url": "https://www.2playbook.com/clubes/asamblea-osasuna-aprueba-cuentas-2025-2026-rechaza-presupuesto-2026-2027_24669_102.html",
+   "date": "2026-12-20",
+   "kind": "press"
+  },
+  "f-sev-dd": {
+   "title": "Sevilla's accounts before the general meeting",
+   "publisher": "El Diario Deportes",
+   "url": "https://eldiariodeportes.es/2026/11/10/el-sevilla-fc-afronta-su-junta-de-accionistas-con-2742-millones-de-perdidas-y-un-patrimonio-neto-cada-vez-mas-deteriorado/",
+   "date": "2026-11-10",
+   "kind": "press"
+  },
+  "f-sev-nk": {
+   "title": "Sevilla's general meeting and accounts",
+   "publisher": "Neko Deportes",
+   "url": "https://nekodeportes.com/el-sevilla-fc-pone-fecha-a-su-junta-las-cuentas-que-presentara-y-los-asuntos-a-tratar/",
+   "date": "2026-11-10",
+   "kind": "press"
+  },
+  "f-sev-ob": {
+   "title": "Sevilla confirms its losses and debt at the meeting",
+   "publisher": "Orgullo Biri",
+   "url": "https://orgullobiri.com/el-sevilla-confirma-en-junta-sus-perdidas-y-su-deuda-pero-del-nido-presume-de-una-mejora-de-54-millones/",
+   "date": "2026-12-10",
+   "kind": "press"
+  },
+  "f-psr-rso": {
+   "title": "Real Sociedad financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-real-sociedad/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-sev": {
+   "title": "Sevilla financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-sevilla/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-val": {
+   "title": "Valencia financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-valencia/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-vil": {
+   "title": "Villarreal financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-villarreal/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-esp": {
+   "title": "Espanyol financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-espanyol/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-get": {
+   "title": "Getafe financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-getafe/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-ray": {
+   "title": "Rayo Vallecano financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-rayo-vallecano/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-elc": {
+   "title": "Elche financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-elche/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-lev": {
+   "title": "Levante financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-levante/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-mal": {
+   "title": "Malaga financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-malaga/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-psr-ala": {
+   "title": "Alaves financials: published accounts by year",
+   "publisher": "PSRwatch",
+   "url": "https://psrwatch.com/club/esp-alaves/financials",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "f-val-efe": {
+   "title": "Valencia CF accounts 2025-26 (EFE)",
+   "publisher": "Plano Informativo",
+   "url": "https://planoinformativo.com/planodeportivo/345803/el-valencia-tiene-una-deuda-de-592-8-millones-de-euros",
+   "date": "2026-11-09",
+   "kind": "press"
+  },
+  "f-val-pd": {
+   "title": "Valencia's meeting approves accounts and budget",
+   "publisher": "Plaza Deportiva",
+   "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/valenciacf/el-valencia-aprueba-en-su-junta-una-ampliacion-de-capital-de-72-millones-y-las-cuentas",
+   "date": "2026-12-09",
+   "kind": "press"
+  },
+  "f-vil25": {
+   "title": "Annual accounts and audit 2024-25",
+   "publisher": "Villarreal CF",
+   "url": "https://panel.villarrealcf.es/wp-content/uploads/2026/02/3.a.v-CCAA-Villarreal-24-25-firmado.pdf",
+   "date": "2025-09-30",
+   "kind": "official"
+  },
+  "f-vil26": {
+   "title": "General meeting 2026: accounts and budget",
+   "publisher": "Villarreal CF",
+   "url": "https://villarrealcf.es/es/junta-general-de-accionistas-del-villarreal-cf-2026/",
+   "date": "2026-12-21",
+   "kind": "official"
+  },
+  "f-ala-gh": {
+   "title": "Alavés income and profit 2025-26",
+   "publisher": "Gasteiz Hoy",
+   "url": "https://www.gasteizhoy.com/alaves-ingresos-beneficio-temporada/",
+   "date": "2026-11-10",
+   "kind": "press"
+  },
+  "f-ala-gh2": {
+   "title": "Alavés general meeting 2026: accounts and budget",
+   "publisher": "Gasteiz Hoy",
+   "url": "https://www.gasteizhoy.com/junta-alaves-cuentas-historia/",
+   "date": "2026-12-11",
+   "kind": "press"
+  },
+  "f-ala-gh3": {
+   "title": "Alavés: record budget, accounts 2024-25",
+   "publisher": "Gasteiz Hoy",
+   "url": "https://www.gasteizhoy.com/alaves-presupuesto-record-junta-accionistas/",
+   "date": "2025-11-17",
+   "kind": "press"
+  },
+  "f-esp25": {
+   "title": "Annual accounts 2024-25",
+   "publisher": "RCD Espanyol",
+   "url": "https://www.rcdespanyol.com/assets/docs/transparencia/Cuentas_Anuales_2024-2025.pdf",
+   "date": "2025-12-24",
+   "kind": "official"
+  },
+  "f-esp-lg": {
+   "title": "Espanyol: accounts, debt and plan",
+   "publisher": "La Grada",
+   "url": "https://lagrada.org/espanyol-cuentas-junta-accionistas-ingresos-deuda-plan-europa-alan-pace/",
+   "date": "2026-12-10",
+   "kind": "press"
+  },
+  "f-esp-per": {
+   "title": "Espanyol's general meeting",
+   "publisher": "Pericos",
+   "url": "https://pericos.es/2026/12/14/el-espanyol-de-alan-pace-cierra-las-puertas-al-entorno-en-una-junta-con-92-millones-en-numeros-rojos/",
+   "date": "2026-12-14",
+   "kind": "press"
+  },
+  "f-get-2p": {
+   "title": "Getafe: 13.5 million loan from the owner, loss of 14 million",
+   "publisher": "2Playbook",
+   "url": "https://www.2playbook.com/clubes/angel-torres-rescata-getafe-con-135-millones-agujero-economico-no-venta-uche_24024_102.html",
+   "date": "2026-10-19",
+   "kind": "press"
+  },
+  "f-get-d16": {
+   "title": "Getafe's income forecast 2026-27",
+   "publisher": "Dorsal 16",
+   "url": "https://www.dorsal16.com/salto-economico-historico-el-getafe-cf-dispara-sus-previsiones-de-ingresos/",
+   "date": "2026-09-16",
+   "kind": "press"
+  },
+  "f-elc-ap": {
+   "title": "Elche: survival and a record profit forecast",
+   "publisher": "Alicante Plaza",
+   "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/elche-cf-permanencia-deportiva-y-beneficio-record-para-crecer-en-primera",
+   "date": "2026-05-26",
+   "kind": "press"
+  },
+  "f-elc-ap2": {
+   "title": "Elche closed 2024-25 with a loss of seven million",
+   "publisher": "Alicante Plaza",
+   "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-pago-en-junio-de-la-prima-del-ascenso-y-el-traspaso-en-julio-de-nico-fernandez-llevo-al-elche-cf-a-cerrar-con-siete-millones-de-perdidas-el-pasado-ejercicio",
+   "date": "2025-12-30",
+   "kind": "press"
+  },
+  "f-lev-op": {
+   "title": "Levante approves a profit of 4.6 million",
+   "publisher": "Official Press",
+   "url": "https://officialpress.es/el-levante-ud-aprueba-un-beneficio-de-46-millones-anuncia-tres-o-cuatro-fichajes-y-blinda-sus-senas-de-identidad/",
+   "date": "2026-12-16",
+   "kind": "press"
+  },
+  "f-lev-op2": {
+   "title": "Levante returns to profit and cuts its debt",
+   "publisher": "Official Press",
+   "url": "https://officialpress.es/el-levante-ud-vuelve-a-los-beneficios-con-43-millones-de-euros-y-reduce-su-deuda-en-39-millones/amp/",
+   "date": "2026-12-14",
+   "kind": "press"
+  },
+  "f-lev-op3": {
+   "title": "Levante presents a profit and its 2026-27 forecast",
+   "publisher": "Official Press",
+   "url": "https://officialpress.es/el-levante-ud-presenta-beneficios-de-43-millones-y-preve-un-superavit-de-22-millones-para-la-temporada-2026-27/",
+   "date": "2026-11-16",
+   "kind": "press"
+  },
+  "f-lev-pd": {
+   "title": "Levante's meeting approves a profit of 4.6 million",
+   "publisher": "Plaza Deportiva",
+   "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/la-junta-de-accionistas-del-levante-aprueba-un-beneficio-de-46m-del-curso-pasado",
+   "date": "2026-12-15",
+   "kind": "press"
+  },
+  "f-mal-efe": {
+   "title": "Málaga approves the accounts, loss of 2 million (EFE)",
+   "publisher": "Infobae",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-malaga-aprueba-las-cuentas-de-la-pasada-temporada-con-unas-perdidas-de-2-millones/",
+   "date": "2026-12-22",
+   "kind": "press"
+  },
+  "f-mal-ee": {
+   "title": "Málaga's shareholders approve the 2024-25 accounts",
+   "publisher": "El Español",
+   "url": "https://www.elespanol.com/malaga/deporte/malaga-c-f/20251229/accionistas-aprueban-cuentas-malaga-beneficio-millones/1003744073035_0.html",
+   "date": "2025-12-29",
+   "kind": "press"
+  },
+  "f-mal-gol": {
+   "title": "Málaga: more than 60 million of budget",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/malaga-cf/malaga-cf-presupuesto-60-millones-primera-division-kike-perez-2026/",
+   "date": "2026-06-25",
+   "kind": "press"
+  },
+  "f-rac26": {
+   "title": "Annual accounts and audit 2025-26",
+   "publisher": "Racing de Santander",
+   "url": "https://www.realracingclub.es/public/Attachment/2026/12/2025informeauditoriarrc2025-26.pdf",
+   "date": "2026-10-16",
+   "kind": "official"
+  },
+  "f-rac-bud": {
+   "title": "The meeting approves a budget of 76 million",
+   "publisher": "Racing de Santander",
+   "url": "https://www.realracingclub.es/noticias/la-junta-general-de-accionistas-del-racing-aprueba-un-presupuesto-de-76-millones-para-la-temporada-2026-27",
+   "date": "2026-11-21",
+   "kind": "official"
+  },
+  "f-dep-mn": {
+   "title": "Deportivo: 65 million of income, 12 million of losses",
+   "publisher": "Minuto Noventa",
+   "url": "https://minutonoventa.com/deportivo-65-millones-ingresos-12-millones-perdidas-junta-2026/",
+   "date": "2026-11-17",
+   "kind": "press"
+  },
+  "f-dep-163": {
+   "title": "Deportivo's meeting approves the accounts (quoting Mundo Deportivo)",
+   "publisher": "Dongqiudi / NetEase",
+   "url": "https://c.m.163.com/news/a/LBVB2O9O0549BAP0.html",
+   "date": "2026-11-17",
+   "kind": "press"
+  },
+  "f-dep-gol": {
+   "title": "Dépor: better football, but losses",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/el-depor-disfruta-mejora-futbolistica-pero-con-perdidas-economicas/",
+   "date": "2025-12-11",
+   "kind": "press"
+  }
+ },
+ "clubs": {
+  "alaves": {
+   "2024-25": {
+    "revenue": {
+     "v": 61.1,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh",
+      "f-psr-ala"
+     ],
+     "note": {
+      "en": "Ordinary income, without player sales. Read in Gasteiz Hoy.",
+      "he": "הכנסות שוטפות, ללא מכירת שחקנים. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "matchday": {
+     "v": 5.95,
+     "lo": 5.95,
+     "hi": 5.95,
+     "kind": "estimate",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Our sum of members (4.9) and tickets (1.1).",
+      "he": "סכום שלנו: חברים (4.9) וכרטיסים (1.1)."
+     }
+    },
+    "broadcast": {
+     "v": 43.9,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Read in Gasteiz Hoy.",
+      "he": "הכנסות משידורים לפי הדוחות. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "commercial": {
+     "v": 11.26,
+     "lo": 11.26,
+     "hi": 11.26,
+     "kind": "estimate",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Our sum of advertising (10.3) and the shop (0.9).",
+      "he": "סכום שלנו: פרסום (10.3) וחנות (0.9)."
+     }
+    },
+    "transfer_income": {
+     "v": 15.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ala"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 42.2,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ala"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 5.3,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ala"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": 0.21,
+     "kind": "official",
+     "date": "2025-11-17",
+     "src": [
+      "f-ala-gh3"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Gasteiz Hoy.",
+      "he": "התוצאה אחרי מס. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "net_debt": {
+     "v": 100.0,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ala"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 66.33,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Ordinary income, without player sales. Read in Gasteiz Hoy.",
+      "he": "הכנסות שוטפות, ללא מכירת שחקנים. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "matchday": {
+     "v": 6.65,
+     "lo": 6.65,
+     "hi": 6.65,
+     "kind": "estimate",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Our sum of members (5.0) and tickets (1.6).",
+      "he": "סכום שלנו: חברים (5.0) וכרטיסים (1.6)."
+     }
+    },
+    "broadcast": {
+     "v": 47.12,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Read in Gasteiz Hoy.",
+      "he": "הכנסות משידורים לפי הדוחות. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "commercial": {
+     "v": 12.56,
+     "lo": 12.56,
+     "hi": 12.56,
+     "kind": "estimate",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Our sum of advertising (11.6) and the shop (0.9).",
+      "he": "סכום שלנו: פרסום (11.6) וחנות (0.9)."
+     }
+    },
+    "transfer_income": {
+     "v": 23.47,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Net income from player sales; gross 35.2. Read in Gasteiz Hoy.",
+      "he": "הכנסה נטו ממכירת שחקנים; ברוטו 35.2. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "wages": {
+     "v": 41.87,
+     "lo": 41.86,
+     "hi": 41.87,
+     "kind": "estimate",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "All staff. Our calculation: the 2026-27 budget of 42.97 divided by its stated rise of 2.64%. The squad alone: 32.3.",
+      "he": "כל העובדים. חישוב שלנו: תקציב 2026-27, 42.97, חלקי העלייה שנמסרה, 2.64%. הסגל בלבד: 32.3."
+     }
+    },
+    "costs": {
+     "v": 100.73,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Total costs. Read in Gasteiz Hoy.",
+      "he": "סך ההוצאות. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "net_result": {
+     "v": 4.11,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Gasteiz Hoy.",
+      "he": "התוצאה אחרי מס. נקרא ב-Gasteiz Hoy."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 85.18,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-ala-gh",
+      "f-ala-gh2"
+     ],
+     "note": {
+      "en": "Approved on 10 Dec 2026. Includes 10.1 of net player sales; ordinary income 69.8. Read in Gasteiz Hoy.",
+      "he": "אושר ב-10 בדצמבר 2026. כולל 10.1 נטו ממכירת שחקנים; הכנסות שוטפות 69.8. נקרא ב-Gasteiz Hoy."
+     }
+    },
+    "squad_limit": {
+     "v": 43.253,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "athletic": {
+   "2024-25": {
+    "revenue": {
+     "v": 172.6,
+     "lo": 165.98,
+     "hi": 172.6,
+     "kind": "estimate",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Our sum of the six income lines without player sales; the low end leaves out 6.6 of other operating income.",
+      "he": "סכום שלנו של שש שורות ההכנסה ללא מכירת שחקנים; הקצה התחתון בלי 6.6 הכנסות תפעוליות אחרות."
+     }
+    },
+    "matchday": {
+     "v": 50.87,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Tickets, members and season tickets.",
+      "he": "כרטיסים, חברים ומנויים."
+     }
+    },
+    "broadcast": {
+     "v": 72.71,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Domestic television; UEFA prizes are under 'other'.",
+      "he": "שידורים מקומיים; פרסי UEFA תחת 'אחר'."
+     }
+    },
+    "commercial": {
+     "v": 18.6,
+     "lo": 18.6,
+     "hi": 18.6,
+     "kind": "estimate",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Our sum of sponsorship (14.7) and commercial income (3.9).",
+      "he": "סכום שלנו: חסויות (14.7) והכנסות מסחריות (3.9)."
+     }
+    },
+    "other": {
+     "v": 23.8,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "UEFA prize money.",
+      "he": "פרסי UEFA."
+     }
+    },
+    "transfer_income": {
+     "v": 1.14,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות."
+     }
+    },
+    "wages": {
+     "v": 106.59,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "All staff costs, not only players.",
+      "he": "כל הוצאות השכר, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 6.87,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 167.05,
+     "kind": "official",
+     "date": "2025-11-28",
+     "src": [
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Total costs in the audited accounts.",
+      "he": "סך ההוצאות בדוחות המבוקרים."
+     }
+    },
+    "net_result": {
+     "v": 7.0,
+     "lo": 7.0,
+     "hi": 7.7,
+     "kind": "official",
+     "date": "2025-10-08",
+     "src": [
+      "f-ath-gol",
+      "f-ath-acc"
+     ],
+     "note": {
+      "en": "Read in El Gol Digital; income less costs in the accounts gives 7.7.",
+      "he": "נקרא ב-El Gol Digital; הכנסות פחות הוצאות בדוחות נותנות 7.7."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 192.9,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "Total income: any player sales are included and not separated. Read in Bilbao Hiria.",
+      "he": "סך ההכנסות: מכירת שחקנים, אם הייתה, כלולה ולא מופרדת. נקרא ב-Bilbao Hiria."
+     }
+    },
+    "broadcast": {
+     "v": 81.9,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "Domestic television. Read in Bilbao Hiria.",
+      "he": "שידורים מקומיים. נקרא ב-Bilbao Hiria."
+     }
+    },
+    "commercial": {
+     "v": 12.0,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "Advertising and sponsorship. Read in Bilbao Hiria.",
+      "he": "פרסום וחסויות. נקרא ב-Bilbao Hiria."
+     }
+    },
+    "other": {
+     "v": 59.7,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "'Competitions': UEFA money and, it seems, match tickets; the article does not split it, so do not compare with 2024-25. Read in Bilbao Hiria.",
+      "he": "'תחרויות': כספי UEFA וכנראה גם כרטיסים; הכתבה לא מפצלת, לכן אין להשוות ל-2024-25. נקרא ב-Bilbao Hiria."
+     }
+    },
+    "wages": {
+     "v": 93.0,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "Squad cost only, not all staff; not comparable with 2024-25. Read in Bilbao Hiria.",
+      "he": "עלות הסגל בלבד, לא כל העובדים; לא בר השוואה ל-2024-25. נקרא ב-Bilbao Hiria."
+     }
+    },
+    "net_result": {
+     "v": 20.6,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Bilbao Hiria.",
+      "he": "התוצאה אחרי מס. נקרא ב-Bilbao Hiria."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 152.6,
+     "kind": "official",
+     "date": "2026-09-27",
+     "src": [
+      "f-ath-bh"
+     ],
+     "note": {
+      "en": "Budget put to the assembly of 28 Oct 2026; we did not find the vote. Includes 15.3 from transfers and loans.",
+      "he": "תקציב שהוגש לאסיפה ב-28 באוקטובר 2026; לא מצאנו את תוצאת ההצבעה. כולל 15.3 מהעברות והשאלות."
+     }
+    },
+    "squad_limit": {
+     "v": 139.203,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "atletico": {
+   "2024-25": {
+    "revenue": {
+     "v": 416.05,
+     "lo": 416.05,
+     "hi": 454.5,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc",
+      "f-del"
+     ],
+     "note": {
+      "en": "Net turnover in the audited accounts, without 31.3 of other operating income. Deloitte counts 454.5.",
+      "he": "מחזור נטו בדוחות המבוקרים, ללא 31.3 הכנסות תפעוליות אחרות. דלויט מונה 454.5."
+     }
+    },
+    "matchday": {
+     "v": 56.32,
+     "lo": 56.32,
+     "hi": 79.9,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc",
+      "f-del"
+     ],
+     "note": {
+      "en": "Members and season tickets only; match tickets are inside another line. Deloitte's matchday is 79.9.",
+      "he": "מנויים וחברים בלבד; כרטיסים למשחק נמצאים בסעיף אחר. אצל דלויט: 79.9."
+     }
+    },
+    "broadcast": {
+     "v": 109.22,
+     "lo": 109.22,
+     "hi": 218.6,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc",
+      "f-del"
+     ],
+     "note": {
+      "en": "Domestic television only; UEFA money is under 'other'. Deloitte counts both: 218.6.",
+      "he": "שידורים מקומיים בלבד; כספי UEFA תחת 'אחר'. דלויט מונה את שניהם: 218.6."
+     }
+    },
+    "commercial": {
+     "v": 113.46,
+     "lo": 113.46,
+     "hi": 156.0,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc",
+      "f-del"
+     ],
+     "note": {
+      "en": "Commercial and advertising income. Deloitte counts 156.0.",
+      "he": "הכנסות מסחריות ופרסום. דלויט מונה 156.0."
+     }
+    },
+    "other": {
+     "v": 134.96,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc"
+     ],
+     "note": {
+      "en": "Competition income: UEFA 91.8, Club World Cup 23.0, and match tickets.",
+      "he": "הכנסות מתחרויות: UEFA 91.8, גביע העולם למועדונים 23.0, וכרטיסים למשחקים."
+     }
+    },
+    "transfer_income": {
+     "v": 48.09,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות."
+     }
+    },
+    "wages": {
+     "v": 279.94,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. The sporting squad: 229.3.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הסגל המקצועי: 229.3."
+     }
+    },
+    "amortisation": {
+     "v": 76.37,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": -5.99,
+     "kind": "official",
+     "date": "2025-12-18",
+     "src": [
+      "f-atm-acc"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 489.0,
+     "kind": "official",
+     "date": "2026-12-02",
+     "src": [
+      "f-atm-2p"
+     ],
+     "note": {
+      "en": "Read in 2Playbook. Wider than the 416 shown for 2024-25: on this basis that season was 442.",
+      "he": "נקרא ב-2Playbook. רחב יותר מה-416 של 2024-25: לפי אותו בסיס העונה ההיא הייתה 442."
+     }
+    },
+    "matchday": {
+     "v": 65.0,
+     "kind": "official",
+     "date": "2026-12-02",
+     "src": [
+      "f-atm-2p"
+     ],
+     "note": {
+      "en": "Members and season tickets only. Read in 2Playbook.",
+      "he": "מנויים וחברים בלבד. נקרא ב-2Playbook."
+     }
+    },
+    "broadcast": {
+     "v": 127.0,
+     "kind": "official",
+     "date": "2026-12-02",
+     "src": [
+      "f-atm-2p"
+     ],
+     "note": {
+      "en": "Domestic television only; UEFA is under 'other'. Read in 2Playbook.",
+      "he": "שידורים מקומיים בלבד; UEFA תחת 'אחר'. נקרא ב-2Playbook."
+     }
+    },
+    "commercial": {
+     "v": 130.0,
+     "kind": "official",
+     "date": "2026-12-02",
+     "src": [
+      "f-atm-2p"
+     ],
+     "note": {
+      "en": "'More than 130', read in 2Playbook.",
+      "he": "'יותר מ-130', נקרא ב-2Playbook."
+     }
+    },
+    "other": {
+     "v": 116.0,
+     "kind": "official",
+     "date": "2026-12-02",
+     "src": [
+      "f-atm-2p"
+     ],
+     "note": {
+      "en": "UEFA money. Read in 2Playbook.",
+      "he": "כספי UEFA. נקרא ב-2Playbook."
+     }
+    },
+    "net_result": {
+     "v": -41.0,
+     "kind": "official",
+     "date": "2026-12-02",
+     "src": [
+      "f-atm-2p"
+     ],
+     "note": {
+      "en": "Result after tax. Read in 2Playbook.",
+      "he": "התוצאה אחרי מס. נקרא ב-2Playbook."
+     }
+    }
+   },
+   "2026-27": {
+    "squad_limit": {
+     "v": 361.287,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "barcelona": {
+   "2024-25": {
+    "revenue": {
+     "v": 964.0,
+     "lo": 964.0,
+     "hi": 974.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini",
+      "f-fcb25",
+      "f-del"
+     ],
+     "note": {
+      "en": "Net turnover in the accounts, read in FiniFoot. The club's headline was 994; Deloitte counts 974.8.",
+      "he": "מחזור נטו בדוחות, נקרא ב-FiniFoot. המועדון פרסם 994; דלויט מונה 974.8."
+     }
+    },
+    "matchday": {
+     "v": 209.7,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-del"
+     ],
+     "note": {
+      "en": "Deloitte's split (total 974.8), read in Wikipedia; the club groups its lines differently.",
+      "he": "הפילוח של דלויט (סך הכול 974.8), נקרא בוויקיפדיה; המועדון מקבץ את הסעיפים אחרת."
+     }
+    },
+    "broadcast": {
+     "v": 242.8,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-del"
+     ],
+     "note": {
+      "en": "Deloitte's split (total 974.8), read in Wikipedia; the club groups its lines differently.",
+      "he": "הפילוח של דלויט (סך הכול 974.8), נקרא בוויקיפדיה; המועדון מקבץ את הסעיפים אחרת."
+     }
+    },
+    "commercial": {
+     "v": 522.3,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-del"
+     ],
+     "note": {
+      "en": "Deloitte's split (total 974.8), read in Wikipedia; the club groups its lines differently.",
+      "he": "הפילוח של דלויט (סך הכול 974.8), נקרא בוויקיפדיה; המועדון מקבץ את הסעיפים אחרת."
+     }
+    },
+    "wages": {
+     "v": 534.0,
+     "kind": "press",
+     "date": "2026-08-03",
+     "src": [
+      "f-rm-cg"
+     ],
+     "note": {
+      "en": "Wage bill of the sports side, a newspaper's figure (54% of income); it may include amortisation. Not comparable with 2025-26.",
+      "he": "עלות השכר של הצד הספורטיבי, נתון של עיתון (54% מההכנסות); ייתכן שכולל הפחתות. לא בר השוואה ל-2025-26."
+     }
+    },
+    "net_result": {
+     "v": -17.0,
+     "kind": "official",
+     "date": "2025-10-19",
+     "src": [
+      "f-fcb25"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 469.0,
+     "kind": "official",
+     "date": "2025-10-19",
+     "src": [
+      "f-fcb25"
+     ],
+     "note": {
+      "en": "As the club states it, without the stadium financing.",
+      "he": "כפי שמסר המועדון, ללא מימון האצטדיון."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 1001.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini",
+      "f-fcb"
+     ],
+     "note": {
+      "en": "Net turnover in the accounts, read in FiniFoot. The club's headline 1,060 also counts player sales and other income.",
+      "he": "מחזור נטו בדוחות, נקרא ב-FiniFoot. ה-1,060 שהמועדון פרסם כולל גם מכירת שחקנים והכנסות אחרות."
+     }
+    },
+    "matchday": {
+     "v": 192.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini"
+     ],
+     "note": {
+      "en": "From the consolidated accounts, read in FiniFoot.",
+      "he": "מתוך הדוחות המאוחדים, נקרא ב-FiniFoot."
+     }
+    },
+    "broadcast": {
+     "v": 245.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini"
+     ],
+     "note": {
+      "en": "From the consolidated accounts, read in FiniFoot.",
+      "he": "מתוך הדוחות המאוחדים, נקרא ב-FiniFoot."
+     }
+    },
+    "commercial": {
+     "v": 551.0,
+     "lo": 527.0,
+     "hi": 551.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini",
+      "f-fcb-ara"
+     ],
+     "note": {
+      "en": "From the consolidated accounts, read in FiniFoot. The club's presentation says 527.",
+      "he": "מתוך הדוחות המאוחדים, נקרא ב-FiniFoot. במצגת המועדון: 527."
+     }
+    },
+    "other": {
+     "v": 14.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini"
+     ],
+     "note": {
+      "en": "From the consolidated accounts, read in FiniFoot.",
+      "he": "מתוך הדוחות המאוחדים, נקרא ב-FiniFoot."
+     }
+    },
+    "transfer_income": {
+     "v": 39.1,
+     "lo": 39.1,
+     "hi": 43.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini",
+      "f-fcb-ara"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. FiniFoot 39.1, Ara 43.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. FiniFoot: 39.1, Ara: 43."
+     }
+    },
+    "wages": {
+     "v": 573.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini"
+     ],
+     "note": {
+      "en": "All staff costs in the consolidated accounts, all sports. Read in FiniFoot.",
+      "he": "כל הוצאות השכר בדוחות המאוחדים, כל ענפי הספורט. נקרא ב-FiniFoot."
+     }
+    },
+    "amortisation": {
+     "v": 59.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Read in FiniFoot.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. נקרא ב-FiniFoot."
+     }
+    },
+    "costs": {
+     "v": 1022.0,
+     "kind": "official",
+     "date": "2026-09-07",
+     "src": [
+      "f-fcb-ara"
+     ],
+     "note": {
+      "en": "Total expenses. Read in Ara.",
+      "he": "סך ההוצאות. נקרא ב-Ara."
+     }
+    },
+    "net_result": {
+     "v": -17.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-fcb-fini",
+      "f-fcb"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 607.0,
+     "kind": "official",
+     "date": "2026-09-07",
+     "src": [
+      "f-fcb-ara",
+      "f-fcb-fini"
+     ],
+     "note": {
+      "en": "LaLiga's definition, without the stadium financing. With it, FiniFoot calculates 1,635.",
+      "he": "לפי הגדרת הליגה, ללא מימון האצטדיון. איתו FiniFoot מחשב 1,635."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 1195.0,
+     "kind": "official",
+     "date": "2026-09-19",
+     "src": [
+      "f-fcb"
+     ],
+     "note": {
+      "en": "Approved on 19 Sep 2026. Includes 74 from player sales.",
+      "he": "אושר ב-19 בספטמבר 2026. כולל 74 ממכירת שחקנים."
+     }
+    },
+    "squad_limit": {
+     "v": 582.769,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "betis": {
+   "2024-25": {
+    "revenue": {
+     "v": 150.63,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 21.66,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Members and season tickets only.",
+      "he": "מנויים וחברים בלבד."
+     }
+    },
+    "broadcast": {
+     "v": 64.96,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Domestic television; European money is under 'other'.",
+      "he": "שידורים מקומיים; הכסף מאירופה תחת 'אחר'."
+     }
+    },
+    "commercial": {
+     "v": 37.29,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Commercial and advertising income in the accounts.",
+      "he": "הכנסות מסחריות ופרסום לפי הדוחות."
+     }
+    },
+    "other": {
+     "v": 26.72,
+     "lo": 26.72,
+     "hi": 26.72,
+     "kind": "estimate",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Our sum of two lines: European (20.7) and domestic competitions.",
+      "he": "סכום שלנו של שתי שורות: תחרויות אירופיות (20.7) ומקומיות."
+     }
+    },
+    "transfer_income": {
+     "v": 10.1,
+     "lo": 10.1,
+     "hi": 56.9,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Accounting profit on signed players only. Academy players' sales sit inside 46.8 of exceptional income, so the true figure is higher.",
+      "he": "רווח חשבונאי על שחקנים שנרכשו בלבד. מכירת שחקני בית נמצאת בתוך 46.8 הכנסות חריגות, ולכן המספר האמיתי גבוה יותר."
+     }
+    },
+    "wages": {
+     "v": 102.73,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. The sporting squad: 85.4.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הסגל המקצועי: 85.4."
+     }
+    },
+    "amortisation": {
+     "v": 23.34,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": 4.57,
+     "kind": "official",
+     "date": "2025-11-12",
+     "src": [
+      "f-bet25"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 207.18,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-bet-mb",
+      "f-bet25"
+     ],
+     "note": {
+      "en": "LaLiga's definition, with the CVC loan. Read in Mundo Betis. Bank debt alone: 129.1.",
+      "he": "לפי הגדרת הליגה, כולל הלוואת CVC. נקרא ב-Mundo Betis. חוב לבנקים בלבד: 129.1."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 162.91,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 28.25,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Members and season tickets only.",
+      "he": "מנויים וחברים בלבד."
+     }
+    },
+    "broadcast": {
+     "v": 74.53,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Domestic television; European money is under 'other'.",
+      "he": "שידורים מקומיים; הכסף מאירופה תחת 'אחר'."
+     }
+    },
+    "commercial": {
+     "v": 25.77,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Commercial and advertising income in the accounts.",
+      "he": "הכנסות מסחריות ופרסום לפי הדוחות."
+     }
+    },
+    "other": {
+     "v": 34.36,
+     "lo": 34.36,
+     "hi": 34.36,
+     "kind": "estimate",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: European (26.3) and domestic competitions.",
+      "he": "סכום שלנו של שתי שורות: תחרויות אירופיות (26.3) ומקומיות."
+     }
+    },
+    "transfer_income": {
+     "v": 37.14,
+     "lo": 23.37,
+     "hi": 37.14,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-bet-mb",
+      "f-bet-mb2",
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Accounting profit: 23.4 on signed players (the accounts) and 13.8 on academy players. Read in Mundo Betis.",
+      "he": "רווח חשבונאי: 23.4 על שחקנים שנרכשו (בדוחות) ו-13.8 על שחקני בית. נקרא ב-Mundo Betis."
+     }
+    },
+    "wages": {
+     "v": 114.05,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. The sporting squad: 93.9.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הסגל המקצועי: 93.9."
+     }
+    },
+    "amortisation": {
+     "v": 33.23,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": -15.19,
+     "kind": "official",
+     "date": "2026-10-20",
+     "src": [
+      "f-bet26"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 222.52,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-bet-mb",
+      "f-bet-mb2"
+     ],
+     "note": {
+      "en": "LaLiga's definition, with the CVC loan. Read in Mundo Betis, which also gives a narrower 67.7.",
+      "he": "לפי הגדרת הליגה, כולל הלוואת CVC. נקרא ב-Mundo Betis, שמביא גם הגדרה צרה: 67.7."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 239.56,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-bet-mb"
+     ],
+     "note": {
+      "en": "Approved on 10 Dec 2026. Total income; the article does not say how much is player sales. Read in Mundo Betis.",
+      "he": "אושר ב-10 בדצמבר 2026. סך ההכנסות; הכתבה לא מציינת כמה מזה ממכירת שחקנים. נקרא ב-Mundo Betis."
+     }
+    },
+    "squad_limit": {
+     "v": 142.847,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "celta": {
+   "2024-25": {
+    "revenue": {
+     "v": 73.98,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Consolidated.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. מאוחד."
+     }
+    },
+    "matchday": {
+     "v": 9.72,
+     "lo": 9.72,
+     "hi": 9.72,
+     "kind": "estimate",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Our sum of two lines: competitions, and members and season tickets.",
+      "he": "סכום שלנו של שתי שורות: תחרויות, וחברים ומנויים."
+     }
+    },
+    "broadcast": {
+     "v": 46.29,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Television income in the accounts.",
+      "he": "הכנסות משידורים לפי הדוחות."
+     }
+    },
+    "commercial": {
+     "v": 16.46,
+     "lo": 16.46,
+     "hi": 16.46,
+     "kind": "estimate",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Our sum of two lines: advertising, and commercial and other.",
+      "he": "סכום שלנו של שתי שורות: פרסום, ומסחרי ואחר."
+     }
+    },
+    "transfer_income": {
+     "v": 26.81,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות."
+     }
+    },
+    "wages": {
+     "v": 63.63,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "All staff costs, not only players.",
+      "he": "כל הוצאות השכר, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 16.23,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": -8.64,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "Result after tax. Consolidated.",
+      "he": "התוצאה אחרי מס. מאוחד."
+     }
+    },
+    "net_debt": {
+     "v": 27.59,
+     "kind": "official",
+     "date": "2025-09-26",
+     "src": [
+      "f-cel25"
+     ],
+     "note": {
+      "en": "LaLiga's definition at 30 June 2025.",
+      "he": "לפי הגדרת הליגה ל-30 ביוני 2025."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 106.17,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Consolidated.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. מאוחד."
+     }
+    },
+    "matchday": {
+     "v": 12.43,
+     "lo": 12.43,
+     "hi": 12.43,
+     "kind": "estimate",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: competitions, and members and season tickets.",
+      "he": "סכום שלנו של שתי שורות: תחרויות, וחברים ומנויים."
+     }
+    },
+    "broadcast": {
+     "v": 72.93,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Television income in the accounts. The jump suggests it includes European money.",
+      "he": "הכנסות משידורים לפי הדוחות. הקפיצה מרמזת שהוא כולל כסף מאירופה."
+     }
+    },
+    "commercial": {
+     "v": 19.55,
+     "lo": 19.55,
+     "hi": 19.55,
+     "kind": "estimate",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: advertising, and commercial and other.",
+      "he": "סכום שלנו של שתי שורות: פרסום, ומסחרי ואחר."
+     }
+    },
+    "transfer_income": {
+     "v": 4.96,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות."
+     }
+    },
+    "wages": {
+     "v": 70.18,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "All staff costs, not only players.",
+      "he": "כל הוצאות השכר, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 18.18,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": -7.75,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel26"
+     ],
+     "note": {
+      "en": "Result after tax. Consolidated.",
+      "he": "התוצאה אחרי מס. מאוחד."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 107.14,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-cel-bud"
+     ],
+     "note": {
+      "en": "Budgeted net turnover, player sales not included (another 18.3).",
+      "he": "מחזור נטו מתוקצב, ללא מכירת שחקנים (עוד 18.3)."
+     }
+    },
+    "squad_limit": {
+     "v": 88.089,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "deportivo": {
+   "2024-25": {
+    "revenue": {
+     "v": 21.0,
+     "lo": 21.0,
+     "hi": 21.4,
+     "kind": "official",
+     "date": "2025-12-11",
+     "src": [
+      "f-dep-gol",
+      "f-dep-163"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in El Gol Digital; the growth reported a year later points to 21.4. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-El Gol Digital; הצמיחה שדווחה שנה אחר כך מצביעה על 21.4. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 5.91,
+     "kind": "official",
+     "date": "2025-12-22",
+     "src": [
+      "f-tv2425"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. Read in the press. Second-division season.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. נקרא בעיתונות. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 17.5,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-163"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. The sporting side: 11.9. Read in NetEase, quoting Mundo Deportivo. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הצד המקצועי: 11.9. נקרא ב-NetEase, שמצטט את Mundo Deportivo. עונה בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 0.47,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-163"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Read in NetEase, quoting Mundo Deportivo. Second-division season.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. נקרא ב-NetEase, שמצטט את Mundo Deportivo. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": -6.9,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-163"
+     ],
+     "note": {
+      "en": "Result after tax. Read in NetEase, quoting Mundo Deportivo. Second-division season.",
+      "he": "התוצאה אחרי מס. נקרא ב-NetEase, שמצטט את Mundo Deportivo. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 24.8,
+     "lo": 24.8,
+     "hi": 24.9,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-163",
+      "f-dep-mn"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in NetEase, quoting Mundo Deportivo. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-NetEase, שמצטט את Mundo Deportivo. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 7.03,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-tv2526"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. Read in the press. Second-division season.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. נקרא בעיתונות. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 26.1,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-163"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. The sporting side: 19.2. Read in NetEase, quoting Mundo Deportivo. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הצד המקצועי: 19.2. נקרא ב-NetEase, שמצטט את Mundo Deportivo. עונה בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 0.86,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-163"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Read in NetEase, quoting Mundo Deportivo. Second-division season.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. נקרא ב-NetEase, שמצטט את Mundo Deportivo. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": -12.17,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-mn"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Minuto Noventa. Second-division season.",
+      "he": "התוצאה אחרי מס. נקרא ב-Minuto Noventa. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 65.0,
+     "kind": "official",
+     "date": "2026-11-17",
+     "src": [
+      "f-dep-mn"
+     ],
+     "note": {
+      "en": "'More than 65' of turnover, the club's target at the meeting of 17 Nov 2026. Read in Minuto Noventa.",
+      "he": "מחזור של 'יותר מ-65', היעד שהציג המועדון באסיפה ב-17 בנובמבר 2026. נקרא ב-Minuto Noventa."
+     }
+    },
+    "squad_limit": {
+     "v": 64.016,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "elche": {
+   "2024-25": {
+    "revenue": {
+     "v": 14.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "matchday": {
+     "v": 4.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 6.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "commercial": {
+     "v": 3.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "transfer_income": {
+     "v": 4.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 18.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": -7.0,
+     "lo": -7.7,
+     "hi": -7.0,
+     "kind": "official",
+     "date": "2025-12-30",
+     "src": [
+      "f-elc-ap2",
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "About 7 million of losses, read in Alicante Plaza; 7.7 before tax in the filed accounts. Second-division season.",
+      "he": "הפסד של כ-7 מיליון, נקרא ב-Alicante Plaza; 7.7 לפני מס בדוחות שהוגשו. עונה בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": -1.93,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-elc"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states. Second-division season.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 60.0,
+     "kind": "press",
+     "date": "2026-05-26",
+     "src": [
+      "f-elc-ap"
+     ],
+     "note": {
+      "en": "'Close to 60', written in May 2026 before the season closed; accounts not found.",
+      "he": "'קרוב ל-60', נכתב במאי 2026 לפני סגירת העונה; הדוחות לא נמצאו."
+     }
+    },
+    "matchday": {
+     "v": 6.0,
+     "kind": "press",
+     "date": "2026-05-26",
+     "src": [
+      "f-elc-ap"
+     ],
+     "note": {
+      "en": "Tickets, before the season closed.",
+      "he": "כרטיסים, לפני סגירת העונה."
+     }
+    },
+    "broadcast": {
+     "v": 44.52,
+     "lo": 44.52,
+     "hi": 45.38,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-tv2526"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. The top of the range is before the adjustment. Read in the press.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. הקצה העליון של הטווח הוא לפני ההתאמה. נקרא בעיתונות."
+     }
+    },
+    "commercial": {
+     "v": 5.0,
+     "kind": "press",
+     "date": "2026-05-26",
+     "src": [
+      "f-elc-ap"
+     ],
+     "note": {
+      "en": "Advertising, before the season closed.",
+      "he": "פרסום, לפני סגירת העונה."
+     }
+    },
+    "wages": {
+     "v": 30.0,
+     "kind": "press",
+     "date": "2026-05-26",
+     "src": [
+      "f-elc-ap"
+     ],
+     "note": {
+      "en": "'Close to 30' for all staff, 24 of it the squad; before the season closed.",
+      "he": "'קרוב ל-30' לכל העובדים, מהם 24 לסגל; לפני סגירת העונה."
+     }
+    }
+   },
+   "2026-27": {
+    "squad_limit": {
+     "v": 60.14,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "espanyol": {
+   "2024-25": {
+    "revenue": {
+     "v": 68.56,
+     "kind": "official",
+     "date": "2025-12-24",
+     "src": [
+      "f-esp25"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים."
+     }
+    },
+    "broadcast": {
+     "v": 43.42,
+     "kind": "official",
+     "date": "2025-12-22",
+     "src": [
+      "f-tv2425"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. Read in the press.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. נקרא בעיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 22.62,
+     "kind": "official",
+     "date": "2025-12-24",
+     "src": [
+      "f-esp25"
+     ],
+     "note": {
+      "en": "Profit on disposals of fixed assets, almost all players.",
+      "he": "רווח ממכירת נכסים קבועים, כמעט כולו שחקנים."
+     }
+    },
+    "wages": {
+     "v": 51.47,
+     "kind": "official",
+     "date": "2025-12-24",
+     "src": [
+      "f-esp25"
+     ],
+     "note": {
+      "en": "All staff costs, not only players.",
+      "he": "כל הוצאות השכר, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 7.3,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-esp",
+      "f-esp25"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": 2.3,
+     "kind": "official",
+     "date": "2025-12-24",
+     "src": [
+      "f-esp25"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 34.4,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-esp"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 78.4,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in La Grada.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-La Grada."
+     }
+    },
+    "matchday": {
+     "v": 15.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Matchday and season tickets. Read in La Grada.",
+      "he": "ימי משחק ומנויים. נקרא ב-La Grada."
+     }
+    },
+    "broadcast": {
+     "v": 48.2,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Read in La Grada.",
+      "he": "הכנסות משידורים לפי הדוחות. נקרא ב-La Grada."
+     }
+    },
+    "commercial": {
+     "v": 15.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Commercial income. Read in La Grada.",
+      "he": "הכנסות מסחריות. נקרא ב-La Grada."
+     }
+    },
+    "wages": {
+     "v": 56.7,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Wage bill. Read in La Grada.",
+      "he": "סך השכר. נקרא ב-La Grada."
+     }
+    },
+    "amortisation": {
+     "v": 8.7,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Read in La Grada.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. נקרא ב-La Grada."
+     }
+    },
+    "net_result": {
+     "v": -9.2,
+     "lo": -9.3,
+     "hi": -9.2,
+     "kind": "official",
+     "date": "2026-12-14",
+     "src": [
+      "f-esp-per",
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Pericos; La Grada gives 9.3.",
+      "he": "התוצאה אחרי מס. נקרא ב-Pericos; La Grada: 9.3."
+     }
+    },
+    "net_debt": {
+     "v": 67.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Financial debt of almost 67; the article does not give the definition. Read in La Grada.",
+      "he": "חוב פיננסי של כמעט 67; הכתבה לא מביאה הגדרה. נקרא ב-La Grada."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 83.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-esp-lg"
+     ],
+     "note": {
+      "en": "Forecast turnover. Read in La Grada.",
+      "he": "מחזור חזוי. נקרא ב-La Grada."
+     }
+    },
+    "squad_limit": {
+     "v": 61.791,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "getafe": {
+   "2024-25": {
+    "revenue": {
+     "v": 58.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "matchday": {
+     "v": 4.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 46.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 7.2,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 19.1,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 43.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 9.5,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": -1.7,
+     "kind": "official",
+     "date": "2026-10-19",
+     "src": [
+      "f-get-2p"
+     ],
+     "note": {
+      "en": "Result after tax. Read in 2Playbook.",
+      "he": "התוצאה אחרי מס. נקרא ב-2Playbook."
+     }
+    },
+    "net_debt": {
+     "v": 63.3,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 58.9,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "matchday": {
+     "v": 3.5,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 47.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 7.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 2.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 49.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 7.3,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": -14.0,
+     "kind": "official",
+     "date": "2026-10-19",
+     "src": [
+      "f-get-2p"
+     ],
+     "note": {
+      "en": "Result after tax. Read in 2Playbook.",
+      "he": "התוצאה אחרי מס. נקרא ב-2Playbook."
+     }
+    },
+    "net_debt": {
+     "v": 73.0,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-get"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 66.7,
+     "kind": "official",
+     "date": "2026-09-16",
+     "src": [
+      "f-get-d16"
+     ],
+     "note": {
+      "en": "Forecast ordinary income, without player sales. Read in Dorsal 16.",
+      "he": "תחזית הכנסות שוטפות, ללא מכירת שחקנים. נקרא ב-Dorsal 16."
+     }
+    },
+    "squad_limit": {
+     "v": 56.704,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "levante": {
+   "2024-25": {
+    "revenue": {
+     "v": 15.1,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "matchday": {
+     "v": 3.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 6.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "commercial": {
+     "v": 3.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "transfer_income": {
+     "v": 12.3,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 23.5,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 0.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": -15.3,
+     "lo": -15.3,
+     "hi": -14.2,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-lev-pd",
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Plaza Deportiva; PSRwatch reads 14.2 in the filed accounts. Second-division season.",
+      "he": "התוצאה אחרי מס. נקרא ב-Plaza Deportiva; PSRwatch קורא 14.2 בדוחות שהוגשו. עונה בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": 55.8,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-lev"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states. Second-division season.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 60.0,
+     "kind": "official",
+     "date": "2026-12-16",
+     "src": [
+      "f-lev-op"
+     ],
+     "note": {
+      "en": "'More than 60'; the exact figure was not given. Read in Official Press.",
+      "he": "'יותר מ-60'; המספר המדויק לא נמסר. נקרא ב-Official Press."
+     }
+    },
+    "matchday": {
+     "v": 4.5,
+     "kind": "official",
+     "date": "2026-12-14",
+     "src": [
+      "f-lev-op2"
+     ],
+     "note": {
+      "en": "Members and season tickets only. Read in Official Press.",
+      "he": "מנויים וחברים בלבד. נקרא ב-Official Press."
+     }
+    },
+    "broadcast": {
+     "v": 45.5,
+     "kind": "official",
+     "date": "2026-12-14",
+     "src": [
+      "f-lev-op2"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Read in Official Press.",
+      "he": "הכנסות משידורים לפי הדוחות. נקרא ב-Official Press."
+     }
+    },
+    "commercial": {
+     "v": 8.6,
+     "kind": "official",
+     "date": "2026-12-14",
+     "src": [
+      "f-lev-op2"
+     ],
+     "note": {
+      "en": "Advertising and marketing. Read in Official Press.",
+      "he": "פרסום ושיווק. נקרא ב-Official Press."
+     }
+    },
+    "net_result": {
+     "v": 4.6,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-lev-pd",
+      "f-lev-op"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Plaza Deportiva.",
+      "he": "התוצאה אחרי מס. נקרא ב-Plaza Deportiva."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 64.0,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-lev-pd",
+      "f-lev-op3"
+     ],
+     "note": {
+      "en": "'More than 64', approved on 15 Dec 2026; the 28 expected from player sales seems to be outside it. Read in Plaza Deportiva.",
+      "he": "'יותר מ-64', אושר ב-15 בדצמבר 2026; נראה ש-28 שצפויים ממכירת שחקנים אינם כלולים. נקרא ב-Plaza Deportiva."
+     }
+    },
+    "squad_limit": {
+     "v": 45.571,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "malaga": {
+   "2024-25": {
+    "revenue": {
+     "v": 20.39,
+     "kind": "official",
+     "date": "2025-12-29",
+     "src": [
+      "f-mal-ee",
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in El Español. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-El Español. עונה בליגה השנייה."
+     }
+    },
+    "matchday": {
+     "v": 5.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 5.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "commercial": {
+     "v": 8.9,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch. Second-division season.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "transfer_income": {
+     "v": 5.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 13.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 0.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch. Second-division season.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": 3.0,
+     "lo": 2.0,
+     "hi": 3.0,
+     "kind": "official",
+     "date": "2025-12-29",
+     "src": [
+      "f-mal-ee",
+      "f-mal-efe"
+     ],
+     "note": {
+      "en": "Result after tax. El Español gives 3; EFE a year later says about 2. Second-division season.",
+      "he": "התוצאה אחרי מס. El Español: 3; EFE שנה אחר כך: כ-2. עונה בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": 31.9,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-mal"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states. Second-division season.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 25.7,
+     "kind": "official",
+     "date": "2026-12-22",
+     "src": [
+      "f-mal-efe"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in Infobae/EFE. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-Infobae/EFE. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 6.48,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-tv2526"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. Read in the press. Second-division season.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. נקרא בעיתונות. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": -2.0,
+     "kind": "official",
+     "date": "2026-12-22",
+     "src": [
+      "f-mal-efe"
+     ],
+     "note": {
+      "en": "About 2 million of losses, put down to promotion bonuses. Read in Infobae/EFE. Second-division season.",
+      "he": "הפסד של כ-2 מיליון, שמיוחס לבונוסים על העלייה. נקרא ב-Infobae/EFE. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 60.0,
+     "kind": "official",
+     "date": "2026-06-25",
+     "src": [
+      "f-mal-gol"
+     ],
+     "note": {
+      "en": "'More than 60', said by the general manager in June 2026; not an approved document. Read in El Gol Digital.",
+      "he": "'יותר מ-60', לדברי המנכ\"ל ביוני 2026; לא מסמך שאושר. נקרא ב-El Gol Digital."
+     }
+    },
+    "squad_limit": {
+     "v": 33.634,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "osasuna": {
+   "2024-25": {
+    "revenue": {
+     "v": 67.9,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Restated in the 2025-26 accounts.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "matchday": {
+     "v": 9.31,
+     "lo": 9.31,
+     "hi": 9.31,
+     "kind": "estimate",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Our sum of two lines: competitions, and members and season tickets. Restated in the 2025-26 accounts.",
+      "he": "סכום שלנו של שתי שורות: תחרויות, וחברים ומנויים. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "broadcast": {
+     "v": 48.96,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Restated in the 2025-26 accounts.",
+      "he": "הכנסות משידורים לפי הדוחות. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "commercial": {
+     "v": 9.63,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Commercial income in the accounts. Restated in the 2025-26 accounts.",
+      "he": "הכנסות מסחריות לפי הדוחות. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "transfer_income": {
+     "v": 11.11,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Restated in the 2025-26 accounts.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "wages": {
+     "v": 50.05,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Restated in the 2025-26 accounts.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "amortisation": {
+     "v": 5.23,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Restated in the 2025-26 accounts.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הוצג מחדש בדוחות 2025-26."
+     }
+    },
+    "net_result": {
+     "v": -2.13,
+     "lo": -2.13,
+     "hi": 2.06,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Restated: the club first reported a profit of 2.06, and the new auditor's accounts turned it into a loss.",
+      "he": "הוצג מחדש: המועדון דיווח תחילה על רווח של 2.06, ובדוחות עם המבקר החדש הוא הפך להפסד."
+     }
+    },
+    "net_debt": {
+     "v": 64.04,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-rep",
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Net debt as the club reports it. Restated in the 2025-26 accounts.",
+      "he": "חוב נטו כפי שהמועדון מדווח. הוצג מחדש בדוחות 2025-26."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 73.26,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 9.47,
+     "lo": 9.47,
+     "hi": 9.47,
+     "kind": "estimate",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Our sum of two lines: competitions, and members and season tickets.",
+      "he": "סכום שלנו של שתי שורות: תחרויות, וחברים ומנויים."
+     }
+    },
+    "broadcast": {
+     "v": 53.91,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Television income in the accounts.",
+      "he": "הכנסות משידורים לפי הדוחות."
+     }
+    },
+    "commercial": {
+     "v": 9.79,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Commercial income in the accounts.",
+      "he": "הכנסות מסחריות לפי הדוחות."
+     }
+    },
+    "transfer_income": {
+     "v": 26.77,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות."
+     }
+    },
+    "wages": {
+     "v": 51.03,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "All staff costs, not only players.",
+      "he": "כל הוצאות השכר, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 7.26,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": 5.6,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 62.79,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-rep",
+      "f-osa-aud"
+     ],
+     "note": {
+      "en": "Net debt as the club reports it.",
+      "he": "חוב נטו כפי שהמועדון מדווח."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 88.0,
+     "kind": "official",
+     "date": "2026-12-04",
+     "src": [
+      "f-osa-rep",
+      "f-osa-2p"
+     ],
+     "note": {
+      "en": "PROPOSED, NOT APPROVED: members rejected it on 19 Dec 2026 (171 to 167). About 88, player sales included.",
+      "he": "הוצע ולא אושר: החברים דחו אותו ב-19 בדצמבר 2026 (171 מול 167). כ-88, כולל מכירת שחקנים."
+     }
+    },
+    "squad_limit": {
+     "v": 55.354,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "racing": {
+   "2024-25": {
+    "revenue": {
+     "v": 19.35,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. עונה בליגה השנייה."
+     }
+    },
+    "matchday": {
+     "v": 6.04,
+     "lo": 6.04,
+     "hi": 6.04,
+     "kind": "estimate",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: tickets, and members and season tickets. Second-division season.",
+      "he": "סכום שלנו של שתי שורות: כרטיסים, וחברים ומנויים. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 6.79,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Second-division season.",
+      "he": "הכנסות משידורים לפי הדוחות. עונה בליגה השנייה."
+     }
+    },
+    "commercial": {
+     "v": 6.4,
+     "lo": 6.4,
+     "hi": 6.4,
+     "kind": "estimate",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: commercial (shop and sponsors) and advertising. Second-division season.",
+      "he": "סכום שלנו של שתי שורות: מסחרי (חנות וחסויות) ופרסום. עונה בליגה השנייה."
+     }
+    },
+    "transfer_income": {
+     "v": 4.5,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Second-division season.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 12.78,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. עונה בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 0.79,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Second-division season.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": 0.72,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Result after tax. Second-division season.",
+      "he": "התוצאה אחרי מס. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 22.16,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Second-division season.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. עונה בליגה השנייה."
+     }
+    },
+    "matchday": {
+     "v": 6.95,
+     "lo": 6.95,
+     "hi": 6.95,
+     "kind": "estimate",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: tickets, and members and season tickets. Second-division season.",
+      "he": "סכום שלנו של שתי שורות: כרטיסים, וחברים ומנויים. עונה בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 7.95,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Second-division season.",
+      "he": "הכנסות משידורים לפי הדוחות. עונה בליגה השנייה."
+     }
+    },
+    "commercial": {
+     "v": 7.14,
+     "lo": 7.14,
+     "hi": 7.14,
+     "kind": "estimate",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Our sum of two lines: commercial (shop and sponsors) and advertising. Second-division season.",
+      "he": "סכום שלנו של שתי שורות: מסחרי (חנות וחסויות) ופרסום. עונה בליגה השנייה."
+     }
+    },
+    "transfer_income": {
+     "v": 7.43,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Second-division season.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. עונה בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 18.27,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Second-division season.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. עונה בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 1.36,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Second-division season.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. עונה בליגה השנייה."
+     }
+    },
+    "costs": {
+     "v": 32.83,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Total costs in the audited accounts. Second-division season.",
+      "he": "סך ההוצאות בדוחות המבוקרים. עונה בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": 0.73,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "Result after tax. Second-division season.",
+      "he": "התוצאה אחרי מס. עונה בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": 8.64,
+     "lo": 8.64,
+     "hi": 35.41,
+     "kind": "official",
+     "date": "2026-10-16",
+     "src": [
+      "f-rac26"
+     ],
+     "note": {
+      "en": "LaLiga's definition after its adjustments; before them (mostly debt to the owners) 35.4. Second-division season.",
+      "he": "לפי הגדרת הליגה אחרי התאמות; לפניהן (בעיקר חוב לבעלים) 35.4. עונה בליגה השנייה."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 76.06,
+     "kind": "official",
+     "date": "2026-11-21",
+     "src": [
+      "f-rac-bud"
+     ],
+     "note": {
+      "en": "Approved on 21 Nov 2026; the club does not say how much is player sales.",
+      "he": "אושר ב-21 בנובמבר 2026; המועדון לא מציין כמה מזה ממכירת שחקנים."
+     }
+    },
+    "squad_limit": {
+     "v": 53.183,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "rayo": {
+   "2024-25": {
+    "revenue": {
+     "v": 56.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "matchday": {
+     "v": 5.1,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 43.2,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 7.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 1.5,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 35.3,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 7.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_debt": {
+     "v": -39.7,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-ray"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states. Negative = more cash than borrowings.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר. שלילי = יותר מזומן מהלוואות."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 50.54,
+     "lo": 50.54,
+     "hi": 51.53,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-tv2526"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. The top of the range is before the adjustment. Read in the press.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. הקצה העליון של הטווח הוא לפני ההתאמה. נקרא בעיתונות."
+     }
+    }
+   },
+   "2026-27": {
+    "squad_limit": {
+     "v": 62.319,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "real-madrid": {
+   "2024-25": {
+    "revenue": {
+     "v": 1184.7,
+     "lo": 1161.0,
+     "hi": 1184.7,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex",
+      "f-del"
+     ],
+     "note": {
+      "en": "Operating income before player sales, whole club. Deloitte counts 1,161 for the same season.",
+      "he": "הכנסות תפעוליות לפני מכירת שחקנים, כל המועדון. דלויט מונה 1,161 לאותה עונה."
+     }
+    },
+    "matchday": {
+     "v": 232.5,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-del"
+     ],
+     "note": {
+      "en": "Deloitte's split (total 1,161), read in Wikipedia. Not comparable with the club's own lines for 2025-26.",
+      "he": "הפילוח של דלויט (סך הכול 1,161), נקרא בוויקיפדיה. לא בר השוואה לשורות של המועדון ל-2025-26."
+     }
+    },
+    "broadcast": {
+     "v": 334.9,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-del"
+     ],
+     "note": {
+      "en": "Deloitte's split (total 1,161), read in Wikipedia. Not comparable with the club's own lines for 2025-26.",
+      "he": "הפילוח של דלויט (סך הכול 1,161), נקרא בוויקיפדיה. לא בר השוואה לשורות של המועדון ל-2025-26."
+     }
+    },
+    "commercial": {
+     "v": 593.6,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-del"
+     ],
+     "note": {
+      "en": "Deloitte's split (total 1,161), read in Wikipedia. Not comparable with the club's own lines for 2025-26.",
+      "he": "הפילוח של דלויט (סך הכול 1,161), נקרא בוויקיפדיה. לא בר השוואה לשורות של המועדון ל-2025-26."
+     }
+    },
+    "transfer_income": {
+     "v": 35.0,
+     "lo": 34.6,
+     "hi": 35.0,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Profit on selling players and other assets.",
+      "he": "רווח ממכירת שחקנים ונכסים אחרים."
+     }
+    },
+    "wages": {
+     "v": 514.0,
+     "lo": 509.4,
+     "hi": 514.0,
+     "kind": "estimate",
+     "date": "2026-08-03",
+     "src": [
+      "f-rm-cg",
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Our calculation: 561 less the rise of 47 the paper reports. The low end is 43% of income, the share it gives.",
+      "he": "חישוב שלנו: 561 פחות עלייה של 47 שהעיתון מדווח. הקצה התחתון: 43% מההכנסות, השיעור שהוא מביא."
+     }
+    },
+    "net_result": {
+     "v": 24.3,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 11.7,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Without the stadium project; the stadium loan was 1,131.7 more.",
+      "he": "ללא פרויקט האצטדיון; הלוואת האצטדיון הייתה 1,131.7 נוספים."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 1221.3,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Operating income before player sales, whole club (basketball included).",
+      "he": "הכנסות תפעוליות לפני מכירת שחקנים, כל המועדון (כולל כדורסל)."
+     }
+    },
+    "matchday": {
+     "v": 363.0,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "The club's line 'stadium': tickets, members and other stadium income.",
+      "he": "השורה 'אצטדיון' של המועדון: כרטיסים, חברים והכנסות אחרות מהאצטדיון."
+     }
+    },
+    "broadcast": {
+     "v": 319.0,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "The club's line 'television and international competitions', UEFA money included.",
+      "he": "השורה 'טלוויזיה ותחרויות בינלאומיות' של המועדון, כולל כספי UEFA."
+     }
+    },
+    "commercial": {
+     "v": 539.0,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "The club's line 'marketing'.",
+      "he": "השורה 'שיווק' של המועדון."
+     }
+    },
+    "transfer_income": {
+     "v": 44.5,
+     "lo": 44.4,
+     "hi": 45.0,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Profit on selling players and other assets: EBITDA with and without disposals (287.4 and 242.9).",
+      "he": "רווח ממכירת שחקנים ונכסים אחרים: EBITDA עם מכירות ובלעדיהן (287.4 ו-242.9)."
+     }
+    },
+    "wages": {
+     "v": 561.0,
+     "lo": 555.7,
+     "hi": 568.0,
+     "kind": "press",
+     "date": "2026-08-03",
+     "src": [
+      "f-rm-cg",
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Staff cost of the whole club, a newspaper's figure; the club says only 46% of income. All squads with amortisation: 618.",
+      "he": "עלות השכר בכל המועדון, נתון של עיתון; המועדון מוסר רק 46% מההכנסות. כל הסגלים כולל הפחתות: 618."
+     }
+    },
+    "net_result": {
+     "v": 26.3,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 8.7,
+     "kind": "official",
+     "date": "2026-07-28",
+     "src": [
+      "f-rm-annex"
+     ],
+     "note": {
+      "en": "Without the stadium project; the stadium loan was 1,108.4 more.",
+      "he": "ללא פרויקט האצטדיון; הלוואת האצטדיון הייתה 1,108.4 נוספים."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 1250.2,
+     "kind": "official",
+     "date": "2026-11-21",
+     "src": [
+      "f-rm-ok",
+      "f-rm-ee"
+     ],
+     "note": {
+      "en": "Budget approved on 21 Nov 2026, read in OKDiario. El Español printed 1,405 without saying what it covers.",
+      "he": "תקציב שאושר ב-21 בנובמבר 2026, נקרא ב-OKDiario. El Español כתב 1,405 בלי להסביר מה נכלל."
+     }
+    },
+    "squad_limit": {
+     "v": 832.786,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "real-sociedad": {
+   "2024-25": {
+    "revenue": {
+     "v": 126.5,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "matchday": {
+     "v": 17.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 69.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 19.1,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "other": {
+     "v": 20.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "European and other mixed lines. Filed accounts, grouped by PSRwatch.",
+      "he": "אירופה וסעיפים מעורבים. הדוחות שהוגשו, קיבוץ של PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 63.16,
+     "kind": "official",
+     "date": "2026-11-19",
+     "src": [
+      "f-rso-cope",
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Read in COPE.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. נקרא ב-COPE."
+     }
+    },
+    "wages": {
+     "v": 97.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 23.2,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": 16.99,
+     "kind": "official",
+     "date": "2026-11-19",
+     "src": [
+      "f-rso-cope",
+      "f-rso-2p"
+     ],
+     "note": {
+      "en": "Result after tax. Read in COPE.",
+      "he": "התוצאה אחרי מס. נקרא ב-COPE."
+     }
+    },
+    "net_debt": {
+     "v": 107.0,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-rso"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 109.6,
+     "lo": 109.5,
+     "hi": 122.2,
+     "kind": "estimate",
+     "date": "2026-11-19",
+     "src": [
+      "f-rso-cope",
+      "f-psr-rso",
+      "f-rso-efe"
+     ],
+     "note": {
+      "en": "Our calculation: 126.5 less a fall of 'almost 17'. The high end is total income 204.5 less 82.3 from sales.",
+      "he": "חישוב שלנו: 126.5 פחות ירידה של 'כמעט 17'. הקצה העליון: סך הכנסות 204.5 פחות 82.3 ממכירות."
+     }
+    },
+    "matchday": {
+     "v": 12.2,
+     "kind": "official",
+     "date": "2026-12-17",
+     "src": [
+      "f-rso-efe"
+     ],
+     "note": {
+      "en": "Members' fees only. Read in Infobae/EFE.",
+      "he": "דמי חברים בלבד. נקרא ב-Infobae/EFE."
+     }
+    },
+    "broadcast": {
+     "v": 73.0,
+     "kind": "official",
+     "date": "2026-12-17",
+     "src": [
+      "f-rso-efe"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Read in Infobae/EFE.",
+      "he": "הכנסות משידורים לפי הדוחות. נקרא ב-Infobae/EFE."
+     }
+    },
+    "commercial": {
+     "v": 10.6,
+     "kind": "official",
+     "date": "2026-12-17",
+     "src": [
+      "f-rso-efe"
+     ],
+     "note": {
+      "en": "Sponsorship and advertising only. Read in Infobae/EFE.",
+      "he": "חסויות ופרסום בלבד. נקרא ב-Infobae/EFE."
+     }
+    },
+    "transfer_income": {
+     "v": 76.92,
+     "lo": 74.56,
+     "hi": 82.3,
+     "kind": "official",
+     "date": "2026-11-19",
+     "src": [
+      "f-rso-cope",
+      "f-rso-efe"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. 82.3 with other items from fixed assets. Read in COPE.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. 82.3 עם פריטים נוספים מנכסים קבועים. נקרא ב-COPE."
+     }
+    },
+    "wages": {
+     "v": 95.55,
+     "kind": "official",
+     "date": "2026-11-19",
+     "src": [
+      "f-rso-cope"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Read in COPE.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. נקרא ב-COPE."
+     }
+    },
+    "costs": {
+     "v": 187.4,
+     "kind": "official",
+     "date": "2026-12-17",
+     "src": [
+      "f-rso-efe",
+      "f-rso-cope2"
+     ],
+     "note": {
+      "en": "Total costs before tax. Read in Infobae/EFE.",
+      "he": "סך ההוצאות לפני מס. נקרא ב-Infobae/EFE."
+     }
+    },
+    "net_result": {
+     "v": 15.67,
+     "kind": "official",
+     "date": "2026-11-19",
+     "src": [
+      "f-rso-cope",
+      "f-rso-efe"
+     ],
+     "note": {
+      "en": "Result after tax. Read in COPE.",
+      "he": "התוצאה אחרי מס. נקרא ב-COPE."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 158.19,
+     "kind": "official",
+     "date": "2026-12-18",
+     "src": [
+      "f-rso-cope2"
+     ],
+     "note": {
+      "en": "Approved on 17 Dec 2026. Turnover is 140.3 of it; 8.7 is profit on player sales. Read in COPE.",
+      "he": "אושר ב-17 בדצמבר 2026. מתוכו מחזור 140.3 ורווח ממכירת שחקנים 8.7. נקרא ב-COPE."
+     }
+    },
+    "squad_limit": {
+     "v": 137.19,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "sevilla": {
+   "2024-25": {
+    "revenue": {
+     "v": 115.18,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-dd",
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in El Diario Deportes.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-El Diario Deportes."
+     }
+    },
+    "matchday": {
+     "v": 14.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 64.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 28.9,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "other": {
+     "v": 7.2,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 5.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 114.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 24.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": -54.06,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-dd"
+     ],
+     "note": {
+      "en": "Result after tax. Read in El Diario Deportes.",
+      "he": "התוצאה אחרי מס. נקרא ב-El Diario Deportes."
+     }
+    },
+    "net_debt": {
+     "v": 195.0,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-sev"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 110.27,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-dd"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Read in El Diario Deportes.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. נקרא ב-El Diario Deportes."
+     }
+    },
+    "matchday": {
+     "v": 15.6,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-nk"
+     ],
+     "note": {
+      "en": "Members and season tickets only. Read in Neko Deportes.",
+      "he": "מנויים וחברים בלבד. נקרא ב-Neko Deportes."
+     }
+    },
+    "broadcast": {
+     "v": 64.3,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-nk"
+     ],
+     "note": {
+      "en": "Television income in the accounts. Read in Neko Deportes.",
+      "he": "הכנסות משידורים לפי הדוחות. נקרא ב-Neko Deportes."
+     }
+    },
+    "commercial": {
+     "v": 23.9,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-nk"
+     ],
+     "note": {
+      "en": "Commercial income. Read in Neko Deportes.",
+      "he": "הכנסות מסחריות. נקרא ב-Neko Deportes."
+     }
+    },
+    "other": {
+     "v": 5.7,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-nk"
+     ],
+     "note": {
+      "en": "Domestic competitions. Read in Neko Deportes.",
+      "he": "תחרויות מקומיות. נקרא ב-Neko Deportes."
+     }
+    },
+    "transfer_income": {
+     "v": 29.61,
+     "lo": 21.6,
+     "hi": 29.61,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-dd",
+      "f-sev-nk"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. El Diario Deportes 29.6, Neko Deportes 21.6.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. El Diario Deportes: 29.6, Neko Deportes: 21.6."
+     }
+    },
+    "wages": {
+     "v": 77.6,
+     "lo": 67.0,
+     "hi": 98.1,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-dd",
+      "f-sev-ob",
+      "f-sev-nk"
+     ],
+     "note": {
+      "en": "Sporting squad only (93.07 in 2024-25), so not comparable with the season before. Other papers: 67 of staff cost, 98.1 of squad cost.",
+      "he": "הסגל המקצועי בלבד (93.07 ב-2024-25), ולכן לא בר השוואה לעונה הקודמת. עיתונים אחרים: 67 עלות שכר, 98.1 עלות סגל."
+     }
+    },
+    "costs": {
+     "v": 169.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-sev-ob"
+     ],
+     "note": {
+      "en": "Total costs. Read in Orgullo Biri.",
+      "he": "סך ההוצאות. נקרא ב-Orgullo Biri."
+     }
+    },
+    "net_result": {
+     "v": -27.42,
+     "kind": "official",
+     "date": "2026-11-10",
+     "src": [
+      "f-sev-dd"
+     ],
+     "note": {
+      "en": "Result after tax. Read in El Diario Deportes.",
+      "he": "התוצאה אחרי מס. נקרא ב-El Diario Deportes."
+     }
+    },
+    "net_debt": {
+     "v": 91.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-sev-ob"
+     ],
+     "note": {
+      "en": "As the club stated at the meeting; the definition is not given, so do not compare with 2024-25. Read in Orgullo Biri.",
+      "he": "כפי שמסר המועדון באסיפה; ההגדרה לא צוינה, לכן אין להשוות ל-2024-25. נקרא ב-Orgullo Biri."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 133.0,
+     "kind": "official",
+     "date": "2026-12-10",
+     "src": [
+      "f-sev-ob"
+     ],
+     "note": {
+      "en": "Presented at the meeting of 10 Dec 2026; the article does not say if player sales are included. Read in Orgullo Biri.",
+      "he": "הוצג באסיפה ב-10 בדצמבר 2026; הכתבה לא מציינת אם מכירת שחקנים כלולה. נקרא ב-Orgullo Biri."
+     }
+    },
+    "squad_limit": {
+     "v": 20.161,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "valencia": {
+   "2024-25": {
+    "revenue": {
+     "v": 103.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "matchday": {
+     "v": 16.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 53.2,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 24.1,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "other": {
+     "v": 9.5,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Competition income. Filed accounts, read in PSRwatch.",
+      "he": "הכנסות מתחרויות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 24.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 84.0,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 10.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": 0.28,
+     "kind": "official",
+     "date": "2026-11-09",
+     "src": [
+      "f-val-efe"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Plano Informativo (EFE).",
+      "he": "התוצאה אחרי מס. נקרא ב-Plano Informativo (EFE)."
+     }
+    },
+    "net_debt": {
+     "v": 218.0,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 108.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales. Filed accounts, read in PSRwatch.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "matchday": {
+     "v": 18.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "broadcast": {
+     "v": 56.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "commercial": {
+     "v": 25.4,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Filed accounts, read in PSRwatch. Grouping of the accounts' lines by PSRwatch.",
+      "he": "הדוחות שהוגשו, נקרא ב-PSRwatch. קיבוץ סעיפי הדוחות נעשה ב-PSRwatch."
+     }
+    },
+    "other": {
+     "v": 7.7,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Competition income. Filed accounts, read in PSRwatch.",
+      "he": "הכנסות מתחרויות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "transfer_income": {
+     "v": 27.1,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. Filed accounts, read in PSRwatch.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "wages": {
+     "v": 92.8,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "All staff costs, not only players. Filed accounts, read in PSRwatch.",
+      "he": "כל הוצאות השכר, לא רק השחקנים. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "amortisation": {
+     "v": 13.6,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-val"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": 0.32,
+     "kind": "official",
+     "date": "2026-11-09",
+     "src": [
+      "f-val-efe"
+     ],
+     "note": {
+      "en": "Result after tax. Read in Plano Informativo (EFE).",
+      "he": "התוצאה אחרי מס. נקרא ב-Plano Informativo (EFE)."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 105.7,
+     "kind": "official",
+     "date": "2026-12-09",
+     "src": [
+      "f-val-pd"
+     ],
+     "note": {
+      "en": "Approved on 9 Dec 2026; includes 22.7 from player sales. Read in Plaza Deportiva.",
+      "he": "אושר ב-9 בדצמבר 2026; כולל 22.7 ממכירת שחקנים. נקרא ב-Plaza Deportiva."
+     }
+    },
+    "squad_limit": {
+     "v": 98.812,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "villarreal": {
+   "2024-25": {
+    "revenue": {
+     "v": 95.44,
+     "kind": "official",
+     "date": "2025-09-30",
+     "src": [
+      "f-vil25"
+     ],
+     "note": {
+      "en": "Net turnover in the club's accounts, without player sales.",
+      "he": "מחזור ההכנסות נטו בדוחות המועדון, ללא מכירת שחקנים."
+     }
+    },
+    "broadcast": {
+     "v": 57.81,
+     "kind": "official",
+     "date": "2025-12-22",
+     "src": [
+      "f-tv2425"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. Read in the press.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. נקרא בעיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 94.72,
+     "kind": "official",
+     "date": "2025-09-30",
+     "src": [
+      "f-vil25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received.",
+      "he": "הרווח החשבונאי ממכירת שחקנים, לא סכומי ההעברות."
+     }
+    },
+    "wages": {
+     "v": 114.07,
+     "kind": "official",
+     "date": "2025-09-30",
+     "src": [
+      "f-vil25"
+     ],
+     "note": {
+      "en": "All staff costs, not only players.",
+      "he": "כל הוצאות השכר, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 25.3,
+     "kind": "official",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-vil",
+      "f-vil25"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations only. Filed accounts, read in PSRwatch.",
+      "he": "הפחתת עלות הרכש של שחקנים בלבד. הדוחות שהוגשו, נקרא ב-PSRwatch."
+     }
+    },
+    "net_result": {
+     "v": 13.71,
+     "kind": "official",
+     "date": "2025-09-30",
+     "src": [
+      "f-vil25"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 91.0,
+     "kind": "press",
+     "date": "2026-12-23",
+     "src": [
+      "f-psr-vil"
+     ],
+     "note": {
+      "en": "Calculated by PSRwatch: borrowings less cash; not a figure the club states. Mostly the CVC loan.",
+      "he": "חישוב של PSRwatch: הלוואות פחות מזומן; לא נתון שהמועדון מוסר. רובו הלוואת CVC."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 65.31,
+     "lo": 65.31,
+     "hi": 66.58,
+     "kind": "official",
+     "date": "2026-12-15",
+     "src": [
+      "f-tv2526"
+     ],
+     "note": {
+      "en": "LaLiga's distribution only, after the CVC plan adjustment; UEFA money is not in it. The top of the range is before the adjustment. Read in the press.",
+      "he": "חלוקת כספי השידורים של הליגה בלבד, אחרי התאמת תוכנית CVC; בלי כספי UEFA. הקצה העליון של הטווח הוא לפני ההתאמה. נקרא בעיתונות."
+     }
+    },
+    "net_result": {
+     "v": 3.92,
+     "kind": "official",
+     "date": "2026-12-21",
+     "src": [
+      "f-vil26"
+     ],
+     "note": {
+      "en": "Result after tax.",
+      "he": "התוצאה אחרי מס."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 215.53,
+     "kind": "official",
+     "date": "2026-12-21",
+     "src": [
+      "f-vil26"
+     ],
+     "note": {
+      "en": "Approved on 21 Dec 2026. Total income equals total costs, so player sales must be included; the club gives no split.",
+      "he": "אושר ב-21 בדצמבר 2026. ההכנסות שוות להוצאות, כך שמכירת שחקנים כנראה כלולה; המועדון לא מפרט."
+     }
+    },
+    "squad_limit": {
+     "v": 170.564,
+     "kind": "official",
+     "date": "2026-09-11",
+     "src": [
+      "f-limit"
+     ],
+     "note": {
+      "en": "LaLiga's ceiling on squad cost, not spending. Official figure read in Calcio e Finanza.",
+      "he": "תקרה שקבעה הליגה לעלות הסגל, לא הוצאה בפועל. נתון רשמי שנקרא ב-Calcio e Finanza."
+     }
+    }
+   }
+  }
+ },
+ "league": {
+  "2024-25": {
+   "broadcast": {
+    "v": 1432.12,
+    "kind": "official",
+    "date": "2025-12-22",
+    "src": [
+     "f-tv2425b"
+    ],
+    "note": {
+     "en": "Audiovisual money LaLiga shared among the 42 clubs of both divisions. Read in El Gol Digital.",
+     "he": "כספי השידורים שהליגה חילקה ל-42 המועדונים בשתי הליגות. נקרא ב-El Gol Digital."
+    }
+   }
+  },
+  "2025-26": {
+   "broadcast": {
+    "v": 1545.57,
+    "kind": "official",
+    "date": "2026-12-15",
+    "src": [
+     "f-tv2526"
+    ],
+    "note": {
+     "en": "Audiovisual money LaLiga shared among the 42 clubs of both divisions. Read in FútbolFantasy.",
+     "he": "כספי השידורים שהליגה חילקה ל-42 המועדונים בשתי הליגות. נקרא ב-FútbolFantasy."
+    }
+   }
+  },
+  "2026-27": {
+   "squad_limit": {
+    "v": 3109.7,
+    "lo": 3109.7,
+    "hi": 3109.7,
+    "kind": "estimate",
+    "date": "2026-09-11",
+    "src": [
+     "f-limit"
+    ],
+    "note": {
+     "en": "Our sum of the 20 clubs' squad cost limits.",
+     "he": "סכום שלנו של תקרות עלות הסגל של 20 המועדונים."
+    }
+   }
+  }
+ }
+}
