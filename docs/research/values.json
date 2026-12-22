@@ -1,0 +1,91 @@
+{
+ "sales": 10600,
+ "test": {
+  "big five leagues, value 1m+": {
+   "ours": {
+    "n": 576,
+    "median_error": 0.318,
+    "within_30": 0.481,
+    "bias": -0.013,
+    "rmse_log": 0.6
+   },
+   "raw valuation": {
+    "n": 576,
+    "median_error": 0.3,
+    "within_30": 0.498,
+    "bias": 0.0,
+    "rmse_log": 0.668
+   },
+   "range_holds": 0.832,
+   "range_width_times": 4.37
+  },
+  "La Liga sellers": {
+   "ours": {
+    "n": 82,
+    "median_error": 0.339,
+    "within_30": 0.488,
+    "bias": -0.058,
+    "rmse_log": 0.66
+   },
+   "raw valuation": {
+    "n": 82,
+    "median_error": 0.333,
+    "within_30": 0.415,
+    "bias": 0.0,
+    "rmse_log": 0.736
+   },
+   "range_holds": 0.756,
+   "range_width_times": 4.49
+  },
+  "value 40m+": {
+   "ours": {
+    "n": 36,
+    "median_error": 0.161,
+    "within_30": 0.75,
+    "bias": -0.023,
+    "rmse_log": 0.429
+   },
+   "raw valuation": {
+    "n": 36,
+    "median_error": 0.201,
+    "within_30": 0.75,
+    "bias": -0.102,
+    "rmse_log": 0.438
+   },
+   "range_holds": 0.917,
+   "range_width_times": 3.38
+  }
+ },
+ "sources": {
+  "fotmob": {
+   "n": 386,
+   "slope": 0.97,
+   "median_gap": 0.003,
+   "error_log": 0.2
+  },
+  "reference": {
+   "n": 394,
+   "error_log": 0.54
+  },
+  "ci": {
+   "n": 19,
+   "median_gap": 0.253,
+   "error_log": 0.35
+  },
+  "fb": {
+   "n": 7,
+   "median_gap": 0.118,
+   "error_log": 0.18
+  }
+ },
+ "players": {
+  "squad": 510,
+  "valued": 487,
+  "two_or_more_sources": 386,
+  "namesakes_dropped": 3,
+  "no_value_500min": [
+   "Adrian Nino",
+   "Javier Morcillo"
+  ]
+ }
+}

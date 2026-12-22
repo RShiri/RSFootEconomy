@@ -61,6 +61,8 @@ def check(name, d):
                 for m, f in ms.items():
                     if m not in FIN: err.append(f"{c} {y}: metric {m}")
                     F(f, f"{c} {y} {m}")
+    elif name == "values":
+        for k, f in d["values"].items(): F(f, k + " est")
     elif name == "clauses":
         for p in d["players"]:
             w = p["player"]; F(p.get("contract_until"), w + " contract", text=True); F(p.get("release"), w + " release")
@@ -72,7 +74,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     only = Path(sys.argv[2]).stem if len(sys.argv) > 2 and sys.argv[1] == "--check" else None
     D, bad = {}, 0
-    for n in ("rsoccer", "transfers", "finance", "clauses"):
+    for n in ("rsoccer", "transfers", "finance", "clauses", "values"):
         f = SRC / (n + ".json")
         if (only and n != only) or not f.exists(): continue
         D[n] = json.loads(f.read_text(encoding="utf-8")); e = check(n, D[n]); bad += len(e)
@@ -84,6 +86,7 @@ def main():
     for p in R.get("players", []): by.setdefault(fold(p["name"]), []).append(p)
     ids = {p["pid"] for p in R.get("players", [])}
     miss = []
+    for p in R.get("players", []): p["est"] = {k: v for k, v in f.items() if k != "used"} if (f := D.get("values", {}).get("values", {}).get(p["pid"])) else None
     def link(name, pid, clubs):
         if pid and str(pid) in ids: return str(pid)
         hit = [p for p in by.get(fold(name), []) if p["club"] in clubs] or (by.get(fold(name), []) if not clubs else [])
