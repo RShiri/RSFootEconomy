@@ -9,7 +9,7 @@ Slow on purpose: 8 titles a request, 6 s between requests; a 429 / 503 waits for
 import json, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "sources" / "wikipedia"
-UA = "FootMoney/0.1 (non-commercial football statistics; low volume)"   # no personal details, on purpose
+UA = "RSFootEconomy/0.1 (non-commercial football statistics; low volume)"   # no personal details, on purpose
 PAUSE, BATCH, TRIES = 6, 8, 5
 WINDOWS = ("summer 2026", "winter 2025–26", "summer 2025")
 CLUB = ["Deportivo Alavés", "Athletic Bilbao", "Atlético Madrid", "FC Barcelona", "Real Betis", "RC Celta de Vigo", "Deportivo de A Coruña", "Elche CF",

@@ -4,7 +4,7 @@ import json, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); from build import fold
 ROOT = Path(__file__).resolve().parent.parent
-UA = "FootMoney/0.1 (non-commercial football statistics; low volume)"
+UA = "RSFootEconomy/0.1 (non-commercial football statistics; low volume)"
 def sparql(q):
     r = urllib.request.Request("https://query.wikidata.org/sparql", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
                                headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})

@@ -27,7 +27,7 @@ CIES = ("2026-01-09", {"Lamine Yamal": 343.1, "Kylian Mbappe": 201.3, "Jude Bell
 FB = ("2026-02-19", {"Lamine Yamal": 286.8, "Kylian Mbappe": 232.2, "Pedri": 138.1, "Vinicius Junior": 133.3, "Jude Bellingham": 177.2, "Pau Cubarsi": 113.8, "Alvaro Carreras": 67.1})
 SRC = {"v-cies": {"title": "Top 100 most valuable players (CIES Football Observatory model)", "publisher": "ESPN", "url": "https://global.espn.com/football/story/_/id/47558458/298m-lamine-yamal-top-100-most-valuable-players-where-premier-league-stars-rank", "date": "2026-01-09", "kind": "market"},
        "v-fb": {"title": "Player valuation update, February 2026", "publisher": "Football Benchmark", "url": "https://footballbenchmark.com/e/blog/28466/548895", "date": "2026-02-19", "kind": "market"},
-       "v-own": {"title": "FootMoney value model", "publisher": "FootMoney", "url": "https://github.com/dcaribou/transfermarkt-datasets", "date": date.today().isoformat(), "kind": "estimate"}}
+       "v-own": {"title": "Our value model", "publisher": "RSFootEconomy", "url": "https://github.com/dcaribou/transfermarkt-datasets", "date": date.today().isoformat(), "kind": "estimate"}}
 
 def load():
     P = pd.read_csv(TM / "players.csv.gz", parse_dates=["date_of_birth"])

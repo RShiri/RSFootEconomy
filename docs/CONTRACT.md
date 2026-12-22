@@ -1,6 +1,6 @@
-# FootMoney: shared contract (La Liga demo, season 2026-27)
+# RSFootEconomy: shared contract (La Liga demo, season 2026-27)
 
-FootMoney (working name) is a separate static site about football money: clubs' income and spending, release clauses, transfers.
+RSFootEconomy is a separate static site about football money: clubs' income and spending, release clauses, transfers.
 Demo scope: the 20 La Liga clubs of 2026-27. Football data comes from the user's site RSoccer (`../RSoccer`, READ ONLY).
 
 ## Honesty rules (the user's)
@@ -30,7 +30,7 @@ Only v, kind, date, src are required; status is required when v is null (src may
 Each has top-level `"sources": {id: {"title","publisher","url","date","kind"}}`; ids are prefixed w- (transfers), f- (finance), c- (clauses), r- (rsoccer).
 - `data/src/rsoccer.json`  `{season, generated, sources, clubs:[{id, rs, name:{en,he}, crest:"assets/crests/<id>.png", rank, P, W, D, L, GF, GA, Pts, xg, xga}], players:[{pid, name, he?, club, pos, mp, min, g, a, xg, xa, rat, pv, photo, mv:Figure|null}]}`
   pid = the FotMob id as a string (`ph` field of RSoccer's cross/2026-27.js), or "n:<folded name>" without one.
-- `data/src/values.json` `{sources, values:{<pid>: Figure}}` written by `tools/value_model.py`: our own market value ("FootMoney value"), kind `estimate`, always lo / v / hi.
+- `data/src/values.json` `{sources, values:{<pid>: Figure}}` written by `tools/value_model.py`: our own market value ("RSFootEconomy value"), kind `estimate`, always lo / v / hi.
   build.py puts it on the player as `est` (Figure or null). It is the value the site leads with; `mv` (FotMob) is secondary and may be removed before going public.
 - `data/src/transfers.json` `{sources, transfers:[{id, date, window:"2026-summer", player, pid|null, pos, from:{name, id|null, country}, to:{name, id|null, country}, type:"transfer|loan|free|loan-end|release|option|academy|retired", fee:Figure|null, fee_max:Figure|null, src:[...]}]}`
   A deal between two La Liga clubs appears once. `from.id`/`to.id` = club id only if one of the 20.
