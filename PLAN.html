@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>תוכנית מלאה לאתר הכסף בכדורגל</title>
+<meta name="claude:search" content="Hebrew project plan for FootMoney, a separate website on football clubs' income and spending, release clauses and transfers. Covers the La Liga demo, later leagues, page examples, data model, checked sources, updating, hosting, risks and the decisions needed. White page with lime header, condensed headings and tables.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#11140f;--muted:#4b5146;--plate:#f3f5ef;--line:#d5dacd;--lime:#d7ff3a;--deep:#3f6200;--warn:#8a4b00;--neg:#a8201a;--grass:#1f4d22}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Heebo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}a{color:var(--deep)}
+header{background:var(--lime);padding:36px 0 30px}h1,h2,h3{font-weight:800;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,5vw,50px)}header p{max-width:760px;margin:12px 0 0;font-size:18px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0;border-bottom:1px solid var(--line)}
+nav a{flex:none;padding:10px 14px;background:var(--plate);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;min-height:44px}
+nav a:hover,nav a:focus-visible{background:var(--lime)}
+section{padding:34px 0 4px}h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:8px}h3{font-size:20px;margin:0 0 6px}
+p,ul{margin:0 0 12px;max-width:820px}ul{padding-inline-start:20px}li{margin:4px 0}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--grass);color:#fff;margin:18px 0}
+.steps div{padding:16px 14px;border-inline-start:1px solid #ffffff40}.steps b{display:block;font-size:18px;line-height:1.25}.steps span{font-size:14.5px;color:#dbe5d3}
+.steps .now{background:var(--lime);color:var(--ink)}.steps .now span{color:#2b2e29}
+.scroll{overflow-x:auto;margin:8px 0 16px}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{background:var(--plate);font-weight:800}
+.t{display:inline-block;font-weight:700;font-size:13.5px;padding:2px 8px;white-space:nowrap}.ok{background:var(--lime)}.mid{background:#ffe9b8;color:#5c3700}.no{background:#fbdedb;color:#7d1410}.q{background:#fff;border:1.5px dashed #6b7165}
+.ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ex>div{background:var(--plate);padding:16px 18px;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.ex p{margin-bottom:8px}.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;background:#fff;padding:7px 10px;margin-top:4px;font-size:15px}.row b{font:800 19px/1.3 "Barlow Condensed",Heebo;direction:ltr;unicode-bidi:isolate}.row small{grid-column:1/-1;color:var(--muted);font-size:13.5px}
+bdi,.n{unicode-bidi:isolate}pre{direction:ltr;text-align:left;background:#11140f;color:#e9eee2;padding:14px;overflow-x:auto;font-size:13.5px;line-height:1.5}
+.stage{border-top:4px solid var(--ink);padding:16px 0 10px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:8px 26px}.stage dl{margin:0;display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 14px}.stage dt{font-weight:700}.stage dd{margin:0}
+.dec{counter-reset:d;list-style:none;padding:0;max-width:none}.dec li{counter-increment:d;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}.dec li::before{content:counter(d);font:800 26px/1 "Barlow Condensed";color:var(--deep)}.dec strong{display:block}
+footer{background:#11140f;color:#d3d8cc;padding:20px 0;margin-top:34px;font-size:14.5px}
+@media(max-width:760px){.steps,.ex,.stage{grid-template-columns:minmax(0,1fr)}.steps div{border:0;border-top:1px solid #ffffff40}.stage dl{grid-template-columns:minmax(0,1fr);gap:0}.stage dd{margin-bottom:8px}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td:first-child{font-weight:800;font-size:17px}.stack td[data-l]::before{content:attr(data-l) ": ";font-weight:700;color:var(--muted)}}
+</style></head><body>
+<header><div class="w"><h1>אתר הכסף בכדורגל: התוכנית המלאה</h1>
+<p>מתחילים בליגה הספרדית, ממשיכים לארבע הליגות הגדולות ואז לשאר העולם. אפשר לבנות את זה ממקורות חינמיים. המגבלה העיקרית: סכומי העברות, סעיפים ושכר נאספים ברובם כתבה אחר כתבה, כי המאגרים הגדולים חוסמים או אוסרים שימוש.</p>
+<p>FootMoney הוא שם זמני. עודכן ב־23 בדצמבר 2026.</p></div></header>
+<div class="w"><nav aria-label="ניווט"><a href="#decisions">מה צריך ממך</a><a href="#stages">שלבים</a><a href="#pages">עמודים</a><a href="#sources">מקורות</a><a href="#data">נתונים</a><a href="#update">עדכון ואירוח</a><a href="#risks">סיכונים</a><a href="#open">לא נבדק</a></nav>
+
+<div class="steps"><div class="now"><b>1. דמו ספרד</b><span>מקומי, 20 מועדונים. בבנייה עכשיו</span></div><div><b>2. ספרד באוויר</b><span>השלמת חורים ופרסום</span></div><div><b>3. ארבע הליגות</b><span>גרמניה, אנגליה, איטליה, צרפת</span></div><div><b>4. הכנסות עתידיות</b><span>דוח כמו של ברצלונה לכל מועדון</span></div><div><b>5. העולם</b><span>ליגות שאין ב־RSoccer</span></div></div>
+
+<section id="decisions"><h2>מה צריך ממך</h2><p>אף החלטה לא עוצרת את הדמו. 1 עד 4 נדרשות לפני שלב 2.</p><ol class="dec">
+<li><div><strong>איפה האתר יעלה, ובאיזה שם?</strong>ההמלצה שלי: מאגר GitHub ציבורי חדש ו־GitHub Pages, כמו RSoccer. שום דבר לא יפורסם בלי אישור שלך.</div></li>
+<li><div><strong>מה עושים עם שווי השוק והתמונות של FotMob?</strong>התנאים שלהם אוסרים העתקה ופרסום בלי אישור בכתב. ההמלצה: להשאיר אותם רק בדמו המקומי, ולפרסם בלעדיהם או אחרי שתבקש אישור. אותם תנאים נוגעים גם ל־RSoccer, שכבר משתמש בהם.</div></li>
+<li><div><strong>איזה עיצוב?</strong>הדמו נבנה בסגנון Daylight של דוח ברצלונה שאהבת. אפשר להחליף אחרי שתראה אותו.</div></li>
+<li><div><strong>באיזו שפה האתר נפתח?</strong>הדמו באנגלית ובעברית, ונפתח באנגלית.</div></li>
+<li><div><strong>האם לשלב את ליגת העל?</strong>ב־RSoccer החלטת שהיא לא נכנסת לטבלאות משותפות. ההמלצה: אותו כלל גם כאן, עם עמודים משלה בלבד. נדרש לפני שלב 5.</div></li>
+<li><div><strong>האם לשלם על נתונים?</strong>ההמלצה: לא עכשיו. להחליט אחרי שלב 2, כשנדע כמה זמן לוקח האיסוף הידני. גם שירות בתשלום לא בהכרח מתיר פרסום.</div></li></ol></section>
+
+<section id="stages"><h2>השלבים</h2>
+<div class="stage"><h3>1. דמו לליגה הספרדית</h3><dl><dt>מה יש בו</dt><dd>20 מועדוני 2026-27. העברות של קיץ 2025 וקיץ 2026, כולל עסקאות עם מועדונים בחו"ל. הכנסות, שכר, רווח, חוב ותקציב. סעיפי שחרור, חוזים, זכויות חזרה ואחוזים ממכירה הבאה.</dd><dt>מקורות</dt><dd>RSoccer, ויקיפדיה, הודעות ודוחות של המועדונים, תקרות השכר של לה ליגה, עיתונות. כולם שמישים; סעיפים וסכומים הם ברובם דיווחים.</dd><dt>ממך</dt><dd>לפתוח, לעבור על העמודים ולבחור עיצוב.</dd><dt>גמור כש</dt><dd>האתר נפתח במחשב, תקין גם ברוחב טלפון, לכל סכום יש מקור ותאריך, והחורים כתובים.</dd></dl></div>
+<div class="stage"><h3>2. ספרד באוויר</h3><dl><dt>מה יש בו</dt><dd>השלמת החסרים מהדמו, חלון ינואר 2027, חלון חורף 2025-26, פרסום, תצוגה מקדימה לקישורים ובדיקה אוטומטית שכל העמודים עולים.</dd><dt>מקורות</dt><dd>כמו בשלב 1. לחורף 2025-26 לא מצאנו רשימה ספרדית בוויקיפדיה בשם הרגיל, אז ייתכן איסוף מעמודי המועדונים.</dd><dt>ממך</dt><dd>החלטות 1 עד 4.</dd><dt>גמור כש</dt><dd>יש כתובת ציבורית, ולכל מועדון יש לפחות הכנסות, תקרת שכר, העברות וסעיפי השחקנים המרכזיים, או ציון מפורש שהנתון לא פורסם.</dd></dl></div>
+<div class="stage"><h3>3. ארבע הליגות הגדולות</h3><dl><dt>הסדר</dt><dd><b>גרמניה</b> ראשונה: הליגה מפרסמת דוח רשמי לכל מועדון. <b>אנגליה:</b> הדוחות ציבוריים ובוויקיפדיה יש הכי הרבה סכומי העברה. <b>איטליה:</b> כיסוי עיתונאי טוב. <b>צרפת:</b> הדוח הרשמי עוד לא אותר.</dd><dt>מקורות</dt><dd>ראו טבלת המקורות. סעיפי שחרור נדירים באנגליה, ולכן שם הדגש על חוזים ואחוזים.</dd><dt>ממך</dt><dd>אישור לכל ליגה לפני שמתחילים. לאנגליה אולי פתיחת מפתח ב־Companies House.</dd><dt>גמור כש</dt><dd>כל ליגה עומדת באותו רף של שלב 2, ואפשר להשוות מועדונים בין ליגות באותה עונה ובאירו.</dd></dl></div>
+<div class="stage"><h3>4. הכנסות עתידיות</h3><dl><dt>מה יש בו</dt><dd>לכל מועדון: מי עשוי להימכר, על מי יש לו אחוזים או חזרה, וכמה זה עשוי להכניס ב־12 חודשים וב־2–3 שנים. תמיד בטווח נמוך / סביר / גבוה. בנוסף: עונות קודמות.</dd><dt>מקורות</dt><dd>הנתונים שכבר נאספו והביצועים מ־RSoccer. זו הערכה שלנו ותסומן כך.</dd><dt>ממך</dt><dd>לבחור באילו מועדונים להתחיל.</dd><dt>גמור כש</dt><dd>השיטה כתובה, נבדקה על מכירות שכבר קרו, והטעות שלה מוצגת.</dd></dl></div>
+<div class="stage"><h3>5. שאר העולם</h3><dl><dt>מה יש בו</dt><dd>פורטוגל, הולנד, טורקיה, ברזיל, סעודיה וארה"ב, ואחר כך לפי עניין.</dd><dt>מקורות</dt><dd>עוד לא נבדקו. אין להן נתוני ביצועים ב־RSoccer, חוץ ממועדונים בליגת האלופות.</dd><dt>ממך</dt><dd>סדר הליגות, החלטה על ליגת העל ועל תשלום.</dd><dt>גמור כש</dt><dd>כל ליגה מציגה כמה ממנה מכוסה, ולא נכנסת להשוואה עולמית לפני שיש מספיק נתונים.</dd></dl></div></section>
+
+<section id="pages"><h2>העמודים, עם דוגמה לכל אחד</h2><p>הדוגמאות אמיתיות. מה שמסומן "לאימות" נקרא עד עכשיו רק בתקציר חיפוש או בדוח הקודם, וייבדק מול המקור לפני שייכנס.</p><div class="ex">
+<div><h3>סקירה</h3><p>תמונת הכסף של הליגה במסך אחד.</p><div class="row"><span>סך תקרות השכר, 20 מועדונים</span><b>€3,110m</b><small>רשמי, לה ליגה, 10.9.2026, דרך Calcio e Finanza</small></div><div class="row"><span>החלק של ריאל וברצלונה</span><b>45.5%</b></div></div>
+<div><h3>מועדון: ברצלונה</h3><p>הכנסות מול הוצאות, עונה מול עונה.</p><div class="row"><span>הכנסות 2024-25</span><b>€974.8m</b><small>Deloitte. יום משחק 209.7, שידורים 242.8, מסחרי 522.3</small></div><div class="row"><span>תקרת שכר 2026-27</span><b>€582.8m</b><small>רשמי. תקרה, לא הוצאה בפועל</small></div></div>
+<div><h3>העברות</h3><p>חיפוש וסינון לפי חלון, מועדון, סוג וסכום.</p><div class="row"><span>יאן דיומנדה, לייפציג לריאל מדריד</span><b>€125m</b><small>דיווח בתקשורת, קיץ 2026, לאימות</small></div><div class="row"><span>אנתוני גורדון, ניוקאסל לברצלונה</span><b>£69m</b><small>דיווח, הסכום המובטח. התוספות במחלוקת. לאימות</small></div></div>
+<div><h3>סעיפים</h3><p>שחרור מול שווי, זכויות חזרה ואחוזים.</p><div class="row"><span>הקטור פורט: חזרה לברצלונה עד 2029</span><b>€20–25m</b><small>דיווח, מתוך דוח ברצלונה</small></div><div class="row"><span>אבדה: אחוז לברצלונה מהמכירה הבאה</span><b>20%</b><small>דיווח, מתוך דוח ברצלונה</small></div></div>
+<div><h3>שחקן: אבדה אזלזולי, בטיס</h3><p>כסף וביצועים יחד, עם קישור לעמוד שלו ב־RSoccer.</p><div class="row"><span>סעיף שחרור</span><b>€60m</b><small>דיווח, לאימות</small></div><div class="row"><span>שווי שוק</span><b>€40.4m</b><small>FotMob, 21.12.2026</small></div><div class="row"><span>ליגה 2026-27</span><b>1,130' · 5 G · 3.8 xG</b><small>RSoccer</small></div></div>
+<div><h3>שיטה ומקורות</h3><p>מה כל סימון אומר, ומה חסר.</p><div class="row"><span>רשמי</span><small>המועדון, הליגה או דוח כספי</small></div><div class="row"><span>דיווח</span><small>תקשורת בלבד. כמעט כל סעיפי השחרור</small></div><div class="row"><span>שווי שוק</span><small>הערכה של גורם אחר</small></div><div class="row"><span>הערכה שלנו</span><small>תמיד טווח ושיטה. מה שלא נמצא: "לא ידוע"</small></div></div>
+</div></section>
+
+<section id="sources"><h2>המקורות, ומה מותר לעשות בהם</h2><div class="scroll"><table class="stack"><thead><tr><th>מקור</th><th>מה נותן</th><th>אפשר להשתמש?</th><th>מה נבדק</th></tr></thead><tbody>
+<tr><td>RSoccer</td><td>טבלאות, דקות, שערים, xG, ציונים, סמלים</td><td><span class="t ok">כן</span></td><td>511 שחקני לה ליגה; ל־509 יש מזהה קבוע</td></tr>
+<tr><td><a href="https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use">ויקיפדיה</a></td><td>רשימות העברות לחמש הליגות</td><td><span class="t ok">כן</span> עם קרדיט ורישיון זהה</td><td>טוב לרשימה, חלש בסכומים: בערך 140 סכומים ב־1,067 שורות באנגליה, אחד ב־717 באיטליה, ואף אחד ברשימה הספרדית</td></tr>
+<tr><td>דוחות והודעות של מועדונים</td><td>הכנסות, שכר, רווח, חוב, תקציב, אורך חוזה</td><td><span class="t ok">כן</span> קריאה ידנית וציטוט הנתון</td><td>נאסף עכשיו למועדוני ספרד</td></tr>
+<tr><td><a href="https://www.laliga.com/en-NG/transparency/economic-management/squad-cost-limit">לה ליגה, תקרות שכר</a></td><td>תקרה לכל מועדון</td><td><span class="t mid">חלקי</span> קובצי ה־PDF סגורים לבוטים</td><td>כל 20 הסכומים נקראו ב־<a href="https://www.calcioefinanza.it/2026/09/11/liga-costo-rose-limite-barcellona-real-madrid/">Calcio e Finanza</a></td></tr>
+<tr><td><a href="https://www.bundesliga-gruppe.de/hintergrund/lizenzierungsverfahren/finanzkennzahlen-der-proficlubs/">הבונדסליגה</a></td><td>מאזן, הוצאות שכר, רווח ועמלות סוכנים לכל מועדון</td><td><span class="t ok">כן</span> תנאי הפרסום עוד לא נקראו</td><td>המסמך של 2025-26 נפתח: 18 מועדונים, נתוני שנת 2024. אין בו שורת הכנסות מלאה, אלא "תוצאה גולמית"</td></tr>
+<tr><td><a href="https://developer.company-information.service.gov.uk/">Companies House, אנגליה</a></td><td>דוחות כספיים מלאים</td><td><span class="t mid">כנראה</span> דורש מפתח וחשבון</td><td>עלות ותנאי שימוש חוזר לא אומתו</td></tr>
+<tr><td>Deloitte Money League</td><td>הכנסות המועדונים הגדולים</td><td><span class="t mid">ציטוט</span> תנאי השימוש לא נקראו</td><td>20 הראשונים ל־2024-25; שלושה מספרד</td></tr>
+<tr><td>עיתונות</td><td>סעיפים, אחוזים, סכומים</td><td><span class="t mid">ציטוט</span> כתבה אחר כתבה</td><td>המקור העיקרי לסעיפים. דיווחים סותרים יוצגו כטווח</td></tr>
+<tr><td><a href="https://www.fotmob.com/tos.txt">FotMob</a></td><td>שווי שוק, תמונות</td><td><span class="t no">לא</span> בלי אישור בכתב</td><td>התנאים נקראו. ב־RSoccer שמור שווי ל־480 מתוך 511</td></tr>
+<tr><td>Transfermarkt</td><td>הכיסוי הרחב ביותר של העברות וחוזים</td><td><span class="t no">לא</span></td><td>הקריאה נחסמה. לפי מקורות משניים התנאים אוסרים; הנוסח עצמו לא נקרא</td></tr>
+<tr><td>Capology</td><td>הערכות שכר</td><td><span class="t no">לא</span></td><td>דף התנאים חסום</td></tr>
+<tr><td><a href="https://www.uefa.com/termsconditions/">UEFA</a></td><td>דוחות על כל אירופה</td><td><span class="t no">לא</span></td><td>אוסר כלים אוטומטיים ופרסום מחדש</td></tr>
+<tr><td><a href="https://www.sportmonks.com/terms-of-service/">Sportmonks, בתשלום</a></td><td>העברות ב־2,300 ליגות</td><td><span class="t mid">רק באישור</span> לפרסום</td><td>מ־29, 99 או 249 אירו לחודש. לא ברור אם יש סכומי העברה</td></tr>
+</tbody></table></div></section>
+
+<section id="data"><h2>מבנה הנתונים והחיבור ל־RSoccer</h2>
+<p>האתר החדש קורא מ־RSoccer ולא כותב אליו. סקריפט אחד מעתיק את הנדרש, ומשם האתר עומד בפני עצמו: אם RSoccer ייפול, הוא ימשיך לעבוד.</p>
+<pre>RSoccer/cross/2026-27.js ─┐
+ויקיפדיה (API) ───────────┤
+דוחות, ליגות, עיתונות ────┴→ data/src/*.json → build.py (בדיקה) → site/data/laliga.js → העמודים</pre>
+<div class="scroll"><table class="stack"><thead><tr><th>טבלה</th><th>שורה אחת היא</th><th>שדות עיקריים</th></tr></thead><tbody>
+<tr><td>מועדונים</td><td>מועדון</td><td>מזהה קבוע, השם ב־RSoccer, ליגה, מקום ונקודות</td></tr>
+<tr><td>שחקנים</td><td>שחקן במועדון</td><td>מזהה, עמדה, דקות, שערים, xG, ציון, שווי</td></tr>
+<tr><td>העברות</td><td>עסקה</td><td>תאריך, חלון, ממי, למי, סוג, סכום מובטח, סכום עם תוספות</td></tr>
+<tr><td>כספים</td><td>מועדון בעונה</td><td>הכנסות ופילוח, מכירת שחקנים, שכר, רווח, חוב, תקציב, תקרה</td></tr>
+<tr><td>סעיפים</td><td>שחקן</td><td>סוף חוזה, שחרור, זכות חזרה, אחוזים ולמי הם שייכים</td></tr>
+<tr><td>מקורות</td><td>כתבה או מסמך</td><td>כותרת, גוף, קישור, תאריך</td></tr></tbody></table></div>
+<ul><li><b>כל סכום</b> נשמר עם ערך, טווח, סוג, תאריך ומקור. הבנייה נעצרת אם חסר מקור או תאריך.</li>
+<li><b>התאמת שחקן:</b> קודם לפי המזהה שכבר קיים ב־RSoccer. בלי מזהה: שם בלי סימני הטעמה יחד עם המועדון. ספק נשאר ריק ולא מנוחש.</li>
+<li><b>התאמת מועדון:</b> מזהה קבוע משלנו, כמו <bdi>real-madrid</bdi>, לצד השם המדויק ב־RSoccer. כך שם שמשתנה בין עונות לא שובר דבר.</li>
+<li><b>עוד ליגות:</b> קובץ לכל ליגה באותו מבנה. לכל מועדון ועסקה תיתוסף הליגה, ועסקה בין שתי ליגות תישמר פעם אחת.</li>
+<li><b>מטבע:</b> הכול באירו. הסכום המקורי נשמר לצידו עם שער ותאריך.</li></ul></section>
+
+<section id="update"><h2>עדכון ואירוח</h2><div class="scroll"><table class="stack"><thead><tr><th>מה</th><th>מתי</th><th>איך</th></tr></thead><tbody>
+<tr><td>ביצועים מ־RSoccer</td><td data-l="מתי">בכל עדכון של האתר</td><td data-l="איך">אוטומטי, פקודה אחת</td></tr>
+<tr><td>רשימת העברות</td><td data-l="מתי">שבועי בזמן חלון, אחרת חודשי</td><td data-l="איך">סקריפט לוויקיפדיה, ואז בדיקת הסכומים החדשים</td></tr>
+<tr><td>תקרות שכר</td><td data-l="מתי">אחרי כל חלון</td><td data-l="איך">ידני, 20 סכומים</td></tr>
+<tr><td>דוחות כספיים</td><td data-l="מתי">פעם בשנה, בעיקר בסתיו</td><td data-l="איך">ידני, מועדון אחר מועדון</td></tr>
+<tr><td>סעיפים וחוזים</td><td data-l="מתי">אחרי כל חלון ובכל חידוש גדול</td><td data-l="איך">חיפוש בעזרת Claude, עם בדיקה מול הכתבה</td></tr></tbody></table></div>
+<p>"ידני" אומר שאתה מבקש ו־Claude אוסף ובודק. אין משימה מתוזמנת. אם תרצה אחת, היא תיווצר רק באישור שלך.</p>
+<p><b>אירוח:</b> אתר סטטי, בלי שרת ובלי תשלום. ב־<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">GitHub Pages</a> המגבלות הן 1GB לאתר ו־100GB תעבורה בחודש. האתר יהיה קטן בהרבה מ־RSoccer, כי אין בו קובצי משחקים. אסור להפעיל שם עסק מקוון, אז אם האתר יהפוך למסחרי צריך אירוח אחר, וגם לבדוק מחדש את תנאי המקורות.</p></section>
+
+<section id="risks"><h2>סיכונים, ומה עושים איתם</h2><div class="scroll"><table class="stack"><thead><tr><th>סיכון</th><th>המענה</th></tr></thead><tbody>
+<tr><td>סכומים וסעיפים לא רשמיים וסותרים</td><td>מסומנים כדיווח, עם טווח וכל המקורות</td></tr>
+<tr><td>סכום כולל שנראה מלא אבל חסרות בו עסקאות</td><td>לידו תמיד כתוב כמה עסקאות פורסמו מתוך כמה</td></tr>
+<tr><td>מועדונים מגדירים "הכנסות" אחרת</td><td>הכנסות בלי מכירת שחקנים, והערה כשהמקור כולל אותן</td></tr>
+<tr><td>סעיף ישן אחרי שהחוזה חודש</td><td>תאריך על כל סעיף, ובדיקת חידושים אחרי כל חלון</td></tr>
+<tr><td>מועדונים קטנים מפרסמים מעט</td><td>"לא ידוע", ולא ניחוש</td></tr>
+<tr><td>זכויות בתמונות, סמלים ונתונים</td><td>החלטה 2 לפני הפרסום. סמלים הם סימני מסחר של המועדונים</td></tr>
+<tr><td>איסוף ידני לא יחזיק בעולם כולו</td><td>ליגה אחת בכל פעם, ורק אז החלטה על נתונים בתשלום</td></tr></tbody></table></div></section>
+
+<section id="open"><h2>מה עוד לא נבדק</h2><ul>
+<li>כמה מהכספים והסעיפים בספרד באמת אפשר למצוא. האיסוף רץ עכשיו, והכיסוי המדויק יופיע בסיכום של הדמו.</li>
+<li>הדוחות של מועדוני צרפת: העמוד הרשמי שמצאנו לא נפתח. רווח והפסד ל־2024-25 קיימים בעיתונות לכל 18.</li>
+<li>איטליה: רווח והפסד נמצאו לכל 20 המועדונים, הכנסות רק ל־15.</li>
+<li>תנאי הפרסום של הבונדסליגה, Deloitte ו־Companies House, והנוסח המלא של Transfermarkt.</li>
+<li>תמונות ברישיון חופשי (Wikimedia Commons) כתחליף לתמונות של FotMob: כמה שחקנים מכוסים.</li>
+<li>API-Football: המחירים והשדות לא נפתחו לבדיקה.</li>
+<li>כל הליגות של שלב 5.</li></ul></section></div>
+<footer><div class="w">הקובץ: FootMoney/PLAN.html. המבנה הטכני המדויק: FootMoney/docs/CONTRACT.md.</div></footer>
+</body></html>
