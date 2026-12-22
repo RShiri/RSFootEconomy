@@ -1,4 +1,4 @@
-# FootMoney design
+# RSFootEconomy design
 
 A relative of RSoccer's "Daylight": white page, Barlow Condensed italic capitals, Heebo in Hebrew, one lime, cut corners, player photos.
 Its own character comes from things that prove money is real: the page head is a banknote field with security-print lines
@@ -11,8 +11,9 @@ The user has not chosen a final design; everything a new one would replace is in
 | `site/css/tokens.css` | every colour, font, size, space, corner shape and the head picture. **Swap this file to change the design.** |
 | `site/css/site.css` | layout and components; uses tokens only |
 | `site/js/i18n.js` | all text, English and Hebrew, same keys and same `{values}` in both |
+| `site/js/config.js` | `SHOW_FOTMOB`: true shows FotMob values and photos; false hides both, everywhere |
 | `site/js/core.js` | language, escaping, numbers, the figure and its slip, sums, sortable table |
-| `site/js/charts.js` | bars, two-sided bars, scatter, income split |
+| `site/js/charts.js` | bars, two-sided bars, scatter, player value bar, income split |
 | `site/js/pages.js` | one function per page (`X.PG`) |
 | `site/js/app.js` | hash router, filters, language switch |
 
@@ -34,22 +35,29 @@ No build step, no fetch, no modules: `site/index.html` also works from a double 
 | market | diamond with a dot | a third party's valuation |
 | estimate | dashed circle with a wave | ours, always a range |
 | calc | sum sign | arithmetic on the site's figures: totals, balance, clause ÷ value |
-| no value | the word Unknown / Undisclosed / No fee | never 0, never an empty cell |
+| no value | the word Unknown / Fee not found / Too few fees known / No fee, or the reported reason ("No release clause in the contract") | never 0, never an empty cell |
 
 - It is a real button: tap, Enter or Space opens the slip; Escape, Tab past the end or a click outside closes it and focus returns. Touch area 44px high.
 - The accessible name says label, value, kind and "show source".
-- The slip: value, kind and what the kind means, best supported figure when there is a range, original currency, date, note, up to eight source links. On a phone it is a bottom sheet.
+- The slip: value, kind and what the kind means, best supported figure when there is a range, original currency, date (the source's, not the season's end), the page Wikipedia cites (`cited_url`), note, up to eight source links. On a phone it is a bottom sheet.
 - `lo`/`hi` are shown as a range everywhere; sorting and bar lengths use `v`. A range that starts below zero is written "−€5m to €3m".
+- Estimates and ratios lead with the likely value and add low–high in small: "€210m 115–370". "Our value" comes before any other value.
+- A note that changes how a figure may be read is visible under it, not only in the slip: weak clause sources, net debt definitions, and the flags in `core.js` (`FLAG`): figures on another basis than the rest.
+- `SHOW_FOTMOB = false` only hides. The data file still holds the values and photo links; strip them in `tools/build.py` if they must not be published.
 - A new figure on a page must go through `X.fig`. Do not print a euro amount without it, except chart labels whose row has the figure. The headline on Overview is the one other exception: the same two figures follow it.
 
 ## Sums
-`X.sum` counts disclosed fees of transfers, loans and used options, and any other deal that has a fee above 0. Free moves, releases, academy, retirements and
-ended loans are not "missing". Every sum is shown with "n of t fees disclosed". A side with no known fee is left out of the balance, and the coverage shows it.
+`X.sum` counts the fees found of transfers, loans and used options, and any other deal that has a fee above 0. Free moves, releases, academy, retirements and
+ended loans are not "missing". Every sum is shown with "n of t fees found". A side with no known fee is left out of the balance, and the coverage shows it. If the only known fees are zeros, the sum says "Too few fees known".
+Received is gross: shares owed to third parties are not taken off, and the text says so. The Transfers page opens on summer 2026; the windows in `PARTIAL` (pages.js) carry a warning.
 Seasons: summer 2026 and winter 2027 are 2026-27; "2025-26 winter" and "2026-winter" are both 2025-26.
 
 ## Charts
 - Money in = green, to the right. Money out = ink, to the left. Side and words say it too; the two differ in lightness, so colour blindness does not matter.
-- Income split: `--s-matchday`, `--s-broadcast`, `--s-commercial` pass the dataviz validator on white (worst pair ΔE 8.6); "Other" is grey, "Not broken down" is pale. Always with a legend, and the table is under it.
+- Income split: `--s-matchday`, `--s-broadcast`, `--s-commercial` pass the dataviz validator on white (worst pair ΔE 8.6); "Other" is grey. It shows shares of the parts the source lists, never of total income, because sources group lines differently; the source is named under each bar. Always with a legend, and the table is under it.
+- Net debt is never ranked or charted. Profit on player sales is an accounting figure and never meets the transfer list. Wages on another basis are skipped in the clubs table when a comparable season exists.
+- Squad limit by season: summer columns, second division hatched and labelled, a missing season stays an empty slot with "No figure". Winter figures, which can be negative, are in the table under it.
+- Player value bar: ratio scale, dashed band = low to high, line = likely, square = clause, diamond = FotMob.
 - Very large values are never cut. Overview groups clauses by amount. The scatters use ratio (log) axes and say so in words; dashed lines mark clause = value, 5× and 20×.
 - Bars start at 0 and are linear.
 - Axes run left to right in Hebrew. Text around them is right to left.
@@ -65,7 +73,8 @@ The accounts table scrolls inside its own box with the first column fixed.
 Amounts are written "60 מ׳ אירו". Language: `?lang=he`, then localStorage `fm-lang`, then English.
 
 ## Safety
-All data text goes through `X.esc`/`X.bdi`; links through `X.url` (http and https only); pictures through `X.img` (http(s) or `assets/`). Player photos load from FotMob's
+All data text goes through `X.esc`/`X.bdi`; links through `X.url` (http and https only); pictures through `X.img` (http(s) or `assets/`). The test figures in the Method page are typed in `pages.js` (`TS`) from docs/research/values.json: update them if the model is run again.
+Player photos load from FotMob's
 server, as on RSoccer, without a referrer; until one loads, or if it fails, initials are shown.
 
 ## Addresses

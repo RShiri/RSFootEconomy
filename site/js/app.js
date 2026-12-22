@@ -1,0 +1,34 @@
+/* Router, language switch, filters. */
+(function () {
+"use strict";
+var X = window.X, t = X.t, esc = X.esc, main = document.getElementById("main"), NAV = [["", "nav_home"], ["clubs", "nav_clubs"], ["transfers", "nav_transfers"], ["clauses", "nav_clauses"], ["method", "nav_method"]], first = true;
+function parse() { var h = location.hash.replace(/^#\/?/, ""), i = h.indexOf("?"), q = {}, p = (i < 0 ? h : h.slice(0, i)).split("/"), d = function (s) { try { return decodeURIComponent(s); } catch (e) { return s; } }; if (i >= 0) h.slice(i + 1).split("&").forEach(function (s) { var j = s.indexOf("="); if (j > 0) q[d(s.slice(0, j))] = d(s.slice(j + 1).replace(/\+/g, " ")); }); return { p: p[0] || "home", a: d(p.slice(1).join("/")), q: q }; }
+function shell(r) {
+  document.documentElement.lang = X.lang; document.documentElement.dir = X.lang === "he" ? "rtl" : "ltr"; document.getElementById("skip").textContent = t("skip");
+  var cur = r.p === "home" ? "" : r.p === "club" ? "clubs" : r.p;
+  document.getElementById("top").innerHTML = '<div class="wrap"><a class="brand" href="#/" translate="no"><bdi>RSFoot<b>Economy</b></bdi></a><nav class="nav" aria-label="' + esc(t("nav_label")) + '">' + NAV.map(function (n) { return '<a href="#/' + n[0] + '"' + (n[0] === cur ? ' aria-current="page"' : "") + "><span>" + esc(t(n[1])) + "</span></a>"; }).join("") + '</nav><button type="button" class="lang" id="lang" lang="' + (X.lang === "he" ? "en" : "he") + '" aria-label="' + esc(t("lang") + ", " + t("lang_label")) + '">' + esc(t("lang")) + "</button></div>";
+  document.getElementById("foot").innerHTML = '<div class="wrap"><p>' + esc(t("foot")) + "</p><p>" + '<a href="#/method">' + esc(t("me_credit")) + ": Wikipedia CC BY-SA 4.0, RSoccer, PSRwatch" + (X.fotmob ? ", FotMob" : "") + "</a></p></div>";
+}
+function render(keep) {
+  var r = parse(), y = scrollY; X.closeSlip(); X.REG.length = 0; X.scatterReset(); shell(r);
+  var f = !X.D.clubs.length ? X.PG.nodata : r.p !== "part" && Object.prototype.hasOwnProperty.call(X.PG, r.p) ? X.PG[r.p] : X.PG.nf, o = f(r.a, r.q);
+  main.innerHTML = o.html; document.title = o.title + " | RSFootEconomy"; X.drawCharts();
+  if (keep) scrollTo(0, y); else if (!first) { scrollTo(0, 0); var h = main.querySelector("h1"); if (h) h.focus({ preventScroll: true }); } first = false;
+}
+function setQ(ch) { var r = parse(); Object.keys(ch).forEach(function (k) { if (ch[k]) r.q[k] = ch[k]; else delete r.q[k]; }); var s = Object.keys(r.q).map(function (k) { return encodeURIComponent(k) + "=" + encodeURIComponent(r.q[k]); }).join("&"); history.replaceState(null, "", "#/" + r.p + (r.a ? "/" + encodeURIComponent(r.a) : "") + (s ? "?" + s : "")); return parse(); }
+function part(r) { var b = main.querySelector("[data-part]"); if (!b) return render(true); X.closeSlip(); X.scatterReset(); b.innerHTML = X.PG.part[b.dataset.part](r.q); X.drawCharts(); }
+var timer; function apply(form) { var o = {}; Array.prototype.forEach.call(form.elements, function (e) { if (e.name) o[e.name] = e.value.trim(); }); part(setQ(o)); }
+document.addEventListener("input", function (e) { var f = e.target.closest("[data-filters]"); if (f && e.target.tagName === "INPUT") { clearTimeout(timer); timer = setTimeout(function () { if (f.isConnected) apply(f); }, 180); } });
+document.addEventListener("change", function (e) { var f = e.target.closest("[data-filters]"); if (f && e.target.tagName === "SELECT") apply(f); });
+document.addEventListener("submit", function (e) { e.preventDefault(); });
+document.addEventListener("reset", function (e) { e.preventDefault(); Array.prototype.forEach.call(e.target.elements, function (x) { if (x.name) { x.value = ""; if (x.name === "w") Array.prototype.forEach.call(x.options, function (p) { if (p.defaultSelected) p.selected = true; }); } }); part(setQ({ q: "", w: "", club: "", type: "", min: "", show: "", year: "" })); });
+document.addEventListener("click", function (e) {
+  if (e.target.closest("#lang")) { X.lang = X.lang === "he" ? "en" : "he"; try { localStorage.setItem("fm-lang", X.lang); } catch (x) {} if (/[?&]lang=/.test(location.search)) try { history.replaceState(null, "", location.pathname + location.hash); } catch (x) {} render(true); document.getElementById("lang").focus({ preventScroll: true }); return; }
+  if (e.target.closest("#skip")) { e.preventDefault(); main.focus(); return; }
+  var g = e.target.closest("[data-go]"), q = e.target.closest("[data-q]");
+  if (g) { var s = document.getElementById(g.dataset.go); s.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); s.focus({ preventScroll: true }); }
+  if (q) { var kv = q.dataset.q.split("="), o = {}; o[kv[0]] = kv[1]; var r = setQ(o); part(r); var b = document.querySelector('[data-q^="' + kv[0] + "=" + '"][aria-pressed="true"]') || document.querySelector('[data-q="' + kv[0] + "=" + kv[1] + '"]'); if (b) b.focus({ preventScroll: true }); }
+});
+addEventListener("hashchange", function () { render(); });
+render();
+})();
