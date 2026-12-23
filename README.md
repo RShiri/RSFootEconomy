@@ -1,7 +1,7 @@
 # RSFootEconomy
 
 Football money, club by club: income and costs, transfers, release clauses, contracts and our own player values.
-First stage: La Liga, season 2026-27. English and Hebrew.
+Five leagues (La Liga, Premier League, Serie A, Bundesliga, Ligue 1), 96 clubs, season 2026-27. English and Hebrew.
 
 **Site: https://rshiri.github.io/RSFootEconomy/**
 
