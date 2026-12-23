@@ -12,7 +12,7 @@
   /* money: direction is always given by side or word too */
   --in: #5b8a00; --out: #11140f;
   /* what a figure is: colour repeats what the shape already says */
-  --k-official: #456b00; --k-press: #11140f; --k-market: #1f5fae; --k-estimate: #935500; --k-calc: #5c6356;
+  --k-official: #456b00; --k-press: #11140f; --k-market: #1f5fae; --k-estimate: #935500; --k-tm: #7a3a96; --k-calc: #5c6356;
   /* revenue split (dataviz validator: all pass on white) */
   --s-matchday: #4f7d00; --s-broadcast: #2a6fc4; --s-commercial: #b8568f; --s-other: #8d9584;
   --warn-bg: #fff6e0; --warn-ink: #6b3f00;

@@ -59,7 +59,7 @@ section { padding-top: var(--s7); } section:first-of-type { padding-top: var(--s
 .fig .none, .none { font-weight: 500; font-style: normal; color: var(--ink-3); white-space: normal; }
 .fig .k-name { font: 500 var(--t-s)/1.2 var(--text); }
 .mk { width: 15px; height: 15px; flex: none; display: block; overflow: visible; }
-.mk.official { color: var(--k-official); } .mk.press { color: var(--k-press); } .mk.market { color: var(--k-market); } .mk.estimate { color: var(--k-estimate); } .mk.calc { color: var(--k-calc); }
+.mk.official { color: var(--k-official); } .mk.press { color: var(--k-press); } .mk.market { color: var(--k-market); } .mk.estimate { color: var(--k-estimate); } .mk.calc { color: var(--k-calc); } .mk.tm { color: var(--k-tm); }
 .head .mk { color: var(--signal-ink); }
 .fig.only { min-width: 28px; justify-content: center; }
 .sub { display: block; font-size: var(--t-xs); color: var(--ink-3); font-weight: 400; white-space: normal; }

@@ -5,7 +5,7 @@ from datetime import date
 from pathlib import Path
 from league import CLUBS, KEY, LEAGUES, L as LG, ROOT, SRC, fold
 ORDER = ("laliga", "epl", "seriea", "bundesliga", "ligue1")
-KINDS = {"official", "press", "market", "estimate"}
+KINDS = {"official", "press", "market", "estimate", "tm"}
 TYPES = {"transfer", "loan", "free", "loan-end", "release", "option", "academy", "retired"}
 FIN = set("revenue matchday broadcast commercial other transfer_income wages amortisation costs net_result net_debt budget_income squad_limit".split())
 DAY = re.compile(r"^\d{4}(-\d\d(-\d\d)?)?$")

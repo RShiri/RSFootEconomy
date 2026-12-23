@@ -31,7 +31,7 @@ def main():
         if re.search(r"end of loan", r["f"]["txt"], re.I): continue
         t = next((t for t in T if t["window"] in (f"{Y}-summer", f"{Y + 1}-winter") and t["to" if r["in"] else "from"]["id"] == r["club"] and t["type"] != "loan-end" and P.same_player(t["player"], r["p"])), None); v = r["f"]["v"]
         if not t: n["not in ours"] += 1; absent.append(f"{r['club']} {'in' if r['in'] else 'out'} {r['p']} {r['o']} {r['f']['txt']}"); continue
-        o = (t.get("fee") or {}).get("v")
+        o = (t.get("fee") or {}).get("v") if (t.get("fee") or {}).get("kind") != "tm" else None
         if o is None and v is not None: n["they have it"] += 1; fill.append(f"{r['club']} {'in' if r['in'] else 'out'} {r['p']} {r['f']['txt']} ({t['type']})")
         elif o is None: n["both unknown"] += 1
         elif v is None: n["only ours"] += 1
@@ -49,7 +49,7 @@ def past():
             v = r["f"]["v"]
             if not v: continue
             q = next((d for d in H.get(r["club"], {}).get(s, {}).get("deals", []) if d["in"] == r["in"] and P.same_player(d["p"], r["p"])), None); loan = r["f"]["loan"]
-            if q is None or not q["v"]: n["loan fee missing" if loan else "fee missing" if q else "deal missing"] += 1; W.append((-v, f"{r['club']} | {s} | {'in' if r['in'] else 'out'} | {q['p'] if q else r['p']} | {r['o']}" + (" | loan fee" if loan else "") + ("" if q else " | (not in our list)")))
+            if q is None or not q["v"] or q.get("tm"): n["loan fee missing" if loan else "fee missing" if q else "deal missing"] += 1; W.append((-v, f"{r['club']} | {s} | {'in' if r['in'] else 'out'} | {q['p'] if q else r['p']} | {r['o']}" + (" | loan fee" if loan else "") + ("" if q else " | (not in our list)")))
             elif abs(q["v"] - v) > max(3, .25 * v): n["far"] += 1; far.append(f"{r['club']} {s} {q['p']}: ours {q['v']}, theirs {v}")
             else: n["agree"] += 1
         print(s, dict(n)); tot += n

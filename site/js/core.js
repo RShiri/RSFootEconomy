@@ -41,6 +41,7 @@ var MK = {
   press: '<path fill="none" stroke="currentColor" stroke-width="1.8" d="M1 2h14v12H1zM4 6h8M4 10h5"/>',
   market: '<path fill="none" stroke="currentColor" stroke-width="2" d="M8 1l7 7-7 7-7-7z"/><circle cx="8" cy="8" r="2" fill="currentColor"/>',
   estimate: '<circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2.2"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4.3 9c1.3-2.4 2.6-2.2 3.7-1s2.500 1.300 3.700-1"/>',
+  tm: '<path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M8 1.500L15 14H1z"/><path fill="currentColor" d="M7.100 6h1.800v4H7.100zM7.100 11h1.800v1.700H7.100z"/>',
   calc: '<path fill="none" stroke="currentColor" stroke-width="2.200" d="M13 3.500V2H3l5 6-5 6h10v-1.500"/>',
   none: '<path fill="none" stroke="currentColor" stroke-width="1.800" stroke-dasharray="2.500 2.500" d="M1 1h14v14H1z"/>'
 };
@@ -84,6 +85,7 @@ function build(f, o) {
     if (f.orig) row("quoted", bdi(f.orig));
   }
   if (f && f.total != null) row("covers", esc(t("of_disclosed", { n: f.known, t: f.total })) + (f.loans ? "<br>" + esc(t("loans_missing", { n: f.loans })) : ""));
+  if (f && f.tm && f.parts) row("k_tm", esc(t("of_disclosed_tm", { n: f.tm, t: f.known })));
   if (f && X.url(f.cited_url)) row("cited", X.ext(f.cited_url, ltr(esc(X.url(f.cited_url).replace(/^https?:\/\/(www\.)?/i, "").split("/")[0]))));
   if (f && f.parts) row("made_of", f.parts.map(function (p) { return esc(p[0]) + ": " + X.eurH(p[1]); }).join("<br>"));
   if (f && f.kinds) row("made_of", Object.keys(f.kinds).map(function (x) { return esc(t("k_" + x)) + ": " + f.kinds[x]; }).join("<br>"));
@@ -146,11 +148,11 @@ X.sum = function (list) {
 X.net = function (i, o) { // received minus spent; a side with no fee at all counts as nothing known
   if (!X.has(i) && !X.has(o)) return { v: null, status: i.known + o.known ? "too_few" : i.total + o.total ? "undisclosed" : "none_listed", total: i.total + o.total, known: i.known + o.known, src: [] };
   var a = X.has(i) ? i.v : 0, b = X.has(o) ? o.v : 0, parts = []; if (X.has(i)) parts.push([t("received"), a]); if (X.has(o)) parts.push([t("spent"), b]);
-  var r = { v: a - b, kind: "calc", known: i.known + o.known, total: i.total + o.total, loans: (i.loans || 0) + (o.loans || 0), parts: parts, src: [].concat(i.src, o.src), date: D.meta.built };
+  var r = { v: a - b, kind: "calc", known: i.known + o.known, total: i.total + o.total, loans: (i.loans || 0) + (o.loans || 0), tm: ((i.kinds || {}).tm || 0) + ((o.kinds || {}).tm || 0), parts: parts, src: [].concat(i.src, o.src), date: D.meta.built };
   var lo = (i.lo == null ? a : i.lo) - (o.hi == null ? b : o.hi), hi = (i.hi == null ? a : i.hi) - (o.lo == null ? b : o.lo); if (hi - lo > .05) { r.lo = lo; r.hi = hi; } return r;
 };
 X.flows = function (id, season) { var l = D.transfers.filter(function (x) { return X.winSeason(x.window) === season; }), a = l.filter(function (x) { var c = x.to && x.to.id; return id ? c === id : !!c; }), b = l.filter(function (x) { var c = x.from && x.from.id; return id ? c === id : !!c; }); var o = X.sum(a), i = X.sum(b); return { out: o, inn: i, net: X.net(i, o), arr: a, dep: b }; };
-X.disc = function (s) { return s.total ? esc(t("of_short", { n: s.known, t: s.total })) : ""; };
+X.disc = function (s) { var m = s.tm || (s.kinds || {}).tm; return s.total ? esc(t("of_short", { n: s.known, t: s.total }) + (m && X.has(s) ? ", " + t("of_tm", { n: m }) : "")) : ""; };
 X.fee = function (x, o) { // fee cell of a transfer; every row can show its source
   o = o || {}; var f = x.fee, l = x.player + ", " + t("fee");
   if (!X.has(f) || f.v === 0) { var st = f && f.status, e = X.has(f) ? "nofee" : X.canFee(x) ? st || "undisclosed" : "nofee"; f = { v: null, status: e, src: (f && f.src && f.src.length ? f.src : x.src) || [], date: (f && f.date) || x.date, note: f && f.note }; return X.fig(f, { label: l }); }

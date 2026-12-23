@@ -10794,6 +10794,41 @@
    "url": "https://www.getfootballnewsgermany.com/2025/official-fabian-rieder-joins-augsburg-for-e7m/",
    "date": null,
    "kind": "press"
+  },
+  "w-tm-bundesliga-2025": {
+   "title": "Bundesliga, transfers 2025/26",
+   "publisher": "Transfermarkt",
+   "url": "https://www.transfermarkt.com/bundesliga/transfers/wettbewerb/L1/plus/?saison_id=2025",
+   "date": "2026-12-23",
+   "kind": "tm"
+  },
+  "w-tm-ligue1-2025": {
+   "title": "Ligue 1, transfers 2025/26",
+   "publisher": "Transfermarkt",
+   "url": "https://www.transfermarkt.com/ligue-1/transfers/wettbewerb/FR1/plus/?saison_id=2025",
+   "date": "2026-12-23",
+   "kind": "tm"
+  },
+  "w-tm-seriea-2025": {
+   "title": "Serie A, transfers 2025/26",
+   "publisher": "Transfermarkt",
+   "url": "https://www.transfermarkt.com/serie-a/transfers/wettbewerb/IT1/plus/?saison_id=2025",
+   "date": "2026-12-23",
+   "kind": "tm"
+  },
+  "w-tm-bundesliga-2026": {
+   "title": "Bundesliga, transfers 2026/27",
+   "publisher": "Transfermarkt",
+   "url": "https://www.transfermarkt.com/bundesliga/transfers/wettbewerb/L1/plus/?saison_id=2026",
+   "date": "2026-12-23",
+   "kind": "tm"
+  },
+  "w-tm-seriea-2026": {
+   "title": "Serie A, transfers 2026/27",
+   "publisher": "Transfermarkt",
+   "url": "https://www.transfermarkt.com/serie-a/transfers/wettbewerb/IT1/plus/?saison_id=2026",
+   "date": "2026-12-23",
+   "kind": "tm"
   }
  },
  "transfers": [
@@ -10883,13 +10918,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-03-31",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -11773,13 +11813,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12013,13 +12058,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12046,13 +12096,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 2.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12149,13 +12204,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12249,13 +12309,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12420,13 +12485,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-ligue1-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12639,13 +12709,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.8,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12672,13 +12747,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-02-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -12908,13 +12988,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13007,13 +13092,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13142,13 +13232,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.15,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-29",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13251,13 +13346,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13418,13 +13518,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.05,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13451,13 +13556,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13487,13 +13597,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13562,13 +13677,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13599,13 +13719,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-seriea-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13637,13 +13762,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13808,13 +13938,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.15,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-20",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13870,13 +14005,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.02,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -13970,13 +14110,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14004,13 +14149,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.025,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14037,13 +14187,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14071,13 +14226,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.3,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14104,13 +14264,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14138,13 +14303,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.05,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14251,13 +14421,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.65,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14323,13 +14498,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14417,13 +14597,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14535,13 +14720,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-06",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14749,13 +14939,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-04",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14782,13 +14977,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14890,13 +15090,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14990,13 +15195,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -15168,13 +15378,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -15205,13 +15420,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-01-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -15969,13 +16189,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-09",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -16298,13 +16523,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -16745,13 +16975,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -17379,13 +17614,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 10.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -17528,13 +17768,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 2.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -17911,13 +18156,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -18320,13 +18570,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -18381,13 +18636,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -18414,13 +18674,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-31",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -18554,13 +18819,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-31",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -18589,13 +18859,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.125,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -19045,13 +19320,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -19125,13 +19405,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.85,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -19160,13 +19445,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -19626,13 +19916,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.15,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-24",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -20118,13 +20413,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-19",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -20398,13 +20698,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-18",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -20602,13 +20907,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -20794,13 +21104,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-15",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -20854,13 +21169,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -20887,13 +21207,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21000,13 +21325,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 6.3,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-13",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21033,13 +21363,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.71,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-13",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21345,13 +21680,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21378,13 +21718,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21450,13 +21795,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-08-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -22694,13 +23044,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -22805,13 +23160,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -23048,13 +23408,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 5.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -23412,13 +23777,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -23545,13 +23915,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-20",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -23696,13 +24071,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-18",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24088,13 +24468,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.7,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24122,13 +24507,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24157,13 +24547,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24190,13 +24585,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24226,13 +24626,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24285,13 +24690,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24443,13 +24853,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24476,13 +24891,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24589,13 +25009,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-13",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24778,13 +25203,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-13",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24900,13 +25330,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 5.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -24977,13 +25412,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.6,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25084,13 +25524,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25231,13 +25676,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-09",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25368,13 +25818,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25464,13 +25919,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 6.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25562,13 +26022,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.3,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25596,13 +26061,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25754,13 +26224,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.03,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-06",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -26070,13 +26545,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.15,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -26217,13 +26697,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -26251,13 +26736,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -26437,13 +26927,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -26542,13 +27037,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27456,13 +27956,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-29",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27490,13 +27995,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.05,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-28",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27607,13 +28117,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27666,13 +28181,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27786,13 +28306,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.7,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27903,13 +28428,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -27937,13 +28467,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28006,13 +28541,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28042,13 +28582,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28169,13 +28714,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.85,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28246,13 +28796,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.05,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28382,13 +28937,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28607,13 +29167,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-18",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28719,13 +29284,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.05,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28754,13 +29324,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-15",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -28787,13 +29362,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-15",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29023,13 +29603,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.7,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-12",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29172,13 +29757,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-12",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29249,13 +29839,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29282,13 +29877,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 10.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29353,13 +29953,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.8,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29424,13 +30029,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29582,13 +30192,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-09",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29733,13 +30348,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29989,13 +30609,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 10.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30101,13 +30726,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30137,13 +30767,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-06-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30405,13 +31040,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-29",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30438,13 +31078,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-29",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30515,13 +31160,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-28",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30667,13 +31317,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 5.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30701,13 +31356,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 7.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -30837,13 +31497,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.35,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -31036,13 +31701,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 12.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -31479,13 +32149,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 10.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-19",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -31959,13 +32634,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-13",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32120,13 +32800,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32192,13 +32877,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-05-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32228,13 +32918,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-04-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32261,13 +32956,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-04-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32413,13 +33113,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-03-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32488,13 +33193,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-03-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -32521,13 +33231,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-03-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -33495,13 +34210,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-seriea-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -34821,13 +35541,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.15,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -35170,13 +35895,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-20",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -35203,13 +35933,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-19",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -35306,13 +36041,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 4.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-19",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -35952,13 +36692,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.225,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-09",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -36155,13 +36900,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 10.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -36254,13 +37004,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -36407,13 +37162,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -36484,13 +37244,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-08-06",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -36812,13 +37577,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.17,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -36927,13 +37697,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -37402,13 +38177,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -37435,13 +38215,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 8.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -37510,13 +38295,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -37613,13 +38403,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-24",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -37932,13 +38727,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -37992,13 +38792,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38181,13 +38986,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.75,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-18",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38214,13 +39024,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38284,13 +39099,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 4.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38358,13 +39178,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 5.8,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38432,13 +39257,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 4.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38645,13 +39475,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-15",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38750,13 +39585,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.6,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-14",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -38991,13 +39831,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -39065,13 +39910,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 2.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -39157,13 +40007,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.2,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-09",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -39566,13 +40421,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-08",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -39832,13 +40692,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-07",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -39907,13 +40772,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-05",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -40223,13 +41093,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -40451,13 +41326,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -40785,13 +41665,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -41285,13 +42170,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.3,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-07-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -41975,13 +42865,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 5.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -42252,13 +43147,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -42324,13 +43224,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -42473,13 +43378,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 4.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -42863,13 +43773,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.7,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-28",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -42896,13 +43811,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43111,13 +44031,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 2.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43221,13 +44146,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.45,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-25",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43280,13 +44210,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-24",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43347,13 +44282,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43380,13 +44320,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43413,13 +44358,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43448,13 +44398,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-23",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43482,13 +44437,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.1,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-22",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -43994,13 +44954,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-17",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44164,13 +45129,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.95,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-16",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44297,13 +45267,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-13",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44364,13 +45339,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-11",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44482,13 +45462,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44515,13 +45500,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-10",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44750,13 +45740,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-05",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44783,13 +45778,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -44889,13 +45889,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45048,13 +46053,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 2.4,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45081,13 +46091,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 2.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-02",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45201,13 +46216,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 10.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-06-01",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45234,13 +46254,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-05-31",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45473,13 +46498,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0.25,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-05-30",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45661,13 +46691,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-05-29",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -45957,13 +46992,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 3.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-05-28",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -46632,13 +47672,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 2.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-05-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -48107,13 +49152,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 4.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-02-03",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -48183,13 +49233,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-01-26",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -48216,13 +49271,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 0.3,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2025-01-21",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -48389,13 +49449,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 5.0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2024-08-27",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-bundesliga-2025"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [
@@ -48685,13 +49750,18 @@
    },
    "type": "transfer",
    "fee": {
-    "v": null,
+    "v": 1.5,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-31",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "tm",
+    "date": "2026-12-23",
+    "src": [
+     "w-tm-seriea-2026"
+    ],
+    "note": {
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+    }
    },
    "fee_max": null,
    "src": [

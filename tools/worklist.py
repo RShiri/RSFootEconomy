@@ -14,11 +14,11 @@ def main():
             if not v or v < least: continue
             if y >= 2025:
                 q = next((t for t in T if t["window"] in (f"{y}-summer", f"{y + 1}-winter") and t["to" if r["in"] else "from"]["id"] == r["club"] and t["type"] != "loan-end" and P.same_player(t["player"], r["p"])), None)
-                if q and (q.get("fee") or {}).get("v") is not None: continue
+                if q and (q.get("fee") or {}).get("v") is not None and q["fee"].get("kind") != "tm": continue
                 nm = q["player"] if q else r["p"]
             else:
                 q = next((d for d in H.get(r["club"], {}).get(s, {}).get("deals", []) if d["in"] == r["in"] and P.same_player(d["p"], r["p"])), None)
-                if q and q["v"]: continue
+                if q and q["v"] and not q.get("tm"): continue
                 nm = q["p"] if q else r["p"]
             k = (s, P.fold(r["p"])) if hasattr(P, "fold") else (s, r["p"])
             if k in seen: continue

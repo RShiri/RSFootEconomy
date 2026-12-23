@@ -4,7 +4,7 @@ Read first: `docs/CONTRACT.md` (honesty rules, access rules, Figure object) and 
 La Liga is the finished example: `data/src/laliga/finance.json`, `data/src/laliga/clauses.json`, `sources/laliga/`.
 
 - Season now: 2026-27. Today: 2026-12-23. Use WebSearch (load it with ToolSearch "select:WebSearch"; mode "standard", several searches in one turn) and WebFetch or a web-fetch agent for single pages.
-- Never use or cite Transfermarkt, FotMob, SofaScore, Capology, Spotrac, FootballTransfers, BeSoccer, Soccerway's database, playmakerstats, SalarySport, nor a page that credits one of them for the figure.
+- Do not look up Transfermarkt yourself (its figures come only from the pages saved by hand); never use or cite it, FotMob, SofaScore, Capology, Spotrac, FootballTransfers, BeSoccer, Soccerway's database, playmakerstats, SalarySport, nor a page that credits one of them for the figure.
   A page that refuses: move on, do not work around it.
 - Write only what you saw in a page or its search snippet. Not found = left out (or `v: null` with `status`). Never guess, never fill from memory.
 - `official` only when the club, the league or filed accounts state it, also when an article quotes them (say so in the note). Release clauses are nearly always `press`.

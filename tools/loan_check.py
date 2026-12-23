@@ -14,9 +14,9 @@ def one():
         for r in M.read(y): R[r["club"], f"{y}-{str(y + 1)[2:]}", r["in"]].append(r)
     H = json.loads((SRC / "history.json").read_text(encoding="utf-8"))["clubs"]; T = json.loads((SRC / "transfers.json").read_text(encoding="utf-8"))["transfers"]; D = []
     for c, ys in H.items():
-        for s, r in ys.items(): D += [(c, s, d["in"], d["p"], d["v"], d.get("own") or d.get("note")) for d in r["deals"] if d["ty"] == "loan" and d["v"]]
+        for s, r in ys.items(): D += [(c, s, d["in"], d["p"], d["v"], d.get("own") or d.get("note")) for d in r["deals"] if d["ty"] == "loan" and d["v"] and not d.get("tm")]
     for t in T:
-        if t["type"] == "loan" and (t.get("fee") or {}).get("v"):
+        if t["type"] == "loan" and (t.get("fee") or {}).get("v") and t["fee"].get("kind") != "tm":
             y = int(t["window"][:4]) - ("winter" in t["window"]); s = f"{y}-{str(y + 1)[2:]}"
             D += [(t[k]["id"], s, k == "to", t["player"], t["fee"]["v"], any(P.same_player(t["player"], h) for h in HD.get(t["window"], ()))) for k in ("from", "to") if t[k]["id"]]
     out = []
