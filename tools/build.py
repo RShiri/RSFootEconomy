@@ -64,6 +64,18 @@ def check(name, d):
                     F(f, f"{c} {y} {m}")
     elif name == "values":
         for k, f in d["values"].items(): F(f, k + " est")
+    elif name == "history":
+        for c, ys in d["clubs"].items():
+            if c not in CLUBS: err.append(f"club {c}")
+            for y, h in ys.items():
+                for x in h["deals"]:
+                    if x["v"] and not isinstance(x["v"], (int, float)): err.append(f"{c} {y} {x['p']}: v")
+                    for k in [h["src"]] + (x["ref"] if x["v"] else []):
+                        if k not in S: err.append(f"{c} {y} {x['p']}: source {k}")
+    elif name == "future":
+        for c, l in d["clubs"].items():
+            for x in l:
+                if x["get"] and not (x["get"]["lo"] <= x["get"]["v"] <= x["get"]["hi"]): err.append(f"{c} {x['player']}: range")
     elif name == "limits":
         for c, ys in {**d["clubs"], "league": d["league"]}.items():
             if c not in CLUBS + ["league"]: err.append(f"club {c}")
@@ -80,7 +92,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     only = Path(sys.argv[2]).stem if len(sys.argv) > 2 and sys.argv[1] == "--check" else None
     D, bad = {}, 0
-    for n in ("rsoccer", "transfers", "finance", "clauses", "values", "limits"):
+    for n in ("rsoccer", "transfers", "finance", "clauses", "values", "limits", "history", "future"):
         f = SRC / (n + ".json")
         if (only and n != only) or not f.exists(): continue
         D[n] = json.loads(f.read_text(encoding="utf-8")); e = check(n, D[n]); bad += len(e)
@@ -106,12 +118,12 @@ def main():
     for n in D: src.update(D[n].get("sources") or {})
     out = {"meta": {"league": "laliga", "season": "2026-27", "built": date.today().isoformat(), "rsoccer": R.get("generated")},
            "clubs": R.get("clubs", []), "players": R.get("players", []), "transfers": T.get("transfers", []),
-           "finance": {k: v for k, v in D.get("finance", {}).items() if k != "sources"}, "limits": {k: v for k, v in D.get("limits", {}).items() if k != "sources"}, "clauses": C.get("players", []), "sources": src}
+           "finance": {k: v for k, v in D.get("finance", {}).items() if k != "sources"}, "limits": {k: v for k, v in D.get("limits", {}).items() if k != "sources"}, "clauses": C.get("players", []), "history": {"clubs": D.get("history", {}).get("clubs", {})}, "future": D.get("future", {}), "sources": src}
     if "--no-fotmob" in sys.argv:
         for p in out["players"]:
             p["mv"] = None
             for k in [k for k, v in p.items() if isinstance(v, str) and "fotmob" in v.lower()]: p[k] = None
-        used = set(re.findall(r'"([^"]+)"', json.dumps([out[k] for k in ("transfers", "finance", "clauses", "players", "limits")], ensure_ascii=False)))
+        used = set(re.findall(r'"([^"]+)"', json.dumps([out[k] for k in ("transfers", "finance", "clauses", "players", "limits", "history", "future")], ensure_ascii=False)))
         for k in [k for k, v in src.items() if "fotmob" in v["url"].lower()]:
             if k not in used: del src[k]
     f = ROOT / "site" / "data" / "laliga.js"; f.parent.mkdir(parents=True, exist_ok=True)

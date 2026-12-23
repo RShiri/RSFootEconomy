@@ -19,7 +19,7 @@ function setQ(ch) { var r = parse(); Object.keys(ch).forEach(function (k) { if (
 function part(r) { var b = main.querySelector("[data-part]"); if (!b) return render(true); X.closeSlip(); X.scatterReset(); b.innerHTML = X.PG.part[b.dataset.part](r.q); X.drawCharts(); }
 var timer; function apply(form) { var o = {}; Array.prototype.forEach.call(form.elements, function (e) { if (e.name) o[e.name] = e.value.trim(); }); part(setQ(o)); }
 document.addEventListener("input", function (e) { var f = e.target.closest("[data-filters]"); if (f && e.target.tagName === "INPUT") { clearTimeout(timer); timer = setTimeout(function () { if (f.isConnected) apply(f); }, 180); } });
-document.addEventListener("change", function (e) { var f = e.target.closest("[data-filters]"); if (f && e.target.tagName === "SELECT") apply(f); });
+document.addEventListener("change", function (e) { var f = e.target.closest("[data-filters]"); if (f && e.target.tagName === "SELECT") { var n = e.target.name; apply(f); var g = main.querySelector('[data-filters] select[name="' + n + '"]'); if (g && document.activeElement !== g) g.focus({ preventScroll: true }); } });
 document.addEventListener("submit", function (e) { e.preventDefault(); });
 document.addEventListener("reset", function (e) { e.preventDefault(); Array.prototype.forEach.call(e.target.elements, function (x) { if (x.name) { x.value = ""; if (x.name === "w") Array.prototype.forEach.call(x.options, function (p) { if (p.defaultSelected) p.selected = true; }); } }); part(setQ({ q: "", w: "", club: "", type: "", min: "", show: "", year: "" })); });
 document.addEventListener("click", function (e) {

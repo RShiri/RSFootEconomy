@@ -46,3 +46,8 @@ Each has top-level `"sources": {id: {"title","publisher","url","date","kind"}}`;
 `clubs[<club id>]["2025-26"] = {div: 1|2, summer: Figure, winter: Figure, final?: Figure}`, `league[season] = {summer, winter, final?}` (first division totals as printed).
 Seasons 2019-20 to 2025-26, all official. Written by `tools/squad_limits.py`, typed from LaLiga's own tables that the user saved by hand (`private/laliga/`),
 each column checked against the printed total. 2026-27 stays in `finance.json` (`squad_limit`, summer). A limit is a ceiling, not spending, and it can be negative.
+
+## history.json and future.json (club page)
+- `history.json` (tools/history.py): `clubs[club][season] = {src, deals: [{p player, in bought?, o other club, oid its id, ty transfer|loan, v fee in EUR m or null, lo, hi, note, ref [source ids], own: read by hand}]}` for 2020-21 to 2024-25. From Wikipedia's club-season articles; `sources/history_fees_*.json` holds fees read by hand in the press. The price of an unused purchase option is never counted. A club-season without an article is left out, and the page shows a gap.
+- `future.json` (tools/future_sales.py, after value_model.py): `clubs[club] = [{player, pid, club, pct, basis, get: figure or null, why}]`: the club's share if the player were sold today at our value. No chance of a sale is included.
+- Order: `value_model.py`, `future_sales.py`, `history.py`, `build.py`.

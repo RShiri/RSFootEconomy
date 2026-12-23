@@ -1,0 +1,1151 @@
+[
+ {
+  "club": "real-madrid",
+  "season": "2020-21",
+  "in": false,
+  "player": "Sergio Reguilón",
+  "other": "Tottenham",
+  "v": 30.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Real Madrid: mercado sin fichajes, pero más de 98 millones en ingresos",
+    "publisher": "ESPN Deportes",
+    "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/7542688/real-madrid-mercado-sin-fichajes-pero-mas-98-millones-ingresos",
+    "date": "2020-10-06"
+   },
+   {
+    "title": "How Real Madrid made €100m from academy sales in summer 2020",
+    "publisher": "90min",
+    "url": "https://www.90min.com/posts/how-real-madrid-made-100m-academy-sales-summer-2020",
+    "date": "2020-09-25"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2020-21",
+  "in": false,
+  "player": "Achraf Hakimi",
+  "other": "Inter",
+  "v": 40.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Real Madrid: mercado sin fichajes, pero más de 98 millones en ingresos",
+    "publisher": "ESPN Deportes",
+    "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/7542688/real-madrid-mercado-sin-fichajes-pero-mas-98-millones-ingresos",
+    "date": "2020-10-06"
+   },
+   {
+    "title": "How Real Madrid made €100m from academy sales in summer 2020",
+    "publisher": "90min",
+    "url": "https://www.90min.com/posts/how-real-madrid-made-100m-academy-sales-summer-2020",
+    "date": "2020-09-25"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2020-21",
+  "in": false,
+  "player": "Alberto Soro",
+  "other": "Granada CF",
+  "v": 2.5,
+  "lo": 2.5,
+  "hi": 2.7,
+  "note": {
+   "en": "Plus add-ons. A later report says 2.7m.",
+   "he": "בתוספת בונוסים. דיווח מאוחר יותר: 2.7 מיליון."
+  },
+  "src": [
+   {
+    "title": "Alberto Soro encuentra destino en Primera",
+    "publisher": "SportAragon",
+    "url": "https://sportaragon.com/alberto-soro-encuentra-destino-en-primera",
+    "date": "2020-09-01"
+   },
+   {
+    "title": "Oficial! Dinamo a transferat un jucător care în 2019 se afla în lotul lui Real Madrid",
+    "publisher": "Soccerway News",
+    "url": "https://ro.soccerway.com/stiri/fotbal-liga-1-superliga-oficial-dinamo-a-transferat-un-jucator-care-in-2019-se-afla-in-lotul-lui-real-madrid/0MK0ja6k",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2020-21",
+  "in": false,
+  "player": "Javi Sánchez",
+  "other": "Real Valladolid",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "How Real Madrid made €100m from academy sales in summer 2020",
+    "publisher": "90min",
+    "url": "https://www.90min.com/posts/how-real-madrid-made-100m-academy-sales-summer-2020",
+    "date": "2020-09-25"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2021-22",
+  "in": true,
+  "player": "Eduardo Camavinga",
+  "other": "Stade Rennais",
+  "v": 31.0,
+  "lo": 30.0,
+  "hi": 31.0,
+  "note": {
+   "en": "Up to 9m more in add-ons. Some reports say 30m fixed.",
+   "he": "עד 9 מיליון נוספים בבונוסים. יש דיווחים על 30 מיליון קבועים."
+  },
+  "src": [
+   {
+    "title": "Real Madrid seal Camavinga switch from Rennes for reported €31M",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/news/2194331",
+    "date": "2021-08-31"
+   },
+   {
+    "title": "Real Madrid secure signing of Eduardo Camavinga from Rennes",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/37620282/real-madrid-secure-signing-eduardo-camavinga-rennes",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2021-22",
+  "in": false,
+  "player": "Martin Ødegaard",
+  "other": "Arsenal",
+  "v": 35.0,
+  "lo": 35.0,
+  "hi": 40.0,
+  "note": {
+   "en": "£30m, about €35m (at 0.86). The Irish Times says 40m.",
+   "he": "30 מיליון ליש\"ט, כ־35 מיליון אירו (שער 0.86). האייריש טיימס: 40 מיליון."
+  },
+  "src": [
+   {
+    "title": "Arsenal sign Odegaard from Real Madrid",
+    "publisher": "Euronews",
+    "url": "https://www.euronews.com/2021/08/20/uk-soccer-england-ars-odegaard",
+    "date": "2021-08-20"
+   },
+   {
+    "title": "List of Spanish football transfers summer 2021",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Spanish_football_transfers_summer_2021",
+    "date": null
+   },
+   {
+    "title": "Arsenal complete signing for Martin Ødegaard",
+    "publisher": "The Irish Times",
+    "url": "https://www.irishtimes.com/sport/soccer/english-soccer/arsenal-complete-signing-for-martin-degaard-1.4651728",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2021-22",
+  "in": false,
+  "player": "Raphaël Varane",
+  "other": "Man Utd",
+  "v": 40.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£34m fixed; could reach 48m with add-ons.",
+   "he": "34 מיליון ליש\"ט קבועים; עד 48 מיליון אירו עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Man United agree initial fee of €40m for Real Madrid defender Raphael Varane",
+    "publisher": "The Irish Times",
+    "url": "https://www.irishtimes.com/sport/soccer/english-soccer/man-united-agree-initial-fee-of-40m-for-real-madrid-defender-raphael-varane-1.4631149",
+    "date": "2021-07-26"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2022-23",
+  "in": true,
+  "player": "Aurélien Tchouaméni",
+  "other": "Monaco",
+  "v": 80.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Up to 20m more in add-ons.",
+   "he": "עד 20 מיליון נוספים בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Real Madrid reach agreement to sign Tchouameni from Monaco in €100m deal",
+    "publisher": "The Irish Times",
+    "url": "https://irishtimes.com/sport/soccer/2022/06/11/real-madrid-reach-agreement-to-sign-tchouameni-from-monaco-in-100m-deal",
+    "date": "2022-06-11"
+   },
+   {
+    "title": "Plantilla del Real Madrid 2022-2023 y todos los traspasos",
+    "publisher": "90min",
+    "url": "https://www.90min.com/es/posts/plantilla-del-real-madrid-para-la-temporada-2022-2023-confirmada-primer-equipo-filial-y-todos-los-traspasos",
+    "date": "2022-09-07"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2022-23",
+  "in": false,
+  "player": "Casemiro",
+  "other": "Man Utd",
+  "v": 70.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£60m fixed, about €70m (at 0.85); about 11m more in add-ons.",
+   "he": "60 מיליון ליש\"ט קבועים, כ־70 מיליון אירו (שער 0.85); עוד כ־11 מיליון בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Casemiro's Man United transfer is second-biggest fee ever for a player over 30",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/37631149/casemiro-man-united-transfer-real-madrid-second-biggest-fee-ever-player-30",
+    "date": "2022-08-20"
+   },
+   {
+    "title": "Real Madrid, fair-play financier : Perez reçu avec mention très bien",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/999750-real-madrid-fair-play-financier-perez-recu-avec-la-mention-tres-bien/",
+    "date": "2022-09-10"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2022-23",
+  "in": false,
+  "player": "Miguel Gutiérrez",
+  "other": "Girona",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Real Madrid, fair-play financier : Perez reçu avec mention très bien",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/999750-real-madrid-fair-play-financier-perez-recu-avec-la-mention-tres-bien/",
+    "date": "2022-09-10"
+   },
+   {
+    "title": "Plantilla del Real Madrid 2022-2023 y todos los traspasos",
+    "publisher": "90min",
+    "url": "https://www.90min.com/es/posts/plantilla-del-real-madrid-para-la-temporada-2022-2023-confirmada-primer-equipo-filial-y-todos-los-traspasos",
+    "date": "2022-09-07"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2022-23",
+  "in": false,
+  "player": "Borja Mayoral",
+  "other": "Getafe",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Real Madrid, fair-play financier : Perez reçu avec mention très bien",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/999750-real-madrid-fair-play-financier-perez-recu-avec-la-mention-tres-bien/",
+    "date": "2022-09-10"
+   },
+   {
+    "title": "Plantilla del Real Madrid 2022-2023 y todos los traspasos",
+    "publisher": "90min",
+    "url": "https://www.90min.com/es/posts/plantilla-del-real-madrid-para-la-temporada-2022-2023-confirmada-primer-equipo-filial-y-todos-los-traspasos",
+    "date": "2022-09-07"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2022-23",
+  "in": false,
+  "player": "Takefusa Kubo",
+  "other": "Real Sociedad",
+  "v": 6.5,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Real Madrid, fair-play financier : Perez reçu avec mention très bien",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/999750-real-madrid-fair-play-financier-perez-recu-avec-la-mention-tres-bien/",
+    "date": "2022-09-10"
+   },
+   {
+    "title": "Plantilla del Real Madrid 2022-2023 y todos los traspasos",
+    "publisher": "90min",
+    "url": "https://www.90min.com/es/posts/plantilla-del-real-madrid-para-la-temporada-2022-2023-confirmada-primer-equipo-filial-y-todos-los-traspasos",
+    "date": "2022-09-07"
+   }
+  ]
+ },
+ {
+  "club": "real-sociedad",
+  "season": "2022-23",
+  "in": true,
+  "player": "Takefusa Kubo",
+  "other": "Real Madrid",
+  "v": 6.5,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Real Madrid, fair-play financier : Perez reçu avec mention très bien",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/999750-real-madrid-fair-play-financier-perez-recu-avec-la-mention-tres-bien/",
+    "date": "2022-09-10"
+   },
+   {
+    "title": "Plantilla del Real Madrid 2022-2023 y todos los traspasos",
+    "publisher": "90min",
+    "url": "https://www.90min.com/es/posts/plantilla-del-real-madrid-para-la-temporada-2022-2023-confirmada-primer-equipo-filial-y-todos-los-traspasos",
+    "date": "2022-09-07"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2023-24",
+  "in": true,
+  "player": "Arda Güler",
+  "other": "Fenerbahçe",
+  "v": 20.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Add-ons on top; reports differ on how much.",
+   "he": "בתוספת בונוסים; הדיווחים חלוקים על גובהם."
+  },
+  "src": [
+   {
+    "title": "Arda Güler, nuevo jugador del Real Madrid",
+    "publisher": "ESPN Deportes",
+    "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/12278328/arda-guler-nuevo-jugador-real-madrid",
+    "date": "2023-07-06"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2023-24",
+  "in": true,
+  "player": "Jude Bellingham",
+  "other": "Dortmund",
+  "v": 103.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Fixed fee stated by Dortmund; add-ons up to about 30% more.",
+   "he": "הסכום הקבוע לפי הודעת דורטמונד; בונוסים של עד כ־30% נוספים."
+  },
+  "src": [
+   {
+    "title": "Borussia Dortmund: Jude Bellingham close to move to Real Madrid (stock exchange notice)",
+    "publisher": "Borussia Dortmund / RNS",
+    "url": "https://stockopedia.com/share-prices/borussia-dortmund-gmb-h-co-kga-a-ETR:BVB/news/rcs-borussia-dortmund-jude-bellingham-close-to-move-to-real-madrid-urn:newsml:reuters.com:20230608:nRSH0859Ca",
+    "date": "2023-06-08"
+   },
+   {
+    "title": "Real Madrid to sign Bellingham from Dortmund for €103m",
+    "publisher": "Cyprus Mail",
+    "url": "https://cyprus-mail.com/2023/06/07/real-madrid-to-sign-bellingham-from-dortmund-for-e103m",
+    "date": "2023-06-07"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2023-24",
+  "in": false,
+  "player": "Antonio Blanco",
+  "other": "Alavés",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "One later report only; the clubs gave no fee. Madrid kept 50% of the rights.",
+   "he": "דיווח מאוחר יחיד; המועדונים לא מסרו סכום. ריאל שמרה 50% מהזכויות."
+  },
+  "src": [
+   {
+    "title": "Antonio Blanco rechaza la renovación con el Alavés",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/alaves/antonio-blanco-rechaza-renovacion-alaves-fichajes-real-madrid-2026/",
+    "date": "2026-03-12"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2024-25",
+  "in": true,
+  "player": "Endrick",
+  "other": "Palmeiras",
+  "v": 35.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Agreed in December 2022. Up to 25m more in add-ons.",
+   "he": "סוכם בדצמבר 2022. עד 25 מיליון נוספים בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Veja quanto vale Endrick, atacante 'esquecido' pelo Real Madrid",
+    "publisher": "Lance!",
+    "url": "https://www.lance.com.br/lance-negocios/lance-real-madrid-endrick.html",
+    "date": "2025-10-05"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2024-25",
+  "in": false,
+  "player": "Juanmi Latasa",
+  "other": "Real Valladolid",
+  "v": 5.0,
+  "lo": 2.5,
+  "hi": 5.0,
+  "note": {
+   "en": "Madrid kept 50% of a future sale. Sports Mole says £2.1m, about €2.5m (at 0.847).",
+   "he": "ריאל שמרה 50% ממכירה עתידית. Sports Mole: 2.1 מיליון ליש\"ט, כ־2.5 מיליון אירו (שער 0.847)."
+  },
+  "src": [
+   {
+    "title": "Real Madrid secure sale of 23-year-old",
+    "publisher": "Football España / Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/real-madrid-secure-sale-23-134200168.html",
+    "date": "2024-08-14"
+   },
+   {
+    "title": "Real Madrid transfer ins and outs, summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/real-madrid/transfer-talk/feature/real-madrid-transfer-ins-and-outs-summer-2024_546455.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2024-25",
+  "in": false,
+  "player": "Rafa Marín",
+  "other": "Napoli",
+  "v": 12.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Napoli finalise €12m deal to sign Real Madrid starlet",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/07/10/napoli-finalise-e12m-deal-to-sign-real-madrid-starlet",
+    "date": "2024-07-10"
+   }
+  ]
+ },
+ {
+  "club": "levante",
+  "season": "2022-23",
+  "in": false,
+  "player": "Enis Bardhi",
+  "other": "Trabzonspor",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Paid in three instalments.",
+   "he": "בשלושה תשלומים."
+  },
+  "src": [
+   {
+    "title": "Trabzonspor: Enis Bardhi transfer notice",
+    "publisher": "KAP (Trabzonspor)",
+    "url": "https://kap.org.tr/en/api/BildirimPdf/1054975",
+    "date": "2022-08-12"
+   }
+  ]
+ },
+ {
+  "club": "levante",
+  "season": "2022-23",
+  "in": false,
+  "player": "Roger Martí",
+  "other": "Elche CF",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "El Elche ultima la salida de Roger Martí al Cádiz",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/el-elche-ultima-la-salida-de-roger-marti-al-cadiz",
+    "date": "2023-01-25"
+   }
+  ]
+ },
+ {
+  "club": "levante",
+  "season": "2023-24",
+  "in": false,
+  "player": "Marc Pubill",
+  "other": "UD Almería",
+  "v": 5.0,
+  "lo": 5.0,
+  "hi": 5.7,
+  "note": {
+   "en": "Levante kept 25% of a future profit. HITC says £5m, about €5.7m (at 0.87).",
+   "he": "לבאנטה שמרה 25% מרווח עתידי. HITC: 5 מיליון ליש\"ט, כ־5.7 מיליון אירו (שער 0.87)."
+  },
+  "src": [
+   {
+    "title": "Otra venta millonaria del Almería: el campeón olímpico Marc Pubill, a la Atalanta",
+    "publisher": "Soccerway News",
+    "url": "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-otra-venta-millonaria-del-almeria-el-campeon-olimpico-marc-pubill-a-la-atalanta/MkIkQGMs",
+    "date": null
+   },
+   {
+    "title": "Aston Villa target seals £5m move",
+    "publisher": "HITC",
+    "url": "https://www.hitc.com/aston-villa-target-seals-5m-move-after-monchi-decided-not-to-sign-him/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "levante",
+  "season": "2023-24",
+  "in": false,
+  "player": "Pepelu",
+  "other": "Valencia",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Valencia sign Pepelu from rivals Levante despite 10-year deal",
+    "publisher": "The Peninsula",
+    "url": "https://thepeninsulaqatar.com/article/08/07/2023/valencia-sign-pepelu-from-rivals-levante-despite-10-year-deal",
+    "date": "2023-07-08"
+   }
+  ]
+ },
+ {
+  "club": "malaga",
+  "season": "2024-25",
+  "in": false,
+  "player": "Roberto Fernández",
+  "other": "Braga",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About 2m; Málaga kept a share of a future sale.",
+   "he": "כ־2 מיליון; מלאגה שמרה אחוז ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "El Braga ficha a Roberto Fernández, delantero del Málaga",
+    "publisher": "Soccerway News",
+    "url": "https://es.soccerway.com/noticias/futbol-liga-portugal-el-braga-ficha-a-roberto-fernandez-delantero-del-malaga/APo9L524",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "osasuna",
+  "season": "2021-22",
+  "in": true,
+  "player": "Ante Budimir",
+  "other": "RCD Mallorca",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option after a loan.",
+   "he": "מימוש אופציית רכישה אחרי השאלה."
+  },
+  "src": [
+   {
+    "title": "Osasuna paga los ocho millones y se queda con Budimir",
+    "publisher": "Última Hora",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2021/06/07/1272427/fichajes-osasuna-compra-ante-budimir-mallorca-por-ocho-millones-euros.html",
+    "date": "2021-06-07"
+   }
+  ]
+ },
+ {
+  "club": "osasuna",
+  "season": "2023-24",
+  "in": false,
+  "player": "Chimy Ávila",
+  "other": "Real Betis",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Up to 4.7m with add-ons. Osasuna also got 10% of Raúl García de Haro's rights.",
+   "he": "עד 4.7 מיליון עם בונוסים. אוססונה קיבלה גם 10% מזכויות ראול גרסיה דה הארו."
+  },
+  "src": [
+   {
+    "title": "Osasuna traspasa a Chimy Ávila al Real Betis",
+    "publisher": "CA Osasuna",
+    "url": "https://osasuna.es/en/news/read/osasuna-traspasa-a-chimy-avila-al-real-betis",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "osasuna",
+  "season": "2024-25",
+  "in": true,
+  "player": "Enzo Boyomo",
+  "other": "Real Valladolid",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus 0.5m after 60 league games.",
+   "he": "עוד חצי מיליון אחרי 60 משחקי ליגה."
+  },
+  "src": [
+   {
+    "title": "Osasuna paga cinco millones al Valladolid por el defensa Boyomo",
+    "publisher": "Soccerway News",
+    "url": "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-osasuna-paga-cinco-millones-al-valladolid-por-el-defensa-boyomo/8UnTnLSN",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "osasuna",
+  "season": "2024-25",
+  "in": true,
+  "player": "Abel Bretones",
+  "other": "Real Oviedo",
+  "v": 2.8,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Oficial | Abel Bretones llega al Osasuna y firma por cinco temporadas",
+    "publisher": "Soccerway News (quoting the club)",
+    "url": "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-oficial-abel-bretones-llega-al-osasuna-y-firma-por-cinco-temporadas/bk2iUQRh",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "racing",
+  "season": "2022-23",
+  "in": false,
+  "player": "Pablo Torre",
+  "other": "Barcelona",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Fixed fee; add-ons could take it above 20m.",
+   "he": "סכום קבוע; עם בונוסים ייתכן יותר מ־20 מיליון."
+  },
+  "src": [
+   {
+    "title": "Agreement for Pablo Torre to join FC Barcelona B",
+    "publisher": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/news/2514089/agreement-for-pablo-torre-to-join-fc-barcelona-b",
+    "date": "2022-03-04"
+   }
+  ]
+ },
+ {
+  "club": "racing",
+  "season": "2024-25",
+  "in": false,
+  "player": "Peque Fernández",
+  "other": "Sevilla FC",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Release clause.",
+   "he": "סעיף שחרור."
+  },
+  "src": [
+   {
+    "title": "Sevilla poised to complete €4m signing of former Barcelona youngster",
+    "publisher": "Football España / Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/sevilla-poised-complete-4m-signing-172700485.html",
+    "date": "2024-07-10"
+   }
+  ]
+ },
+ {
+  "club": "rayo",
+  "season": "2021-22",
+  "in": true,
+  "player": "Fran García",
+  "other": "RM Castilla",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "For 50% of his rights.",
+   "he": "עבור 50% מהזכויות."
+  },
+  "src": [
+   {
+    "title": "Vuelta de Fran García al Real Madrid: cómo funciona la opción de recompra",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es-cl/noticias/vuelta-de-fran-garcia-al-real-madrid-como-funciona-la-opcion-de-recompra-y-cuanto-tendria-que-pagara-el-club/bltec9551ae42eb69d6",
+    "date": "2023-06-09"
+   }
+  ]
+ },
+ {
+  "club": "rayo",
+  "season": "2021-22",
+  "in": false,
+  "player": "Luis Advíncula",
+  "other": "Boca Juniors",
+  "v": 2.5,
+  "lo": 2.0,
+  "hi": 3.0,
+  "note": {
+   "en": "Over 2m but under 3m; TyC Sports says 2.5m.",
+   "he": "יותר מ־2 ופחות מ־3 מיליון; לפי TyC Sports: 2.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Rayo Vallecano sobre Advíncula",
+    "publisher": "América TV",
+    "url": "https://www.americatv.com.pe/deportes/futbol-mundial/rayo-vallecano-sobre-advincula-queremos-agradecer-su-entrega-durante-tres-temporadas-n420024",
+    "date": null
+   },
+   {
+    "title": "Luis Advíncula y el acuerdo final de Boca con Rayo Vallecano",
+    "publisher": "Depor",
+    "url": "https://depor.com/futbol-peruano/peruanos-en-el-mundo/fichajes-boca-juniors-luis-advincula-y-el-acuerdo-final-de-los-xeneizes-con-rayo-vallecano-seleccion-peruana-nczd-noticia/",
+    "date": "2021-07-11"
+   }
+  ]
+ },
+ {
+  "club": "rayo",
+  "season": "2022-23",
+  "in": true,
+  "player": "Raúl de Tomás",
+  "other": "Espanyol",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Up to 3m more in add-ons.",
+   "he": "עד 3 מיליון נוספים בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Rayo Vallecano confirm Raul de Tomas signing outside of transfer window",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2022/09/13/rayo-vallecano-confirm-raul-de-tomas-signing-outside-of-transfer-window",
+    "date": "2022-09-13"
+   }
+  ]
+ },
+ {
+  "club": "rayo",
+  "season": "2023-24",
+  "in": true,
+  "player": "Sergio Camello",
+  "other": "Atlético",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "From one later report.",
+   "he": "לפי דיווח מאוחר יחיד."
+  },
+  "src": [
+   {
+    "title": "Sergio Camello dispara su ritmo goleador y el Atlético mantiene viva su cláusula hasta 2027",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/atletico-de-madrid/sergio-camello-clausula-recompra-atletico-2027/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sevilla",
+  "season": "2020-21",
+  "in": true,
+  "player": "Papu Gómez",
+  "other": "Atalanta BC",
+  "v": 5.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Up to 3m more in add-ons.",
+   "he": "עד 3 מיליון נוספים בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Todas las claves y números de la operación del Sevilla por Papu Gómez",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/todas-las-claves-y-numeros-de-la-operacion-del-sevilla-por/hqzjmioga40f1j53koaznqq4x",
+    "date": "2021-01-27"
+   }
+  ]
+ },
+ {
+  "club": "valencia",
+  "season": "2020-21",
+  "in": false,
+  "player": "Dani Parejo",
+  "other": "Villarreal",
+  "v": 0.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Free transfer. Some reports gave about 13m for him and Coquelin together.",
+   "he": "העברה חופשית. היו דיווחים על כ־13 מיליון עבורו ועבור קוקלן יחד."
+  },
+  "src": [
+   {
+    "title": "Confirmed: Dani Parejo joins Villarreal from Valencia for free",
+    "publisher": "JOE",
+    "url": "https://www.joe.co.uk/sport/confirmed-dani-parejo-joins-villarreal-from-valencia-for-free-246319",
+    "date": null
+   },
+   {
+    "title": "Dani Parejo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dani_Parejo",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2020-21",
+  "in": true,
+  "player": "Dani Parejo",
+  "other": "Valencia",
+  "v": 0.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Free transfer. Some reports gave about 13m for him and Coquelin together.",
+   "he": "העברה חופשית. היו דיווחים על כ־13 מיליון עבורו ועבור קוקלן יחד."
+  },
+  "src": [
+   {
+    "title": "Confirmed: Dani Parejo joins Villarreal from Valencia for free",
+    "publisher": "JOE",
+    "url": "https://www.joe.co.uk/sport/confirmed-dani-parejo-joins-villarreal-from-valencia-for-free-246319",
+    "date": null
+   },
+   {
+    "title": "Dani Parejo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dani_Parejo",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "valencia",
+  "season": "2023-24",
+  "in": false,
+  "player": "Koba Koindredi",
+  "other": "Estoril",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan first, sold in January 2024.",
+   "he": "תחילה בהשאלה, נמכר בינואר 2024."
+  },
+  "src": [
+   {
+    "title": "Koba Koindredi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Koba_Koindredi",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "valencia",
+  "season": "2024-25",
+  "in": false,
+  "player": "Giorgi Mamardashvili",
+  "other": "Liverpool",
+  "v": 30.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Up to 5m more in add-ons. Agreed in August 2024; he stayed on loan until 2025.",
+   "he": "עד 5 מיליון נוספים בבונוסים. סוכם באוגוסט 2024; נשאר בהשאלה עד 2025."
+  },
+  "src": [
+   {
+    "title": "Giorgi Mamardashvili transfer: Liverpool closing in on £29.9m deal",
+    "publisher": "Sky Sports",
+    "url": "https://skysports.com/football/news/11669/13196852/giorgi-mamardashvili-transfer-liverpool-closing-in-on-gbp29-9m-deal-to-sign-valencia-goalkeeper",
+    "date": "2024-08-21"
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jorge Cuenca",
+  "other": "Barcelona B",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Up to 4m more in add-ons; Barcelona kept 20% of a future sale.",
+   "he": "עד 4 מיליון נוספים בבונוסים; ברצלונה שמרה 20% ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "Agreement with Villarreal for the transfer of Jorge Cuenca",
+    "publisher": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/news/1837834/agreement-with-villarreal-for-the-transfer-of-jorge-cuenca",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2021-22",
+  "in": true,
+  "player": "Boulaye Dia",
+  "other": "Stade Reims",
+  "v": 12.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "From a later report; talk before the deal was of up to 15m.",
+   "he": "לפי דיווח מאוחר; לפני העסקה דובר על עד 15 מיליון."
+  },
+  "src": [
+   {
+    "title": "Boulaye Dia, Villarreal and Salernitana",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2023/06/30/boulaye-dia-villarreal-salernitana",
+    "date": "2023-06-30"
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2021-22",
+  "in": false,
+  "player": "Andrei Rațiu",
+  "other": "SD Huesca",
+  "v": 0.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Free; Villarreal kept a share of his rights.",
+   "he": "ללא תשלום; ויאריאל שמרה אחוז מהזכויות."
+  },
+  "src": [
+   {
+    "title": "El Villarreal acuerda el traspaso de Ratiu al Huesca",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/el-villarreal-acuerda-el-traspaso-de-ratiu-al-huesca/5aebpluk4q901nme1velu1pm9",
+    "date": "2021-08-04"
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2022-23",
+  "in": false,
+  "player": "Gerónimo Rulli",
+  "other": "Ajax",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Could reach 10m with add-ons.",
+   "he": "עד 10 מיליון עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Ajax sign Gerónimo Rulli",
+    "publisher": "Ajax",
+    "url": "https://english.ajax.nl/articles/ajax-sign-geronimo-rulli/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2023-24",
+  "in": false,
+  "player": "Pau Torres",
+  "other": "Aston Villa",
+  "v": 32.5,
+  "lo": 32.5,
+  "hi": 37.9,
+  "note": {
+   "en": "Plus 5m in add-ons. Sky Sports says £33m, about €37.9m (at 0.87).",
+   "he": "בתוספת 5 מיליון בבונוסים. סקיי ספורטס: 33 מיליון ליש\"ט, כ־37.9 מיליון אירו (שער 0.87)."
+  },
+  "src": [
+   {
+    "title": "Aston Villa confirm signing of Villarreal defender Pau Torres",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2023/07/12/aston-villa-confirm-signing-of-villarreal-defender-pau-torres",
+    "date": "2023-07-12"
+   },
+   {
+    "title": "Villa complete Torres signing from Villarreal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11095/12913632/villa-complete-torres-signing-from-villarreal",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2024-25",
+  "in": false,
+  "player": "Jorge Cuenca",
+  "other": "Fulham",
+  "v": 6.7,
+  "lo": 6.5,
+  "hi": 6.7,
+  "note": {
+   "en": "Plus 1.5m in add-ons. Barcelona was due 20%.",
+   "he": "בתוספת 1.5 מיליון בבונוסים. לברצלונה הגיעו 20%."
+  },
+  "src": [
+   {
+    "title": "Oficial: Jorge Cuenca é reforço do Fulham, Villarreal recebe 6,7 milhões de euros",
+    "publisher": "Soccerway News (citing EFE)",
+    "url": "https://pt.soccerway.com/noticias/futebol-laliga-oficial-jorge-cuenca-e-reforco-do-fulham-villarreal-recebe-6-7-milhoes-de-euros/jRaJ6xH5",
+    "date": null
+   },
+   {
+    "title": "Barcelona to receive 20% windfall from defender's impending Premier League transfer",
+    "publisher": "Football España",
+    "url": "https://football-espana.net/2024/07/31/barcelona-to-receive-20-windfall-from-defenders-impending-premier-league-transfer",
+    "date": "2024-07-31"
+   }
+  ]
+ },
+ {
+  "club": "osasuna",
+  "season": "2024-25",
+  "in": false,
+  "player": "David García",
+  "other": "Al-Rayyan",
+  "v": 8.75,
+  "lo": 8.25,
+  "hi": 8.75,
+  "note": {
+   "en": "Up to 10m with add-ons. The club's audit shows 8.25m.",
+   "he": "עד 10 מיליון עם בונוסים. בדוח המבוקר של המועדון: 8.25 מיליון."
+  },
+  "src": [
+   {
+    "title": "Osasuna acuerda con el Al-Rayyan el traspaso de David García",
+    "publisher": "CA Osasuna",
+    "url": "https://osasuna.es/en/news/read/35825/osasuna-acuerda-con-el-al-rayyan-s-c-el-traspaso-de-david-garcia",
+    "date": "2024-08-01"
+   },
+   {
+    "title": "Auditoría 2024-25",
+    "publisher": "CA Osasuna",
+    "url": "https://www.osasuna.es/public/Attachment/2025/10/auditoriat24-25_c_a_osasuna30_06_2025_compressed.pdf",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2021-22",
+  "in": true,
+  "player": "Álvaro Vadillo",
+  "other": "Celta Vigo",
+  "v": 1.8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option after a loan.",
+   "he": "מימוש אופציית רכישה אחרי השאלה."
+  },
+  "src": [
+   {
+    "title": "List of Spanish football transfers summer 2021",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Spanish_football_transfers_summer_2021",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2021-22",
+  "in": false,
+  "player": "Álvaro Vadillo",
+  "other": "Espanyol",
+  "v": 1.8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option after a loan.",
+   "he": "מימוש אופציית רכישה אחרי השאלה."
+  },
+  "src": [
+   {
+    "title": "List of Spanish football transfers summer 2021",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_Spanish_football_transfers_summer_2021",
+    "date": null
+   }
+  ]
+ }
+]

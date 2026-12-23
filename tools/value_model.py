@@ -102,8 +102,18 @@ def squad(P, V):
             g = c[c.current_club_name.fillna("").map(lambda x: bool(set(fold(x).split()) & club[p["club"]]))] if len(c) > 1 else c
             hit = g.iloc[0] if len(g) == 1 else None
         mv = (p.get("mv") or {}).get("v")
-        rows.append({"pid": p["pid"], "name": p["name"], "n": n, "club": p["club"], "min": p["min"], "fm": np.log(mv * 1e6) if mv else np.nan,
+        rows.append({"pid": p["pid"], "name": p["name"], "n": n, "club": p["club"], "lg": None, "min": p["min"], "fm": np.log(mv * 1e6) if mv else np.nan,
                      "player_id": -1 if hit is None else int(hit.player_id), "dob": pd.NaT if hit is None else hit.date_of_birth, "sub_position": None if hit is None else hit.sub_position})
+    # players now elsewhere on whose next sale one of the 20 clubs has a share: valued from the dataset alone
+    have = {r["n"] for r in rows}; ids = {c["id"] for c in R["clubs"]}; lost = []
+    for q in json.loads((ROOT / "data/src/clauses.json").read_text(encoding="utf-8"))["players"]:
+        n = fold(q["player"])
+        if q["club"] in ids or n in have or not any(b.get("holder_id") in ids for b in (q.get("sellon") or []) + (q.get("buyback") or [])): continue
+        g = act[act.f.map(lambda x: x == n or (len(n.split()) > 1 and set(n.split()) <= set(x.split())))]
+        if len(g) != 1: g = g[g.current_club_name.fillna("").map(lambda x: bool(set(fold(x).split()) & set(fold(q["club"]).split())))]
+        if len(g) != 1: lost.append(f"{q['player']} ({q['club']}, {len(g)})"); continue
+        h = g.iloc[0]; have.add(n); rows.append({"pid": "o:" + n, "name": q["player"], "n": n, "club": "o:" + n, "lg": h.current_club_domestic_competition_id, "min": 0, "fm": np.nan, "player_id": int(h.player_id), "dob": h.date_of_birth, "sub_position": h.sub_position})
+    if lost: print("outside, no single match:", "; ".join(lost))
     S = pd.DataFrame(rows); now = pd.Timestamp(R["generated"]); tm = value_at(S.player_id, pd.Series(now, S.index), V, 400)
     S["tm"] = np.log(tm.market_value_in_eur); S["age"] = (now - S.dob).dt.days / 365.25
     for k, (_, L) in (("ci", CIES), ("fb", FB)): S[k] = S.n.map({fold(a): np.log(b * 1e6) for a, b in L.items()})
@@ -136,7 +146,7 @@ def main():
     F = sales(P, V, T); top, subs = encode(F); rep = {"sales": len(F), "test": test(F)}
     big = F[F.lg.isin(BIG) & (F.v >= np.log(1e6))]; M, w = fit(F[F.transfer_date < "2025-06-01"], big[big.transfer_date >= "2025-06-01"])
     S, now, bad = squad(P, V); S, X, rep["sources"] = combine(S, V, F); S["pf"], S["pfy"] = last_fee(S.player_id, pd.Series(now, S.index), T)
-    S["cl"] = S.groupby("club").v.transform("mean"); S["lgc"] = top.index("ES1"); S["yf"] = now.year - 2016; S["sub"] = S.sub_position.map({s: i for i, s in enumerate(subs)})
+    S["cl"] = S.groupby("club").v.transform("mean"); S["lgc"] = S.lg.map({l: i for i, l in enumerate(top)}).where(S.lg.notna(), top.index("ES1")).fillna(99); S["yf"] = now.year - 2016; S["sub"] = S.sub_position.map({s: i for i, s in enumerate(subs)})
     G = S[S.v.notna()].copy(); lo, mid, hi = predict(M, w, G); extra = np.sqrt(((hi - lo) / 2.56) ** 2 + G.sd ** 2) * 1.28 - (hi - lo) / 2   # add the doubt about today's value itself
     G["lo"], G["mid"], G["hi"] = np.exp(lo - extra) / 1e6, np.exp(mid) / 1e6, np.exp(hi + extra) / 1e6
     rnd = lambda x: float(f"{x:.2g}") if x < 100 else round(x / 5) * 5.0
@@ -147,8 +157,9 @@ def main():
         out[r.pid] = {"v": rnd(r.mid), "lo": min(rnd(r.lo), rnd(r.mid)), "hi": max(rnd(r.hi), rnd(r.mid)), "kind": "estimate", "date": now.strftime("%Y-%m-%d"), "src": ["v-own"] + [s for c, s in (("ci", "v-cies"), ("fb", "v-fb")) if c in k],
                       "used": k, "note": {"en": "Likely sale price today, our model trained on fees really paid. Valuations used: " + ", ".join(names[c][0] for c in k) + ". Contract length is not included.",
                                           "he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: " + ", ".join(names[c][1] for c in k) + ". אורך החוזה לא נכלל."}}
-    rep["players"] = {"squad": len(S), "valued": len(out), "two_or_more_sources": int((G.used > 1).sum()), "namesakes_dropped": bad, "no_value_500min": S[S.v.isna() & (S["min"] > 500)].name.tolist()}
-    (ROOT / "data/src/values.json").write_text(json.dumps({"sources": SRC, "values": out}, ensure_ascii=False, indent=0), encoding="utf-8")
+    away = {k: out.pop(k) for k in list(out) if k.startswith("o:")}; S = S[~S.pid.str.startswith("o:")]; G = G[~G.pid.str.startswith("o:")]
+    rep["players"] = {"squad": len(S), "valued": len(out), "elsewhere": len(away), "two_or_more_sources": int((G.used > 1).sum()), "namesakes_dropped": bad, "no_value_500min": S[S.v.isna() & (S["min"] > 500)].name.tolist()}
+    (ROOT / "data/src/values.json").write_text(json.dumps({"sources": SRC, "values": out, "elsewhere": {k[2:]: v for k, v in away.items()}}, ensure_ascii=False, indent=0), encoding="utf-8")
     (ROOT / "docs/research/values.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8"); print(json.dumps(rep, ensure_ascii=False, indent=1))
     if "--report" in sys.argv:
         G["fmv"] = np.exp(G.fm) / 1e6; G["tmv"] = np.exp(G.tm) / 1e6

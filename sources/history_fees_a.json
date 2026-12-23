@@ -1,0 +1,1470 @@
+[
+ {
+  "club": "alaves",
+  "season": "2020-21",
+  "in": false,
+  "player": "Ermedin Demirovic",
+  "other": "Freiburg",
+  "v": 4.0,
+  "lo": 3.7,
+  "hi": null,
+  "note": {
+   "en": "Reported fee; bonuses possible.",
+   "he": "סכום מדווח; ייתכנו בונוסים."
+  },
+  "src": [
+   {
+    "title": "Official | Freiburg sign Bosnian attacker Ermedin Demirović for €4m",
+    "publisher": "Get German Football News",
+    "url": "https://www.getfootballnewsgermany.com/2020/official-freiburg-sign-bosnian-attacker-ermedin-demirovic-for-e4m/",
+    "date": "2020-07-28"
+   }
+  ]
+ },
+ {
+  "club": "alaves",
+  "season": "2023-24",
+  "in": true,
+  "player": "Antonio Blanco",
+  "other": "Real Madrid",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €4m; figure from a later article.",
+   "he": "כ-4 מיליון אירו; הסכום מכתבה מאוחרת יותר."
+  },
+  "src": [
+   {
+    "title": "Antonio Blanco rechaza la renovación con el Alavés",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/alaves/antonio-blanco-rechaza-renovacion-alaves-fichajes-real-madrid-2026/",
+    "date": "2026-03-12"
+   }
+  ]
+ },
+ {
+  "club": "alaves",
+  "season": "2024-25",
+  "in": true,
+  "player": "Toni Martínez",
+  "other": "Porto",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Fixed fee for 55% of the rights, plus up to €2.025m in variables; stated by Porto.",
+   "he": "סכום קבוע עבור 55% מהזכויות, ועוד עד 2.025 מיליון במשתנים; לפי הודעת פורטו."
+  },
+  "src": [
+   {
+    "title": "FC Porto revela valores da saída de Toni Martínez",
+    "publisher": "A Bola",
+    "url": "https://www.abola.pt/noticias/fc-porto-revela-valores-da-saida-de-toni-martinez-2024082712302992338",
+    "date": "2024-08-27"
+   }
+  ]
+ },
+ {
+  "club": "alaves",
+  "season": "2024-25",
+  "in": true,
+  "player": "Santiago Mouriño",
+  "other": "Atlético",
+  "v": 1.8,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "España: Alavés confirmó la compra del uruguayo Santiago Mouriño al Atlético Madrid",
+    "publisher": "Montevideo Portal",
+    "url": "https://www.montevideo.com.uy/Deportes/Espana-Alaves-confirmo-la-compra-del-uruguayo-Santiago-Mourino-al-Atletico-Madrid-uc898332",
+    "date": "2024-08-27"
+   }
+  ]
+ },
+ {
+  "club": "alaves",
+  "season": "2024-25",
+  "in": false,
+  "player": "Maroan Sannadi",
+  "other": "Athletic Club",
+  "v": 4.0,
+  "lo": null,
+  "hi": 6.0,
+  "note": {
+   "en": "Around €4m; another report says €6m including variables.",
+   "he": "כ-4 מיליון אירו; דיווח אחר מדבר על 6 מיליון כולל משתנים."
+  },
+  "src": [
+   {
+    "title": "Athletic: oficial, fichaje de Sannadi",
+    "publisher": "Deia",
+    "url": "https://www.deia.eus/athletic/2025/02/01/athletic-oficial-fichaje-sannadi-9226441.html",
+    "date": "2025-02-01"
+   },
+   {
+    "title": "El precio del fichaje de Maroan Sannadi por el Athletic",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/athletic-club/el-precio-del-fichaje-de-maroan-sannadi-por-el-athletic/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": true,
+  "player": "Geoffrey Kondogbia",
+  "other": "Valencia",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €10m, plus a share of a future sale.",
+   "he": "כ-10 מיליון אירו, ועוד אחוז ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "El Atlético de Madrid cierra el fichaje de Geoffrey Kondogbia por 10 millones de euros",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/el-atletico-de-madrid-cierrra-el-fichaje-de-geoffrey-kondogbia-por-10-millones-de-euros/16hzunnqzrx8p1bk8bu4zm8fry",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": true,
+  "player": "Yannick Carrasco",
+  "other": "DL Pro",
+  "v": 27.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, paid in instalments.",
+   "he": "סכום מדווח, בתשלומים."
+  },
+  "src": [
+   {
+    "title": "El Atlético de Madrid pagará 27 millones por el traspaso de Carrasco",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/el-atletico-de-madrid-pagara-27-millones-por-el-traspaso-de/10y02f8ribsuy15zy3vxyf0wis",
+    "date": null
+   },
+   {
+    "title": "2020–21 Atlético Madrid season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Atl%C3%A9tico_Madrid_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": true,
+  "player": "Ivo Grbic",
+  "other": "NK Lokomotiva",
+  "v": 3.5,
+  "lo": null,
+  "hi": 6.0,
+  "note": {
+   "en": "Goal mentions €6m.",
+   "he": "באתר Goal מוזכרים 6 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "2020–21 Atlético Madrid season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Atl%C3%A9tico_Madrid_season",
+    "date": null
+   },
+   {
+    "title": "El Atlético de Madrid pagará 27 millones por el traspaso de Carrasco",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/el-atletico-de-madrid-pagara-27-millones-por-el-traspaso-de/10y02f8ribsuy15zy3vxyf0wis",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": true,
+  "player": "Luis Suárez",
+  "other": "Barcelona",
+  "v": 6.0,
+  "lo": 0,
+  "hi": 7.0,
+  "note": {
+   "en": "The whole €6m was in variables; nothing was guaranteed.",
+   "he": "כל 6 המיליון היו במשתנים; לא היה סכום מובטח."
+  },
+  "src": [
+   {
+    "title": "Agreement with Atlético Madrid for the transfer of Luis Suárez",
+    "publisher": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/football/first-team/news/1837738/agreement-with-atletico-madrid-for-the-transfer-of-luis-suarez",
+    "date": "2020-09-23"
+   },
+   {
+    "title": "2020–21 Atlético Madrid season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Atl%C3%A9tico_Madrid_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": true,
+  "player": "Álvaro Morata",
+  "other": "Chelsea",
+  "v": 65.0,
+  "lo": 54.5,
+  "hi": null,
+  "note": {
+   "en": "Agreed in July 2019, effective 1 July 2020. Reports range from £48.5m to €65m.",
+   "he": "סוכם ביולי 2019, בתוקף מ-1 ביולי 2020. הדיווחים נעים בין 48.5 מיליון פאונד ל-65 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alvaro Morata joins Atletico Madrid in permanent move from Chelsea",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11838/11757866/alvaro-morata-joins-atletico-madrid-in-permanent-move-from-chelsea",
+    "date": "2019-07-06"
+   },
+   {
+    "title": "Alvaro Morata agrees to 2020 Atletico Madrid transfer after loan from Chelsea",
+    "publisher": "Bleacher Report",
+    "url": "https://bleacherreport.com/articles/2844397-alvaro-morata-agrees-to-2020-atletico-madrid-transfer-after-loan-from-chelsea",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": false,
+  "player": "Thomas Partey",
+  "other": "Arsenal",
+  "v": 50.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Release clause.",
+   "he": "סעיף שחרור."
+  },
+  "src": [
+   {
+    "title": "Arsenal pay buyout clause to sign Partey from Atletico",
+    "publisher": "Malay Mail",
+    "url": "https://www.malaymail.com/amp/news/sports/2020/10/06/arsenal-pay-buyout-clause-to-sign-partey-from-atletico/1909891",
+    "date": "2020-10-06"
+   },
+   {
+    "title": "2020–21 Atlético Madrid season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Atl%C3%A9tico_Madrid_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": false,
+  "player": "Caio Henrique",
+  "other": "Monaco",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "2020–21 Atlético Madrid season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Atl%C3%A9tico_Madrid_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2021-22",
+  "in": true,
+  "player": "Reinildo Mandava",
+  "other": "Lille",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported by AS before the deal was signed; the fee was not announced.",
+   "he": "לפי AS, לפני החתימה; הסכום לא פורסם רשמית."
+  },
+  "src": [
+   {
+    "title": "Lille : Reinildo vers l'Atlético (selon AS)",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/?p=476694",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2021-22",
+  "in": false,
+  "player": "Kieran Trippier",
+  "other": "Newcastle",
+  "v": 14.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£12m plus add-ons, converted at 0.86.",
+   "he": "12 מיליון פאונד ועוד תוספות, הומר לפי 0.86."
+  },
+  "src": [
+   {
+    "title": "Trippier seals £12m Newcastle move from Atletico",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11095/12509895/trippier-seals-163-12m-newcastle-move-from-atletico",
+    "date": "2022-01-07"
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2021-22",
+  "in": false,
+  "player": "Nicolás Ibáñez",
+  "other": "Pachuca",
+  "v": 2.9,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "$3.5m for half of his rights, converted at about 0.83 euros per dollar.",
+   "he": "3.5 מיליון דולר עבור מחצית הזכויות, הומר לפי כ-0.83 אירו לדולר."
+  },
+  "src": [
+   {
+    "title": "Nico Ibáñez, Pachuca, Apertura 2021",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/nico-ibanez-pachuca-apertura-2021/1m9h6wnqe3d5g1rkp8rc2kn01f",
+    "date": "2021-06-12"
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2023-24",
+  "in": true,
+  "player": "Samu Aghehowa",
+  "other": "Granada CF",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Release clause.",
+   "he": "סעיף שחרור."
+  },
+  "src": [
+   {
+    "title": "Atlético Madrid striker reports former club amid claims of abusive clause worth €6m",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/04/13/atletico-madrid-striker-reports-former-club-amid-claims-of-abusive-clause-worth-e6m",
+    "date": "2024-04-13"
+   },
+   {
+    "title": "L'Atlético de Madrid signe Samu Omorodion pour 6 millions",
+    "publisher": "Flashscore / Soccerway",
+    "url": "https://fr.soccerway.com/actualites/info-flashscore-l-atletico-signe-samu-omorodion-pour-6-millions-et-le-prete-a-grenade/ANb6OKjn",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2023-24",
+  "in": true,
+  "player": "Antoine Griezmann",
+  "other": "Barcelona",
+  "v": 20.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€20m fixed plus €4m in variables. Agreed in October 2022 (season 2022-23).",
+   "he": "20 מיליון קבועים ועוד 4 מיליון במשתנים. סוכם באוקטובר 2022 (עונת 2022-23)."
+  },
+  "src": [
+   {
+    "title": "Antoine Griezmann: Atletico Madrid reaches deal with Barcelona",
+    "publisher": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/2022/10/10/antoine-griezmann-transfer-atletico-madrid-reaches-deal-barcelona",
+    "date": "2022-10-10"
+   }
+  ]
+ },
+ {
+  "club": "atletico",
+  "season": "2023-24",
+  "in": false,
+  "player": "Ivo Grbic",
+  "other": "Sheff Utd",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported before signing; the clubs did not disclose the fee.",
+   "he": "דווח לפני החתימה; המועדונים לא פרסמו את הסכום."
+  },
+  "src": [
+   {
+    "title": "One in, one out: Atlético Madrid involved in goalkeeper deals",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/01/19/one-in-one-out-atletico-madrid-involved-in-goalkeeper-deals-with-premier-league-move-on-the-cards",
+    "date": "2024-01-19"
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2020-21",
+  "in": false,
+  "player": "Luis Suárez",
+  "other": "Atlético",
+  "v": 6.0,
+  "lo": 0,
+  "hi": 7.0,
+  "note": {
+   "en": "The whole €6m was in variables; nothing was guaranteed.",
+   "he": "כל 6 המיליון היו במשתנים; לא היה סכום מובטח."
+  },
+  "src": [
+   {
+    "title": "Agreement with Atlético Madrid for the transfer of Luis Suárez",
+    "publisher": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/football/first-team/news/1837738/agreement-with-atletico-madrid-for-the-transfer-of-luis-suarez",
+    "date": "2020-09-23"
+   },
+   {
+    "title": "2020–21 Atlético Madrid season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Atl%C3%A9tico_Madrid_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jules Koundé",
+  "other": "Sevilla FC",
+  "v": 50.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "2022–23 FC Barcelona season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Barcelona_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2022-23",
+  "in": true,
+  "player": "Robert Lewandowski",
+  "other": "Bayern Munich",
+  "v": 45.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus up to €5m in add-ons.",
+   "he": "ועוד עד 5 מיליון בתוספות."
+  },
+  "src": [
+   {
+    "title": "Barcelona: Lewandowski completes transfer from Bayern Munich",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/news/barcelona-lewandowski-completes-transfer-bayern-munich/blte8dc6730c81dea0c",
+    "date": "2022-07-16"
+   },
+   {
+    "title": "2022–23 FC Barcelona season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Barcelona_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2022-23",
+  "in": true,
+  "player": "Raphinha",
+  "other": "Leeds",
+  "v": 58.0,
+  "lo": 48.0,
+  "hi": 59.0,
+  "note": {
+   "en": "Plus add-ons of about €6-10m. Wikipedia gives €48m, up to €60m.",
+   "he": "ועוד תוספות של כ-6 עד 10 מיליון. בוויקיפדיה: 48 מיליון, עד 60."
+  },
+  "src": [
+   {
+    "title": "Barcelona's most expensive signings",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en-gb/lists/barcelona-spending-2-billion-player-signings-transfer/blte9c74bbd72815cb9",
+    "date": null
+   },
+   {
+    "title": "Barcelona agree Raphinha transfer with Leeds",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en-gb/news/barcelona-raphinha-transfer-leeds-winger-chelsea/bltd338f78c1945447e",
+    "date": "2022-07-11"
+   },
+   {
+    "title": "2022–23 FC Barcelona season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Barcelona_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2022-23",
+  "in": true,
+  "player": "Pablo Torre",
+  "other": "Racing",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "2022–23 FC Barcelona season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2022%E2%80%9323_FC_Barcelona_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2023-24",
+  "in": false,
+  "player": "Antoine Griezmann",
+  "other": "Atlético",
+  "v": 20.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€20m fixed plus €4m in variables. Agreed in October 2022 (season 2022-23).",
+   "he": "20 מיליון קבועים ועוד 4 מיליון במשתנים. סוכם באוקטובר 2022 (עונת 2022-23)."
+  },
+  "src": [
+   {
+    "title": "Antoine Griezmann: Atletico Madrid reaches deal with Barcelona",
+    "publisher": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/2022/10/10/antoine-griezmann-transfer-atletico-madrid-reaches-deal-barcelona",
+    "date": "2022-10-10"
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2023-24",
+  "in": false,
+  "player": "Francisco Trincão",
+  "other": "Sporting",
+  "v": 7.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "For 50% of his rights, after a €3m loan. Sporting bought the other half in 2025 for €11m.",
+   "he": "עבור 50% מהזכויות, אחרי השאלה ב-3 מיליון. ספורטינג קנתה את המחצית השנייה ב-2025 ב-11 מיליון."
+  },
+  "src": [
+   {
+    "title": "Sporting passa a ser detentor da totalidade do passe de Francisco Trincão",
+    "publisher": "RTP",
+    "url": "https://www.rtp.pt/noticias/sporting/sporting-passa-a-ser-detentor-da-totalidade-do-passe-de-francisco-trincao_d1676754",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "barcelona",
+  "season": "2024-25",
+  "in": false,
+  "player": "Chadi Riad",
+  "other": "Real Betis",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Betis's purchase option. Barcelona also got about €7m when he was sold on to Crystal Palace.",
+   "he": "אופציית הרכישה של בטיס. ברצלונה קיבלה גם כ-7 מיליון כשנמכר לקריסטל פאלאס."
+  },
+  "src": [
+   {
+    "title": "Barcelona to receive €10m as agreement is reached for central defender to move to Crystal Palace",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/05/22/barcelona-to-receive-e10m-as-agreement-is-reached-for-central-defender-to-move-to-crystal-palace",
+    "date": "2024-05-22"
+   }
+  ]
+ },
+ {
+  "club": "betis",
+  "season": "2020-21",
+  "in": false,
+  "player": "Antonio Sanabria",
+  "other": "Torino",
+  "v": 7.0,
+  "lo": 6.0,
+  "hi": null,
+  "note": {
+   "en": "Plus up to €3m in add-ons; EFE reported about €6m.",
+   "he": "ועוד עד 3 מיליון בתוספות; לפי EFE כ-6 מיליון."
+  },
+  "src": [
+   {
+    "title": "Antonio Sanabria signs for Torino",
+    "publisher": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/2021/01/31/antonio-sanabria-signs-for-torino/",
+    "date": "2021-01-31"
+   },
+   {
+    "title": "Sanabria se marcha traspasado al Torino",
+    "publisher": "beIN Sports / EFE",
+    "url": "https://www.beinsports.com/es-us/articles-video/sanabria-se-marcha-traspasado-al-torino",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "betis",
+  "season": "2021-22",
+  "in": true,
+  "player": "Germán Pezzella",
+  "other": "Fiorentina",
+  "v": 3.25,
+  "lo": null,
+  "hi": 4.0,
+  "note": {
+   "en": "Reported at €4m at the time.",
+   "he": "בזמן אמת דווח על 4 מיליון."
+  },
+  "src": [
+   {
+    "title": "Pezzella, negocio redondo para el Betis",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/real-betis-balompie/pezzella-negocio-redondo-para-el-betis/",
+    "date": "2024-08-06"
+   }
+  ]
+ },
+ {
+  "club": "betis",
+  "season": "2022-23",
+  "in": true,
+  "player": "Abner",
+  "other": "Athletico-PR",
+  "v": 7.0,
+  "lo": 5.0,
+  "hi": null,
+  "note": {
+   "en": "Reports differ: €7m plus add-ons, or €5m for 50% with an option on another 20% for €2m.",
+   "he": "הדיווחים חלוקים: 7 מיליון ועוד תוספות, או 5 מיליון עבור 50% עם אופציה לעוד 20% ב-2 מיליון."
+  },
+  "src": [
+   {
+    "title": "Abner Vinícius set to join Real Betis",
+    "publisher": "Get Football News Spain",
+    "url": "https://getfootballnewsspain.com/abner-vinicius-set-to-join-real-betis",
+    "date": "2023-01-14"
+   },
+   {
+    "title": "Real Betis swiftly bring in Alex Moreno replacement on massive six-year deal",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2023/01/16/real-betis-swiftly-bring-in-alex-moreno-replacement-on-massive-six-year-deal",
+    "date": "2023-01-16"
+   }
+  ]
+ },
+ {
+  "club": "betis",
+  "season": "2023-24",
+  "in": true,
+  "player": "Chimy Ávila",
+  "other": "CA Osasuna",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus up to €0.7m in variables; stated by Osasuna.",
+   "he": "ועוד עד 0.7 מיליון במשתנים; לפי הודעת אוסאסונה."
+  },
+  "src": [
+   {
+    "title": "Osasuna traspasa a Chimy Ávila al Real Betis",
+    "publisher": "CA Osasuna",
+    "url": "https://osasuna.es/en/news/read/osasuna-traspasa-a-chimy-avila-al-real-betis",
+    "date": null
+   },
+   {
+    "title": "Braulio: Chimy, terminado su ciclo en Osasuna",
+    "publisher": "Diario de Noticias de Navarra",
+    "url": "https://www.noticiasdenavarra.com/osasuna/2024/02/02/braulio-chimy-terminado-ciclo-osasuna-betis-7819551.html",
+    "date": "2024-02-02"
+   }
+  ]
+ },
+ {
+  "club": "betis",
+  "season": "2024-25",
+  "in": false,
+  "player": "Willian José",
+  "other": "Spartak Moscow",
+  "v": 3.0,
+  "lo": 1.5,
+  "hi": null,
+  "note": {
+   "en": "About €3m including add-ons; one report says €1.5m.",
+   "he": "כ-3 מיליון כולל תוספות; דיווח אחד מדבר על 1.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Real Betis to bank €3m as striker agrees to Spartak Moscow move",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/06/26/real-betis-to-bank-e3m-as-striker-agrees-to-spartak-moscow-move",
+    "date": "2024-06-26"
+   },
+   {
+    "title": "Willian José se va del Betis a precio de risa",
+    "publisher": "Qué!",
+    "url": "https://www.que.es/2024/06/26/william-jose-se-va-del-betis-precio-de-risa/",
+    "date": "2024-06-26"
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2021-22",
+  "in": true,
+  "player": "Javi Galán",
+  "other": "SD Huesca",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "La operación por Javi Galán, todo un acierto",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/operacion-javi-galan-todo-acierto-20210801.html",
+    "date": "2021-08-01"
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2021-22",
+  "in": true,
+  "player": "Franco Cervi",
+  "other": "Benfica",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus €1m in bonuses, per A Bola.",
+   "he": "ועוד מיליון בבונוסים, לפי A Bola."
+  },
+  "src": [
+   {
+    "title": "Celta de Vigo: Coudet, Franco Cervi",
+    "publisher": "ESPN Deportes",
+    "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/8844304/celta-de-vigo-eduardo-coudet-chacho-franco-cervi-fichar-pase-refuerzo",
+    "date": "2021-06-17"
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jørgen Strand Larsen",
+  "other": "FC Groningen",
+  "v": 11.0,
+  "lo": null,
+  "hi": 12.4,
+  "note": {
+   "en": "Plus €2m in variables; other reports say €12-12.4m.",
+   "he": "ועוד 2 מיליון במשתנים; דיווחים אחרים: 12 עד 12.4 מיליון."
+  },
+  "src": [
+   {
+    "title": "Oficial: el Celta ficha a Jörgen Strand Larsen",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/oficial-celta-ficha-jorgen-strand-larsen-20220901.html",
+    "date": "2022-09-01"
+   },
+   {
+    "title": "Jørgen Strand Larsen",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Strand_Larsen",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2022-23",
+  "in": false,
+  "player": "Néstor Araújo",
+  "other": "América",
+  "v": 2.6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "$2.7m at the June 2022 rate (about 0.95 euros per dollar); Record also says €2.6m.",
+   "he": "2.7 מיליון דולר לפי שער יוני 2022 (כ-0.95 אירו לדולר); גם ב-Record: 2.6 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Fichaje de Néstor Araujo por el América",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/es/noticias/fichaje-nestor-araujo-america-cuanto-cuesta-anos-contrato-como-juega-salario-dorsal/blt3330f88691fac819",
+    "date": "2022-06-24"
+   },
+   {
+    "title": "América: qué pasará con Bruno Valdez con la llegada de Araujo",
+    "publisher": "Récord",
+    "url": "https://www.record.com.mx/futbol-liga-mx-america/america-que-pasara-con-bruno-valdez-con-la-llegada-de-araujo",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2023-24",
+  "in": true,
+  "player": "Carlos Dotor",
+  "other": "RM Castilla",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Real Madrid kept 50% of a future sale.",
+   "he": "ריאל מדריד שמרה 50% ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "Celta Vigo agree deal for 22-year-old Real Madrid midfielder",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2023/07/18/celta-vigo-agree-deal-for-22-year-old-real-madrid-midfielder",
+    "date": "2023-07-18"
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jones El-Abdellaoui",
+  "other": "Vålerenga",
+  "v": 4.2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Press figure; the clubs did not announce a fee.",
+   "he": "סכום מהעיתונות; המועדונים לא פרסמו סכום."
+  },
+  "src": [
+   {
+    "title": "Done deal: Celta Vigo snap up Valerenga winger El Abdellaoui",
+    "publisher": "Tribal Football",
+    "url": "https://www.tribalfootball.com/article/soccer-laliga-done-deal-celta-vigo-snap-up-valerenga-winger-el-abdellaoui-882dc0f1-ffa7-4a33-b413-7c0e5f8e52fa",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2024-25",
+  "in": false,
+  "player": "Anastasios Douvikas",
+  "other": "Como",
+  "v": 13.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "El Como ficha a Tasos Douvikas, del Celta, y a Iván Azón, del Zaragoza",
+    "publisher": "Flashscore / Soccerway",
+    "url": "https://es.soccerway.com/noticias/futbol-serie-a-el-como-ficha-a-tasos-douvikas-del-celta-y-a-ivan-azon-del-zaragoza/Ol2QLjHi",
+    "date": null
+   },
+   {
+    "title": "Douvikas maakt lucratieve transfer van Spanje naar Italië",
+    "publisher": "Voetbal International",
+    "url": "https://www.vi.nl/nieuws/douvikas-maakt-lucratieve-transfer-van-spanje-naar-italie",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2024-25",
+  "in": false,
+  "player": "Jonathan Bamba",
+  "other": "Chicago",
+  "v": 2.0,
+  "lo": null,
+  "hi": 3.5,
+  "note": {
+   "en": "Reports differ: about $2m, €2m or €3.5m.",
+   "he": "הדיווחים חלוקים: כ-2 מיליון דולר, 2 מיליון אירו או 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Done deal: Celta Vigo sell Bamba to Chicago Fire",
+    "publisher": "Tribal Football",
+    "url": "https://www.tribalfootball.com/article/soccer-mls-done-deal-celta-vigo-sell-bamba-to-chicago-fire-978c3afd-620a-47b6-8005-0bec7593c012",
+    "date": null
+   },
+   {
+    "title": "El Celta traspasa a Bamba y cede a Luca de la Torre",
+    "publisher": "Flashscore / Soccerway",
+    "url": "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-el-celta-traspasa-a-bamba-y-cede-a-luca-de-la-torre-que-se-marchan-a-estados-unidos/pvcfhDz3",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2020-21",
+  "in": false,
+  "player": "Emiliano Rigoni",
+  "other": "São Paulo",
+  "v": 3.4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About R$22m, converted at roughly 6.45 reais per euro (May 2021).",
+   "he": "כ-22 מיליון ריאל ברזילאי, הומר לפי כ-6.45 ריאל לאירו (מאי 2021)."
+  },
+  "src": [
+   {
+    "title": "São Paulo oficializa venda de atacante Emiliano Rigoni à MLS",
+    "publisher": "90min",
+    "url": "https://www.90min.com/pt-br/posts/sao-paulo-oficializa-venda-de-atacante-emiliano-rigoni-a-mls-veja-detalhes-do-negocio",
+    "date": "2022-07-29"
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2022-23",
+  "in": true,
+  "player": "Nicolás Fernández Mercau",
+  "other": "San Lorenzo",
+  "v": 3.9,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "San Lorenzo kept 10% of a future sale.",
+   "he": "סן לורנסו שמרה 10% ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "El traspaso de 'Nico' Fernández incrementa el LCPD del Elche",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-traspaso-de-nico-fernandez-incrementa-el-lcpd-del-elche-pero-sigue-lejos-del-que-tuvo-en-el-verano-de-2023",
+    "date": "2025-07-12"
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2022-23",
+  "in": true,
+  "player": "Roger Martí",
+  "other": "Levante",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €3m fixed.",
+   "he": "כ-3 מיליון קבועים."
+  },
+  "src": [
+   {
+    "title": "El Elche hace oficial el fichaje de Roger Martí",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/elche-roger-marti-fichaje",
+    "date": "2022-08-04"
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2022-23",
+  "in": true,
+  "player": "Ezequiel Ponce",
+  "other": "Spartak Moscow",
+  "v": 4.0,
+  "lo": null,
+  "hi": 5.0,
+  "note": {
+   "en": "Purchase option; €5m was reported at the time.",
+   "he": "אופציית רכישה; בזמן אמת דווח על 5 מיליון."
+  },
+  "src": [
+   {
+    "title": "El dinero que ha movido Ezequiel Ponce entre sus dos fichajes por el Elche CF",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-dinero-que-ha-movido-ezequiel-ponce-entre-sus-dos-fichajes-por-el-elche-cf",
+    "date": "2026-08-15"
+   },
+   {
+    "title": "El Elche compra a Eze Ponce",
+    "publisher": "Comuniate",
+    "url": "https://www.comuniate.com/noticias/12468/el-elche-compra-a-eze-ponce",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2022-23",
+  "in": false,
+  "player": "Roger Martí",
+  "other": "Cádiz CF",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €2m; reported before signing as a loan with an obligation to buy, later said to be a sale.",
+   "he": "כ-2 מיליון; לפני החתימה דווח על השאלה עם חובת רכישה, ובהמשך על מכירה."
+  },
+  "src": [
+   {
+    "title": "El Elche ultima la salida de Roger Martí al Cádiz",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/el-elche-ultima-la-salida-de-roger-marti-al-cadiz",
+    "date": "2023-01-25"
+   },
+   {
+    "title": "Acuerdo oculto del Cádiz CF por Roger Martí sale a la luz",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/cadiz-cf/acuerdo-oculto-del-cadiz-cf-por-roger-marti-sale-a-la-luz/",
+    "date": "2023-04-24"
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2024-25",
+  "in": true,
+  "player": "Nicolás Castro",
+  "other": "Genk",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option of about €3m, used in March 2024.",
+   "he": "אופציית רכישה של כ-3 מיליון, מומשה במרץ 2024."
+  },
+  "src": [
+   {
+    "title": "El Elche traspasa al argentino Nico Castro al Toluca mexicano",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-traspasa-al-argentino-nico-castro-al-toluca-mexicano",
+    "date": "2025-06-26"
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2020-21",
+  "in": false,
+  "player": "Marc Roca",
+  "other": "Bayern Munich",
+  "v": 15.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus up to €5m in variables.",
+   "he": "ועוד עד 5 מיליון במשתנים."
+  },
+  "src": [
+   {
+    "title": "Bayern Munich agree €15m deal to sign Marc Roca from Espanyol - sources",
+    "publisher": "ESPN",
+    "url": "https://africa.espn.com/football/soccer-transfers/story/4198425/bayern-munich-agree-15m-deal-to-sign-marc-roca-from-espanyol-sources",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2022-23",
+  "in": true,
+  "player": "Fernando Pacheco",
+  "other": "UD Almería",
+  "v": 2.2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Close to €2.2m; one source.",
+   "he": "קרוב ל-2.2 מיליון; מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Fernando Pacheco airea las malas artes del jeque del Almería",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/almeria/fernando-pacheco-airea-las-malas-artes-del-jeque-del-almeria-turku-al-sheikh/",
+    "date": "2023-02-27"
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2022-23",
+  "in": true,
+  "player": "José Gragera",
+  "other": "Sporting Gijón",
+  "v": 2.8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Sporting kept 30% of a future sale.",
+   "he": "ספורטינג שמרה 30% ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "La plusvalía silenciosa: así activa el 30% el ascenso del Deportivo",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/sporting-gijon/euros-porcentaje-gragera-ascenso-deportivo/",
+    "date": "2026-05-25"
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2022-23",
+  "in": true,
+  "player": "César Montes",
+  "other": "Monterrey",
+  "v": 8.0,
+  "lo": null,
+  "hi": 9.0,
+  "note": {
+   "en": "Loan with an obligation to buy; one report says about €9m.",
+   "he": "השאלה עם חובת רכישה; דיווח אחד מדבר על כ-9 מיליון."
+  },
+  "src": [
+   {
+    "title": "César Montes logra salir del Espanyol y es nuevo jugador del Almería",
+    "publisher": "Milenio",
+    "url": "https://amp.milenio.com/deportes/futbol-internacional/cesar-montes-deja-al-espanyol-es-nuevo-jugador-del-almeria",
+    "date": null
+   },
+   {
+    "title": "Rayados demanda al Espanyol por el pago de César Montes",
+    "publisher": "ESPN Deportes",
+    "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/12524114/rayados-espanyol-cesar-montes-demanda-fifa-pago",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2022-23",
+  "in": true,
+  "player": "Edu Expósito",
+  "other": "SD Eibar",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported as just under €5m.",
+   "he": "דווח על מעט פחות מ-5 מיליון."
+  },
+  "src": [
+   {
+    "title": "L'Espanyol anuncia Edu Expósito, cinquè fitxatge de l'era Diego Martínez",
+    "publisher": "3Cat",
+    "url": "https://www.3cat.cat/esport3/lespanyol-anuncia-edu-exposito-cinque-fitxatge-de-lera-diego-martinez/noticia/3179340/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2022-23",
+  "in": false,
+  "player": "Raúl de Tomás",
+  "other": "Rayo Vallecano",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus €3m in variables.",
+   "he": "ועוד 3 מיליון במשתנים."
+  },
+  "src": [
+   {
+    "title": "Rayo Vallecano confirm Raul de Tomas signing outside of transfer window",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2022/09/13/rayo-vallecano-confirm-raul-de-tomas-signing-outside-of-transfer-window",
+    "date": "2022-09-13"
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2022-23",
+  "in": false,
+  "player": "Matías Vargas",
+  "other": "SH Port",
+  "v": 4.1,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About £3.5m, converted at 0.85.",
+   "he": "כ-3.5 מיליון פאונד, הומר לפי 0.85."
+  },
+  "src": [
+   {
+    "title": "Matías Vargas (footballer, born 1997)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mat%C3%ADas_Vargas_(footballer,_born_1997)",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2021-22",
+  "in": true,
+  "player": "Jakub Jankto",
+  "other": "Sampdoria",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €6m.",
+   "he": "כ-6 מיליון."
+  },
+  "src": [
+   {
+    "title": "Calciomercato Sampdoria, Jankto ai saluti: va al Getafe",
+    "publisher": "Tuttosport",
+    "url": "https://www.tuttosport.com/news/calcio/calciomercato/2021/08/19-84620503/calciomercato_sampdoria_jankto_ai_saluti",
+    "date": "2021-08-19"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2021-22",
+  "in": false,
+  "player": "Marc Cucurella",
+  "other": "Brighton",
+  "v": 18.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Release clause.",
+   "he": "סעיף שחרור."
+  },
+  "src": [
+   {
+    "title": "Brighton confirm signing of Marc Cucurella from Getafe",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11741/12395762/transfer-news-brighton-confirm-signing-of-marc-cucurella-from-getafe-on-contract-until-2026",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2021-22",
+  "in": false,
+  "player": "Amath Ndiaye",
+  "other": "RCD Mallorca",
+  "v": 3.6,
+  "lo": null,
+  "hi": 4.0,
+  "note": {
+   "en": "Under €4m; in February 2022 Mallorca still owed Getafe €3.636m for him.",
+   "he": "פחות מ-4 מיליון; בפברואר 2022 מיורקה עדיין חבה לחטאפה 3.636 מיליון עבורו."
+  },
+  "src": [
+   {
+    "title": "Osasuna adeuda al club balear 9,6 millones por el traspaso de Budimir",
+    "publisher": "Última Hora",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2022/02/04/1696117/osasuna-adeuda-real-mallorca-millones-por-traspaso-budimir.html",
+    "date": "2022-02-04"
+   },
+   {
+    "title": "Ofensiva final del Mallorca por Amath convence al Getafe",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/rcd-mallorca/ofensiva-final-del-mallorca-por-amath-convence-al-getafe/",
+    "date": "2021-06-30"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2022-23",
+  "in": true,
+  "player": "Borja Mayoral",
+  "other": "Real Madrid",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €10m.",
+   "he": "כ-10 מיליון."
+  },
+  "src": [
+   {
+    "title": "Borja Mayoral edges closer to completing €10m transfer from Real Madrid to Getafe",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2022/07/25/borja-mayoral-edges-closer-to-completing-e10m-transfer-from-real-madrid-to-getafe",
+    "date": "2022-07-25"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2022-23",
+  "in": true,
+  "player": "Luis Milla",
+  "other": "Granada CF",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Gran movimiento del Granada CF zanja relevo de Luis Milla",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/granada-cf/gran-movimiento-del-granada-cf-zanja-relevo-de-luis-milla/",
+    "date": "2022-08-01"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2022-23",
+  "in": false,
+  "player": "Mathías Olivera",
+  "other": "Napoli",
+  "v": 12.0,
+  "lo": 11.0,
+  "hi": null,
+  "note": {
+   "en": "Plus €2m in bonuses; another report says €11m plus €4m.",
+   "he": "ועוד 2 מיליון בבונוסים; דיווח אחר: 11 מיליון ועוד 4."
+  },
+  "src": [
+   {
+    "title": "Napoli, Olivera firma. Mertens, slitta l'incontro",
+    "publisher": "Corriere dello Sport",
+    "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2022/05/24-93162829/napoli_olivera_firma_mertens_slitta_lincontro",
+    "date": "2022-05-24"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2024-25",
+  "in": true,
+  "player": "Juan Berrocal",
+  "other": "SD Eibar",
+  "v": 2.2,
+  "lo": null,
+  "hi": null,
+  "note": null,
+  "src": [
+   {
+    "title": "Getafe transfer update: Big sale frees up room for recruits",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/08/20/getafe-transfer-update-big-sale-frees-up-room-for-recruits-but-iconic-captain-tipped-to-exit",
+    "date": "2024-08-20"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2024-25",
+  "in": true,
+  "player": "Peter Federico",
+  "other": "RM Castilla",
+  "v": 0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Free transfer; Real Madrid probably kept a share of a future sale.",
+   "he": "העברה חופשית; ריאל מדריד כנראה שמרה אחוז ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "21-year-old attacker departs Real Madrid on free transfer",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/07/04/21-year-old-attacker-departs-real-madrid-on-free-transfer-signs-four-year-deal-with-local-rivals",
+    "date": "2024-07-04"
+   },
+   {
+    "title": "2024–25 Getafe CF season",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Getafe_CF_season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2024-25",
+  "in": false,
+  "player": "Gastón Álvarez",
+  "other": "Al-Qadsiah",
+  "v": 12.0,
+  "lo": null,
+  "hi": 13.0,
+  "note": {
+   "en": "The Spanish press said €13m.",
+   "he": "בעיתונות הספרדית: 13 מיליון."
+  },
+  "src": [
+   {
+    "title": "Gastón Álvarez",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gast%C3%B3n_%C3%81lvarez",
+    "date": null
+   },
+   {
+    "title": "Arabia Saudí inyecta un buen puñado de millones en el Getafe",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/arabia-saudi-inyecta-buen-punado-millones-getafe-20240805.html",
+    "date": "2024-08-05"
+   }
+  ]
+ }
+]

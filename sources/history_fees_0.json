@@ -1,0 +1,15 @@
+[
+ {
+  "club": "atletico",
+  "season": "2020-21",
+  "in": false,
+  "player": "Santiago Arias",
+  "other": "Bayer Leverkusen",
+  "v": null,
+  "note": {
+   "en": "A loan. Wikipedia's table gives €12m, which we could not confirm as a loan fee, so it is not counted.",
+   "he": "השאלה. בטבלה של ויקיפדיה רשומים 12 מ׳ אירו, אבל לא הצלחנו לאמת שזה מחיר ההשאלה, ולכן לא נספר."
+  },
+  "src": []
+ }
+]

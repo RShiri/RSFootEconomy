@@ -64,8 +64,8 @@
    "error_log": 0.2
   },
   "reference": {
-   "n": 394,
-   "error_log": 0.54
+   "n": 414,
+   "error_log": 0.55
   },
   "ci": {
    "n": 19,
@@ -81,6 +81,7 @@
  "players": {
   "squad": 510,
   "valued": 487,
+  "elsewhere": 20,
   "two_or_more_sources": 386,
   "namesakes_dropped": 3,
   "no_value_500min": [
