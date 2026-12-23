@@ -6,7 +6,7 @@
   --bg: #fff; --plate: #f3f5ef; --plate-2: #e8ebe2; --line: #d9ddd2; --line-strong: #8d9584;
   --ink: #11140f; --ink-2: #454b40; --ink-3: #5c6356;
   /* the one signal colour, and its forms that are readable on white */
-  --signal: #d7ff3a; --signal-ink: #11140f; --signal-tint: #eef7cf; --deep: #456b00;
+  --signal: #d5e3a1; --signal-ink: #11140f; --signal-tint: #f1f5e0; --deep: #456b00;
   /* inverted surfaces: top bar, footer, source slip */
   --night: #11140f; --night-ink: #f7f9f3; --night-ink-2: #c3c9bb; --night-line: #343a30;
   /* money: direction is always given by side or word too */
