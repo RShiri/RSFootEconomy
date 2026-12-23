@@ -14,5 +14,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
+      - run: sleep 20   # GitHub lists a new upload only after a few seconds; deploying at once failed with "Found 0 artifact(s)" (2026-12-23)
       - id: d
         uses: actions/deploy-pages@v4
