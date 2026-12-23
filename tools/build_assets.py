@@ -1,42 +1,33 @@
-"""The players each club owns and what they would probably be sold for: site/data/assets.js, for the opening page and every league page.   py tools/build_assets.py
-A player on loan counts for the club that lent him (this season's loans; also across the five leagues), not for the club he plays for. The value is our own estimate (value_model.py)."""
+"""What each club still holds in players it has sold: a share of the next sale, or the right to buy them back. Writes site/data/assets.js for the opening page and every league page.   py tools/build_assets.py [--list]
+Each figure is from future_sales.py. The two kinds are never added together: a club that buys a player back gets no share of his sale."""
 import json, re, sys
-from build_home import read, season
+import build
+from build_home import read
 from league import ROOT, fold
-BIG = 20
+def add(l):
+    got = [x["get"] for x in l if x["get"]]; k = [g for g in got if g["v"] > 0]; v = sum(x["v"] for x in k)
+    return {"v": round(v, 1), "lo": round(max(0, v - sum((x["v"] - x["lo"]) ** 2 for x in k) ** .5), 1), "hi": round(v + sum((x["hi"] - x["v"]) ** 2 for x in k) ** .5, 1), "k": len(got)} if got else None   # k: how many could be worked out, also those worth nothing today
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    live = [x["key"] for x in json.loads((ROOT / "site/data/leagues.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))]
-    D = {k: read(k) for k in live}; S = D[live[0]]["meta"]["season"]; LG = {c["id"]: k for k, d in D.items() for c in d["clubs"]}; NM = {c["id"]: c["name"] for d in D.values() for c in d["clubs"]}; own = {c: [] for c in LG}; lent = {c: 0 for c in LG}; seen = {}
-    side = lambda o: o.get("id") or (o.get("xid") if o.get("xid") in LG else None)
+    live = [x["key"] for x in json.loads((ROOT / "site/data/leagues.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))]; out = {}
+    D = {k: read(k) for k in live}; ALL = {c["id"]: c["name"] for d in D.values() for c in d["clubs"]}; where = build.clubs(); name = lambda n: ALL.get(n) or (ALL.get(w[1]) if (w := where(n)) else None) or n
     for k, d in D.items():
-        T = {}
-        for t in d["transfers"]:
-            if season(t["window"]) == S and t["to"].get("id"): T.setdefault((t.get("pid") or fold(t["player"]), t["to"]["id"]), []).append(t)
-        for p in d["players"]:
-            if p.get("left"): continue
-            m = T.get((p["pid"], p["club"])) or T.get((fold(p["name"]), p["club"])) or []; at, owner = None, p["club"]
-            loan = next((t for t in m if t["type"] == "loan"), None)
-            if loan and not any(t["type"] in ("transfer", "option", "free") for t in m): owner, at = side(loan["from"]), p["club"]
-            new = max((t.get("date") or t["window"][:4] for t in m), default="")           # still in his old club's squad list too: the club he came to last is the right one
-            if p["pid"] in seen: q = seen[p["pid"]]; print("in two squads:", p["name"], q[1]["club"], p["club"], "-> at", p["club"] if new > q[0] else q[1]["club"], "owned by", owner if new > q[0] else q[3])
-            if p["pid"] not in seen or new > seen[p["pid"]][0]: seen[p["pid"]] = (new, p, k, owner, at if at != owner else None, bool(loan and at))
-    for _, p, k, owner, at, on_loan in seen.values():
-        if on_loan: lent[p["club"]] += 1
-        if owner: own[owner].append((p, k, at))
-    out = {}
-    for c, l in own.items():
-        e = sorted((x for x in l if x[0].get("est")), key=lambda x: -x[0]["est"]["v"])
-        if not e: print("no valued player:", c); continue
-        E = [x[0]["est"] for x in e]; v = sum(x["v"] for x in E); a = sum((x["v"] - x["lo"]) ** 2 for x in E) ** .5; b = sum((x["hi"] - x["v"]) ** 2 for x in E) ** .5
-        top = []
-        for p, k, at in e[:3]:
-            m = re.search(r"/(\d+)\.png", p.get("photo") or ""); ph = m[1] if m else p.get("ph")
-            top.append({"n": p["name"], "pid": p["pid"], "lg": k, "at": NM.get(at), "ph": None if str(ph or "c").startswith("c") else ph, "v": p["est"]["v"], "lo": p["est"]["lo"], "hi": p["est"]["hi"], "date": p["est"]["date"]})
-        out[c] = {"lg": LG[c], "v": round(v), "lo": round(v - a), "hi": round(v + b), "n": len(e), "all": len(l), "big": sum(x["v"] >= BIG for x in E), "out": sum(1 for x in e if x[2]), "in": lent[c], "date": max(x["date"] for x in E), "top": top}
+        F = d["future"]; NM = {c["id"]: c["name"] for c in d["clubs"]}; P = {p["pid"]: p for p in d["players"]}
+        for c in NM:
+            s, b = F.get("clubs", {}).get(c) or [], F.get("buyback", {}).get(c) or []
+            if not s and not b: continue
+            men = {}
+            for t, l in (("share", s), ("back", b)):
+                for x in l:
+                    m = men.setdefault(fold(x["player"]), {"n": x["player"], "at": name(x["club"]), "club": x["club"], "r": []}); m["r"].append({"t": t, "p": x.get("pct"), "b": x.get("basis"), "fee": x.get("fee"), "get": x["get"]})
+            for m in men.values():
+                w = m.pop("club"); q = next((p for p in d["clauses"] if p["player"] == m["n"] and p["club"] == w), None) or {}; m["pid"] = q.get("pid"); p = P.get(m["pid"]) or {}
+                u = re.search(r"/(\d+)\.png", p.get("photo") or ""); m["ph"] = u[1] if u else q.get("ph") or p.get("ph")
+                if str(m["ph"] or "").startswith("c"): m["pic"] = d["pics"][int(m["ph"][1:])]
+            top = sorted(men.values(), key=lambda m: -max((r["get"] or {"v": -1})["v"] for r in m["r"]))
+            out[c] = {"lg": k, "n": len(men), "share": add(s), "back": add(b), "ns": len(s), "nb": len(b), "date": d["meta"]["built"], "top": top[:3], "more": [m["n"] for m in top[3:]]}
     f = ROOT / "site/data/assets.js"; f.write_text("// GENERATED by tools/build_assets.py\nwindow.FM_ASSETS=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
-    print("assets.js", round(f.stat().st_size / 1024), "KB;", len(out), "clubs;", sum(x["n"] for x in out.values()), "valued players;", sum(lent.values()), "on loan")
+    print("assets.js", round(f.stat().st_size / 1024), "KB;", len(out), "clubs;", sum(x["n"] for x in out.values()), "players;", sum((x["share"] or {"k": 0})["k"] for x in out.values()), "shares and", sum((x["back"] or {"k": 0})["k"] for x in out.values()), "buy-backs with a value")
     if "--list" in sys.argv:
-        for c, x in sorted(out.items(), key=lambda i: -i[1]["v"])[:25]: print(c, x["v"], x["lo"], x["hi"], f"{x['n']}/{x['all']}", "20m+", x["big"], "out", x["out"], "in", x["in"], [(t["n"], t["v"], t["at"]) for t in x["top"]])
-        print("no photo", sum(not t["ph"] for x in out.values() for t in x["top"]))
+        for c, x in sorted(out.items(), key=lambda i: -max((i[1]["share"] or {"v": 0})["v"], (i[1]["back"] or {"v": 0})["v"]))[:22]: print(c, x["n"], x["share"] and x["share"]["v"], x["back"] and x["back"]["v"], [(m["n"], m["at"] if isinstance(m["at"], str) else m["at"]["en"], [(r["t"], r["p"] or r["fee"], (r["get"] or {}).get("v")) for r in m["r"]]) for m in x["top"]])
 if __name__ == "__main__": main()

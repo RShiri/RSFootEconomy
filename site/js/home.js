@@ -10,6 +10,7 @@ function sum(s, go, name) { return Object.assign({}, s, { date: D.meta.built, sr
 function net(i, o, go, name) { return sum(X.net(sum(i), sum(o)), go, name); }
 var lgo = function (k) { return "?league=" + k + "#/transfers"; };
 
+Object.keys(window.FM_ASSETS || {}).forEach(function (c) { FM_ASSETS[c].top.forEach(function (m) { if (m.pic) D.pics.push(m.pic); }); }); // so that the credits name them too
 function leagues() {
   var rows = A.leagues.map(function (l) { return { name: nm(l.key), o: sum(l.o), i: sum(l.i), n: net(l.i, l.o, lgo(l.key), nm(l.key)),
     link: '<a class="lgname" href="?league=' + l.key + '#/">' + esc(nm(l.key)) + X.arrow + "</a>",
@@ -39,7 +40,7 @@ function income() {
 PG.home = function () {
   var o = 0, i = 0, n = A.once, tm = (n.kinds || {}).tm; A.leagues.forEach(function (l) { o += l.o.v || 0; i += l.i.v || 0; });
   var h = th("aw_h", { o: "<bdi>" + esc(X.eur(Math.round(o))) + "</bdi>", i: "<bdi>" + esc(X.eur(Math.round(i))) + "</bdi>" });
-  return { title: "", html: U.head(h, "<p>" + esc(t("aw_p", { k: n.known, n: n.total, c: D.clubs.length }) + (tm ? " " + t("h_home_tm", { n: tm }) : "")) + "</p>" + U.asof(), "wide") + U.wrap(U.keys() + leagues() + big() + clubs() + U.assets(true) + flow() + income()) };
+  return { title: "", html: U.head(h, "<p>" + esc(t("aw_p", { k: n.known, n: n.total, c: D.clubs.length }) + (tm ? " " + t("h_home_tm", { n: tm }) : "")) + "</p>" + U.asof(), "wide") + U.wrap(U.keys() + leagues() + U.assets(true) + big() + clubs() + flow() + income()) };
 };
 var method = PG.method; /* the shared method page without what belongs to one league */
 PG.method = function () { return method({ sources: '<p class="prose">' + esc(t("aw_src")) + '</p><ul class="lgl">' + A.leagues.map(function (l) { return '<li><a href="?league=' + l.key + '#/method">' + esc(nm(l.key)) + "</a></li>"; }).join("") + "</ul>" }); };

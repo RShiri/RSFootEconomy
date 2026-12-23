@@ -68,7 +68,7 @@ def check(name, d):
                     for k in [h["src"]] + (x["ref"] if x["v"] else []):
                         if k not in S: err.append(f"{c} {y} {x['p']}: source {k}")
     elif name == "future":
-        for c, l in d["clubs"].items():
+        for c, l in [*d["clubs"].items(), *d.get("buyback", {}).items()]:
             for x in l:
                 if x["get"] and not (x["get"]["lo"] <= x["get"]["v"] <= x["get"]["hi"]): err.append(f"{c} {x['player']}: range")
     elif name == "limits":

@@ -1035,5 +1035,122 @@
 "why": null
 }
 ]
+},
+"buyback": {
+"aston-villa": [
+{
+"player": "Aaron Ramsey",
+"pid": null,
+"club": "Burnley",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"chelsea": [
+{
+"player": "Mathis Amougou",
+"pid": null,
+"club": "Strasbourg",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"man-city": [
+{
+"player": "James McAtee",
+"pid": null,
+"club": "forest",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Callum Doyle",
+"pid": null,
+"club": "Wrexham",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Jahmai Simpson-Pusey",
+"pid": null,
+"club": "1. FC Köln",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"liverpool": [
+{
+"player": "Jarell Quansah",
+"pid": null,
+"club": "Bayer Leverkusen",
+"fee": 60,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 27.0,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-b-co-quansah",
+"c-b-f365"
+],
+"note": {
+"en": "It may buy him back for €60m; our value is €53m (range 33-87). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־60 מ׳ אירו, והשווי שלנו הוא 53 מ׳ אירו (טווח 33-87). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Ben Gannon-Doak",
+"pid": null,
+"club": "bournemouth",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"man-united": [
+{
+"player": "Radek Vitek",
+"pid": null,
+"club": "Middlesbrough",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Willy Kambwala",
+"pid": null,
+"club": "Villarreal",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Facundo Pellistri",
+"pid": null,
+"club": "Panathinaikos",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"tottenham": [
+{
+"player": "Harry Kane",
+"pid": null,
+"club": "Bayern Munich",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+]
 }
 }

@@ -679,5 +679,41 @@
 "why": null
 }
 ]
+},
+"buyback": {
+"juventus": [
+{
+"player": "Vasilije Adzic",
+"pid": null,
+"club": "sassuolo",
+"fee": 13.7,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 21.3,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-wp-vasilije-adzic"
+],
+"note": {
+"en": "It may buy him back for €13.7m; our value is €13m (range 4.4-35). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־13.7 מ׳ אירו, והשווי שלנו הוא 13 מ׳ אירו (טווח 4.4-35). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+}
+],
+"monza": [
+{
+"player": "Samuele Capolupo",
+"pid": null,
+"club": "Spezia",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+]
 }
 }

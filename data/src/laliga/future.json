@@ -192,15 +192,6 @@
 "basis": "fee",
 "get": null,
 "why": "no_value"
-},
-{
-"player": "Valde",
-"pid": null,
-"club": "Fiorentina",
-"pct": 50,
-"basis": "unknown",
-"get": null,
-"why": "no_value"
 }
 ],
 "real-sociedad": [
@@ -1118,6 +1109,281 @@
 }
 },
 "why": null
+}
+]
+},
+"buyback": {
+"real-sociedad": [
+{
+"player": "Mikel Rodriguez",
+"pid": "1426189",
+"club": "alaves",
+"fee": 4,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-egmikel"
+],
+"note": {
+"en": "It may buy him back for €4m; our value is €0.96m (range 0.47-2.1). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־4 מ׳ אירו, והשווי שלנו הוא 0.96 מ׳ אירו (טווח 0.47-2.1). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+}
+],
+"real-madrid": [
+{
+"player": "Youssef Enriquez",
+"pid": "1403692",
+"club": "alaves",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Fran Gonzalez",
+"pid": null,
+"club": "sevilla",
+"fee": 4,
+"get": null,
+"why": "no_value"
+},
+{
+"player": "Jacobo Ramon",
+"pid": null,
+"club": "Como",
+"fee": 9,
+"get": {
+"v": 25.0,
+"lo": 6.0,
+"hi": 60.0,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-fjjacobo",
+"c-egjacobo"
+],
+"note": {
+"en": "It may buy him back for €9m; our value is €34m (range 16-68). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־9 מ׳ אירו, והשווי שלנו הוא 34 מ׳ אירו (טווח 16-68). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Nico Paz",
+"pid": null,
+"club": "Como",
+"fee": 80,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 45.0,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-espaz",
+"c-egpaz"
+],
+"note": {
+"en": "It may buy him back for €80m; our value is €70m (range 34-125). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־80 מ׳ אירו, והשווי שלנו הוא 70 מ׳ אירו (טווח 34-125). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Victor Valdepenas",
+"pid": null,
+"club": "Fiorentina",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Gonzalo Garcia",
+"pid": null,
+"club": "Fulham",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Jacobo Ortega",
+"pid": null,
+"club": "Strasbourg",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"athletic": [
+{
+"player": "Alvaro Marin",
+"pid": null,
+"club": "celta",
+"fee": 1,
+"get": null,
+"why": "no_value"
+}
+],
+"atletico": [
+{
+"player": "Adrian Nino",
+"pid": "1403695",
+"club": "malaga",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Iker Luque",
+"pid": "1586390",
+"club": "racing",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"barcelona": [
+{
+"player": "Hector Fort",
+"pid": "1490110",
+"club": "real-sociedad",
+"fee": 20,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 15.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-fffort",
+"c-fsfort",
+"c-fcbfort"
+],
+"note": {
+"en": "It may buy him back for €20m; our value is €20m (range 10-35). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־20 מ׳ אירו, והשווי שלנו הוא 20 מ׳ אירו (טווח 10-35). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Jofre Torrents",
+"pid": null,
+"club": "Ajax",
+"fee": 14,
+"get": null,
+"why": "no_value"
+},
+{
+"player": "Tommy Marques",
+"pid": null,
+"club": "Braga",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Dani Rodriguez",
+"pid": null,
+"club": "Dinamo Zagreb",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Guille Fernandez",
+"pid": null,
+"club": "Mallorca",
+"fee": 12.5,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 13.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-egmasia"
+],
+"note": {
+"en": "It may buy him back for €12.5m; our value is €6.1m (range 1.7-23). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־12.5 מ׳ אירו, והשווי שלנו הוא 6.1 מ׳ אירו (טווח 1.7-23). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Pablo Torre",
+"pid": null,
+"club": "Mallorca",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Ansu Fati",
+"pid": null,
+"club": "Monaco",
+"fee": 28,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 0,
+"kind": "estimate",
+"date": "2026-12-13",
+"src": [
+"v-own",
+"c-egansu",
+"c-feansu"
+],
+"note": {
+"en": "It may buy him back for €28m; our value is €13m (range 4.9-27). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־28 מ׳ אירו, והשווי שלנו הוא 13 מ׳ אירו (טווח 4.9-27). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Mikayil Faye",
+"pid": null,
+"club": "Rennes",
+"fee": 25,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-fcbfaye"
+],
+"note": {
+"en": "It may buy him back for €25m; our value is €6.6m (range 2-18). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־25 מ׳ אירו, והשווי שלנו הוא 6.6 מ׳ אירו (טווח 2-18). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Toni Fernandez",
+"pid": null,
+"club": "Venezia",
+"fee": 23,
+"get": null,
+"why": "no_value"
 }
 ]
 }

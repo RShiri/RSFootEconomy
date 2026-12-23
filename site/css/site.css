@@ -270,7 +270,8 @@ h3.gap { margin-top: var(--s5); }
 @media (max-width: 1000px) { .top .wrap:has([data-all]) { flex-wrap: wrap; gap: 0; } .top .wrap:has([data-all]) .lang { margin-inline-start: auto; } .nav[data-all] { order: 3; width: 100%; margin: 0 -8px; flex-wrap: wrap; justify-content: flex-start; padding-bottom: 6px; } }
 @media (max-width: 760px) { .nav[data-all] a { padding: 0 9px; } .lgname { font-size: 24px; } .lgs-b .end { max-width: 158px !important; } .crests a { width: 48px; } .flowt { min-width: 620px; } .flowt tbody th { min-width: 92px; padding: 6px; } .bars .end { max-width: 190px; } }
 
-/* the players a club owns */
+/* rights in players already sold */
 .tops { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px var(--s3); font-size: var(--t-s); } .tops li { display: flex; flex-direction: column; align-items: flex-start; } .tops .ph { width: 36px; height: 36px; font-size: 13px; } .tops .fig { margin-inline-start: 46px; min-height: 26px; }
 @media (max-width: 1000px) { .tops { grid-template-columns: 1fr; gap: 0; } }
 @media (max-width: 760px) { .tops li { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--s3); } .tops .fig { margin: 0; flex: none; } }
+.also { font-size: var(--t-xs); color: var(--ink-3); margin-top: 6px; font-weight: 400; }

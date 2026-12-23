@@ -2,7 +2,7 @@
 (function () {
 "use strict";
 var X = window.X, D = X.D, t = X.t, th = X.th, esc = X.esc, bdi = X.bdi, fig = X.fig, has = X.has, C = X.C, PG = X.PG = {};
-var S = X.season, sea = '<span class="ltr">' + esc(S) + "</span>";
+var T = window.FM_T, S = X.season, sea = '<span class="ltr">' + esc(S) + "</span>";
 function head(h, p, cls) { return '<header class="head ' + (cls || "") + '"><div class="wrap"><h1 tabindex="-1">' + h + "</h1>" + (p || "") + "</div></header>"; }
 function sec(id, h, p, body) { return '<section id="' + id + '" tabindex="-1"><div class="sec"><h2>' + h + "</h2>" + (p ? "<p>" + p + "</p>" : "") + "</div>" + body + "</section>"; }
 function wrap(s) { return '<div class="wrap">' + s + "</div>"; }
@@ -26,19 +26,20 @@ X.ui = { assets: assets, head: head, sec: sec, wrap: wrap, keys: keys, asof: aso
 var V = function (f) { return has(f) ? f.v : null; };
 var inLeague = function (o) { return !!C[X.club(o)]; };
 
-/* ---- the players a club owns, at our value: tools/build_assets.py; on the opening page and on every league's ---- */
+/* ---- what a club still holds in players it sold: tools/build_assets.py; on the opening page and on every league's ---- */
 function assets(all) {
-  var A = window.FM_ASSETS || {}, rows = D.clubs.filter(function (c) { return A[c.id]; }).map(function (c) { return Object.assign({ id: c.id }, A[c.id]); }); if (!rows.length) return "";
-  var nm = {}; (window.FM_LEAGUES || []).forEach(function (l) { nm[l.key] = l.name[X.lang]; });
-  var f = function (r) { return { v: r.v, lo: r.lo, hi: r.hi, kind: "estimate", date: r.date, src: ["v-own"], note: { en: T1.en(r), he: T1.he(r) } }; };
-  var T1 = { en: function (r) { return "Our value for " + r.n + " players the club owns, added up" + (r.out ? "; " + r.out + " of them are out on loan" : "") + "." + (r.all > r.n ? " We have no value for " + (r.all - r.n) + " more." : "") + (r["in"] ? " Not counted: " + r["in"] + " on loan from other clubs." : "") + " The range treats each player's error as independent of the others."; },
-    he: function (r) { return "סכום השווי שלנו ל־" + r.n + " שחקנים בבעלות המועדון" + (r.out ? ", מהם " + r.out + " מושאלים החוצה" : "") + "." + (r.all > r.n ? " אין לנו שווי לעוד " + (r.all - r.n) + "." : "") + (r["in"] ? " לא נספרו: " + r["in"] + " שמושאלים ממועדונים אחרים." : "") + " הטווח מניח שהטעות בכל שחקן לא תלויה באחרים."; } };
-  var tab = X.table({ id: all ? "assets-all" : "assets", label: t("as_h"), rows: rows, sort: ["v", -1], page: 20, cols: [
+  var A = window.FM_ASSETS || {}, nm = {}, rows = D.clubs.filter(function (c) { return A[c.id]; }).map(function (c) { return Object.assign({ id: c.id }, A[c.id]); }); if (!rows.length) return "";
+  (window.FM_LEAGUES || []).forEach(function (l) { nm[l.key] = l.name[X.lang]; });
+  var sum = function (k, n) { return { k: k, label: t("as_" + k), n: 1, desc: 1, val: function (r) { return r[k] ? r[k].v : null; }, cell: function (r) { var f = r[k]; if (!r[n]) return '<span class="none">' + esc(t("as_none")) + "</span>"; if (!f) return '<span class="none">' + esc(t("fu_unk_s")) + '</span><span class="sub">' + esc(t("as_of", { k: 0, n: r[n] })) + "</span>";
+    if (!f.v) return '<span class="none">' + esc(t("as_zero")) + '</span><span class="sub">' + esc(t("as_of", { k: f.k, n: r[n] })) + "</span>";
+    return fig({ v: f.v, lo: f.lo, hi: f.hi, kind: "estimate", date: r.date, src: ["v-own"], go: "?league=" + r.lg + "#/club/" + r.id, goName: X.cname(r.id), note: { en: T.en["as_note_" + k], he: T.he["as_note_" + k] } }, { label: X.cname(r.id) + ", " + t("as_" + k), sub: esc(t("as_of", { k: f.k, n: r[n] })) }); } }; };
+  var right = function (r) { return esc(r.t === "share" ? (r.p ? t(r.b === "profit" ? "as_pp" : "as_pf", { p: r.p }) : t("as_p0")) : r.fee != null ? t("as_b", { m: X.eur(r.fee) }) : t("as_b0")); };
+  var man = function (m, lg) { var g = m.r.map(function (r) { return r.get; }).filter(Boolean).sort(function (a, b) { return b.v - a.v; })[0]; return '<li><a class="who" href="' + esc(X.phref(m.pid || "x:" + X.fold(m.n), all ? lg : "")) + '">' + X.photo(null, m.n, all && m.pic ? "c" + D.pics.map(function (p) { return p[0]; }).indexOf(m.pic[0]) : m.ph) + "<span>" + bdi(m.n) + '<span class="sub">' + bdi(X.pick(m.at)) + '</span><span class="sub">' + m.r.map(right).join("<br>") + "</span></span></a>" + (g ? fig(g, { label: m.n + ", " + t("kp_future"), short: 1 }) : "") + "</li>"; };
+  var tab = X.table({ id: all ? "assets-all" : "assets", label: t("as_h"), rows: rows, sort: ["share", -1], page: 20, cols: [
     { k: "club", label: t("club"), val: function (r) { return X.cname(r.id); }, cell: function (r) { return X.clubLink(r.id, null, all ? nm[r.lg] : ""); } },
-    { k: "v", label: t("as_v"), n: 1, desc: 1, val: function (r) { return r.v; }, cell: function (r) { return fig(f(r), { label: X.cname(r.id) + ", " + t("as_v") }); } },
-    { k: "big", label: t("as_big"), n: 1, desc: 1, val: function (r) { return r.big; }, cell: function (r) { return X.n(r.big); } },
-    { k: "n", label: t("as_n"), n: 1, desc: 1, val: function (r) { return r.n; }, cell: function (r) { return X.n(r.n) + (r.out ? '<span class="sub">' + esc(t("as_out", { n: r.out })) + "</span>" : ""); } },
-    { k: "top", label: t("as_top"), full: 1, cell: function (r) { return '<ul class="tops">' + r.top.map(function (p) { return '<li><a class="who" href="' + esc(X.phref(p.pid, all || p.lg !== D.meta.league ? p.lg : "")) + '">' + X.photo(null, p.n, p.ph) + "<span>" + bdi(p.n) + (p.at ? '<span class="sub">' + th("as_at", { c: bdi(X.pick(p.at)) }) + "</span>" : "") + "</span></a>" + fig({ v: p.v, lo: p.lo, hi: p.hi, kind: "estimate", date: p.date, src: ["v-own"] }, { label: p.n + ", " + t("value"), short: 1 }) + "</li>"; }).join("") + "</ul>"; } }] });
+    sum("share", "ns"), sum("back", "nb"),
+    { k: "n", label: t("as_n"), n: 1, desc: 1, val: function (r) { return r.n; }, cell: function (r) { return X.n(r.n); } },
+    { k: "top", label: t("as_top"), full: 1, cell: function (r) { return '<ul class="tops">' + r.top.map(function (m) { return man(m, r.lg); }).join("") + "</ul>" + (r.more.length ? '<p class="also">' + esc(t("as_more")) + " " + r.more.slice(0, 6).map(bdi).join(", ") + (r.more.length > 6 ? " " + esc(t("as_more_n", { n: r.more.length - 6 })) : "") + "</p>" : ""); } }] });
   return sec("assets", esc(t("as_h")), esc(t("as_p")), tab);
 }
 /* ---- overview ---- */
@@ -48,13 +49,12 @@ PG.home = function () {
   var out = head(h, p + asof(), "wide");
   b += keys();
   if (any) {
-    b += '<section><h2 class="vh">' + esc(t("balance")) + "</h2>" + flowBars(f, null) + "</section>";
+    b += '<section><h2 class="vh">' + esc(t("balance")) + "</h2>" + flowBars(f, null) + "</section>" + assets();
     var top = D.transfers.filter(function (x) { return X.winSeason(x.window) === S && has(x.fee) && x.fee.v > 0; }).sort(function (a, c) { return c.fee.v - a.fee.v; }).slice(0, 8);
     if (top.length) b += sec("big", esc(t("big_h")), th("big_p", { s: sea }), '<ol class="deals">' + top.map(function (x) { var o = X.P[x.key]; return '<li class="deal">' + X.photo(o.rs, x.player, x.ph) + '<div><a class="nm" href="' + esc(X.phref(x.key)) + '">' + bdi(x.player) + '</a><span class="sub">' + esc(t("t_" + x.type)) + (x.date ? ", " + esc(X.date(x.date)) : "") + "</span></div>" + X.route(x) + '<div class="fee">' + X.fee(x) + "</div></li>"; }).join("") + "</ol>" + '<a class="more" href="#/transfers">' + esc(t("all_transfers")) + "</a>");
     var rows = D.clubs.map(function (c) { var q = X.flows(c.id, S); return { id: c.id, o: q.out, i: q.inn, n: q.net }; }).sort(function (a, c) { return (V(a.n) == null) - (V(c.n) == null) || a.n.v - c.n.v; });
     b += sec("net", esc(t("net_h")), th("net_ph", { s: sea }), X.butterfly(rows));
   }
-  b += assets();
   var lim = D.clubs.map(function (c) { return { id: c.id, f: limitOf(c.id) || { v: null, status: "unknown" }, label: t("limit") }; }).sort(function (a, c) { return (c.f.v || 0) - (a.f.v || 0); }), kn = lim.filter(function (r) { return has(r.f); });
   if (kn.length && X.hasLimit) { var tot = { v: kn.reduce(function (a, r) { return a + r.f.v; }, 0), kind: "calc", src: [].concat.apply([], kn.map(function (r) { return r.f.src || []; })), date: D.meta.built, note: null }; b += sec("limits", esc(t("lim_h")), esc(t("lim_p")), X.bars(lim) + '<p class="count">' + esc(t("lim_total", { n: kn.length })) + " " + fig(tot, { label: t("lim_sum") }) + "</p>"); }
   var cl = X.people.filter(function (o) { return inLeague(o) && has(rel(o)); });

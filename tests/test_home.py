@@ -21,8 +21,9 @@ with sync_playwright() as p:
             for s in "oi": ok(near(x[s]["v"], J[i][s][0]) and [x[s]["known"], x[s]["total"]] == J[i][s][1:], f"{k} {i} {s}: {x[s]['v']} / {J[i][s]}")
             if i: ok(inc.get(i) == J[i].get("r"), f"{i}: income")
         ok(q.locator("#league option").count() == 6, "league list")
-        n = q.locator('[data-tb="assets"] tbody tr').count(); ok(n == q.evaluate("FM.clubs.length"), f"{k}: owned players' table has {n} rows")
-        z = q.evaluate("()=>{const A=FM_ASSETS,r=[];FM.clubs.forEach(c=>{const a=A[c.id];const here=X.people.filter(o=>X.club(o)===c.id&&o.rs&&o.rs.est).length;if(!(a.lo<=a.v&&a.v<=a.hi&&a.n<=a.all&&a.big<=a.n&&here<=a.n+a['in']))r.push(c.id+' '+here+' '+JSON.stringify([a.n,a.out,a['in']]))});return r}"); ok(not z, f"{k}: owned players {z}")
+        z = q.evaluate("""()=>{const A=FM_ASSETS,r=[],F=FM.future;let n=0;FM.clubs.forEach(c=>{const a=A[c.id],l=F.clubs[c.id]||[],b=(F.buyback||{})[c.id]||[];if(!a){if(l.length+b.length)r.push(c.id+' missing');return}n++;
+          const s=x=>+x.filter(y=>y.get&&y.get.v>0).reduce((p,y)=>p+y.get.v,0).toFixed(1);if(Math.abs(s(l)-(a.share?a.share.v:0))>.11||Math.abs(s(b)-(a.back?a.back.v:0))>.11||a.ns!==l.length||a.nb!==b.length)r.push(c.id+' sums');
+          a.top.forEach(m=>{if(!X.P[m.pid||'x:'+X.fold(m.n)])r.push('no page: '+m.n)})});if(document.querySelectorAll('[data-tb="assets"] tbody tr').length!==n)r.push('rows');return r}"""); ok(not z, f"{k}: rights {z}")
     for lang in ("en", "he"):
         for w in (360, 390, 768, 1280):
             q = page(w); q.goto(f"{U}?lang={lang}"); q.wait_for_timeout(500)

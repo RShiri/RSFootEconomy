@@ -264,5 +264,123 @@
 "why": null
 }
 ]
+},
+"buyback": {
+"bayern": [
+{
+"player": "Maurice Krattenmacher",
+"pid": null,
+"club": "elversberg",
+"fee": 7.5,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 5.5,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-ba-gf-kratt"
+],
+"note": {
+"en": "It may buy him back for €7.5m; our value is €3.8m (range 1.3-13). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־7.5 מ׳ אירו, והשווי שלנו הוא 3.8 מ׳ אירו (טווח 1.3-13). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Paul Wanner",
+"pid": null,
+"club": "PSV Eindhoven",
+"fee": null,
+"get": null,
+"why": "no_price"
+},
+{
+"player": "Jonah Kusi-Asare",
+"pid": null,
+"club": "Fulham",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"dortmund": [
+{
+"player": "Cole Campbell",
+"pid": null,
+"club": "elversberg",
+"fee": 12,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 9.0,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-ba-90-camp"
+],
+"note": {
+"en": "It may buy him back for €12m; our value is €8.5m (range 3.2-21). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־12 מ׳ אירו, והשווי שלנו הוא 8.5 מ׳ אירו (טווח 3.2-21). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Tom Rothe",
+"pid": null,
+"club": "union-berlin",
+"fee": 18,
+"get": {
+"v": 0,
+"lo": 0,
+"hi": 11.0,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-bb-yh-rothe"
+],
+"note": {
+"en": "It may buy him back for €18m; our value is €10m (range 4.1-23). This is the gap between them. Nothing is included for the chance that it does.",
+"he": "המועדון רשאי לקנות אותו חזרה ב־18 מ׳ אירו, והשווי שלנו הוא 10 מ׳ אירו (טווח 4.1-23). זה הפער ביניהם. הסיכוי שזה יקרה לא נכלל."
+}
+},
+"why": null
+}
+],
+"hamburg": [
+{
+"player": "Raif Adam",
+"pid": null,
+"club": "elversberg",
+"fee": 2,
+"get": null,
+"why": "no_value"
+}
+],
+"hoffenheim": [
+{
+"player": "David Mokwa",
+"pid": null,
+"club": "elversberg",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+],
+"stuttgart": [
+{
+"player": "Christopher Olivier",
+"pid": null,
+"club": "Brøndby IF",
+"fee": null,
+"get": null,
+"why": "no_price"
+}
+]
 }
 }
