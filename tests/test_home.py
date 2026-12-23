@@ -21,13 +21,15 @@ with sync_playwright() as p:
             for s in "oi": ok(near(x[s]["v"], J[i][s][0]) and [x[s]["known"], x[s]["total"]] == J[i][s][1:], f"{k} {i} {s}: {x[s]['v']} / {J[i][s]}")
             if i: ok(inc.get(i) == J[i].get("r"), f"{i}: income")
         ok(q.locator("#league option").count() == 6, "league list")
+        n = q.locator('[data-tb="assets"] tbody tr').count(); ok(n == q.evaluate("FM.clubs.length"), f"{k}: owned players' table has {n} rows")
+        z = q.evaluate("()=>{const A=FM_ASSETS,r=[];FM.clubs.forEach(c=>{const a=A[c.id];const here=X.people.filter(o=>X.club(o)===c.id&&o.rs&&o.rs.est).length;if(!(a.lo<=a.v&&a.v<=a.hi&&a.n<=a.all&&a.big<=a.n&&here<=a.n+a['in']))r.push(c.id+' '+here+' '+JSON.stringify([a.n,a.out,a['in']]))});return r}"); ok(not z, f"{k}: owned players {z}")
     for lang in ("en", "he"):
         for w in (360, 390, 768, 1280):
             q = page(w); q.goto(f"{U}?lang={lang}"); q.wait_for_timeout(500)
             ok(q.evaluate("document.documentElement.scrollWidth<=document.documentElement.clientWidth"), f"{lang} {w}: page wider than the screen")
-            o = q.evaluate("()=>{const W=document.documentElement.clientWidth;return [...document.querySelectorAll('.top *,.head *,.bars *,.deal *,.crests a')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&!e.closest('.vh')&&(r.left<-1||r.right>W+1)}).map(e=>e.className+' '+e.textContent.slice(0,30)).slice(0,4)}"); ok(not o, f"{lang} {w}: outside the screen {o}")
-            ok(not q.evaluate(r"/undefined|NaN|\[object|\{[a-z]+\}|aw_/.test(document.body.innerText)"), f"{lang} {w}: raw text"); ok(q.locator(".crests a").count() == 96, "96 crests")
-            q.locator(".flowt .fig").first.click(); ok("{" not in q.locator("#slip").inner_text() and q.locator("#slip li a").count() == 1, "slip of a sum"); q.keyboard.press("Escape")
+            o = q.evaluate("()=>{const W=document.documentElement.clientWidth;return [...document.querySelectorAll('.top *,.head *,.bars *,.deal *,.crests a,.tops *,.stack td,.stack th')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&!e.closest('.vh')&&!e.closest('svg')&&!(W>760&&e.closest('.scroll'))&&(r.left<-1||r.right>W+1)}).map(e=>e.className+' '+e.textContent.slice(0,30)).slice(0,4)}"); ok(not o, f"{lang} {w}: outside the screen {o}")
+            ok(not q.evaluate(r"/undefined|NaN|\[object|\{[a-z]+\}|aw_|\bas_/.test(document.body.innerText)"), f"{lang} {w}: raw text"); ok(q.locator(".crests a").count() == 96, "96 crests")
+            ok(q.locator('[data-tb="assets-all"] tbody tr').count() in (8, 20), "first rows of the owned players"); q.locator(".flowt .fig").first.click(); ok("{" not in q.locator("#slip").inner_text() and q.locator("#slip li a").count() == 1, "slip of a sum"); q.keyboard.press("Escape")
     q = page(); q.goto(U + "#/club/betis"); q.wait_for_timeout(500); ok(q.evaluate("FM_LEAGUE") == "laliga" and "betis" in q.locator("h1").inner_text().lower(), "old La Liga link")
     q.locator(".brand").click(); q.wait_for_timeout(500); ok(q.evaluate("FM_LEAGUE") == "all", "brand goes to the opening page")
     q.locator(".crests a[title=Liverpool]").click(); q.wait_for_timeout(500); ok("liverpool" in q.locator("h1").inner_text().lower(), "crest link")

@@ -22,10 +22,25 @@ function relNote(o) { var f = rel(o); return has(f) ? [f.note, o.cl.release_note
 var PARTIAL = { "2025-summer": 1, "2026-winter": 1 }, LEAD = D.transfers.some(function (x) { return x.window === "2026-summer"; }) ? "2026-summer" : "all";
 var KINDS = ["official", "press"].concat(D.transfers.some(function (x) { return has(x.fee) && x.fee.kind === "tm"; }) ? ["tm"] : [], ["estimate", "calc"]).concat(X.fotmob && D.players.some(function (q) { return q.mv; }) ? ["market"] : []);
 if (D.meta.kinds) KINDS = D.meta.kinds;
-X.ui = { head: head, sec: sec, wrap: wrap, keys: keys, asof: asof };
+X.ui = { assets: assets, head: head, sec: sec, wrap: wrap, keys: keys, asof: asof };
 var V = function (f) { return has(f) ? f.v : null; };
 var inLeague = function (o) { return !!C[X.club(o)]; };
 
+/* ---- the players a club owns, at our value: tools/build_assets.py; on the opening page and on every league's ---- */
+function assets(all) {
+  var A = window.FM_ASSETS || {}, rows = D.clubs.filter(function (c) { return A[c.id]; }).map(function (c) { return Object.assign({ id: c.id }, A[c.id]); }); if (!rows.length) return "";
+  var nm = {}; (window.FM_LEAGUES || []).forEach(function (l) { nm[l.key] = l.name[X.lang]; });
+  var f = function (r) { return { v: r.v, lo: r.lo, hi: r.hi, kind: "estimate", date: r.date, src: ["v-own"], note: { en: T1.en(r), he: T1.he(r) } }; };
+  var T1 = { en: function (r) { return "Our value for " + r.n + " players the club owns, added up" + (r.out ? "; " + r.out + " of them are out on loan" : "") + "." + (r.all > r.n ? " We have no value for " + (r.all - r.n) + " more." : "") + (r["in"] ? " Not counted: " + r["in"] + " on loan from other clubs." : "") + " The range treats each player's error as independent of the others."; },
+    he: function (r) { return "סכום השווי שלנו ל־" + r.n + " שחקנים בבעלות המועדון" + (r.out ? ", מהם " + r.out + " מושאלים החוצה" : "") + "." + (r.all > r.n ? " אין לנו שווי לעוד " + (r.all - r.n) + "." : "") + (r["in"] ? " לא נספרו: " + r["in"] + " שמושאלים ממועדונים אחרים." : "") + " הטווח מניח שהטעות בכל שחקן לא תלויה באחרים."; } };
+  var tab = X.table({ id: all ? "assets-all" : "assets", label: t("as_h"), rows: rows, sort: ["v", -1], page: 20, cols: [
+    { k: "club", label: t("club"), val: function (r) { return X.cname(r.id); }, cell: function (r) { return X.clubLink(r.id, null, all ? nm[r.lg] : ""); } },
+    { k: "v", label: t("as_v"), n: 1, desc: 1, val: function (r) { return r.v; }, cell: function (r) { return fig(f(r), { label: X.cname(r.id) + ", " + t("as_v") }); } },
+    { k: "big", label: t("as_big"), n: 1, desc: 1, val: function (r) { return r.big; }, cell: function (r) { return X.n(r.big); } },
+    { k: "n", label: t("as_n"), n: 1, desc: 1, val: function (r) { return r.n; }, cell: function (r) { return X.n(r.n) + (r.out ? '<span class="sub">' + esc(t("as_out", { n: r.out })) + "</span>" : ""); } },
+    { k: "top", label: t("as_top"), full: 1, cell: function (r) { return '<ul class="tops">' + r.top.map(function (p) { return '<li><a class="who" href="' + esc(X.phref(p.pid, all || p.lg !== D.meta.league ? p.lg : "")) + '">' + X.photo(null, p.n, p.ph) + "<span>" + bdi(p.n) + (p.at ? '<span class="sub">' + th("as_at", { c: bdi(X.pick(p.at)) }) + "</span>" : "") + "</span></a>" + fig({ v: p.v, lo: p.lo, hi: p.hi, kind: "estimate", date: p.date, src: ["v-own"] }, { label: p.n + ", " + t("value"), short: 1 }) + "</li>"; }).join("") + "</ul>"; } }] });
+  return sec("assets", esc(t("as_h")), esc(t("as_p")), tab);
+}
 /* ---- overview ---- */
 PG.home = function () {
   var f = X.flows(null, S), any = f.arr.length + f.dep.length, h, p, b = "";
@@ -39,6 +54,7 @@ PG.home = function () {
     var rows = D.clubs.map(function (c) { var q = X.flows(c.id, S); return { id: c.id, o: q.out, i: q.inn, n: q.net }; }).sort(function (a, c) { return (V(a.n) == null) - (V(c.n) == null) || a.n.v - c.n.v; });
     b += sec("net", esc(t("net_h")), th("net_ph", { s: sea }), X.butterfly(rows));
   }
+  b += assets();
   var lim = D.clubs.map(function (c) { return { id: c.id, f: limitOf(c.id) || { v: null, status: "unknown" }, label: t("limit") }; }).sort(function (a, c) { return (c.f.v || 0) - (a.f.v || 0); }), kn = lim.filter(function (r) { return has(r.f); });
   if (kn.length && X.hasLimit) { var tot = { v: kn.reduce(function (a, r) { return a + r.f.v; }, 0), kind: "calc", src: [].concat.apply([], kn.map(function (r) { return r.f.src || []; })), date: D.meta.built, note: null }; b += sec("limits", esc(t("lim_h")), esc(t("lim_p")), X.bars(lim) + '<p class="count">' + esc(t("lim_total", { n: kn.length })) + " " + fig(tot, { label: t("lim_sum") }) + "</p>"); }
   var cl = X.people.filter(function (o) { return inLeague(o) && has(rel(o)); });

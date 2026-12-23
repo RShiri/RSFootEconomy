@@ -39,7 +39,7 @@ function income() {
 PG.home = function () {
   var o = 0, i = 0, n = A.once, tm = (n.kinds || {}).tm; A.leagues.forEach(function (l) { o += l.o.v || 0; i += l.i.v || 0; });
   var h = th("aw_h", { o: "<bdi>" + esc(X.eur(Math.round(o))) + "</bdi>", i: "<bdi>" + esc(X.eur(Math.round(i))) + "</bdi>" });
-  return { title: "", html: U.head(h, "<p>" + esc(t("aw_p", { k: n.known, n: n.total, c: D.clubs.length }) + (tm ? " " + t("h_home_tm", { n: tm }) : "")) + "</p>" + U.asof(), "wide") + U.wrap(U.keys() + leagues() + big() + clubs() + flow() + income()) };
+  return { title: "", html: U.head(h, "<p>" + esc(t("aw_p", { k: n.known, n: n.total, c: D.clubs.length }) + (tm ? " " + t("h_home_tm", { n: tm }) : "")) + "</p>" + U.asof(), "wide") + U.wrap(U.keys() + leagues() + big() + clubs() + U.assets(true) + flow() + income()) };
 };
 var method = PG.method; /* the shared method page without what belongs to one league */
 PG.method = function () { return method({ sources: '<p class="prose">' + esc(t("aw_src")) + '</p><ul class="lgl">' + A.leagues.map(function (l) { return '<li><a href="?league=' + l.key + '#/method">' + esc(nm(l.key)) + "</a></li>"; }).join("") + "</ul>" }); };

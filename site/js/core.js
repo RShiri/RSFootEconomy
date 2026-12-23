@@ -49,7 +49,7 @@ X.mark = function (k) { k = MK[k] ? k : "none"; return '<svg class="mk ' + k + '
 X.arrow = '<svg viewBox="0 0 20 12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M0 6h17M12 1l5 5-5 5"/></svg>';
 
 /* ---- figure ----
-   fig(f, {label, fmt: "m"|"date"|"pct"|"x", only: mark without the value, name: also write the kind, sub: html under it, empty: status key when f is null, num: the likely number alone, in a table that names the unit}) */
+   fig(f, {label, fmt: "m"|"date"|"pct"|"x", only: mark without the value, name: also write the kind, sub: html under it, empty: status key when f is null, num: the likely number alone, in a table that names the unit; short: the likely sum without its range, which is in the slip}) */
 var REG = X.REG = [];
 X.has = function (f) { return !!f && f.v != null; };
 function band(f, o) { return (f.kind === "estimate" || o.fmt === "x") && o.fmt !== "date" && f.lo != null && f.hi != null && money(f.lo, f.hi).indexOf("\u2013") > 0 && f.lo >= 0; } // likely value first, then low to high
@@ -69,7 +69,7 @@ X.plain = plain;
 X.fig = function (f, o) {
   o = o || {}; var i = REG.push({ f: f, o: o }) - 1, k = X.has(f) ? f.kind : null, kn = k ? t("k_" + k) : "";
   return '<button type="button" class="fig' + (o.only ? " only" : "") + '" data-f="' + i + '" aria-haspopup="dialog" aria-expanded="false" aria-label="' + esc((o.label ? o.label + ": " : "") + plain(f, o) + (kn ? ", " + kn : "") + ", " + t("show_source")) + '">' +
-    (o.only ? "" : '<span class="v">' + (o.num && X.has(f) ? ltr(n1(f.v)) : html(f, o)) + "</span>") + (k ? X.mark(k) : "") + (o.name && kn ? '<span class="k-name">' + esc(kn) + "</span>" : "") + "</button>" + (o.sub ? '<span class="sub">' + o.sub + "</span>" : "");
+    (o.only ? "" : '<span class="v">' + (o.num && X.has(f) ? ltr(n1(f.v)) : o.short && X.has(f) ? X.eurH(f.v) : html(f, o)) + "</span>") + (k ? X.mark(k) : "") + (o.name && kn ? '<span class="k-name">' + esc(kn) + "</span>" : "") + "</button>" + (o.sub ? '<span class="sub">' + o.sub + "</span>" : "");
 };
 
 /* ---- the source slip ---- */

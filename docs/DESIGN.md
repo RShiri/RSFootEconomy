@@ -23,6 +23,10 @@ No build step, no fetch, no modules: `site/index.html` also works from a double 
 No `?league=` opens all leagues together (`site/js/home.js`, data `site/data/all.js` from `tools/build_home.py`, always built after the leagues). La Liga is `?league=laliga`; an old address such as `#/club/betis` still means La Liga.
 A deal between two leagues is taken once, from the buyer's file. `py tests/test_home.py` compares every sum with the league pages. In the money table only the likely number is written (`num`), the range is in the slip.
 
+## Players a club owns
+`site/data/assets.js` (`tools/build_assets.py`, last step of all.py) feeds one table on the opening page and on every league page. A loan of this season counts for the lender, also across leagues; a player in two squad lists counts once,
+where he came last. Players lent to clubs outside the five leagues have no value and are not in it.
+
 ## Swapping the design
 1. Copy `tokens.css`, change the values, link the copy in `index.html`. Keep the names.
 2. `--signal` must carry `--signal-ink` text at 4.5:1; `--deep` is the signal's readable form on white.

@@ -23,6 +23,7 @@
 <footer class="foot" id="foot"></footer>
 <div class="slip" id="slip" role="dialog" aria-labelledby="slip-t" hidden></div>
 <script src="data/leagues.js"></script>
+<script src="data/assets.js"></script>
 <script>
 (function () { var L = window.FM_LEAGUES || [], q = (/[?&]league=([a-z0-9]+)/.exec(location.search) || [])[1], k = L.some(function (x) { return x.key === q; }) ? q : q || !/^#\/./.test(location.hash) ? "all" : "laliga"; /* no league named: the opening page; an old link such as #/club/girona was La Liga's */
   if (!q && k === "laliga") try { history.replaceState(null, "", "?league=laliga" + location.hash); } catch (e) {}
