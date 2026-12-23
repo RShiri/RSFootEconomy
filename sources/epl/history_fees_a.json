@@ -1,0 +1,1536 @@
+[
+ {
+  "club": "man-united",
+  "season": "2021-22",
+  "in": true,
+  "player": "Raphaël Varane",
+  "other": "Real Madrid",
+  "v": 39.96,
+  "lo": null,
+  "hi": 49.36,
+  "note": {
+   "en": "£34m (£34m to £42m). With add-ons up to the higher figure. ECB rate of 2021-08-13: €1 = £0.8509.",
+   "he": "£34m (£34m עד £42m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2021-08-13: 1 אירו = £0.8509."
+  },
+  "src": [
+   {
+    "title": "Raphael Varane: Manchester United complete £34m signing from Real Madrid",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/raphael-varane-manchester-united-agree-182145799.html",
+    "date": "2021-08-14"
+   }
+  ]
+ },
+ {
+  "club": "tottenham",
+  "season": "2019-20",
+  "in": true,
+  "player": "Giovani Lo Celso",
+  "other": "Real Betis",
+  "v": 32.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option used on 28 January 2020, so the deal belongs to 2019-20. The loan fee of €16m is not included.",
+   "he": "אופציית הרכישה הופעלה ב-28 בינואר 2020, ולכן העסקה שייכת לעונת 2019-20. דמי ההשאלה, 16 מיליון אירו, לא נכללים."
+  },
+  "src": [
+   {
+    "title": "Official: Giovani Lo Celso joins Tottenham in permanent deal",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2020/01/28/official-giovani-lo-celso-joins-tottenham-in-permanent-deal",
+    "date": "2020-01-28"
+   },
+   {
+    "title": "Spurs splash reported £27M to make Lo Celso move permanent",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/news/1935982",
+    "date": "2020-01-28"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2024-25",
+  "in": false,
+  "player": "Moussa Niakhaté",
+  "other": "Lyon",
+  "v": 31.9,
+  "lo": 31.0,
+  "hi": null,
+  "note": {
+   "en": "Stated by Lyon. Some reports say €31m.",
+   "he": "לפי הודעת ליון. יש דיווחים על 31 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Lyon break transfer record with move for Forest's Niakhate",
+    "publisher": "SuperSport (Reuters)",
+    "url": "https://supersport.com/football/general/news/3741fc43-c647-4bab-b29a-19955cca4689/lyon-break-transfer-record-with-move-for-forest-s-niakhate",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "liverpool",
+  "season": "2025-26",
+  "in": true,
+  "player": "Giorgi Mamardashvili",
+  "other": "Valencia",
+  "v": 30.0,
+  "lo": null,
+  "hi": 35.0,
+  "note": {
+   "en": "Fixed fee, plus €5m in add-ons. Agreed in August 2024; the move itself was in summer 2025.",
+   "he": "סכום קבוע, ועוד 5 מיליון אירו בבונוסים. סוכם באוגוסט 2024; המעבר עצמו היה בקיץ 2025."
+  },
+  "src": [
+   {
+    "title": "Liverpool tie up €35m deal for first signing of the summer from Spain",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2024/08/26/liverpool-tie-up-e35m-deal-for-first-signing-of-the-summer-from-spain",
+    "date": "2024-08-26"
+   },
+   {
+    "title": "Giorgi Mamardashvili transfer: Liverpool closing in on £29.9m deal to sign Valencia goalkeeper",
+    "publisher": "Sky Sports",
+    "url": "https://skysports.com/football/news/11669/13196852/giorgi-mamardashvili-transfer-liverpool-closing-in-on-gbp29-9m-deal-to-sign-valencia-goalkeeper",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2024-25",
+  "in": false,
+  "player": "Deniz Undav",
+  "other": "Stuttgart",
+  "v": 27.0,
+  "lo": null,
+  "hi": 30.0,
+  "note": {
+   "en": "Base fee according to Kicker; other reports say close to €30m, and bonuses are possible.",
+   "he": "סכום בסיס לפי קיקר; דיווחים אחרים מדברים על כמעט 30 מיליון אירו, וייתכנו בונוסים."
+  },
+  "src": [
+   {
+    "title": "Kicker Report: Stuttgart and Brighton reach agreement on Undav transfer",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/kicker-stuttgart-and-brighton-reach-agreement-undav-transfer",
+    "date": null
+   },
+   {
+    "title": "Transfer after loan: VfB Stuttgart sign Deniz Undav on a permanent basis",
+    "publisher": "Bluewin",
+    "url": "https://bluewin.ch/en/sport/football/vfb-stuttgart-sign-deniz-undav-permanently-2320510.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "newcastle",
+  "season": "2024-25",
+  "in": true,
+  "player": "Odysseas Vlachodimos",
+  "other": "Nott'm Forest",
+  "v": 23.59,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£20m. Reported fee; the clubs did not publish it. Done together with Elliot Anderson's move the other way. ECB rate of 2024-07-01: €1 = £0.8479.",
+   "he": "£20m. סכום מדווח; המועדונים לא פרסמו אותו. נעשה יחד עם המעבר של אליוט אנדרסון בכיוון ההפוך. שער הבנק המרכזי האירופי מ-2024-07-01: 1 אירו = £0.8479."
+  },
+  "src": [
+   {
+    "title": "23 Millionen Euro für den fünften Torwart? Odysseas Vlachodimos",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/23-millionen-euro-fuer-den-fuenften-torwart-odysseas-vlachodimos-ist-der-leidtragende-eines-modernen-transfers/blt832cbec8e2409567",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "bournemouth",
+  "season": "2021-22",
+  "in": false,
+  "player": "Arnaut Danjuma",
+  "other": "Villarreal",
+  "v": 20.0,
+  "lo": null,
+  "hi": 25.0,
+  "note": {
+   "en": "Fixed fee, plus €2m in variables. Sky Sports says the total could reach £21.3m (about €25m).",
+   "he": "סכום קבוע, ועוד 2 מיליון במשתנים. לפי סקיי ספורטס הסכום הכולל עשוי להגיע ל-21.3 מיליון ליש\"ט (כ-25 מיליון אירו)."
+  },
+  "src": [
+   {
+    "title": "Villarreal confirm €22m signing of Arnaut Danjuma with fake new fourth kit",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2021/08/19/villarreal-arnaut-danjuma-fourt-kit",
+    "date": "2021-08-19"
+   },
+   {
+    "title": "Arnaut Danjuma: Villarreal sign winger from Bournemouth in £21.3m deal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11095/12385050/arnaut-danjuma-villarreal-sign-winger-from-bournemouth-in-21-3m-deal",
+    "date": "2021-08-19"
+   }
+  ]
+ },
+ {
+  "club": "brentford",
+  "season": "2020-21",
+  "in": false,
+  "player": "Saïd Benrahma",
+  "other": "West Ham",
+  "v": 22.63,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£20m. Plus add-ons. The earlier loan fee is not included. ECB rate of 2021-01-27: €1 = £0.8840.",
+   "he": "£20m. בתוספת בונוסים. דמי ההשאלה הקודמים לא נכללים. שער הבנק המרכזי האירופי מ-2021-01-27: 1 אירו = £0.8840."
+  },
+  "src": [
+   {
+    "title": "West Ham transfer news: Said Benrahma signs permanent deal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11685/12200522/west-ham-make-benrahma-permanent-in-talks-to-sign-hee-chan",
+    "date": "2021-01-27"
+   }
+  ]
+ },
+ {
+  "club": "crystal-palace",
+  "season": "2022-23",
+  "in": true,
+  "player": "Cheick Doucouré",
+  "other": "Lens",
+  "v": 21.29,
+  "lo": null,
+  "hi": 24.84,
+  "note": {
+   "en": "£18m (£18m to £21m). With add-ons up to the higher figure. ECB rate of 2022-07-11: €1 = £0.8454.",
+   "he": "£18m (£18m עד £21m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2022-07-11: 1 אירו = £0.8454."
+  },
+  "src": [
+   {
+    "title": "Palace sign midfielder Doucoure from Lens in £21m deal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11095/12650018/palace-sign-midfielder-doucoure-from-lens-in-21m-deal",
+    "date": "2022-07-11"
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2023-24",
+  "in": false,
+  "player": "Cameron Archer",
+  "other": "Sheff Utd",
+  "v": 21.02,
+  "lo": null,
+  "hi": 21.6,
+  "note": {
+   "en": "£18m (£18m to £18.5m). Villa had to buy the player back if Sheffield United went down, and did in 2024. ECB rate of 2023-08-24: €1 = £0.8565.",
+   "he": "£18m (£18m עד £18.5m). וילה התחייבה לקנות את השחקן בחזרה אם שפילד יונייטד תרד ליגה, וכך היה ב-2024. שער הבנק המרכזי האירופי מ-2023-08-24: 1 אירו = £0.8565."
+  },
+  "src": [
+   {
+    "title": "Cameron Archer: Sheffield United agree £18m fee for 21-year-old Aston Villa striker",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/12945712/cameron-archer-sheffield-united-agree-18m-fee-for-21-year-old-aston-villa-striker",
+    "date": null
+   },
+   {
+    "title": "Sheffield United sign promising English striker Archer for reported £18.5M",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/eng_fed/news/2700015",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2024-25",
+  "in": true,
+  "player": "Cameron Archer",
+  "other": "Sheff Utd",
+  "v": 16.61,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£14m. Return after Sheffield United's relegation. One source only; another report speaks of a fee similar to the sale price. ECB rate of 2024-07-11: €1 = £0.8430.",
+   "he": "£14m. חזרה אחרי ירידת שפילד יונייטד. מקור אחד בלבד; דיווח אחר מדבר על סכום דומה למחיר המכירה. שער הבנק המרכזי האירופי מ-2024-07-11: 1 אירו = £0.8430."
+  },
+  "src": [
+   {
+    "title": "Um ano depois de vender Archer ao Sheffield United, Aston Villa anuncia o regresso",
+    "publisher": "Soccerway Notícias",
+    "url": "https://pt.soccerway.com/noticias/futebol-premier-league-um-ano-depois-de-vender-archer-ao-sheffield-united-aston-villa-anuncia-o-regresso/tQyUpnNG",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jacob Greaves",
+  "other": "Hull City",
+  "v": 17.85,
+  "lo": null,
+  "hi": 21.42,
+  "note": {
+   "en": "£15m (£15m to £18m). With add-ons up to the higher figure. ECB rate of 2024-07-12: €1 = £0.8403.",
+   "he": "£15m (£15m עד £18m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2024-07-12: 1 אירו = £0.8403."
+  },
+  "src": [
+   {
+    "title": "Ipswich Town: Blues sign Jacob Greaves from Hull City",
+    "publisher": "East Anglian Daily Times",
+    "url": "https://eadt.co.uk/sport/24449505.ipswich-town-blues-sign-jacob-greaves-hull-city",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2020-21",
+  "in": true,
+  "player": "Diego Llorente",
+  "other": "Real Sociedad",
+  "v": 19.73,
+  "lo": null,
+  "hi": 25.21,
+  "note": {
+   "en": "£18m (£18m to £23m). Most reports give the lower figure; Goal gives the higher one. ECB rate of 2020-09-24: €1 = £0.9123.",
+   "he": "£18m (£18m עד £23m). רוב הדיווחים נוקבים בסכום הנמוך; גול נוקב בגבוה. שער הבנק המרכזי האירופי מ-2020-09-24: 1 אירו = £0.9123."
+  },
+  "src": [
+   {
+    "title": "Leeds sign Spain defender Diego Llorente for reported £18million",
+    "publisher": "FourFourTwo",
+    "url": "https://www.fourfourtwo.com/news/leeds-sign-spain-defender-diego-llorente-for-reported-pound18million-1600954634000",
+    "date": "2020-09-24"
+   },
+   {
+    "title": "Leeds sign £23m Real Sociedad star Llorente",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/news/leeds-sign-23m-real-sociedad-star-llorente/1y5nooconwgc1tprdwzebbmha",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "crystal-palace",
+  "season": "2023-24",
+  "in": true,
+  "player": "Matheus França",
+  "other": "Flamengo",
+  "v": 20.0,
+  "lo": null,
+  "hi": 30.0,
+  "note": {
+   "en": "Guaranteed fee. Add-ons are reported at €5m to €10m.",
+   "he": "סכום מובטח. הבונוסים לפי הדיווחים: 5 עד 10 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Crystal Palace seal €30m Matheus França deal",
+    "publisher": "101 Great Goals",
+    "url": "https://www.101greatgoals.com/news/transfers/crystal-palace-seal-30m-matheus-frana-deal/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "crystal-palace",
+  "season": "2020-21",
+  "in": false,
+  "player": "Alexander Sørloth",
+  "other": "Leipzig",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Palace's half. Leipzig paid €20m, shared equally with Trabzonspor, where the player was on loan. Bonuses are possible.",
+   "he": "החלק של פאלאס, חצי. לייפציג שילמה 20 מיליון אירו, שהתחלקו שווה בשווה עם טרבזונספור, שבה שיחק השחקן בהשאלה. ייתכנו בונוסים."
+  },
+  "src": [
+   {
+    "title": "Football: Alexander Sorloth joins Germany's Leipzig",
+    "publisher": "Anadolu Agency",
+    "url": "https://aa.com.tr/en/sports/football-alexander-sorloth-joins-germanys-leipzig/1982029",
+    "date": "2020-09-22"
+   }
+  ]
+ },
+ {
+  "club": "chelsea",
+  "season": "2025-26",
+  "in": true,
+  "player": "Mike Penders",
+  "other": "Genk",
+  "v": 20.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €20m; the clubs did not publish it. Agreed in August 2024; the move itself was in summer 2025.",
+   "he": "כ-20 מיליון אירו; המועדונים לא פרסמו. סוכם באוגוסט 2024; המעבר עצמו היה בקיץ 2025."
+  },
+  "src": [
+   {
+    "title": "Straffe transfer: Genk verkoopt Mike Penders (19) voor recordsom aan Chelsea",
+    "publisher": "Sporza",
+    "url": "https://sporza.be/nl/2024/07/31/straffe-transfer-genk-verkoopt-mike-penders-19-voor-recordsom-aan-chelsea-dat-doelman-meteen-uitleent~1722431011931/",
+    "date": "2024-07-31"
+   },
+   {
+    "title": "Chelsea to sign Belgian goalkeeper Penders next year",
+    "publisher": "SuperSport",
+    "url": "https://supersport.com/football/news/a785ed6f-55f3-4df7-9993-afc04757f56c/chelsea-to-sign-belgian-goalkeeper-penders-next-year",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "tottenham",
+  "season": "2023-24",
+  "in": true,
+  "player": "Guglielmo Vicario",
+  "other": "FC Empoli",
+  "v": 20.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Initial fee (£17.2m); bonuses are possible.",
+   "he": "סכום ראשוני (17.2 מיליון ליש\"ט); ייתכנו בונוסים."
+  },
+  "src": [
+   {
+    "title": "Tottenham sign goalkeeper Guglielmo Vicario from Empoli on five-year deal",
+    "publisher": "TNT Sports",
+    "url": "https://www.tntsports.co.uk/football/transfers/2023-2024/tottenham-sign-goalkeeper-guglielmo-vicario-from-serie-a-club-empoli-on-five-year-deal-to-replace-hu_sto9669250/story.shtml",
+    "date": null
+   },
+   {
+    "title": "Guglielmo Vicario: Tottenham sign goalkeeper from Empoli for initial £17.2m fee",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11065/12910634/guglielmo-vicario-tottenham-sign-goalkeeper-from-empoli-for-initial-17-2m-fee",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "man-city",
+  "season": "2021-22",
+  "in": false,
+  "player": "Angeliño",
+  "other": "Leipzig",
+  "v": 18.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €18m. The purchase duty of the 2020-21 loan was triggered in February 2021.",
+   "he": "כ-18 מיליון אירו. חובת הרכישה מההשאלה של 2020-21 הופעלה בפברואר 2021."
+  },
+  "src": [
+   {
+    "title": "RB Leipzig verpflichtet Angeliño bis 2025",
+    "publisher": "RBlive",
+    "url": "https://rblive.de/news/er-ist-bei-uns-voll-eingeschlagen-rb-leipzig-verpflichtet-angeli-o-bis-2025-3297277",
+    "date": "2021-02-12"
+   },
+   {
+    "title": "RB Leipzig turn Angelino's loan into permanent move in £16.3m deal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11679/12216771/man-city-transfer-news-rb-leipzig-turn-angelinos-loan-into-permanent-move-in-16-3m-deal",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "crystal-palace",
+  "season": "2023-24",
+  "in": true,
+  "player": "Dean Henderson",
+  "other": "Man Utd",
+  "v": 17.5,
+  "lo": null,
+  "hi": 23.33,
+  "note": {
+   "en": "£15m (£15m to £20m). With add-ons up to the higher figure. ECB rate of 2023-08-31: €1 = £0.8572.",
+   "he": "£15m (£15m עד £20m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2023-08-31: 1 אירו = £0.8572."
+  },
+  "src": [
+   {
+    "title": "Crystal Palace sign England goalkeeper Dean Henderson from Manchester United",
+    "publisher": "Sporting Life",
+    "url": "https://www.sportinglife.com/football/news/crystal-palace-have-signed-dean-henderson-from-manchester-united/211955",
+    "date": null
+   },
+   {
+    "title": "Dean Henderson joins Palace from Man United for reported potential £20M",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/news/2703616",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "crystal-palace",
+  "season": "2021-22",
+  "in": true,
+  "player": "Joachim Andersen",
+  "other": "Lyon",
+  "v": 17.5,
+  "lo": null,
+  "hi": 20.0,
+  "note": {
+   "en": "Stated by Lyon: fixed fee, plus up to €2.5m in incentives.",
+   "he": "לפי הודעת ליון: סכום קבוע, ועוד עד 2.5 מיליון אירו בבונוסים."
+  },
+  "src": [
+   {
+    "title": "OL Groupe: Joachim Andersen transferred to Crystal Palace",
+    "publisher": "Boursorama (OL Groupe)",
+    "url": "https://www.boursorama.com/bourse/actualites/ol-groupe-joachim-andersen-transferred-to-crystal-palace-41a7f1e640ab2e49886f8808d45f2518",
+    "date": "2021-07-28"
+   }
+  ]
+ },
+ {
+  "club": "tottenham",
+  "season": "2021-22",
+  "in": true,
+  "player": "Pape Matar Sarr",
+  "other": "FC Metz",
+  "v": 17.0,
+  "lo": 15.0,
+  "hi": null,
+  "note": {
+   "en": "Plus add-ons. Other reports say €15m plus add-ons.",
+   "he": "בתוספת בונוסים. דיווחים אחרים: 15 מיליון אירו ובונוסים."
+  },
+  "src": [
+   {
+    "title": "Pape Matar Sarr: Tottenham agree £14.6m transfer deal with Metz",
+    "publisher": "Sky Sports",
+    "url": "https://skysports.com/football/news/11675/12389624/pape-matar-sarr-tottenham-agree-14-6m-transfer-deal-with-metz-as-midfielder-loaned-back-for-season",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "fulham",
+  "season": "2022-23",
+  "in": false,
+  "player": "André-Frank Zambo Anguissa",
+  "other": "Napoli",
+  "v": 15.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option of the 2021-22 loan, used in May 2022; paid over three years.",
+   "he": "אופציית הרכישה מההשאלה של 2021-22, הופעלה במאי 2022; התשלום על פני שלוש שנים."
+  },
+  "src": [
+   {
+    "title": "Napoli-Anguissa, ufficiale il riscatto del centrocampista: le cifre dell'affare",
+    "publisher": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2022/05/26/napoli-anguissa-riscatto-calciomercato-news",
+    "date": "2022-05-26"
+   }
+  ]
+ },
+ {
+  "club": "tottenham",
+  "season": "2021-22",
+  "in": false,
+  "player": "Juan Foyth",
+  "other": "Villarreal",
+  "v": 15.17,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£13m. About this sum; the clubs did not publish it. ECB rate of 2021-06-11: €1 = £0.8571.",
+   "he": "£13m. בערך; המועדונים לא פרסמו. שער הבנק המרכזי האירופי מ-2021-06-11: 1 אירו = £0.8571."
+  },
+  "src": [
+   {
+    "title": "Tottenham transfer budget boost as Juan Foyth joins Villarreal permanently",
+    "publisher": "Evening Standard (inkl)",
+    "url": "https://www.inkl.com/news/tottenham-transfer-budget-boost-as-juan-foyth-joins-villarreal-permanently",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2024-25",
+  "in": true,
+  "player": "Dara O'Shea",
+  "other": "Burnley",
+  "v": 14.16,
+  "lo": null,
+  "hi": 17.7,
+  "note": {
+   "en": "£12m (£12m to £15m). With add-ons up to the higher figure. The 42 reports more: £15m plus £5m. ECB rate of 2024-08-23: €1 = £0.8473.",
+   "he": "£12m (£12m עד £15m). עם בונוסים עד הסכום הגבוה. The 42 מדווח על יותר: 15 מיליון ועוד 5. שער הבנק המרכזי האירופי מ-2024-08-23: 1 אירו = £0.8473."
+  },
+  "src": [
+   {
+    "title": "Ipswich Town: Blues sign centre-back Dara O'Shea from Burnley",
+    "publisher": "East Anglian Daily Times",
+    "url": "https://eadt.co.uk/sport/24540832.ipswich-town-blues-sign-centre-back-dara-oshea-burnley",
+    "date": null
+   },
+   {
+    "title": "Dara O'Shea signs for Ipswich",
+    "publisher": "The 42",
+    "url": "https://the42.ie/dara-oshea-john-egan-ireland-ipswich-burnley-6470808-Aug2024",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Moussa Niakhaté",
+  "other": "Mainz",
+  "v": 10.0,
+  "lo": null,
+  "hi": 15.0,
+  "note": {
+   "en": "Base fee according to Kicker, plus up to €5m in bonuses.",
+   "he": "סכום בסיס לפי קיקר, ועוד עד 5 מיליון אירו בבונוסים."
+  },
+  "src": [
+   {
+    "title": "1. FSV Mainz 05: Moussa Niakhaté wechselt zu Nottingham Forest",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/moussa-niakhate_19258/1-fsv-mainz-05-moussa-niakhate-wechselt-zu-nottingham-forest-322870/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2022-23",
+  "in": true,
+  "player": "Rasmus Kristensen",
+  "other": "Salzburg",
+  "v": 11.69,
+  "lo": 9.93,
+  "hi": null,
+  "note": {
+   "en": "£10m (£8.5m to £10m). Reported fee; not confirmed by the clubs. ECB rate of 2022-06-08: €1 = £0.8558.",
+   "he": "£10m (£8.5m עד £10m). סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2022-06-08: 1 אירו = £0.8558."
+  },
+  "src": [
+   {
+    "title": "Rasmus Kristensen: Leeds United complete signing of Denmark right-back",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11065/12629858/rasmus-kristensen-leeds-united-complete-signing-of-denmark-right-back-from-red-bull-salzburg",
+    "date": null
+   },
+   {
+    "title": "Leeds land Danish full-back Rasmus Kristensen from Salzburg",
+    "publisher": "theScore (AFP)",
+    "url": "https://thescore.com/eng_fed/news/2370830",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2022-23",
+  "in": true,
+  "player": "Maximilian Wöber",
+  "other": "Salzburg",
+  "v": 12.49,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£11m. Reported fee; not confirmed by the clubs. ECB rate of 2023-01-03: €1 = £0.8805.",
+   "he": "£11m. סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2023-01-03: 1 אירו = £0.8805."
+  },
+  "src": [
+   {
+    "title": "Leeds transfer news: Max Wober signs for transfer fee in region of £11m",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11715/12778937/leeds-transfer-news-max-wober-signs-from-red-bull-salzburg-for-transfer-fee-in-region-of-11m",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2020-21",
+  "in": true,
+  "player": "Robin Koch",
+  "other": "Freiburg",
+  "v": 12.85,
+  "lo": null,
+  "hi": 14.53,
+  "note": {
+   "en": "£11.5m (£11.5m to £13m). With add-ons up to the higher figure. ECB rate of 2020-08-28: €1 = £0.8947.",
+   "he": "£11.5m (£11.5m עד £13m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2020-08-28: 1 אירו = £0.8947."
+  },
+  "src": [
+   {
+    "title": "Robin Koch posts two tweets after completing Leeds United transfer",
+    "publisher": "HITC",
+    "url": "https://www.hitc.com/robin-koch-posts-two-tweets-after-completing-leeds-united-transfer/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "fulham",
+  "season": "2023-24",
+  "in": true,
+  "player": "Timothy Castagne",
+  "other": "Leicester",
+  "v": 17.47,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£15m. Reported fee; not confirmed by the clubs. ECB rate of 2023-08-29: €1 = £0.8586.",
+   "he": "£15m. סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2023-08-29: 1 אירו = £0.8586."
+  },
+  "src": [
+   {
+    "title": "Fulham sign Belgium defender Castagne from Leicester in £15m deal",
+    "publisher": "Malay Mail",
+    "url": "https://www.malaymail.com/news/sports/2023/08/29/fulham-sign-belgium-defender-castagne-from-leicester-in-15m-deal/87899",
+    "date": "2023-08-29"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2024-25",
+  "in": true,
+  "player": "David Carmo",
+  "other": "Porto",
+  "v": 11.0,
+  "lo": null,
+  "hi": 15.0,
+  "note": {
+   "en": "Stated by Porto: fixed fee, plus up to €4m in variables.",
+   "he": "לפי הודעת פורטו: סכום קבוע, ועוד עד 4 מיליון אירו במשתנים."
+  },
+  "src": [
+   {
+    "title": "Oficial: FC Porto vende David Carmo ao Nottingham Forest",
+    "publisher": "Maisfutebol",
+    "url": "https://maisfutebol.iol.pt/fc-porto/porto/oficial-fc-porto-vende-david-carmo-ao-nottingham-forest",
+    "date": "2024-08-25"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": true,
+  "player": "Kacper Kozłowski",
+  "other": "Pogon Szczecin",
+  "v": 9.58,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£8m. Reported fee; not confirmed by the clubs. ECB rate of 2022-01-05: €1 = £0.8355.",
+   "he": "£8m. סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2022-01-05: 1 אירו = £0.8355."
+  },
+  "src": [
+   {
+    "title": "Brighton sign record-breaking Poland midfielder Kacper Kozlowski",
+    "publisher": "The Guardian (inkl)",
+    "url": "https://www.inkl.com/news/brighton-sign-record-breaking-poland-midfielder-kacper-kozlowski",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jakub Moder",
+  "other": "Lech Poznan",
+  "v": 10.5,
+  "lo": 6.6,
+  "hi": null,
+  "note": {
+   "en": "Guaranteed sum according to Meczyki; bonuses are possible. Sky Sports reported only £6m (about €6.6m).",
+   "he": "סכום מובטח לפי Meczyki; ייתכנו בונוסים. סקיי ספורטס דיווחה על 6 מיליון ליש\"ט בלבד (כ-6.6 מיליון אירו)."
+  },
+  "src": [
+   {
+    "title": "Jakub Moder i Michał Karbownik piłkarzami Brighton. Ile faktycznie kosztowali?",
+    "publisher": "Meczyki.pl",
+    "url": "https://www.meczyki.pl/newsy/jakub-moder-i-michal-karbownik-pilkarzami-brighton-ile-faktycznie-kosztowali-nasz-news/152706-n",
+    "date": "2020-10-05"
+   },
+   {
+    "title": "Brighton sign Polish duo Jakub Moder and Michal Karbownik",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12091405/brighton-sign-polish-duo-jakub-moder-and-michal-karbownik",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2024-25",
+  "in": true,
+  "player": "Sammie Szmodics",
+  "other": "Blackburn",
+  "v": 10.57,
+  "lo": null,
+  "hi": 12.92,
+  "note": {
+   "en": "£9m (£9m to £11m). Initial fee; with add-ons up to about the higher figure, by other reports. ECB rate of 2024-08-16: €1 = £0.8513.",
+   "he": "£9m (£9m עד £11m). סכום ראשוני; עם בונוסים עד בערך הסכום הגבוה, לפי דיווחים אחרים. שער הבנק המרכזי האירופי מ-2024-08-16: 1 אירו = £0.8513."
+  },
+  "src": [
+   {
+    "title": "Ipswich Town: Sammie Szmodics joins in £9m deal from Blackburn Rovers",
+    "publisher": "East Anglian Daily Times",
+    "url": "https://eadt.co.uk/sport/24522251.ipswich-town-sammie-szmodics-joins-9m-deal-blackburn-rovers",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2024-25",
+  "in": false,
+  "player": "Willy Kambwala",
+  "other": "Villarreal",
+  "v": 5.5,
+  "lo": null,
+  "hi": 11.5,
+  "note": {
+   "en": "Initial fee, plus up to €6m in add-ons.",
+   "he": "סכום ראשוני, ועוד עד 6 מיליון אירו בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Willy Kambwala leaves Manchester United for Villarreal in €11.5m deal",
+    "publisher": "inkl",
+    "url": "https://inkl.com/news/willy-kambwala-leaves-manchester-united-for-villarreal-in-11-5m-deal",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "fulham",
+  "season": "2022-23",
+  "in": true,
+  "player": "Saša Lukić",
+  "other": "Torino",
+  "v": 9.08,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£8m. Italian reports put the package at €10m: €8m plus €2m in add-ons. ECB rate of 2023-01-31: €1 = £0.8807.",
+   "he": "£8m. באיטליה דווח על חבילה של 10 מיליון אירו: 8 ועוד 2 בבונוסים. שער הבנק המרכזי האירופי מ-2023-01-31: 1 אירו = £0.8807."
+  },
+  "src": [
+   {
+    "title": "New Fulham signing Sasa Lukic happy to follow in Aleksandar Mitrovic's footsteps after sealing £8m switch",
+    "publisher": "Yahoo",
+    "url": "https://uk.finance.yahoo.com/news/fulham-signing-sasa-lukic-happy-195654976.html",
+    "date": null
+   },
+   {
+    "title": "Fulham's offer for Torino midfielder Lukic revealed",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/fulhams-offer-for-torino-midfielder-lukic-revealed/",
+    "date": "2023-01-26"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Lewis O'Brien",
+  "other": "Huddersfield",
+  "v": 7.04,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£6m. Bought together with Harry Toffolo for about £10m; the split (£6m and £4m) comes from one report. ECB rate of 2022-07-20: €1 = £0.8518.",
+   "he": "£6m. נרכש יחד עם הארי טופולו בכ-10 מיליון ליש\"ט; החלוקה (6 ו-4) מדיווח אחד. שער הבנק המרכזי האירופי מ-2022-07-20: 1 אירו = £0.8518."
+  },
+  "src": [
+   {
+    "title": "Squawka page 1269587 (Lewis O'Brien and Harry Toffolo to Nottingham Forest)",
+    "publisher": "Squawka",
+    "url": "https://www.squawka.com/en/?p=1269587",
+    "date": null
+   },
+   {
+    "title": "Nottingham Forest see £10m O'Brien, Toffolo double deal collapse at last minute",
+    "publisher": "TEAMtalk",
+    "url": "https://www.teamtalk.com/nottingham-forest/toffolo-obrien-transfer-news-huddersfield-double-deal-collapses-personal-terms",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2023-24",
+  "in": false,
+  "player": "Ross Stewart",
+  "other": "Southampton",
+  "v": 9.35,
+  "lo": null,
+  "hi": 11.69,
+  "note": {
+   "en": "£8m (£8m to £10m). Initial fee; worth up to the higher figure. ECB rate of 2023-09-01: €1 = £0.8554.",
+   "he": "£8m (£8m עד £10m). סכום ראשוני; עד הסכום הגבוה בסך הכול. שער הבנק המרכזי האירופי מ-2023-09-01: 1 אירו = £0.8554."
+  },
+  "src": [
+   {
+    "title": "'A very complex matter': Speakman opens up on Ross Stewart's Sunderland exit",
+    "publisher": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/sunderland/news/a-very-complex-matter-speakman-opens-up-on-ross-stewarts-sunderland-exit",
+    "date": "2023-09-07"
+   },
+   {
+    "title": "Southampton complete signing of Scottish international",
+    "publisher": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/2023/09/01/southampton-complete-signing-of-scottish-international",
+    "date": "2023-09-01"
+   }
+  ]
+ },
+ {
+  "club": "liverpool",
+  "season": "2021-22",
+  "in": false,
+  "player": "Marko Grujić",
+  "other": "Porto",
+  "v": 12.13,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£10.5m. Sold on 20 July 2021, so the deal belongs to 2021-22. ECB rate of 2021-07-20: €1 = £0.8655.",
+   "he": "£10.5m. נמכר ב-20 ביולי 2021, ולכן העסקה שייכת לעונת 2021-22. שער הבנק המרכזי האירופי מ-2021-07-20: 1 אירו = £0.8655."
+  },
+  "src": [
+   {
+    "title": "Grujic completes move to Porto from Liverpool",
+    "publisher": "RTÉ",
+    "url": "https://www.rte.ie/sport/soccer/2021/0720/1236215-grujic-completes-move-to-porto-from-liverpool",
+    "date": "2021-07-20"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Omar Richards",
+  "other": "Bayern Munich",
+  "v": 10.05,
+  "lo": null,
+  "hi": 11.82,
+  "note": {
+   "en": "£8.5m (£8.5m to £10m). With add-ons up to the higher figure. ECB rate of 2022-07-08: €1 = £0.8458.",
+   "he": "£8.5m (£8.5m עד £10m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2022-07-08: 1 אירו = £0.8458."
+  },
+  "src": [
+   {
+    "title": "Forest closing in on £10m Omar Richards signing",
+    "publisher": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/bayern-munich/transfer-talk/news/forest-closing-in-on-gbp10m-omar-richards-signing_489618.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Remo Freuler",
+  "other": "Atalanta",
+  "v": 9.0,
+  "lo": null,
+  "hi": 12.0,
+  "note": {
+   "en": "Initial fee; one report says €12m with bonuses.",
+   "he": "סכום ראשוני; דיווח אחד מדבר על 12 מיליון אירו עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest make €9m Remo Freuler their 14th summer signing",
+    "publisher": "Yahoo Sports",
+    "url": "https://uk.sports.yahoo.com/news/nottingham-forest-9m-remo-freuler-142148515.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "fulham",
+  "season": "2021-22",
+  "in": true,
+  "player": "Rodrigo Muniz",
+  "other": "Flamengo",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee; not confirmed by the clubs.",
+   "he": "סכום מדווח; המועדונים לא אישרו."
+  },
+  "src": [
+   {
+    "title": "Fulham announced they have landed Flamengo's €8 million starlet",
+    "publisher": "CaughtOffside",
+    "url": "https://www.caughtoffside.com/2021/08/21/fulham-announced-they-have-landed-land-flamengos-e8-million-starlet/",
+    "date": "2021-08-21"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": true,
+  "player": "Abdallah Sima",
+  "other": "Slavia Praha",
+  "v": 8.15,
+  "lo": 6.99,
+  "hi": null,
+  "note": {
+   "en": "£7m (£6m to £7m). Reported fee; not confirmed by the clubs. ECB rate of 2021-08-31: €1 = £0.8588.",
+   "he": "£7m (£6m עד £7m). סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2021-08-31: 1 אירו = £0.8588."
+  },
+  "src": [
+   {
+    "title": "Brighton sign £7m striker Abdallah Sima – and loan him straight to Stoke",
+    "publisher": "We Are Brighton",
+    "url": "https://wearebrighton.com/newsopinion/?p=3791",
+    "date": "2021-08-31"
+   },
+   {
+    "title": "Brighton & Hove Albion sign new striker and send him straight to Stoke",
+    "publisher": "Brighton & Hove News",
+    "url": "https://www.brightonandhovenews.org/2021/08/31/brighton-hove-albion-sign-new-striker-and-send-him-straight-to-stoke/",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2024-25",
+  "in": true,
+  "player": "Largie Ramazani",
+  "other": "UD Almería",
+  "v": 11.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Total package with add-ons included; the fixed part was not reported.",
+   "he": "חבילה כוללת עם בונוסים; החלק הקבוע לא דווח."
+  },
+  "src": [
+   {
+    "title": "Leeds United agree €12m deal for Almería star",
+    "publisher": "Get Football News Spain",
+    "url": "https://getfootballnewsspain.com/leeds-united-agree-e12m-deal-for-almeria-star/",
+    "date": "2024-08-21"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jota Silva",
+  "other": "Vit. Guimarães",
+  "v": 7.0,
+  "lo": null,
+  "hi": 12.0,
+  "note": {
+   "en": "Stated by Vitória: fixed fee, plus up to €5m in variables.",
+   "he": "לפי הודעת ויטוריה: סכום קבוע, ועוד עד 5 מיליון אירו במשתנים."
+  },
+  "src": [
+   {
+    "title": "V. Guimarães detalha movimentações do mercado: do encaixe milionário com Jota Silva à aposta firme em Chucho e Gustavo Silva",
+    "publisher": "Record",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/v-guimaraes-detalha-movimentacoes-do-mercado-do-encaixe-milionario-com-jota-silva-a-aposta-firme-em-chucho-gustavo-silva",
+    "date": "2024-09-03"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2024-25",
+  "in": false,
+  "player": "Pascal Groß",
+  "other": "Dortmund",
+  "v": 7.0,
+  "lo": null,
+  "hi": 10.0,
+  "note": {
+   "en": "Reported fee; about €10m with bonuses.",
+   "he": "סכום מדווח; כ-10 מיליון אירו עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Er soll Schlüsselspieler im zentralen Mittelfeld werden: BVB macht den nächsten Transfer perfekt",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/bvb-verpflichtet-pascal-gross-transfer-fix-offiziell-borussia-dortmund/blt6a74b10d4f6efcdb",
+    "date": "2024-08-01"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": true,
+  "player": "Deniz Undav",
+  "other": "Union SG",
+  "v": 7.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €7m.",
+   "he": "כ-7 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "L'ancien Unionsite Deniz Undav prêté au VfB Stuttgart par Brighton",
+    "publisher": "RTBF",
+    "url": "https://www.rtbf.be/article/l-ancien-unionsite-deniz-undav-prete-au-vfb-stuttgart-par-brighton-11236074",
+    "date": null
+   },
+   {
+    "title": "Brighton transfer news: Deniz Undav signs in £6m deal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11741/12529866/brighton-transfer-news-deniz-undav-signs-in-6m-deal-but-seagulls-pull-out-of-julio-enciso-move",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2023-24",
+  "in": true,
+  "player": "Nicolás Domínguez",
+  "other": "Bologna",
+  "v": 9.0,
+  "lo": null,
+  "hi": 10.0,
+  "note": {
+   "en": "Reported as €9m to €10m. Remo Freuler went to Bologna in the same deal, so the cash paid is unclear.",
+   "he": "דווח על 9 עד 10 מיליון אירו. רמו פרוילר עבר לבולוניה באותה עסקה, ולכן לא ברור כמה שולם במזומן."
+  },
+  "src": [
+   {
+    "title": "'Deal Agreed': Nottingham Forest Now Set to Make Yet Another Signing",
+    "publisher": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/2023/08/31/nottingham-forest-nico-dominguez-deal-agreed/",
+    "date": "2023-08-31"
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2023-24",
+  "in": true,
+  "player": "Ilia Gruev",
+  "other": "Werder Bremen",
+  "v": 5.83,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£5m. Around this sum. A German report says €6m with bonuses. ECB rate of 2023-08-31: €1 = £0.8572.",
+   "he": "£5m. בערך. דיווח גרמני: 6 מיליון אירו עם בונוסים. שער הבנק המרכזי האירופי מ-2023-08-31: 1 אירו = £0.8572."
+  },
+  "src": [
+   {
+    "title": "Leeds complete signing of Werder Bremen midfielder Ilia Gruev",
+    "publisher": "Sporting Life",
+    "url": "https://www.sportinglife.com/football/news/leeds-complete-signing-of-werder-bremen-midfielder-ilia-gruev/211947",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2020-21",
+  "in": true,
+  "player": "Illan Meslier",
+  "other": "FC Lorient",
+  "v": 5.48,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£5m. Reported by the Yorkshire Evening Post. A later French report says €6.5m. ECB rate of 2020-07-23: €1 = £0.9120.",
+   "he": "£5m. דווח ביורקשייר איבנינג פוסט. דיווח צרפתי מאוחר יותר: 6.5 מיליון אירו. שער הבנק המרכזי האירופי מ-2020-07-23: 1 אירו = £0.9120."
+  },
+  "src": [
+   {
+    "title": "Finances behind permanent Leeds United transfer become clearer",
+    "publisher": "Football League World",
+    "url": "https://footballleagueworld.co.uk/finances-behind-illan-meslier-leeds-united-transfer-become-clearer/",
+    "date": "2020-08-18"
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2024-25",
+  "in": false,
+  "player": "Hannibal Mejbri",
+  "other": "Burnley",
+  "v": 6.42,
+  "lo": null,
+  "hi": 11.17,
+  "note": {
+   "en": "£5.4m (£5.4m to £9.4m). With add-ons up to the higher figure. ECB rate of 2024-08-28: €1 = £0.8416.",
+   "he": "£5.4m (£5.4m עד £9.4m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2024-08-28: 1 אירו = £0.8416."
+  },
+  "src": [
+   {
+    "title": "Hannibal Mejbri: Man Utd exit transfer fee, add-ons, sell-on clause and buy-back details",
+    "publisher": "United In Focus",
+    "url": "https://www.unitedinfocus.com/news/hannibal-mejbri-man-utd-exit-transfer-fee-add-ons-sell-on-clause-and-buy-back-details/",
+    "date": null
+   },
+   {
+    "title": "Man Utd midfielder joins Burnley in £9m deal",
+    "publisher": "90min",
+    "url": "https://www.90min.com/man-utd-midfielder-joins-burnley-deal",
+    "date": "2024-08-28"
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2024-25",
+  "in": true,
+  "player": "Wilson Isidor",
+  "other": "Zenit S-Pb",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Purchase option of the loan, used in January 2025. Earlier reports put it at £3.5m.",
+   "he": "אופציית הרכישה מההשאלה, הופעלה בינואר 2025. דיווחים מוקדמים: 3.5 מיליון ליש\"ט."
+  },
+  "src": [
+   {
+    "title": "Report reveals how much Sunderland paid for Wilson Isidor and it's a lot higher than first thought",
+    "publisher": "Sunderland AFC News",
+    "url": "https://www.sunderlandafc.news/transfers/report-reveals-how-much-sunderland-paid-for-wilson-isidor-and-its-a-lot-higher-than-first-thought/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "man-city",
+  "season": "2020-21",
+  "in": true,
+  "player": "Yan Couto",
+  "other": "Coritiba FC",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Fixed fee. Up to €6m more depended on City matches; later reports say it was not triggered.",
+   "he": "סכום קבוע. עוד עד 6 מיליון אירו היו תלויים במשחקים בסיטי; לפי דיווחים מאוחרים זה לא הופעל."
+  },
+  "src": [
+   {
+    "title": "Yan Couto é a segunda maior venda da história do Coritiba",
+    "publisher": "Tribuna do Paraná",
+    "url": "https://www.tribunapr.com.br/esportes/coritiba/yan-couto-ranking-vendas-coritiba/",
+    "date": "2020-02-28"
+   }
+  ]
+ },
+ {
+  "club": "brentford",
+  "season": "2023-24",
+  "in": false,
+  "player": "Mads Bidstrup",
+  "other": "Salzburg",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee; not confirmed by the clubs.",
+   "he": "סכום מדווח; המועדונים לא אישרו."
+  },
+  "src": [
+   {
+    "title": "Bidstrup begeistert: RB-Talent über Brentford zum Salzburg-Star?",
+    "publisher": "RBlive",
+    "url": "https://rblive.de/news/rb-leipzig-talent-auf-umwegen-durchgestartet-in-salzburg-mads-mads-bidstrup-fc-brentford-red-bull-salzburg-auf-dem-weg-zum-stammplatz-3670958",
+    "date": "2023-08-15"
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2021-22",
+  "in": false,
+  "player": "Ally Samatta",
+  "other": "Fenerbahçe",
+  "v": 6.0,
+  "lo": null,
+  "hi": 6.75,
+  "note": {
+   "en": "Stated by Fenerbahçe to the stock exchange, plus up to €0.75m in bonuses. Agreed in September 2020; permanent from July 2021.",
+   "he": "לפי דיווח פנרבחצ'ה לבורסה, ועוד עד 0.75 מיליון אירו בבונוסים. סוכם בספטמבר 2020; קבוע מיולי 2021."
+  },
+  "src": [
+   {
+    "title": "Son dakika - Fenerbahçe Samatta'yı KAP'a bildirdi!",
+    "publisher": "Milliyet",
+    "url": "https://www.milliyet.com.tr/skorer/son-dakika-fenerbahce-samattayi-kapa-bildirdi-6314779",
+    "date": "2020-09-25"
+   }
+  ]
+ },
+ {
+  "club": "arsenal",
+  "season": "2022-23",
+  "in": false,
+  "player": "Lucas Torreira",
+  "other": "Galatasaray",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Stated by Galatasaray to the stock exchange.",
+   "he": "לפי דיווח גלאטסראיי לבורסה."
+  },
+  "src": [
+   {
+    "title": "Galatasaray, Lucas Torreira transferini KAP'a bildirdi",
+    "publisher": "A Spor",
+    "url": "https://www.aspor.com.tr/galatasaray/2022/08/08/galatasaray-lucas-torreira-transferlerini-kapa-bildirdi/amp",
+    "date": "2022-08-08"
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jayden Bogle",
+  "other": "Sheff Utd",
+  "v": 5.93,
+  "lo": null,
+  "hi": 8.31,
+  "note": {
+   "en": "£5m (£5m to £7m). Another report says close to the higher figure with extras. ECB rate of 2024-07-19: €1 = £0.8428.",
+   "he": "£5m (£5m עד £7m). דיווח אחר: קרוב לסכום הגבוה עם תוספות. שער הבנק המרכזי האירופי מ-2024-07-19: 1 אירו = £0.8428."
+  },
+  "src": [
+   {
+    "title": "Medical booked in as Leeds agree £5m deal for summer signing number four",
+    "publisher": "TEAMtalk",
+    "url": "https://www.teamtalk.com/leeds-united/medical-booked-leeds-agree-5m-deal-summer-signing-number-four-farke-eyes-prem-winger-next",
+    "date": null
+   },
+   {
+    "title": "Leeds United paying more than suggested for Jayden Bogle",
+    "publisher": "Inside Futbol",
+    "url": "https://insidefutbol.com/2024/07/20/leeds-united-paying-more-than-suggested-for-jayden-bogle/652790",
+    "date": "2024-07-20"
+   }
+  ]
+ },
+ {
+  "club": "arsenal",
+  "season": "2022-23",
+  "in": true,
+  "player": "Matt Turner",
+  "other": "New England",
+  "v": 5.68,
+  "lo": null,
+  "hi": 9.46,
+  "note": {
+   "en": "$6m ($6m to $10m). With add-ons up to the higher figure. ECB rate of 2022-06-27: €1 = $1.0572.",
+   "he": "$6m ($6m עד $10m). עם בונוסים עד הסכום הגבוה. שער הבנק המרכזי האירופי מ-2022-06-27: 1 אירו = $1.0572."
+  },
+  "src": [
+   {
+    "title": "Arsenal, USMNT keeper Matt Turner agree terms - sources",
+    "publisher": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/37624946/arsenal-usmnt-keeper-matt-turner-agree-terms-sources",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2023-24",
+  "in": true,
+  "player": "Glen Kamara",
+  "other": "Rangers",
+  "v": 5.83,
+  "lo": null,
+  "hi": 6.42,
+  "note": {
+   "en": "£5m (£5m to £5.5m). Other reports give the higher figure; add-ons are possible. ECB rate of 2023-08-31: €1 = £0.8572.",
+   "he": "£5m (£5m עד £5.5m). דיווחים אחרים נוקבים בסכום הגבוה; ייתכנו בונוסים. שער הבנק המרכזי האירופי מ-2023-08-31: 1 אירו = £0.8572."
+  },
+  "src": [
+   {
+    "title": "Glen Kamara leaves Rangers to join Leeds United",
+    "publisher": "STV",
+    "url": "https://news.stv.tv/sport/glen-kamara-leaves-rangers-to-join-leeds-united",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2024-25",
+  "in": true,
+  "player": "Marko Stamenić",
+  "other": "Red Star",
+  "v": 5.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee. Announced in late June 2024, for the 2024-25 season.",
+   "he": "סכום מדווח. הוכרז בסוף יוני 2024, לקראת עונת 2024-25."
+  },
+  "src": [
+   {
+    "title": "All Whites midfielder Marko Stamenic signs for Premier League's Nottingham Forest",
+    "publisher": "NZ Herald",
+    "url": "https://nzherald.co.nz/sport/football/marko-stamenic-signs-for-premier-leagues-nottingham-forest/Y7KF73FP7JG7XH7FOL7TOAUGK4",
+    "date": "2024-06-21"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2024-25",
+  "in": true,
+  "player": "Abu Kamara",
+  "other": "Norwich",
+  "v": 5.35,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£4.5m. Reported fee; not confirmed by the clubs. ECB rate of 2024-08-30: €1 = £0.8412.",
+   "he": "£4.5m. סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2024-08-30: 1 אירו = £0.8412."
+  },
+  "src": [
+   {
+    "title": "Hull City Agree Fee For Norwich City Winger",
+    "publisher": "Inside Futbol",
+    "url": "https://insidefutbol.com/2024/08/30/hull-city-agree-fee-for-norwich-city-winger/659440",
+    "date": "2024-08-30"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2024-25",
+  "in": true,
+  "player": "Ryan Giles",
+  "other": "Luton",
+  "v": 4.97,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "£4.2m. Reported fee; not confirmed by the clubs. ECB rate of 2024-06-27: €1 = £0.8459.",
+   "he": "£4.2m. סכום מדווח; המועדונים לא אישרו. שער הבנק המרכזי האירופי מ-2024-06-27: 1 אירו = £0.8459."
+  },
+  "src": [
+   {
+    "title": "Hull transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-transfer-ins-and-outs-summer-2024_546141.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2023-24",
+  "in": false,
+  "player": "Matěj Kovář",
+  "other": "Leverkusen",
+  "v": 5.0,
+  "lo": null,
+  "hi": 8.0,
+  "note": {
+   "en": "Initial fee, up to €8m with add-ons.",
+   "he": "סכום ראשוני, עד 8 מיליון אירו עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Manchester United confirm sale of Matej Kovar to Bayer Leverkusen",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-united-confirm-sale-of-kovar-to-bayer-leverkusen_521192.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2023-24",
+  "in": true,
+  "player": "Abdülkadir Ömür",
+  "other": "Trabzonspor",
+  "v": 2.5,
+  "lo": null,
+  "hi": 5.0,
+  "note": {
+   "en": "Stated by Trabzonspor to the stock exchange. Another €2.5m is due in case of promotion to the Premier League.",
+   "he": "לפי דיווח טרבזונספור לבורסה. עוד 2.5 מיליון אירו ישולמו במקרה של עלייה לפרמייר ליג."
+  },
+  "src": [
+   {
+    "title": "Trabzonspor's stock exchange notice on Abdülkadir Ömür",
+    "publisher": "KAP",
+    "url": "https://kap.org.tr/tr/api/BildirimPdf/1246246",
+    "date": "2024-02-01"
+   },
+   {
+    "title": "Transfer resmi olarak açıklandı! Abdülkadir Ömür Hull City'de",
+    "publisher": "En Son Haber",
+    "url": "https://www.ensonhaber.com/kralspor/transfer-resmi-olarak-aciklandi-abdulkadir-omur-hull-cityde",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "fulham",
+  "season": "2022-23",
+  "in": true,
+  "player": "Carlos Vinícius",
+  "other": "Benfica",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Plus performance bonuses.",
+   "he": "בתוספת בונוסים לפי ביצועים."
+  },
+  "src": [
+   {
+    "title": "Carlos Vinícius ruma ao Fulham e SL Benfica consegue encaixe financeiro",
+    "publisher": "Bola na Rede",
+    "url": "https://bolanarede.pt/especial-bola-na-rede/atualidade/carlos-vinicius-ruma-ao-fulham-e-sl-benfica-consegue-encaixe-financeiro/",
+    "date": "2022-09-01"
+   }
+  ]
+ }
+]

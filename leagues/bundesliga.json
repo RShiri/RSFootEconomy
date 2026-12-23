@@ -1,0 +1,268 @@
+{
+ "key": "bundesliga",
+ "name": {
+  "en": "Bundesliga",
+  "the": "the Bundesliga",
+  "he": "הבונדסליגה"
+ },
+ "country": "GER",
+ "tm": "L1",
+ "nation": "German",
+ "currency": "€",
+ "second_lists": [],
+ "foreign": [
+  "Spanish",
+  "English",
+  "Italian",
+  "French"
+ ],
+ "official": "fc\\.de|fc-koeln|fcaugsburg|bayer04|fcbayern|bvb\\.de|borussia\\.de|eintracht\\.de|sv07elversberg|sv-elversberg|scfreiburg|hsv\\.de|tsg-hoffenheim|mainz05|scp07|rbleipzig|schalke04|fc-union-berlin|vfb\\.de|werder\\.de|bundesliga\\.com|dfl\\.de|cnmv|sec\\.gov|londonstockexchange",
+ "clubs": [
+  {
+   "id": "koln",
+   "rs": "1. FC Köln",
+   "wiki": "1. FC Köln",
+   "en": "1. FC Köln",
+   "tm": 3,
+   "name": "1. FC Köln",
+   "aliases": [
+    "fc koln",
+    "koln",
+    "cologne",
+    "1 fc cologne"
+   ],
+   "reserves": [
+    "1. fc koln ii"
+   ]
+  },
+  {
+   "id": "augsburg",
+   "rs": "Augsburg",
+   "wiki": "FC Augsburg",
+   "en": "Augsburg",
+   "tm": 167,
+   "name": "Augsburg",
+   "aliases": [],
+   "reserves": [
+    "fc augsburg ii"
+   ]
+  },
+  {
+   "id": "leverkusen",
+   "rs": "Bayer Leverkusen",
+   "wiki": "Bayer 04 Leverkusen",
+   "en": "Bayer Leverkusen",
+   "tm": 15,
+   "name": "Bayer Leverkusen",
+   "aliases": [
+    "leverkusen"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "bayern",
+   "rs": "Bayern München",
+   "wiki": "FC Bayern Munich",
+   "en": "Bayern Munich",
+   "tm": 27,
+   "name": "Bayern München",
+   "aliases": [
+    "bayern munchen",
+    "bayern"
+   ],
+   "reserves": [
+    "bayern munich ii",
+    "fc bayern munich ii"
+   ]
+  },
+  {
+   "id": "dortmund",
+   "rs": "Borussia Dortmund",
+   "wiki": "Borussia Dortmund",
+   "en": "Borussia Dortmund",
+   "tm": 16,
+   "name": "Borussia Dortmund",
+   "aliases": [
+    "dortmund"
+   ],
+   "reserves": [
+    "borussia dortmund ii"
+   ]
+  },
+  {
+   "id": "gladbach",
+   "rs": "Borussia Mönchengladbach",
+   "wiki": "Borussia Mönchengladbach",
+   "en": "Borussia Mönchengladbach",
+   "tm": 18,
+   "name": "Borussia Mönchengladbach",
+   "aliases": [
+    "gladbach",
+    "monchengladbach"
+   ],
+   "reserves": [
+    "borussia monchengladbach ii"
+   ]
+  },
+  {
+   "id": "frankfurt",
+   "rs": "Eintracht Frankfurt",
+   "wiki": "Eintracht Frankfurt",
+   "en": "Eintracht Frankfurt",
+   "tm": 24,
+   "name": "Eintracht Frankfurt",
+   "aliases": [
+    "frankfurt"
+   ],
+   "reserves": [
+    "eintracht frankfurt ii"
+   ]
+  },
+  {
+   "id": "elversberg",
+   "rs": "Elversberg",
+   "wiki": "SV Elversberg",
+   "en": "Elversberg",
+   "tm": 64,
+   "name": "Elversberg",
+   "aliases": [
+    "sv 07 elversberg"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "freiburg",
+   "rs": "Freiburg",
+   "wiki": "SC Freiburg",
+   "en": "Freiburg",
+   "tm": 60,
+   "name": "Freiburg",
+   "aliases": [],
+   "reserves": [
+    "sc freiburg ii",
+    "freiburg ii"
+   ]
+  },
+  {
+   "id": "hamburg",
+   "rs": "Hamburger SV",
+   "wiki": "Hamburger SV",
+   "en": "Hamburger SV",
+   "tm": 41,
+   "name": "Hamburger SV",
+   "aliases": [
+    "hamburg"
+   ],
+   "reserves": [
+    "hamburger sv ii"
+   ]
+  },
+  {
+   "id": "hoffenheim",
+   "rs": "Hoffenheim",
+   "wiki": "TSG Hoffenheim",
+   "en": "Hoffenheim",
+   "tm": 533,
+   "name": "Hoffenheim",
+   "aliases": [
+    "1899 hoffenheim",
+    "tsg 1899 hoffenheim"
+   ],
+   "reserves": [
+    "tsg hoffenheim ii",
+    "1899 hoffenheim ii"
+   ]
+  },
+  {
+   "id": "mainz",
+   "rs": "Mainz 05",
+   "wiki": "1. FSV Mainz 05",
+   "en": "Mainz 05",
+   "tm": 39,
+   "name": "Mainz 05",
+   "aliases": [
+    "mainz"
+   ],
+   "reserves": [
+    "mainz 05 ii",
+    "1. fsv mainz 05 ii"
+   ]
+  },
+  {
+   "id": "paderborn",
+   "rs": "Paderborn",
+   "wiki": "SC Paderborn",
+   "en": "Paderborn",
+   "tm": 127,
+   "name": "Paderborn",
+   "aliases": [
+    "sc paderborn 07"
+   ],
+   "reserves": [
+    "sc paderborn ii"
+   ]
+  },
+  {
+   "id": "leipzig",
+   "rs": "RB Leipzig",
+   "wiki": "RB Leipzig",
+   "en": "RB Leipzig",
+   "tm": 23826,
+   "name": "RB Leipzig",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "schalke",
+   "rs": "Schalke 04",
+   "wiki": "FC Schalke 04",
+   "en": "Schalke 04",
+   "tm": 33,
+   "name": "Schalke 04",
+   "aliases": [
+    "schalke"
+   ],
+   "reserves": [
+    "schalke 04 ii"
+   ]
+  },
+  {
+   "id": "union-berlin",
+   "rs": "Union Berlin",
+   "wiki": "1. FC Union Berlin",
+   "en": "Union Berlin",
+   "tm": 89,
+   "name": "Union Berlin",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "stuttgart",
+   "rs": "VfB Stuttgart",
+   "wiki": "VfB Stuttgart",
+   "en": "VfB Stuttgart",
+   "tm": 79,
+   "name": "VfB Stuttgart",
+   "aliases": [
+    "stuttgart"
+   ],
+   "reserves": [
+    "vfb stuttgart ii"
+   ]
+  },
+  {
+   "id": "bremen",
+   "rs": "Werder Bremen",
+   "wiki": "SV Werder Bremen",
+   "en": "Werder Bremen",
+   "tm": 86,
+   "name": "Werder Bremen",
+   "aliases": [
+    "bremen"
+   ],
+   "reserves": [
+    "werder bremen ii"
+   ]
+  }
+ ]
+}

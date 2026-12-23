@@ -1,0 +1,220 @@
+{
+ "key": "ligue1",
+ "name": {
+  "en": "Ligue 1",
+  "the": "Ligue 1",
+  "he": "הליגה הצרפתית"
+ },
+ "country": "FRA",
+ "tm": "FR1",
+ "nation": "French",
+ "currency": "€",
+ "second_lists": [],
+ "foreign": [
+  "Spanish",
+  "English",
+  "Italian",
+  "German"
+ ],
+ "official": "angers-sco|aja\\.fr|sb29|hac-foot|lemansfc|rclens|losc\\.fr|fclweb|ol\\.fr|olweb|om\\.fr|asmonaco|ogcnice|parisfc|psg\\.fr|staderennais|rcstrasbourgalsace|toulousefc|estac|ligue1\\.|lfp\\.fr|dncg|cnmv|sec\\.gov|londonstockexchange|euronext",
+ "clubs": [
+  {
+   "id": "angers",
+   "rs": "Angers",
+   "wiki": "Angers SCO",
+   "en": "Angers",
+   "tm": 1420,
+   "name": "Angers",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "auxerre",
+   "rs": "Auxerre",
+   "wiki": "AJ Auxerre",
+   "en": "Auxerre",
+   "tm": 290,
+   "name": "Auxerre",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "brest",
+   "rs": "Brest",
+   "wiki": "Stade Brestois 29",
+   "en": "Brest",
+   "tm": 3911,
+   "name": "Brest",
+   "aliases": [
+    "stade brestois"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "le-havre",
+   "rs": "Le Havre",
+   "wiki": "Le Havre AC",
+   "en": "Le Havre",
+   "tm": 738,
+   "name": "Le Havre",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "le-mans",
+   "rs": "Le Mans",
+   "wiki": "Le Mans FC",
+   "en": "Le Mans",
+   "tm": 1164,
+   "name": "Le Mans",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "lens",
+   "rs": "Lens",
+   "wiki": "RC Lens",
+   "en": "Lens",
+   "tm": 826,
+   "name": "Lens",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "lille",
+   "rs": "Lille",
+   "wiki": "Lille OSC",
+   "en": "Lille",
+   "tm": 1082,
+   "name": "Lille",
+   "aliases": [
+    "losc lille",
+    "losc"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "lorient",
+   "rs": "Lorient",
+   "wiki": "FC Lorient",
+   "en": "Lorient",
+   "tm": 1158,
+   "name": "Lorient",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "lyon",
+   "rs": "Lyon",
+   "wiki": "Olympique Lyonnais",
+   "en": "Lyon",
+   "tm": 1041,
+   "name": "Lyon",
+   "aliases": [
+    "olympique lyon"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "marseille",
+   "rs": "Marseille",
+   "wiki": "Olympique de Marseille",
+   "en": "Marseille",
+   "tm": 244,
+   "name": "Marseille",
+   "aliases": [
+    "olympique marseille"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "monaco",
+   "rs": "Monaco",
+   "wiki": "AS Monaco FC",
+   "en": "Monaco",
+   "tm": 162,
+   "name": "Monaco",
+   "aliases": [
+    "as monaco"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "nice",
+   "rs": "Nice",
+   "wiki": "OGC Nice",
+   "en": "Nice",
+   "tm": 417,
+   "name": "Nice",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "paris-fc",
+   "rs": "Paris FC",
+   "wiki": "Paris FC",
+   "en": "Paris FC",
+   "tm": 10004,
+   "name": "Paris FC",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "psg",
+   "rs": "Paris Saint-Germain",
+   "wiki": "Paris Saint-Germain FC",
+   "en": "Paris Saint-Germain",
+   "tm": 583,
+   "name": "Paris Saint-Germain",
+   "aliases": [
+    "paris sg",
+    "psg"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "rennes",
+   "rs": "Rennes",
+   "wiki": "Stade Rennais FC",
+   "en": "Rennes",
+   "tm": 273,
+   "name": "Rennes",
+   "aliases": [
+    "stade rennais"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "strasbourg",
+   "rs": "Strasbourg",
+   "wiki": "RC Strasbourg Alsace",
+   "en": "Strasbourg",
+   "tm": 667,
+   "name": "Strasbourg",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "toulouse",
+   "rs": "Toulouse",
+   "wiki": "Toulouse FC",
+   "en": "Toulouse",
+   "tm": 415,
+   "name": "Toulouse",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "troyes",
+   "rs": "Troyes",
+   "wiki": "ES Troyes AC",
+   "en": "Troyes",
+   "tm": 1095,
+   "name": "Troyes",
+   "aliases": [
+    "estac troyes"
+   ],
+   "reserves": []
+  }
+ ]
+}

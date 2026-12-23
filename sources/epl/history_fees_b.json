@@ -1,0 +1,1623 @@
+[
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": false,
+  "player": "Brice Samba",
+  "other": "Lens",
+  "v": 5.0,
+  "lo": null,
+  "hi": 5.23,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. €5m according to L'Equipe; Sports Mole lists £4.5m.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. 5 מיליון אירו לפי L'Equipe; ב-Sports Mole מופיעים 4.5 מיליון ליש\"ט."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest transfer agreement struck over £4.3m deal",
+    "publisher": "Nottingham Post (inkl)",
+    "url": "https://www.inkl.com/news/nottingham-forest-transfer-agreement-struck-over-4-3m-deal",
+    "date": null
+   },
+   {
+    "title": "Nottingham Forest: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/transfer-talk/feature/nottingham-forest-transfer-ins-and-outs-summer-2022_485309.html",
+    "date": "2022-06-01"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2020-21",
+  "in": true,
+  "player": "Loïc Mbe Soh",
+  "other": "Paris SG B",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. One source, from a later article.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מקור אחד, מכתבה מאוחרת יותר."
+  },
+  "src": [
+   {
+    "title": "Player reveals Nottingham Forest move was a 'risky gamble'",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/player-reveals-nottingham-forest-move-risky-gamble-leaving-former-club-like-heartbreak/",
+    "date": "2024-03-08"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": true,
+  "player": "Kjell Scherpen",
+  "other": "Ajax",
+  "v": 5.0,
+  "lo": null,
+  "hi": 5.28,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. €5m according to De Telegraaf and VI; Sports Mole lists £4.5m.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. 5 מיליון אירו לפי De Telegraaf ו-VI; ב-Sports Mole מופיעים 4.5 מיליון ליש\"ט."
+  },
+  "src": [
+   {
+    "title": "Telegraaf en VI: Scherpen voor vijf miljoen euro op weg naar Premier League",
+    "publisher": "Voetbalprimeur",
+    "url": "https://www.voetbalprimeur.nl/nieuws/982127/telegraaf-en-vi-scherpen-voor-vijf-miljoen-euro-op-weg-naar-premier-league.html",
+    "date": null
+   },
+   {
+    "title": "Brighton & Hove Albion: Transfer ins and outs - Summer 2021",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/transfer-talk/feature/brighton--hove-albion-transfer-ins-and-outs-summer-2021_449868.html",
+    "date": "2021-06-02"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2023-24",
+  "in": true,
+  "player": "Odysseas Vlachodimos",
+  "other": "Benfica",
+  "v": 9.0,
+  "lo": null,
+  "hi": null,
+  "orig": "£7.7m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £7.7m at the ECB rate of 2023-09-01 (0.85538).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £7.7 מיליון לפי שער הבנק המרכזי האירופי מ-2023-09-01 (0.85538)."
+  },
+  "src": [
+   {
+    "title": "Odysseas Vlachodimos: Nottingham Forest's new goalkeeper set to fulfil Premier League dream after Benfica exit",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11096/12955355/odysseas-vlachodimos-nottingham-forest-s-new-goalkeeper-set-to-fulfil-premier-league-dream-after-benfica-exit",
+    "date": null
+   },
+   {
+    "title": "Nottingham Forest's 2023 summer transfer window - summary, analysis, rating",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/transfer-talk/feature/nottingham-forests-2023-summer-transfer-window-summary-analysis-rating_523251.html",
+    "date": "2023-09-05"
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2023-24",
+  "in": false,
+  "player": "Alex Telles",
+  "other": "Al-Nassr",
+  "v": 4.63,
+  "lo": null,
+  "hi": 10.0,
+  "orig": "£4m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Add-ons possible. Sports Mole wrote about €10m. £4m at the ECB rate of 2023-07-24 (0.8635).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. ייתכנו בונוסים. ב-Sports Mole נכתב על כ-10 מיליון אירו. £4 מיליון לפי שער הבנק המרכזי האירופי מ-2023-07-24 (0.8635)."
+  },
+  "src": [
+   {
+    "title": "Man United, Telles nears £4m Al Nassr move - sources",
+    "publisher": "ESPN",
+    "url": "https://africa.espn.com/football/story/_/id/38047297/man-united-telles-nears-4m-al-nassr-move-sources",
+    "date": null
+   },
+   {
+    "title": "Manchester United sell defender Alex Telles to Al-Nassr",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/manchester-united-sell-defender-alex-telles-to-al-nassr_519310.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "man-city",
+  "season": "2020-21",
+  "in": true,
+  "player": "Issa Kaboré",
+  "other": "KV Mechelen",
+  "v": 4.43,
+  "lo": null,
+  "hi": null,
+  "orig": "£4m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £4m at the ECB rate of 2020-07-29 (0.90385).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £4 מיליון לפי שער הבנק המרכזי האירופי מ-2020-07-29 (0.90385)."
+  },
+  "src": [
+   {
+    "title": "Club already looking to buy newly acquired Manchester City player",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/club-already-looking-buy-newly-acquired-manchester-city-player-belief-e5m-enough/",
+    "date": "2020-11-13"
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2024-25",
+  "in": false,
+  "player": "Marc Roca",
+  "other": "Real Betis",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. €4.5m according to Estadio Deportivo; Sports Mole lists £3.9m, close to the same sum.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. 4.5 מיליון אירו לפי Estadio Deportivo; ב-Sports Mole מופיעים 3.9 מיליון ליש\"ט, סכום דומה."
+  },
+  "src": [
+   {
+    "title": "Fee & contract: Real Betis sign Marc Roca from Leeds United on permanent transfer",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/fee-contract-real-betis-sign-183300859.html",
+    "date": null
+   },
+   {
+    "title": "Leeds transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/feature/leeds-transfer-ins-and-outs-summer-2024_546142.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2024-25",
+  "in": false,
+  "player": "Charlie Cresswell",
+  "other": "Toulouse",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "orig": "£3.8m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £3.8m at the ECB rate of 2024-07-08 (0.8441).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £3.8 מיליון לפי שער הבנק המרכזי האירופי מ-2024-07-08 (0.8441)."
+  },
+  "src": [
+   {
+    "title": "Gray, Rodon, Cresswell and Summerville - Elland Road transfers update",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/gray-rodon-cresswell-summerville-elland-121316808.html",
+    "date": null
+   },
+   {
+    "title": "Leeds transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/feature/leeds-transfer-ins-and-outs-summer-2024_546142.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "leeds",
+  "season": "2022-23",
+  "in": true,
+  "player": "Wilfried Gnonto",
+  "other": "FC Zürich",
+  "v": 4.74,
+  "lo": 4.39,
+  "hi": null,
+  "orig": "£4.1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The Daily Mail wrote £3.8m, quoted by HITC. £4.1m at the ECB rate of 2022-09-01 (0.86473).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. ב-Daily Mail נכתב 3.8 מיליון ליש\"ט, לפי HITC. £4.1 מיליון לפי שער הבנק המרכזי האירופי מ-2022-09-01 (0.86473)."
+  },
+  "src": [
+   {
+    "title": "Leeds United: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/feature/leeds-united-transfer-ins-and-outs-summer-2022_485278.html",
+    "date": "2022-06-01"
+   },
+   {
+    "title": "Brenden Aaronson 1st, Luis Sinisterra 4th: all 9 Leeds done deals ranked",
+    "publisher": "HITC",
+    "url": "https://www.hitc.com/brenden-aaronson-1st-luis-sinisterra-4th-all-9-leeds-done-deals-ranked/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2022-23",
+  "in": true,
+  "player": "Allahyar Sayyadmanesh",
+  "other": "Fenerbahçe",
+  "v": 4.78,
+  "lo": null,
+  "hi": 5.24,
+  "orig": "£4.1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Another list has £4.5m. £4.1m at the ECB rate of 2022-06-30 (0.8582).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. ברשימה אחרת מופיעים 4.5 מיליון ליש\"ט. £4.1 מיליון לפי שער הבנק המרכזי האירופי מ-2022-06-30 (0.8582)."
+  },
+  "src": [
+   {
+    "title": "Hull City: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-city-transfer-ins-and-outs-summer-2022_485304.html",
+    "date": "2022-06-01"
+   },
+   {
+    "title": "Every Hull City transfer under ...",
+    "publisher": "Yahoo Sports UK",
+    "url": "https://uk.sports.yahoo.com/news/every-hull-city-transfer-under-050000568.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2022-23",
+  "in": true,
+  "player": "Doğukan Sinik",
+  "other": "Antalyaspor",
+  "v": 4.66,
+  "lo": null,
+  "hi": null,
+  "orig": "£4m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. One source; other lists say undisclosed. £4m at the ECB rate of 2022-06-30 (0.8582).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מקור אחד; ברשימות אחרות הסכום לא פורסם. £4 מיליון לפי שער הבנק המרכזי האירופי מ-2022-06-30 (0.8582)."
+  },
+  "src": [
+   {
+    "title": "Every Hull City transfer under ...",
+    "publisher": "Yahoo Sports UK",
+    "url": "https://uk.sports.yahoo.com/news/every-hull-city-transfer-under-050000568.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2022-23",
+  "in": true,
+  "player": "Ozan Tufan",
+  "other": "Fenerbahçe",
+  "v": 3.5,
+  "lo": null,
+  "hi": 4.66,
+  "orig": "£3m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. A later article says about £4m. £3m at the ECB rate of 2022-06-30 (0.8582).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. בכתבה מאוחרת יותר נכתב כ-4 מיליון ליש\"ט. £3 מיליון לפי שער הבנק המרכזי האירופי מ-2022-06-30 (0.8582)."
+  },
+  "src": [
+   {
+    "title": "Every Hull City transfer under ...",
+    "publisher": "Yahoo Sports UK",
+    "url": "https://uk.sports.yahoo.com/news/every-hull-city-transfer-under-050000568.html",
+    "date": null
+   },
+   {
+    "title": "Ozan Tufan sale adds to Hull City's huge summer transfer task",
+    "publisher": "Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ozan-tufan-sale-adds-hull-083335850.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "bournemouth",
+  "season": "2021-22",
+  "in": true,
+  "player": "Kieffer Moore",
+  "other": "Cardiff",
+  "v": 4.21,
+  "lo": null,
+  "hi": 6.01,
+  "orig": "£3.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Base fee; up to £5m with add-ons, and promotion brought Cardiff about £1m of them. £3.5m at the ECB rate of 2022-01-31 (0.83153).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. סכום בסיס; עד 5 מיליון ליש\"ט עם בונוסים, ומתוכם כמיליון שולמו לקרדיף אחרי העלייה. £3.5 מיליון לפי שער הבנק המרכזי האירופי מ-2022-01-31 (0.83153)."
+  },
+  "src": [
+   {
+    "title": "Cardiff City land bumper cash boost after Bournemouth promotion",
+    "publisher": "WalesOnline (inkl)",
+    "url": "https://inkl.com/news/cardiff-city-land-bumper-cash-boost-after-bournemouth-promotion-as-kieffer-moore-dedicates-award-to-grandfather",
+    "date": null
+   },
+   {
+    "title": "Kieffer Moore to undergo Bournemouth medical ahead of £5m switch from Cardiff City",
+    "publisher": "WalesOnline (inkl)",
+    "url": "https://inkl.com/news/kieffer-moore-to-undergo-bournemouth-medical-ahead-of-5m-switch-from-cardiff-city",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Hwang Ui-jo",
+  "other": "G. Bordeaux",
+  "v": 4.18,
+  "lo": null,
+  "hi": null,
+  "orig": "£3.6m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £3.6m at the ECB rate of 2022-08-31 (0.86035).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £3.6 מיליון לפי שער הבנק המרכזי האירופי מ-2022-08-31 (0.86035)."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/transfer-talk/feature/nottingham-forest-transfer-ins-and-outs-summer-2022_485309.html",
+    "date": "2022-06-01"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2020-21",
+  "in": true,
+  "player": "Andi Zeqiri",
+  "other": "Lausanne-Sport",
+  "v": 3.86,
+  "lo": null,
+  "hi": null,
+  "orig": "£3.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £3.5m at the ECB rate of 2020-10-01 (0.90723).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £3.5 מיליון לפי שער הבנק המרכזי האירופי מ-2020-10-01 (0.90723)."
+  },
+  "src": [
+   {
+    "title": "Brighton sign striker Andi Zeqiri for £3.5 million",
+    "publisher": "We Are Brighton",
+    "url": "https://www.wearebrighton.com/newsopinion/?p=2744",
+    "date": "2020-10-01"
+   },
+   {
+    "title": "Brighton and Hove Albion sell striker to top-flight Belgian side",
+    "publisher": "Brighton and Hove News",
+    "url": "https://www.brightonandhovenews.org/2023/09/05/brighton-and-hove-albion-sell-striker-to-top-flight-belgian-side",
+    "date": "2023-09-05"
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2024-25",
+  "in": false,
+  "player": "Morgan Sanson",
+  "other": "Nice",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The purchase clause of the loan, which was used, according to L'Equipe. Announced in May 2024, in force from July 2024.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. סעיף הרכישה בהשאלה, שמומש, לפי L'Equipe. הוכרז במאי 2024, בתוקף מיולי 2024."
+  },
+  "src": [
+   {
+    "title": "OGC Nice : Sanson transféré définitivement",
+    "publisher": "Orange Sports",
+    "url": "https://sports.orange.fr/football/ligue-1/nice/article/ogc-nice-sanson-transfere-definitivement-CNT000002dRGpm.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2024-25",
+  "in": true,
+  "player": "Milan Aleksić",
+  "other": "Radnicki 1923",
+  "v": 3.45,
+  "lo": null,
+  "hi": 3.57,
+  "orig": "£2.9m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Radnicki's sporting director spoke of about 3 million, as reported by HITC. £2.9m at the ECB rate of 2024-08-30 (0.8412).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. המנהל המקצועי של רדניצ'קי דיבר על כ-3 מיליון, לפי HITC. £2.9 מיליון לפי שער הבנק המרכזי האירופי מ-2024-08-30 (0.8412)."
+  },
+  "src": [
+   {
+    "title": "Sunderland transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/sunderland/transfer-talk/feature/sunderland-transfer-ins-and-outs-summer-2024_546282.html",
+    "date": "2024-06-22"
+   },
+   {
+    "title": "Director lauds historic £3m Sunderland deal as Black Cats land phenomenal talent",
+    "publisher": "HITC",
+    "url": "https://www.hitc.com/director-lauds-historic-3m-sunderland-deal-as-black-cats-land-phenomenal-talent/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2021-22",
+  "in": false,
+  "player": "Björn Engels",
+  "other": "Royal Antwerp",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. One source, a fan history site. The move was announced in June 2021.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מקור אחד, אתר היסטוריה של אוהדים. המעבר הוכרז ביוני 2021."
+  },
+  "src": [
+   {
+    "title": "Björn Engels",
+    "publisher": "Aston Villa history site (avfchistory.co.uk)",
+    "url": "https://www.avfchistory.co.uk/aston-villa/reserve/bj%C3%B6rn-engels",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2020-21",
+  "in": true,
+  "player": "Scott McKenna",
+  "other": "Aberdeen FC",
+  "v": 3.26,
+  "lo": null,
+  "hi": 5.44,
+  "orig": "£3m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Up to £5m with add-ons; £1.75m of them was paid later. £3m at the ECB rate of 2020-09-23 (0.91885).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. עד 5 מיליון ליש\"ט עם בונוסים; 1.75 מיליון מהם שולמו בהמשך. £3 מיליון לפי שער הבנק המרכזי האירופי מ-2020-09-23 (0.91885)."
+  },
+  "src": [
+   {
+    "title": "Scott McKenna: Aberdeen defender having Nottingham Forest medical after fee agreed",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11065/12077806/scott-mckenna-aberdeen-defender-having-nottingham-forest-medical-after-fee-agreed",
+    "date": null
+   },
+   {
+    "title": "Exclusive: Former Aberdeen defender Scott McKenna says £1.75m boost payback to Dons",
+    "publisher": "Press and Journal",
+    "url": "https://www.pressandjournal.co.uk/fp/sport/football/aberdeen-fc/6391977/exclusive-former-aberdeen-defender-scott-mckenna-says-1-75m-boost-payback-to-dons/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "arsenal",
+  "season": "2022-23",
+  "in": false,
+  "player": "Konstantinos Mavropanos",
+  "other": "Stuttgart",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The purchase clause after a loan. Announced in May 2022 for the summer.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. סעיף הרכישה אחרי השאלה. הוכרז במאי 2022 לקראת הקיץ."
+  },
+  "src": [
+   {
+    "title": "Vertrag bis 2025: VfB Stuttgart verpflichtet Mavropanos fest!",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/konstantinos-mavropanos_18854/vertrag-bis-2025-vfb-stuttgart-verpflichtet-mavropanos-fest-321099/",
+    "date": "2022-05-19"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": true,
+  "player": "Kaoru Mitoma",
+  "other": "Kawasaki Front.",
+  "v": 3.19,
+  "lo": null,
+  "hi": null,
+  "orig": "£2.7m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £2.7m at the ECB rate of 2021-08-10 (0.84568).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £2.7 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-10 (0.84568)."
+  },
+  "src": [
+   {
+    "title": "Brighton & Hove Albion: Transfer ins and outs - Summer 2021",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/transfer-talk/feature/brighton--hove-albion-transfer-ins-and-outs-summer-2021_449868.html",
+    "date": "2021-06-02"
+   }
+  ]
+ },
+ {
+  "club": "bournemouth",
+  "season": "2021-22",
+  "in": true,
+  "player": "Ryan Christie",
+  "other": "Celtic",
+  "v": 2.91,
+  "lo": null,
+  "hi": null,
+  "orig": "£2.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £2.5m at the ECB rate of 2021-08-31 (0.85875).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £2.5 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-31 (0.85875)."
+  },
+  "src": [
+   {
+    "title": "Transfer news: Celtic's Ryan Christie joins Bournemouth",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11743/12395778/transfer-news-celtics-ryan-christie-joins-bournemouth",
+    "date": "2021-09-01"
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2023-24",
+  "in": false,
+  "player": "Marvelous Nakamba",
+  "other": "Luton",
+  "v": 2.9,
+  "lo": null,
+  "hi": null,
+  "orig": "£2.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £2.5m at the ECB rate of 2023-07-24 (0.8635).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £2.5 מיליון לפי שער הבנק המרכזי האירופי מ-2023-07-24 (0.8635)."
+  },
+  "src": [
+   {
+    "title": "Aston Villa: Transfer ins and outs - Summer 2023",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/feature/aston-villa-transfer-ins-and-outs-summer-2023_515140.html",
+    "date": "2023-06-01"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2023-24",
+  "in": false,
+  "player": "Andi Zeqiri",
+  "other": "Genk",
+  "v": 2.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים."
+  },
+  "src": [
+   {
+    "title": "\"There were many clubs\" - Player on multitude of choices to leave Brighton in summer",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/many-clubs-player-multitude-choices-leave-brighton-summer/",
+    "date": "2023-09-21"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Willy Boly",
+  "other": "Wolves",
+  "v": 2.66,
+  "lo": null,
+  "hi": null,
+  "orig": "£2.3m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £2.3m at the ECB rate of 2022-09-01 (0.86473).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £2.3 מיליון לפי שער הבנק המרכזי האירופי מ-2022-09-01 (0.86473)."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/transfer-talk/feature/nottingham-forest-transfer-ins-and-outs-summer-2022_485309.html",
+    "date": "2022-06-01"
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2022-23",
+  "in": false,
+  "player": "Anwar El Ghazi",
+  "other": "PSV Eindhoven",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The sum the clubs had agreed just before the move.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. הסכום שעליו סיכמו המועדונים רגע לפני המעבר."
+  },
+  "src": [
+   {
+    "title": "'El Ghazi nog geen PSV'er: aanvaller moet water bij de wijn doen'",
+    "publisher": "FCUpdate",
+    "url": "https://www.fcupdate.nl/voetbalnieuws/2022/08/el-ghazi-nog-geen-psv-er-aanvaller-moet-water-bij-de-wijn-doen",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Harry Toffolo",
+  "other": "Huddersfield",
+  "v": 2.59,
+  "lo": null,
+  "hi": null,
+  "orig": "£2.2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £2.2m at the ECB rate of 2022-07-25 (0.84813).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £2.2 מיליון לפי שער הבנק המרכזי האירופי מ-2022-07-25 (0.84813)."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/transfer-talk/feature/nottingham-forest-transfer-ins-and-outs-summer-2022_485309.html",
+    "date": "2022-06-01"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2023-24",
+  "in": false,
+  "player": "Allahyar Sayyadmanesh",
+  "other": "KVC Westerlo",
+  "v": 2.34,
+  "lo": null,
+  "hi": null,
+  "orig": "£2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £2m at the ECB rate of 2024-01-31 (0.85435).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £2 מיליון לפי שער הבנק המרכזי האירופי מ-2024-01-31 (0.85435)."
+  },
+  "src": [
+   {
+    "title": "Hull City: Transfer ins and outs - January 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-city-transfer-ins-and-outs-january-2024_532579.html",
+    "date": "2024-01-01"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Felipe",
+  "other": "Atlético Madrid",
+  "v": 2.27,
+  "lo": null,
+  "hi": null,
+  "orig": "£2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £2m at the ECB rate of 2023-01-31 (0.88073).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £2 מיליון לפי שער הבנק המרכזי האירופי מ-2023-01-31 (0.88073)."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest complete deadline day transfer",
+    "publisher": "Nottingham Post (inkl)",
+    "url": "https://www.inkl.com/news/nottingham-forest-complete-deadline-day-transfer",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2021-22",
+  "in": true,
+  "player": "Braian Ojeda",
+  "other": "Olimpia",
+  "v": 2.33,
+  "lo": null,
+  "hi": null,
+  "orig": "£2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. A report from before the signing. £2m at the ECB rate of 2021-08-31 (0.85875).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. דיווח מלפני החתימה. £2 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-31 (0.85875)."
+  },
+  "src": [
+   {
+    "title": "'It's on track': Agent confirms £2m man is set for Nottingham Forest move",
+    "publisher": "HITC",
+    "url": "https://www.hitc.com/its-on-track-agent-confirms-2m-man-is-set-for-nottingham-forest-move/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "aston-villa",
+  "season": "2023-24",
+  "in": false,
+  "player": "Keinan Davis",
+  "other": "Udinese",
+  "v": 2.34,
+  "lo": null,
+  "hi": null,
+  "orig": "£2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £2m at the ECB rate of 2023-09-01 (0.85538).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £2 מיליון לפי שער הבנק המרכזי האירופי מ-2023-09-01 (0.85538)."
+  },
+  "src": [
+   {
+    "title": "Keinan Davis exit from Aston Villa all but done as millions agreed",
+    "publisher": "Aston Villa News",
+    "url": "https://www.astonvillanews.co.uk/match/keinan-davis-exit-from-aston-villa-all-but-done-as-millions-agreed",
+    "date": "2023-09-01"
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2023-24",
+  "in": true,
+  "player": "Jenson Seelt",
+  "other": "PSV U21",
+  "v": 2.33,
+  "lo": null,
+  "hi": null,
+  "orig": "£2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. One list of the window calls the move free. £2m at the ECB rate of 2023-06-26 (0.85878).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. ברשימה אחת של החלון המעבר מופיע כחופשי. £2 מיליון לפי שער הבנק המרכזי האירופי מ-2023-06-26 (0.85878)."
+  },
+  "src": [
+   {
+    "title": "Jenson Seelt a 'really good signing for Sunderland,' says Mike Dodds",
+    "publisher": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/sunderland/news/jenson-seelt-a-really-good-signing-for-sunderland-says-mike-dodds",
+    "date": "2023-12-14"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2024-25",
+  "in": false,
+  "player": "Ozan Tufan",
+  "other": "Trabzonspor",
+  "v": 2.01,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.7m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1.7m at the ECB rate of 2024-07-08 (0.8441).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1.7 מיליון לפי שער הבנק המרכזי האירופי מ-2024-07-08 (0.8441)."
+  },
+  "src": [
+   {
+    "title": "Hull transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-transfer-ins-and-outs-summer-2024_546141.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2024-25",
+  "in": true,
+  "player": "Eliot Matazo",
+  "other": "Monaco",
+  "v": 2.0,
+  "lo": null,
+  "hi": 2.5,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. L'Equipe wrote between €2m and €2.5m.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. ב-L'Equipe נכתב בין 2 ל-2.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Hull City reach agreement with Monaco",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/hull-city-reach-agreement-monaco-185400324.html",
+    "date": null
+   },
+   {
+    "title": "Hull City preparing €2 million offer",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/hull-city-preparing-2-million-125800337.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2023-24",
+  "in": true,
+  "player": "Ivor Pandur",
+  "other": "Fortuna Sittard",
+  "v": 1.99,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.7m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1.7m at the ECB rate of 2024-01-31 (0.85435).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1.7 מיליון לפי שער הבנק המרכזי האירופי מ-2024-01-31 (0.85435)."
+  },
+  "src": [
+   {
+    "title": "Hull City: Transfer ins and outs - January 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-city-transfer-ins-and-outs-january-2024_532579.html",
+    "date": "2024-01-01"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2020-21",
+  "in": false,
+  "player": "Leo Lopes",
+  "other": "Cercle Brugge",
+  "v": 1.64,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. According to Hull Live. £1.5m at the ECB rate of 2020-09-10 (0.9159).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. לפי Hull Live. £1.5 מיליון לפי שער הבנק המרכזי האירופי מ-2020-09-10 (0.9159)."
+  },
+  "src": [
+   {
+    "title": "Ex-Wigan Athletic midfielder leaves Hull City to join Belgian club",
+    "publisher": "The72",
+    "url": "https://the72.co.uk/191454/ex-wigan-athletic-midfielder-leaves-hull-city-to-join-belgian-club/",
+    "date": "2020-09-11"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jan Paul van Hecke",
+  "other": "NAC Breda",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a later article.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מכתבה מאוחרת יותר."
+  },
+  "src": [
+   {
+    "title": "Spurs-transfer Van Hecke levert NAC Breda alsnog recordbedrag op",
+    "publisher": "Voetbal International",
+    "url": "https://www.vi.nl/nieuws/spurs-transfer-van-hecke-levert-nac-breda-alsnog-recordbedrag-op",
+    "date": "2026-06-16"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2024-25",
+  "in": false,
+  "player": "Remo Freuler",
+  "other": "Bologna",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The purchase clause of the loan, met in February 2024.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. סעיף הרכישה בהשאלה, שהופעל בפברואר 2024."
+  },
+  "src": [
+   {
+    "title": "Freuler è un giocatore del Bologna: scattato l'obbligo di riscatto dal Nottingham Forest",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/freuler-e-un-giocatore-del-bologna-scattato-l-obbligo-di-riscatto-dal-nottingham-forest-1931191",
+    "date": "2024-02-04"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2023-24",
+  "in": false,
+  "player": "Reda Khadra",
+  "other": "Stade Reims",
+  "v": 1.96,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.7m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £1.7m at the ECB rate of 2023-07-21 (0.86706).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £1.7 מיליון לפי שער הבנק המרכזי האירופי מ-2023-07-21 (0.86706)."
+  },
+  "src": [
+   {
+    "title": "Reda Khadra joins Stade De Reims for £1.7m",
+    "publisher": "We Are Brighton",
+    "url": "https://www.wearebrighton.com/newsopinion/?p=6655",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2021-22",
+  "in": true,
+  "player": "Sam Surridge",
+  "other": "Stoke City",
+  "v": 2.65,
+  "lo": 2.41,
+  "hi": null,
+  "orig": "£2.2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £2.2m at the ECB rate of 2022-01-31 (0.83153).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £2.2 מיליון לפי שער הבנק המרכזי האירופי מ-2022-01-31 (0.83153)."
+  },
+  "src": [
+   {
+    "title": "Sam Surridge",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sam_Surridge",
+    "date": null
+   },
+   {
+    "title": "Nottingham Forest agree £2m transfer as part of late triple deadline day plan",
+    "publisher": "Nottingham Post (inkl)",
+    "url": "https://inkl.com/news/nottingham-forest-agree-2m-transfer-as-part-of-late-triple-deadline-day-plan",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2023-24",
+  "in": true,
+  "player": "Romaine Mundle",
+  "other": "Standard Liège",
+  "v": 2.0,
+  "lo": 1.76,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. €2m with bonuses, according to Sacha Tavolieri; Sports Mole lists £1.5m.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. 2 מיליון אירו כולל בונוסים, לפי סשה טבוליירי; ב-Sports Mole מופיעים 1.5 מיליון ליש\"ט."
+  },
+  "src": [
+   {
+    "title": "Sunderland finally strike cheap deal to sign player, selling club will keep percentage of future profit",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/sunderland-finally-strike-cheap-deal-sign-player-selling-club-will-keep-percentage-future-profit",
+    "date": null
+   },
+   {
+    "title": "Sunderland: Transfer ins and outs - January 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/sunderland/transfer-talk/feature/sunderland-transfer-ins-and-outs-january-2024_532596.html",
+    "date": "2024-01-01"
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2024-25",
+  "in": true,
+  "player": "Ayden Heaven",
+  "other": "Arsenal U21",
+  "v": 1.2,
+  "lo": null,
+  "hi": null,
+  "orig": "£1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Compensation, reported as more than £1m. £1m at the ECB rate of 2025-02-03 (0.83136).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. דמי פיצוי, לפי הדיווח יותר ממיליון ליש\"ט. £1 מיליון לפי שער הבנק המרכזי האירופי מ-2025-02-03 (0.83136)."
+  },
+  "src": [
+   {
+    "title": "Ayden Heaven: Man Utd, Arsenal and the transfer fee",
+    "publisher": "SPORTbible",
+    "url": "https://www.sportbible.com/football/football-news/man-utd/ayden-heaven-man-utd-arsenal-transfer-fee-440666-20251227",
+    "date": "2025-12-27"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2023-24",
+  "in": false,
+  "player": "Benjamin Tetteh",
+  "other": "FC Metz",
+  "v": 1.8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. According to Sacha Tavolieri.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. לפי סשה טבוליירי."
+  },
+  "src": [
+   {
+    "title": "'Done deal' - Hull City on verge of receiving nice sum for player",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/done-deal-hull-city-verge-receiving-nice-sum-player-already-travelled-sign-3-year-deal",
+    "date": "2023-08-09"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": false,
+  "player": "Percy Tau",
+  "other": "Al Ahly",
+  "v": 1.87,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.6m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £1.6m at the ECB rate of 2021-08-26 (0.85718).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £1.6 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-26 (0.85718)."
+  },
+  "src": [
+   {
+    "title": "Brighton and Hove Albion finally throw in the Tau",
+    "publisher": "Brighton and Hove News",
+    "url": "https://www.brightonandhovenews.org/2021/08/26/brighton-and-hove-albion-finally-throw-in-the-tau-2/",
+    "date": "2021-08-26"
+   }
+  ]
+ },
+ {
+  "club": "arsenal",
+  "season": "2021-22",
+  "in": true,
+  "player": "Auston Trusty",
+  "other": "Colorado",
+  "v": 1.79,
+  "lo": null,
+  "hi": null,
+  "orig": "$2m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. According to The Athletic. $2m at the ECB rate of 2022-01-31 (1.1156).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. לפי The Athletic. $2 מיליון לפי שער הבנק המרכזי האירופי מ-2022-01-31 (1.1156)."
+  },
+  "src": [
+   {
+    "title": "Media's Auston Trusty moves to Birmingham City on loan from Arsenal",
+    "publisher": "Philadelphia Inquirer",
+    "url": "https://www.inquirer.com/soccer/auston-trusty-birmingham-city-arsenal-loan-20220715.html",
+    "date": "2022-07-15"
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2023-24",
+  "in": true,
+  "player": "Jobe Bellingham",
+  "other": "Birmingham",
+  "v": 3.51,
+  "lo": null,
+  "hi": null,
+  "orig": "£3m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The sum reported by Fabrizio Romano before the signing. £3m at the ECB rate of 2023-06-14 (0.85455).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. הסכום שעליו דיווח פבריציו רומאנו לפני החתימה. £3 מיליון לפי שער הבנק המרכזי האירופי מ-2023-06-14 (0.85455)."
+  },
+  "src": [
+   {
+    "title": "Jobe Bellingham set for $3.7 million move to Sunderland",
+    "publisher": "World Soccer Talk",
+    "url": "https://worldsoccertalk.com/news/jobe-bellingham-set-for-3-7-million-move-to-sunderland-20230518-WST-433385.html",
+    "date": "2023-05-18"
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2022-23",
+  "in": false,
+  "player": "Tahith Chong",
+  "other": "Birmingham",
+  "v": 1.73,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £1.5m at the ECB rate of 2022-09-01 (0.86473).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £1.5 מיליון לפי שער הבנק המרכזי האירופי מ-2022-09-01 (0.86473)."
+  },
+  "src": [
+   {
+    "title": "Manchester United complete Tahith Chong transfer to Birmingham City",
+    "publisher": "Manchester Evening News (inkl)",
+    "url": "https://www.inkl.com/news/manchester-united-complete-tahith-chong-transfer-to-birmingham-city",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2023-24",
+  "in": true,
+  "player": "Jack Taylor",
+  "other": "Peterborough",
+  "v": 1.75,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1.5m at the ECB rate of 2023-06-26 (0.85878).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1.5 מיליון לפי שער הבנק המרכזי האירופי מ-2023-06-26 (0.85878)."
+  },
+  "src": [
+   {
+    "title": "Ipswich Town: Transfer ins and outs - Summer 2023",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/ipswich-town/transfer-talk/feature/ipswich-town-transfer-ins-and-outs-summer-2023_515169.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2023-24",
+  "in": true,
+  "player": "George Hirst",
+  "other": "Leicester",
+  "v": 1.75,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1.5m at the ECB rate of 2023-06-26 (0.85878).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1.5 מיליון לפי שער הבנק המרכזי האירופי מ-2023-06-26 (0.85878)."
+  },
+  "src": [
+   {
+    "title": "Ipswich Town: Transfer ins and outs - Summer 2023",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/ipswich-town/transfer-talk/feature/ipswich-town-transfer-ins-and-outs-summer-2023_515169.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2020-21",
+  "in": false,
+  "player": "Timothy Fosu-Mensah",
+  "other": "B. Leverkusen",
+  "v": 2.02,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.8m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1.8m at the ECB rate of 2021-01-13 (0.88983).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1.8 מיליון לפי שער הבנק המרכזי האירופי מ-2021-01-13 (0.88983)."
+  },
+  "src": [
+   {
+    "title": "Manchester United: Transfer ins and outs - January 2021",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/feature/man-united-transfer-ins-and-outs-january-2021_428670.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2021-22",
+  "in": false,
+  "player": "Flynn Downes",
+  "other": "Swansea",
+  "v": 1.77,
+  "lo": 1.18,
+  "hi": 2.36,
+  "orig": "£1.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Could rise to £2m; the BBC wrote more than £1m. £1.5m at the ECB rate of 2021-08-10 (0.84568).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. יכול לעלות ל-2 מיליון ליש\"ט; ב-BBC נכתב יותר ממיליון. £1.5 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-10 (0.84568)."
+  },
+  "src": [
+   {
+    "title": "Swansea swoop for ITFC midfielder Downes",
+    "publisher": "East Anglian Daily Times",
+    "url": "https://www.eadt.co.uk/sport/ipswich-town/swansea-swoop-for-itfc-midfielder-downes-8217032",
+    "date": null
+   },
+   {
+    "title": "Downes fee more than £1m",
+    "publisher": "TWTD",
+    "url": "https://www.twtd.co.uk/ipswich-town-news/40785/downes-fee-more-than-1m",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "bournemouth",
+  "season": "2021-22",
+  "in": true,
+  "player": "Jamal Lowe",
+  "other": "Swansea",
+  "v": 1.75,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.5m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £1.5m at the ECB rate of 2021-08-31 (0.85875).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £1.5 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-31 (0.85875)."
+  },
+  "src": [
+   {
+    "title": "Bournemouth Complete Signing of Jamal Lowe With Ryan Christie Close",
+    "publisher": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/2021/08/31/bournemouth-jamal-lowe-ryan-christie/",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2024-25",
+  "in": true,
+  "player": "Ahmed Abdullahi",
+  "other": "Jong KAA Gent",
+  "v": 1.55,
+  "lo": null,
+  "hi": null,
+  "orig": "£1.3m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1.3m at the ECB rate of 2024-08-30 (0.8412).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1.3 מיליון לפי שער הבנק המרכזי האירופי מ-2024-08-30 (0.8412)."
+  },
+  "src": [
+   {
+    "title": "Sunderland transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/sunderland/transfer-talk/feature/sunderland-transfer-ins-and-outs-summer-2024_546282.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "forest",
+  "season": "2024-25",
+  "in": true,
+  "player": "Eric da Silva Moreira",
+  "other": "St. Pauli",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. According to Sky Germany.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. לפי סקיי גרמניה."
+  },
+  "src": [
+   {
+    "title": "Eric da Silva Moreira verlässt St. Pauli in Richtung Nottingham",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/eric-da-silva-moreira_37088/eric-da-silva-moreira-verlaesst-st-pauli-in-richtung-nottingham-359058/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2024-25",
+  "in": false,
+  "player": "Jakub Moder",
+  "other": "Feyenoord",
+  "v": 1.75,
+  "lo": 1.5,
+  "hi": 3.55,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Reports say between €1.5m and €2m; the middle is shown. A local report says up to £3m.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. לפי הדיווחים בין 1.5 ל-2 מיליון אירו; מוצג האמצע. בדיווח מקומי נכתב עד 3 מיליון ליש\"ט."
+  },
+  "src": [
+   {
+    "title": "Feyenoord announce arrival of Polish midfielder Jakub Moder from Brighton",
+    "publisher": "Flashscore News",
+    "url": "https://www.flashscore.com/news/soccer-premier-league-feyenoord-announce-arrival-of-polish-midfielder-jakub-moder-from-brighton/Kbj30O2k",
+    "date": null
+   },
+   {
+    "title": "Jakub Moder is off in his Skoda - to Feyenoord",
+    "publisher": "Brighton and Hove News",
+    "url": "https://www.brightonandhovenews.org/2025/01/20/jakub-moder-is-off-in-his-skoda-to-feyenoord/",
+    "date": "2025-01-20"
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jewison Bennette",
+  "other": "Herediano",
+  "v": 1.3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a later article.",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מכתבה מאוחרת יותר."
+  },
+  "src": [
+   {
+    "title": "LNZ has signed Sunderland midfielder. The transfer fee is €500,000",
+    "publisher": "Dynamo.kiev.ua",
+    "url": "https://dynamo.kiev.ua/en/news/653692-lnz-has-signed-sunderland-midfielder-the-transfer-fee-is-500000-amp",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "tottenham",
+  "season": "2021-22",
+  "in": false,
+  "player": "Joe Hart",
+  "other": "Celtic",
+  "v": 1.17,
+  "lo": null,
+  "hi": null,
+  "orig": "£1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £1m at the ECB rate of 2021-08-03 (0.85355).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £1 מיליון לפי שער הבנק המרכזי האירופי מ-2021-08-03 (0.85355)."
+  },
+  "src": [
+   {
+    "title": "Celtic set to complete signing of Spurs goalkeeper Joe Hart",
+    "publisher": "STV News",
+    "url": "https://news.stv.tv/sport/celtic-set-to-complete-signing-of-spurs-goalkeeper-joe-hart",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2022-23",
+  "in": true,
+  "player": "Leif Davis",
+  "other": "Leeds",
+  "v": 1.06,
+  "lo": null,
+  "hi": 1.18,
+  "orig": "£0.9m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. The local press wrote of a seven-figure sum, so £1m or more. £0.9m at the ECB rate of 2022-07-25 (0.84813).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. בעיתונות המקומית נכתב על סכום בן שבע ספרות, כלומר מיליון ליש\"ט או יותר. £0.9 מיליון לפי שער הבנק המרכזי האירופי מ-2022-07-25 (0.84813)."
+  },
+  "src": [
+   {
+    "title": "Leeds United: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/feature/leeds-united-transfer-ins-and-outs-summer-2022_485278.html",
+    "date": "2022-06-01"
+   },
+   {
+    "title": "Town confirm Davis signing",
+    "publisher": "TWTD",
+    "url": "https://www.twtd.co.uk/ipswich-town-news/42987/town-confirm-davis-signing",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": false,
+  "player": "Viktor Gyökeres",
+  "other": "Coventry",
+  "v": 1.17,
+  "lo": null,
+  "hi": null,
+  "orig": "£1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. Just over £1m. £1m at the ECB rate of 2021-07-09 (0.85758).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מעט יותר ממיליון ליש\"ט. £1 מיליון לפי שער הבנק המרכזי האירופי מ-2021-07-09 (0.85758)."
+  },
+  "src": [
+   {
+    "title": "Viktor Gyokeres transfer: Coventry, Sporting",
+    "publisher": "Coventry Telegraph",
+    "url": "https://www.coventrytelegraph.net/sport/football/transfer-news/viktor-gyokeres-transfer-coventry-sporting-27282518",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "ipswich",
+  "season": "2023-24",
+  "in": true,
+  "player": "Ali Al-Hamadi",
+  "other": "AFC Wimbledon",
+  "v": 1.17,
+  "lo": null,
+  "hi": null,
+  "orig": "£1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1m at the ECB rate of 2024-01-31 (0.85435).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1 מיליון לפי שער הבנק המרכזי האירופי מ-2024-01-31 (0.85435)."
+  },
+  "src": [
+   {
+    "title": "Ipswich Town: Transfer ins and outs - January 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/ipswich-town/transfer-talk/feature/ipswich-town-transfer-ins-and-outs-january-2024_532580.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brentford",
+  "season": "2020-21",
+  "in": true,
+  "player": "Charlie Goode",
+  "other": "Northampton",
+  "v": 1.11,
+  "lo": null,
+  "hi": 1.66,
+  "orig": "£1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. More than £1m; another report says £1.5m. £1m at the ECB rate of 2020-08-19 (0.90345).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. יותר ממיליון ליש\"ט; בדיווח אחר נכתב 1.5 מיליון. £1 מיליון לפי שער הבנק המרכזי האירופי מ-2020-08-19 (0.90345)."
+  },
+  "src": [
+   {
+    "title": "Northampton Town captain Charlie Goode joins Brentford in club record sale",
+    "publisher": "ITV News",
+    "url": "https://itv.com/news/anglia/2020-08-19/northampton-town-captain-charlie-goode-joins-brentford-in-club-record-sale",
+    "date": "2020-08-19"
+   },
+   {
+    "title": "Sunderland and QPR miss out as reported target seals record £1.5m move elsewhere",
+    "publisher": "HITC",
+    "url": "https://www.hitc.com/sunderland-and-qpr-miss-out-as-reported-target-seals-record-1-5m-move-elsewhere/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sunderland",
+  "season": "2022-23",
+  "in": true,
+  "player": "Abdoullah Ba",
+  "other": "Le Havre AC",
+  "v": 1.05,
+  "lo": null,
+  "hi": null,
+  "orig": "£0.9m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £0.9m at the ECB rate of 2022-08-31 (0.86035).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £0.9 מיליון לפי שער הבנק המרכזי האירופי מ-2022-08-31 (0.86035)."
+  },
+  "src": [
+   {
+    "title": "Sunderland: Transfer ins and outs - Summer 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/sunderland/transfer-talk/feature/sunderland-transfer-ins-and-outs-summer-2022_486530.html",
+    "date": "2022-06-01"
+   }
+  ]
+ },
+ {
+  "club": "man-united",
+  "season": "2023-24",
+  "in": false,
+  "player": "Zidane Iqbal",
+  "other": "Utrecht",
+  "v": 0.99,
+  "lo": null,
+  "hi": null,
+  "orig": "£0.85m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. £0.85m at the ECB rate of 2023-06-26 (0.85878).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. £0.85 מיליון לפי שער הבנק המרכזי האירופי מ-2023-06-26 (0.85878)."
+  },
+  "src": [
+   {
+    "title": "Key Man Utd clauses inserted in Zidane Iqbal's contract following £850,000 transfer to FC Utrecht",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/news/key-man-utd-clauses-inserted-zidane-iqbal--contract-following-gbp850-000-transfer-fc-utrecht/bltab19f2a21a59d77e",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2024-25",
+  "in": false,
+  "player": "Óscar Estupiñán",
+  "other": "FC Juárez",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "orig": "£0.844m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £0.844m at the ECB rate of 2024-07-08 (0.8441).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £0.844 מיליון לפי שער הבנק המרכזי האירופי מ-2024-07-08 (0.8441)."
+  },
+  "src": [
+   {
+    "title": "Hull transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-transfer-ins-and-outs-summer-2024_546141.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "hull",
+  "season": "2024-25",
+  "in": true,
+  "player": "Anthony Racioppi",
+  "other": "Young Boys",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "orig": "£0.844m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £0.844m at the ECB rate of 2024-07-08 (0.8441).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £0.844 מיליון לפי שער הבנק המרכזי האירופי מ-2024-07-08 (0.8441)."
+  },
+  "src": [
+   {
+    "title": "Hull transfer news: Every confirmed signing and exit for summer 2024",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/transfer-talk/feature/hull-transfer-ins-and-outs-summer-2024_546141.html",
+    "date": "2024-06-22"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": false,
+  "player": "Alireza Jahanbakhsh",
+  "other": "Feyenoord",
+  "v": 1.17,
+  "lo": null,
+  "hi": null,
+  "orig": "£1m",
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs. From a list of the window. £1m at the ECB rate of 2021-07-16 (0.85298).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים. מתוך רשימת העברות של החלון. £1 מיליון לפי שער הבנק המרכזי האירופי מ-2021-07-16 (0.85298)."
+  },
+  "src": [
+   {
+    "title": "Brighton & Hove Albion: Transfer ins and outs - Summer 2021",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/transfer-talk/feature/brighton--hove-albion-transfer-ins-and-outs-summer-2021_449868.html",
+    "date": "2021-06-02"
+   }
+  ]
+ }
+]

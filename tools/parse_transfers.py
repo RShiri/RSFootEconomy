@@ -1,31 +1,19 @@
 """Wikipedia's transfer lists and club-season articles (sources/wikipedia/) + fees read by hand (sources/transfer_fees.json)
--> data/src/transfers.json, the 20 La Liga clubs of 2026-27 only.   py tools/parse_transfers.py [--todo]
+-> data/src/transfers.json, the clubs of one league (FM_LEAGUE) only.   py tools/parse_transfers.py [--todo]
 Order of trust for a fee: the hand-read file (club statement or press article), then the season article / foreign list that
 carries a reference, then one without. Every other figure found stays in the note (and in lo/hi when it really differs)."""
 import hashlib, json, re, sys
 from datetime import date
-from build import CLUBS, ROOT, fold
+from league import CLUBS, HAND, KEY, LEAGUES, L as LG, ROOT, SRC, WP, fold
 from wikitext import Refs, day, links, plain, tables, REF
-WP, SRC = ROOT / "sources" / "wikipedia", ROOT / "data" / "src"
 # ECB euro reference rates (pounds per euro)
 RATE = {"2025-summer": (0.86650, "2025-08-01"), "2026-winter": (0.86740, "2026-01-15"), "2026-summer": (0.85633, "2026-08-03")}
-SEASON = {"Deportivo Alavés": "alaves", "Athletic Bilbao": "athletic", "Atlético Madrid": "atletico", "FC Barcelona": "barcelona", "Real Betis": "betis",
-          "RC Celta de Vigo": "celta", "Deportivo de A Coruña": "deportivo", "Elche CF": "elche", "RCD Espanyol": "espanyol", "Getafe CF": "getafe", "Levante UD": "levante",
-          "Málaga CF": "malaga", "CA Osasuna": "osasuna", "Racing de Santander": "racing", "Rayo Vallecano": "rayo", "Real Madrid CF": "real-madrid",
-          "Real Sociedad": "real-sociedad", "Sevilla FC": "sevilla", "Valencia CF": "valencia", "Villarreal CF": "villarreal"}
-EN = {"alaves": "Alavés", "athletic": "Athletic Club", "atletico": "Atlético Madrid", "barcelona": "Barcelona", "betis": "Real Betis", "celta": "Celta Vigo",
-      "deportivo": "Deportivo La Coruña", "elche": "Elche", "espanyol": "Espanyol", "getafe": "Getafe", "levante": "Levante", "malaga": "Málaga", "osasuna": "Osasuna",
-      "racing": "Racing Santander", "rayo": "Rayo Vallecano", "real-madrid": "Real Madrid", "real-sociedad": "Real Sociedad", "sevilla": "Sevilla",
-      "valencia": "Valencia", "villarreal": "Villarreal"}
-IDS = {fold(k): v for k, v in SEASON.items()}
-IDS.update({fold(v): k for k, v in EN.items()})
-IDS.update({"celta de vigo": "celta", "celta": "celta", "athletic bilbao": "athletic", "deportivo de la coruna": "deportivo", "deportivo la coruna": "deportivo", "deportivo a coruna": "deportivo",
-            "deportivo": "deportivo", "racing santander": "racing", "betis": "betis", "atletico": "atletico", "deportivo alaves": "alaves", "getafe cf": "getafe", "real racing club": "racing"})
-RESERVE = {"real sociedad b": "real-sociedad", "real sociedad c": "real-sociedad", "celta fortuna": "celta", "rc celta fortuna": "celta", "celta de vigo b": "celta", "villarreal cf b": "villarreal", "villarreal b": "villarreal",
-           "real madrid castilla": "real-madrid", "castilla": "real-madrid", "betis deportivo": "betis", "betis deportivo balompie": "betis", "atletico madrileno": "atletico", "atletico madrid b": "atletico", "atletico madrid juvenil": "atletico",
-           "valencia cf mestalla": "valencia", "valencia mestalla": "valencia", "sevilla atletico": "sevilla", "barcelona atletic": "barcelona", "fc barcelona atletic": "barcelona", "barca atletic": "barcelona",
-           "bilbao athletic": "athletic", "elche ilicitano": "elche", "elche cf ilicitano": "elche", "osasuna b": "osasuna", "ca osasuna b": "osasuna", "osasuna promesas": "osasuna", "atletico levante": "levante", "atletico levante ud": "levante",
-           "rcd espanyol b": "espanyol", "espanyol b": "espanyol", "deportivo fabril": "deportivo", "deportivo alaves b": "alaves", "alaves b": "alaves", "getafe b": "getafe", "atletico malagueno": "malaga", "rayo vallecano b": "rayo", "rayo cantabria": "racing"}
+SEASON = {c["wiki"]: c["id"] for c in LG["clubs"]}
+EN = {c["id"]: c["en"] for c in LG["clubs"]}
+def names(l): return {fold(n): c["id"] for c in l["clubs"] for n in (c["wiki"], c["en"], c["rs"], *c["aliases"])}
+IDS, RESERVE = names(LG), {n: c["id"] for c in LG["clubs"] for n in c["reserves"]}
+ELSE = {n: (k, i) for k, l in LEAGUES.items() if k != KEY for n, i in names(l).items()}      # clubs of the other covered leagues
+ELSE_EN = {c["id"]: (c["en"], l["country"]) for l in LEAGUES.values() for c in l["clubs"]}
 COUNTRY = {k: v for v, ks in {
  "ESP": "cordoba|leganes|mirandes|andorra|girona|castellon|almeria|cadiz|eldense|burgos|oviedo|mallorca|granada|sporting de gijon|sporting gijon|valladolid|sabadell|las palmas|zaragoza|ceuta|cultural y deportiva leonesa|cultural leonesa|huesca|pontevedra|teruel|extremadura|talavera de la reina|gimnastic de tarragona|gimnastic|ponferradina|eibar|juventud de torremolinos|cartagena|racing de ferrol|deportivo aragon|barakaldo|hercules|albacete|arenas de getxo|arenas|tarazona|recreativo de huelva|marbella|real aviles industrial|aviles industrial|aviles|lugo|tenerife|antequera|algeciras|murcia|merida|cacereno|unionistas|ourense|ibiza|sant andreu|europa|alcorcon|atletico sanluqueno|linares|villarrobledo|zamora|arenteiro|amorebieta|real union|sestao river|gernika",
  "ENG": "west ham united|tottenham hotspur|tottenham|aston villa|arsenal|manchester city|newcastle united|liverpool|manchester united|hull city|crystal palace|wolverhampton wanderers|brighton and hove albion|brighton hove albion|brighton|leeds united|bournemouth|fulham|burnley|ipswich town|birmingham city|west bromwich albion|everton|chelsea|sunderland|blackburn rovers|nottingham forest|leicester city|middlesbrough|brentford|southampton|watford|sheffield united|coventry city|norwich city|stoke city|wrexham|derby county|swansea city|portsmouth|charlton athletic|preston north end|queens park rangers|oxford united|bristol city|millwall",
@@ -67,14 +55,20 @@ def club(name, link=None):
     for x in (link, n):
         if not x: continue
         x = re.sub(r"\s*\((?:football|soccer|association football)\)", "", x); f = fold(x)
-        if f in RESERVE: return {"name": n, "id": RESERVE[f], "country": "ESP", "reserve": True}
+        if f in RESERVE: return {"name": n, "id": RESERVE[f], "country": LG["country"], "reserve": True}
         i = IDS.get(f) or IDS.get(ckey(x))
-        if i: return {"name": EN[i], "id": i, "country": "ESP"}
+        if i: return {"name": EN[i], "id": i, "country": LG["country"]}
+    for x in (link, n):
+        if not x: continue
+        m = re.fullmatch(r"(.+?) (?:u ?\d\d|under \d\ds?|reserves(?: and academy)?|reserves|academy|youth)", fold(x)); i = m and (IDS.get(m[1]) or IDS.get(ckey(m[1])))
+        if i: return {"name": n, "id": i, "country": LG["country"], "reserve": True}
+        e = ELSE.get(fold(x)) or ELSE.get(ckey(x))
+        if e: return {"name": ELSE_EN[e[1]][0], "id": None, "country": ELSE_EN[e[1]][1], "lg": e[0], "xid": e[1]}
     c = next((COUNTRY[k] for x in (link, n) if x for k in (ckey(x), fold(x), re.sub(r"^(real|usl|gd|if) ", "", ckey(x)), ckey(x).split()[0]) if k in COUNTRY), None)
     return {"name": n, "id": None, "country": c}
 
 SOURCES, UNKNOWN = {}, {}
-OFFICIAL = re.compile(r"alaves|athletic-?club|atleticodemadrid|fcbarcelona|realbetis|rcelta|celtavigo|rcdeportivo|elchecf|rcdespanyol|getafecf|levanteud|malagacf|osasuna|realracing|rayovallecano|realmadrid|realsociedad|sevillafc|valenciacf|villarrealcf|cnmv|sec\.gov|londonstockexchange")
+OFFICIAL = re.compile(LG["official"])
 def source(title, publisher, url, d, kind=None):
     k = "w-" + hashlib.sha1(url.encode()).hexdigest()[:8]
     host = re.sub(r"^https?://([^/]+).*", r"\1", url)
@@ -99,7 +93,7 @@ def money(s):
 
 DEALS = []
 TK = lambda n: fold(re.sub(r"\(.*?\)", "", n))
-NICK = {"alex": "alejandro", "rodri": "rodrigo", "javi": "javier", "nico": "nicolas", "dani": "daniel", "santi": "santiago", "manu": "manuel", "fran": "francisco", "rafa": "rafael", "yusi": "youssef enriquez"}
+NICK = {"savinho": "savio", "ally": "mbwana", "alex": "alejandro", "rodri": "rodrigo", "javi": "javier", "nico": "nicolas", "dani": "daniel", "santi": "santiago", "manu": "manuel", "fran": "francisco", "rafa": "rafael", "yusi": "youssef enriquez"}
 def same_player(a, b):
     x, y = (" ".join(NICK.get(q, q) for q in TK(n).split()) for n in (a, b))
     if x == y or x.replace(" ", "") == y.replace(" ", ""): return True
@@ -166,6 +160,29 @@ def fs_list(name, w):
             if not (F["id"] or T["id"]): continue
             add(w, player, pos, F, T, ty, d, cs + [W], prev)
 
+def own_list(name, w):
+    """the league's own list, in whichever of the two layouts it is written"""
+    rec = load(name)
+    if not rec: print("!! no page", name); return
+    if re.search(r"\{\{\s*fs player", rec["text"], re.I): return fs_list(name, w)
+    refs, W = Refs(rec["text"]), wiki(rec)
+    for off, head, rows in tables(rec["text"]):
+        H = [x.lower() for x in head]
+        if "moving from" not in H or "moving to" not in H: continue
+        a, b = H.index("moving from"), H.index("moving to"); pi = next(i for i, x in enumerate(H) if x in ("player", "name")); fi = H.index("fee") if "fee" in H else None; loan = fi is None or "end date" in H
+        for r in rows:
+            r = r + [""] * (len(H) - len(r)); player = plain(r[pi])
+            F, T = [(lambda k: club(k[0][1], k[0][0]) if k else club(plain(c)))(links(REF.sub("", c))) for c in (r[a], r[b])]
+            for x, c in ((F, r[a]), (T, r[b])):
+                if not x["id"] and not x["country"]: x["country"] = (re.search(r"\|\s*([A-Z]{3})\s*\}\}", c) or [0, None])[1] or LG["country"]
+                if re.fullmatch(r"(unattached|free agent|released|retired|no club|)", fold(x["name"] or "")): x.update(NONE)
+            if not player or not (F["id"] or T["id"]) or F["id"] and F["id"] == T["id"]: continue
+            fee = plain(r[fi]).lower() if fi is not None else ""; cs = cites(refs, " ".join(r)); d = day(r[0]) or day(plain(r[0]))
+            ty = "loan" if loan or fee.startswith("loan") else "release" if not T["name"] else "free" if fee.startswith(("free", "released", "end of", "contract", "mutual")) or not F["name"] else "transfer"
+            t = add(w, player, None, F, T, ty, d, cs + [W])
+            t["_l"] = 1
+            if fi is not None and ty != "release": fee_note(t, r[fi], ty, cs, W, rec["title"])
+
 def fee_note(t, raw, typ, ref, W, where):
     """remember what one page says about the fee"""
     p = plain(raw); low = p.lower(); m = money(raw)
@@ -175,11 +192,11 @@ def fee_note(t, raw, typ, ref, W, where):
 def season(y, name):
     rec = load(f"{y} {name} season")
     if not rec: return
-    own = {"name": EN[SEASON[name]], "id": SEASON[name], "country": "ESP"}; text = rec["text"]; refs = Refs(text); W = wiki(rec)
+    own = {"name": EN[SEASON[name]], "id": SEASON[name], "country": LG["country"]}; text = rec["text"]; refs = Refs(text); W = wiki(rec)
     for off, head, rows in tables(text):
         hs = re.findall(r"^=+\s*(.*?)\s*=+\s*$", text[:off], re.M); h = plain(hs[-1]).lower() if hs else ""
         H = [x.lower() for x in head]
-        if not re.fullmatch(r"(transfers |loans )?(in|out)", h) or not set(H) & {"player", "name"}: continue
+        if not re.fullmatch(r"(transfers |loans |loaned |loan |players )?(in|out)", h) or not set(H) & {"player", "name"}: continue
         inn, loan = h.endswith("in"), h.startswith("loan"); col = lambda *n: next((i for i, x in enumerate(H) if x in n), None)
         pi = col("player", "name"); di = col("date"); fi = [i for i, x in enumerate(H) if x in ("fee", "type", "notes")]
         ci = col("from", "to", "club", "transferred from", "transferred to", "transfer from", "transfer to", "loaned from", "loaned to")
@@ -308,8 +325,25 @@ def pids():
         if not t["pid"] and t["window"] == "2026-summer" and t["to"]["id"] and t["type"] not in ("loan-end",) and not t["to"].get("reserve"): miss.append(f"{t['player']} ({t['to']['name']}, {t['type']})")
     return miss
 
+WOMEN = re.compile(r"women|ladies|W\.F\.C|gotham", re.I)
+def seniors():
+    """names of men known as first-team players: RSoccer's lists, and the private dataset's players valued at 1m or more (used to sort the rows only)"""
+    out = set()
+    for f in (ROOT.parent / "RSoccer").glob("*/data/players_all.js"): out |= {fold(n) for n in re.findall(r'\[\d+,"([^"]+)","', f.read_text(encoding="utf-8"))}
+    f = ROOT / "private/tm/players.csv.gz"
+    if f.exists():
+        import csv, gzip
+        with gzip.open(f, "rt", encoding="utf-8") as h: out |= {fold(x["name"]) for x in csv.DictReader(h) if float(x["market_value_in_eur"] or 0) >= 1e6 or float(x["highest_market_value_in_eur"] or 0) >= 3e6}
+    return out
+
 def tidy():
     """a man released by one of the 20 and signed by another from nowhere is one free move; and one false row"""
+    for t in list(DEALS):                                                               # a September move abroad printed in the winter list belongs to the summer window
+        y, m = (t["date"] or "0000-00")[:4], (t["date"] or "0000-00")[5:7]
+        if t["window"].endswith("winter") and m in ("08", "09", "10"):
+            q = next((x for x in DEALS if x["window"] == y + "-summer" and x["type"] == t["type"] and same_player(x["player"], t["player"]) and side(x["from"]) == side(t["from"]) and side(x["to"]) == side(t["to"])), None)
+            if q: q["src"] += [s for s in t["src"] if s not in q["src"]]; q["_f"] += t["_f"]; DEALS.remove(t)
+            else: t["window"] = y + "-summer"
     for t in list(DEALS):
         if t["type"] in ("transfer", "free") and not t["from"]["name"] and t["to"]["id"]:
             r = next((x for x in DEALS if x["window"] == t["window"] and x["type"] == "release" and TK(x["player"]) == TK(t["player"])), None)
@@ -321,16 +355,24 @@ def tidy():
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    fs_list("List of Spanish football transfers summer 2026", "2026-summer")
-    fs_list("List of Spanish football transfers summer 2025", "2025-summer")
-    fs_list("List of Segunda División football transfers summer 2025", "2025-summer")
+    own_list(f"List of {LG['nation']} football transfers summer 2026", "2026-summer")
+    if KEY != "laliga": own_list(f"List of {LG['nation']} football transfers winter 2025–26", "2026-winter")
+    own_list(f"List of {LG['nation']} football transfers summer 2025", "2025-summer")
+    for n in LG["second_lists"]: own_list(n, "2025-summer")
     for y in ("2026–27", "2025–26"):
         for n in SEASON: season(y, n)
-    for n in ("English", "Italian"):
+    for n in LG["foreign"]:
         for w, k in (("summer 2026", "2026-summer"), ("winter 2025–26", "2026-winter"), ("summer 2025", "2025-summer")): foreign(f"List of {n} football transfers {w}", k)
+    SENIOR = seniors() if any(t.get("_l") for t in DEALS) else set()
+    if SENIOR:         # the list is a full table of senior moves: what only a club article has, without a fee, is academy and women's players
+        out = [t for t in DEALS if not t.get("_l") and not any(f["v"] for f in t["_f"]) and not (t["window"] == "2027-winter" and t["type"] in ("transfer", "free")) and (fold(t["player"]) not in SENIOR or WOMEN.search(str(t["from"]["name"]) + str(t["to"]["name"])))]
+        out += [t for t in DEALS if t not in out and WOMEN.search(str(t["from"]["name"]) + str(t["to"]["name"]))]
+        for t in out: DEALS.remove(t)
+        print("left out, only in a club article and without a fee:", len(out)); UNKNOWN["left out"] = [f"{t['window']} {t['player']}: {t['from']['name']} > {t['to']['name']} ({t['type']})" for t in out]
+    for t in DEALS: t.pop("_l", None)
     tidy()
-    mf = ROOT / "sources" / "transfer_fees.json"; man = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else []; used = set()
-    for g in sorted((ROOT / "sources").glob("transfer_fees_*.json")):                      # later searches: only deals the first file does not have
+    mf = HAND / "transfer_fees.json"; man = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else []; used = set()
+    for g in sorted(HAND.glob("transfer_fees_*.json")):                      # later searches: only deals the first file does not have
         for m in json.loads(g.read_text(encoding="utf-8")):
             if not any(q["window"] == m["window"] and TK(q["player"]) == TK(m["player"]) for q in man): man.append(m)
     for t in DEALS:

@@ -2,10 +2,10 @@
 A share already there is only filled in where its percentage was unknown; nothing is overwritten."""
 import json, sys
 import parse_transfers as P
-from build import CLUBS, ROOT, fold
+from league import CLUBS, HAND, SRC, fold
 def main():
-    sys.stdout.reconfigure(encoding="utf-8"); f = ROOT / "data/src/clauses.json"; D = json.loads(f.read_text(encoding="utf-8")); X = json.loads((ROOT / "sources/sellon_extra.json").read_text(encoding="utf-8"))
-    R = json.loads((ROOT / "data/src/rsoccer.json").read_text(encoding="utf-8"))["players"]
+    sys.stdout.reconfigure(encoding="utf-8"); f = SRC / "clauses.json"; D = json.loads(f.read_text(encoding="utf-8")); X = json.loads((HAND / "sellon_extra.json").read_text(encoding="utf-8"))
+    R = json.loads((SRC / "rsoccer.json").read_text(encoding="utf-8"))["players"]
     def src(l):
         o = []
         for s in l: k = P.source(s["title"], s["publisher"], s["url"], s.get("date")); D["sources"][k] = P.SOURCES[k]; o.append(k)

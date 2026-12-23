@@ -1,0 +1,292 @@
+{
+ "key": "laliga",
+ "name": {
+  "en": "La Liga",
+  "the": "La Liga",
+  "he": "לה ליגה"
+ },
+ "country": "ESP",
+ "tm": "ES1",
+ "nation": "Spanish",
+ "currency": "€",
+ "second_lists": [
+  "List of Segunda División football transfers summer 2025"
+ ],
+ "foreign": [
+  "English",
+  "Italian"
+ ],
+ "official": "alaves|athletic-?club|atleticodemadrid|fcbarcelona|realbetis|rcelta|celtavigo|rcdeportivo|elchecf|rcdespanyol|getafecf|levanteud|malagacf|osasuna|realracing|rayovallecano|realmadrid|realsociedad|sevillafc|valenciacf|villarrealcf|cnmv|sec\\.gov|londonstockexchange",
+ "clubs": [
+  {
+   "id": "alaves",
+   "rs": "Deportivo Alavés",
+   "wiki": "Deportivo Alavés",
+   "en": "Alavés",
+   "name": "Deportivo Alavés",
+   "tm": 1108,
+   "aliases": [],
+   "reserves": [
+    "deportivo alaves b",
+    "alaves b"
+   ]
+  },
+  {
+   "id": "athletic",
+   "rs": "Athletic Club",
+   "wiki": "Athletic Bilbao",
+   "en": "Athletic Club",
+   "name": "Athletic Club",
+   "tm": 621,
+   "aliases": [],
+   "reserves": [
+    "bilbao athletic"
+   ]
+  },
+  {
+   "id": "atletico",
+   "rs": "Atletico Madrid",
+   "wiki": "Atlético Madrid",
+   "en": "Atlético Madrid",
+   "name": "Atlético Madrid",
+   "tm": 13,
+   "aliases": [
+    "atletico"
+   ],
+   "reserves": [
+    "atletico madrileno",
+    "atletico madrid b",
+    "atletico madrid juvenil"
+   ]
+  },
+  {
+   "id": "barcelona",
+   "rs": "Barcelona",
+   "wiki": "FC Barcelona",
+   "en": "Barcelona",
+   "name": "Barcelona",
+   "tm": 131,
+   "aliases": [],
+   "reserves": [
+    "barcelona atletic",
+    "fc barcelona atletic",
+    "barca atletic"
+   ]
+  },
+  {
+   "id": "betis",
+   "rs": "Real Betis",
+   "wiki": "Real Betis",
+   "en": "Real Betis",
+   "name": "Real Betis",
+   "tm": 150,
+   "aliases": [
+    "betis"
+   ],
+   "reserves": [
+    "betis deportivo",
+    "betis deportivo balompie"
+   ]
+  },
+  {
+   "id": "celta",
+   "rs": "Celta Vigo",
+   "wiki": "RC Celta de Vigo",
+   "en": "Celta Vigo",
+   "name": "Celta Vigo",
+   "tm": 940,
+   "aliases": [
+    "celta de vigo",
+    "celta"
+   ],
+   "reserves": [
+    "celta fortuna",
+    "rc celta fortuna",
+    "celta de vigo b"
+   ]
+  },
+  {
+   "id": "deportivo",
+   "rs": "Deportivo A Coruña",
+   "wiki": "Deportivo de A Coruña",
+   "en": "Deportivo La Coruña",
+   "name": "Deportivo La Coruña",
+   "tm": 897,
+   "aliases": [
+    "deportivo de la coruna",
+    "deportivo a coruna",
+    "deportivo"
+   ],
+   "reserves": [
+    "deportivo fabril"
+   ]
+  },
+  {
+   "id": "elche",
+   "rs": "Elche",
+   "wiki": "Elche CF",
+   "en": "Elche",
+   "name": "Elche",
+   "tm": 1531,
+   "aliases": [],
+   "reserves": [
+    "elche ilicitano",
+    "elche cf ilicitano"
+   ]
+  },
+  {
+   "id": "espanyol",
+   "rs": "Espanyol",
+   "wiki": "RCD Espanyol",
+   "en": "Espanyol",
+   "name": "Espanyol",
+   "tm": 714,
+   "aliases": [],
+   "reserves": [
+    "rcd espanyol b",
+    "espanyol b"
+   ]
+  },
+  {
+   "id": "getafe",
+   "rs": "Getafe",
+   "wiki": "Getafe CF",
+   "en": "Getafe",
+   "name": "Getafe",
+   "tm": 3709,
+   "aliases": [],
+   "reserves": [
+    "getafe b"
+   ]
+  },
+  {
+   "id": "levante",
+   "rs": "Levante",
+   "wiki": "Levante UD",
+   "en": "Levante",
+   "name": "Levante",
+   "tm": 3368,
+   "aliases": [],
+   "reserves": [
+    "atletico levante",
+    "atletico levante ud"
+   ]
+  },
+  {
+   "id": "malaga",
+   "rs": "Málaga",
+   "wiki": "Málaga CF",
+   "en": "Málaga",
+   "name": "Málaga",
+   "tm": 1084,
+   "aliases": [],
+   "reserves": [
+    "atletico malagueno"
+   ]
+  },
+  {
+   "id": "osasuna",
+   "rs": "Osasuna",
+   "wiki": "CA Osasuna",
+   "en": "Osasuna",
+   "name": "Osasuna",
+   "tm": 331,
+   "aliases": [],
+   "reserves": [
+    "osasuna b",
+    "ca osasuna b",
+    "osasuna promesas"
+   ]
+  },
+  {
+   "id": "racing",
+   "rs": "Racing Santander",
+   "wiki": "Racing de Santander",
+   "en": "Racing Santander",
+   "name": "Racing Santander",
+   "tm": 630,
+   "aliases": [
+    "real racing club"
+   ],
+   "reserves": [
+    "rayo cantabria"
+   ]
+  },
+  {
+   "id": "rayo",
+   "rs": "Rayo Vallecano",
+   "wiki": "Rayo Vallecano",
+   "en": "Rayo Vallecano",
+   "name": "Rayo Vallecano",
+   "tm": 367,
+   "aliases": [],
+   "reserves": [
+    "rayo vallecano b"
+   ]
+  },
+  {
+   "id": "real-madrid",
+   "rs": "Real Madrid",
+   "wiki": "Real Madrid CF",
+   "en": "Real Madrid",
+   "name": "Real Madrid",
+   "tm": 418,
+   "aliases": [],
+   "reserves": [
+    "real madrid castilla",
+    "castilla"
+   ]
+  },
+  {
+   "id": "real-sociedad",
+   "rs": "Real Sociedad",
+   "wiki": "Real Sociedad",
+   "en": "Real Sociedad",
+   "name": "Real Sociedad",
+   "tm": 681,
+   "aliases": [],
+   "reserves": [
+    "real sociedad b",
+    "real sociedad c"
+   ]
+  },
+  {
+   "id": "sevilla",
+   "rs": "Sevilla",
+   "wiki": "Sevilla FC",
+   "en": "Sevilla",
+   "name": "Sevilla",
+   "tm": 368,
+   "aliases": [],
+   "reserves": [
+    "sevilla atletico"
+   ]
+  },
+  {
+   "id": "valencia",
+   "rs": "Valencia",
+   "wiki": "Valencia CF",
+   "en": "Valencia",
+   "name": "Valencia",
+   "tm": 1049,
+   "aliases": [],
+   "reserves": [
+    "valencia cf mestalla",
+    "valencia mestalla"
+   ]
+  },
+  {
+   "id": "villarreal",
+   "rs": "Villarreal",
+   "wiki": "Villarreal CF",
+   "en": "Villarreal",
+   "name": "Villarreal",
+   "tm": 1050,
+   "aliases": [],
+   "reserves": [
+    "villarreal cf b",
+    "villarreal b"
+   ]
+  }
+ ]
+}

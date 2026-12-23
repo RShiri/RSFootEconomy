@@ -31,6 +31,7 @@ bdi, .ltr { unicode-bidi: isolate; } .ltr { direction: ltr; display: inline-bloc
 .nav a { font: 700 17px/1 var(--display); text-transform: uppercase; color: var(--night-ink); text-decoration: none; padding: 0 14px; min-height: var(--tap); display: flex; align-items: center; transform: skewX(-10deg); transition: background var(--quick); }
 .nav a span { transform: skewX(10deg); }
 .nav a[aria-current="page"] { background: var(--signal); color: var(--signal-ink); }
+.lgs { display: flex; } .lgs select { background: var(--night); color: var(--night-ink); border: 1px solid var(--night-ink-2); min-height: var(--tap); padding: 0 10px; font: 600 16px/1.2 var(--text, inherit); max-width: 190px; clip-path: none; }
 .lang { background: none; border: 1px solid var(--night-ink-2); min-height: var(--tap); padding: 0 14px; font-weight: 600; color: var(--night-ink); clip-path: none; }
 @media (hover: hover) { .nav a:not([aria-current]):hover, .lang:hover { background: var(--night-line); color: var(--night-ink); } }
 
@@ -83,7 +84,7 @@ section { padding-top: var(--s7); } section:first-of-type { padding-top: var(--s
 /* pictures */
 .ph, .crest { position: relative; flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; }
 .ph { background: var(--plate-2); clip-path: var(--cut-s); font: 700 16px/1 var(--display); color: var(--ink-3); }
-.ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .ph.ok { color: transparent; }
+.ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .ph img.cm { object-position: 50% 12%; } .ph.ok { color: transparent; }
 .crest { width: 30px; height: 30px; } .crest img { width: 100%; height: 100%; object-fit: contain; }
 .who { display: inline-flex; gap: 10px; align-items: center; color: var(--ink); text-decoration: none; font-weight: 600; min-height: var(--tap); }
 .who > span:last-child { overflow-wrap: break-word; } tbody th { min-width: 150px; } .who:hover { text-decoration: underline; } .who .sub { text-decoration: none; }
@@ -184,7 +185,7 @@ details { border-top: 1px solid var(--line); } summary { min-height: 52px; displ
 @media (max-width: 1000px) { .deal { grid-template-columns: 64px 1fr auto; } .deal .route { grid-column: 2; } .deal .fee { grid-row: 1 / span 2; grid-column: 3; } .deal:first-child { grid-template-columns: 150px 1fr auto; } .bars li, .bars.one li { grid-template-columns: 170px 1fr 160px; } }
 @media (max-width: 760px) {
   .top .wrap { flex-wrap: wrap; gap: 0; justify-content: space-between; } .nav { order: 3; width: 100%; margin: 0 -8px; justify-content: space-between; padding-bottom: 6px; } .nav a { padding: 0 9px; font-size: 16.5px; }
-  .lang { border: 0; } .head { padding: var(--s5) 0; } .head::before { opacity: .55; width: 70%; } .facts { grid-template-columns: 1fr 1fr; gap: 0 var(--s3); } #money .facts { grid-template-columns: 1fr; } .filters .btn { grid-column: 1 / -1; justify-content: center; }
+  .brand { font-size: 25px; } .lgs { margin-inline-start: auto; } .lgs select { max-width: 132px; padding: 0 4px; font-size: 16px; } .lang { border: 0; padding: 0 4px 0 8px; } html[dir="rtl"] .lang { padding: 0 8px 0 4px; } .head { padding: var(--s5) 0; } .head::before { opacity: .55; width: 70%; } .facts { grid-template-columns: 1fr 1fr; gap: 0 var(--s3); } #money .facts { grid-template-columns: 1fr; } .filters .btn { grid-column: 1 / -1; justify-content: center; }
   .head-id .crest { width: 64px; height: 64px; } .head-id .ph { width: 84px; height: 84px; }
   .flow { grid-template-columns: 1fr; } .flow .fact { grid-column: 1; } .flow .track { height: 30px; }
   .deal, .deal:first-child { grid-template-columns: 56px 1fr; gap: 4px var(--s3); padding: var(--s3) 0; } .deal .ph, .deal:first-child .ph { width: 56px; height: 56px; font-size: 20px; grid-row: 1 / span 3; align-self: start; } .deal:first-child { padding: var(--s3); } .deal .route, .deal .fee { grid-column: 2; grid-row: auto; text-align: start; } .deal .nm, .deal:first-child .nm { font-size: 25px; } .deal .fee .fig, .deal:first-child .fee .fig { font-size: 28px; }
@@ -250,3 +251,7 @@ button.yr { cursor: pointer; } button.yr[aria-pressed="true"] { background: var(
 .kpis dd > .fig { max-width: 100%; white-space: normal; text-align: start; } .vsf label { white-space: nowrap; }
 @media (max-width: 760px) { .kpis dd > .fig { font-size: 21px; } .kpis dt { min-height: 2.9em; } }
 .ring .mid { inset: 21%; } [lang="he"] .ring .mid b { font-size: 22px; } .cb { grid-template-columns: 88px minmax(0, 1fr) 142px; } .cb .fig { gap: 5px; } .cb .fig .mk { flex: none; } [lang="he"] .cb .fig, [lang="he"] .cb .cv2 { font-size: 13px; }
+
+.dl li:has(> .ph) { grid-template-columns: 12px 32px minmax(0, 1fr) auto auto; }
+.dl .ph { width: 32px; height: 32px; font-size: 12px; }
+.pics { columns: 3 260px; column-gap: var(--s4); list-style: none; padding: 0; margin: var(--s3) 0; } .pics li { break-inside: avoid; margin: 0 0 6px; overflow-wrap: anywhere; }

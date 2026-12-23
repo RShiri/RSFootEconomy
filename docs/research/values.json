@@ -57,32 +57,32 @@
   }
  },
  "sources": {
+  "reference": {
+   "n": 425,
+   "error_log": 0.47
+  },
   "fotmob": {
-   "n": 386,
-   "slope": 0.97,
-   "median_gap": 0.003,
+   "n": 388,
+   "slope": 0.92,
+   "median_gap": 0.047,
    "error_log": 0.2
   },
-  "reference": {
-   "n": 423,
-   "error_log": 0.55
-  },
   "ci": {
-   "n": 19,
+   "n": 21,
    "median_gap": 0.253,
-   "error_log": 0.35
+   "error_log": 0.37
   },
   "fb": {
-   "n": 7,
-   "median_gap": 0.118,
-   "error_log": 0.18
+   "n": 8,
+   "median_gap": 0.125,
+   "error_log": 0.16
   }
  },
  "players": {
   "squad": 510,
   "valued": 487,
   "elsewhere": 29,
-  "two_or_more_sources": 386,
+  "two_or_more_sources": 388,
   "namesakes_dropped": 3,
   "no_value_500min": [
    "Adrian Nino",

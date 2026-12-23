@@ -1,0 +1,1799 @@
+{
+ "sources": {
+  "f-sr-arsenal": {
+   "title": "Arsenal finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/arsenal-finances-202425",
+   "date": "2026-03-02",
+   "kind": "press"
+  },
+  "f-sr-aston-villa": {
+   "title": "Aston Villa finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/aston-villa-finances-202425",
+   "date": "2026-05-18",
+   "kind": "press"
+  },
+  "f-sr-bournemouth": {
+   "title": "Bournemouth finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/bournemouth-finances-202425",
+   "date": "2026-03-26",
+   "kind": "press"
+  },
+  "f-sr-brentford": {
+   "title": "Brentford finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/brentford-finances-202425",
+   "date": "2026-02-12",
+   "kind": "press"
+  },
+  "f-sr-chelsea": {
+   "title": "Chelsea finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/chelsea-finances-202425",
+   "date": "2026-04-22",
+   "kind": "press"
+  },
+  "f-sr-coventry": {
+   "title": "Coventry City finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/coventry-city-finances-202425",
+   "date": "2026-03-19",
+   "kind": "press"
+  },
+  "f-sr-everton": {
+   "title": "Everton finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/everton-finances-202425",
+   "date": "2026-04-30",
+   "kind": "press"
+  },
+  "f-sr-fulham": {
+   "title": "Fulham finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/fulham-finances-202425",
+   "date": "2026-06-15",
+   "kind": "press"
+  },
+  "f-ars-club": {
+   "title": "Financial results for 2024/25",
+   "publisher": "Arsenal",
+   "url": "https://www.arsenal.com/news/financial-results-for-202425-axV959A5jyCF",
+   "date": "2026-02-25",
+   "kind": "official"
+  },
+  "f-ars-acc": {
+   "title": "Arsenal Holdings Limited: annual report, year ended 31 May 2025",
+   "publisher": "Arsenal Holdings Limited (copy hosted by The Esk)",
+   "url": "https://theesk.org/wp-content/uploads/2026/04/Arsenal-Holdings-Limited-accounts-31-5-25-final-1_p0b0jknc_0_c2x0yq8z.pdf",
+   "date": "2025-10-15",
+   "kind": "official"
+  },
+  "f-avl-esk": {
+   "title": "NSWE UK Limited (Aston Villa) accounts, year ended 30 June 2025",
+   "publisher": "The Esk",
+   "url": "https://theesk.org/2026/05/05/the-analysis-series-nswe-uk-limited-aston-villa-accounts-year-ended-30-june-2025/",
+   "date": "2026-05-05",
+   "kind": "press"
+  },
+  "f-bou-esk": {
+   "title": "AFC Bournemouth Limited annual report, year ended 30 June 2025",
+   "publisher": "The Esk",
+   "url": "https://theesk.org/2026/05/11/the-analysis-series-afc-bournemouth-limited-annual-report-and-financial-statements-for-the-year-ended-30-june-2025/",
+   "date": "2026-05-11",
+   "kind": "press"
+  },
+  "f-bre-club": {
+   "title": "Brentford FC financial results 2024/25",
+   "publisher": "Brentford FC",
+   "url": "https://www.brentfordfc.com/en/news/article/club-news-brentford-fc-financial-results-2024-25",
+   "date": "2026-02-11",
+   "kind": "official"
+  },
+  "f-bha-acc": {
+   "title": "Brighton & Hove Albion Holdings Limited: annual report, year ended 30 June 2025",
+   "publisher": "Brighton & Hove Albion",
+   "url": "https://images.ctfassets.net/rrpvignygaa1/5Pa3F0cMAACmehuKnGziTe/d174f9c54a90be016f74e5592369f93d/BHA_Holdings_25.pdf",
+   "date": "2025-12-23",
+   "kind": "official"
+  },
+  "f-che-sky": {
+   "title": "Chelsea finances: record loss",
+   "publisher": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13526878/chelsea-finances-blues-assessment-report",
+   "date": "2026-04-01",
+   "kind": "press"
+  },
+  "f-cov-obs": {
+   "title": "Coventry City accounts 2024/25",
+   "publisher": "The Coventry Observer",
+   "url": "https://coventryobserver.co.uk/?p=119707",
+   "date": "2026-03-03",
+   "kind": "press"
+  },
+  "f-cov-debt": {
+   "title": "The commodities trader who saw the sky was blue",
+   "publisher": "The Political Economy of Football",
+   "url": "https://footballeconomyv2.blogspot.com/2026/05/the-commodities-trader-who-saw-sky-was.html",
+   "date": "2026-05-29",
+   "kind": "press"
+  },
+  "f-cry-acc": {
+   "title": "CPFC 2010 Limited: group accounts, year ended 30 June 2025",
+   "publisher": "Crystal Palace FC",
+   "url": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjCe7Pqm/018ccb9f-c85a-478d-8ad0-a9d825043deb.pdf",
+   "date": "2025-10-09",
+   "kind": "official"
+  },
+  "f-eve-club": {
+   "title": "Everton publishes 2024/25 annual report and accounts",
+   "publisher": "Everton / Premier League",
+   "url": "https://www.premierleague.com/en/news/4623567",
+   "date": "2026-03-31",
+   "kind": "official"
+  },
+  "f-eve-esk": {
+   "title": "Analysis of Everton's 2024-25 annual report (borrowings and cash)",
+   "publisher": "The Esk",
+   "url": "https://theesk.org/2026/03/31/the-analysis-series-financial-reconstruction-analysis-of-everton-football-clubs-2024-25-annual-report-and-accounts/",
+   "date": "2026-03-31",
+   "kind": "press"
+  },
+  "f-pl2526": {
+   "title": "Premier League central payments 2025/26, by club (quoting the Premier League)",
+   "publisher": "The Esk",
+   "url": "https://theesk.org/2026/11/29/the-analysis-series-premier-league-central-payments-2025-26-merit-facility-fees-efl/",
+   "date": "2026-11-29",
+   "kind": "press"
+  },
+  "f-ecb-gbp": {
+   "title": "Euro reference exchange rates: pound sterling",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-gbp.en.html",
+   "date": "2026-12-23",
+   "kind": "official"
+  }
+ },
+ "clubs": {
+  "arsenal": {
+   "2024-25": {
+    "revenue": {
+     "v": 821.4,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-club",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£691m"
+    },
+    "matchday": {
+     "v": 183.0,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-club",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£153.9m"
+    },
+    "broadcast": {
+     "v": 324.3,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-club",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£272.8m"
+    },
+    "commercial": {
+     "v": 312.9,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-club",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות מסחריות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£263.2m"
+    },
+    "transfer_income": {
+     "v": 96.5,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-club",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£81.2m"
+    },
+    "wages": {
+     "v": 412.3,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-club",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£346.8m"
+    },
+    "amortisation": {
+     "v": 204.5,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-arsenal",
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. With impairment of players' values, the accounts show £186.9m. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. יחד עם ירידת ערך של שחקנים, בדוחות רשומים 186.9 מיליון ליש\"ט. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£172m"
+    },
+    "costs": {
+     "v": 896.6,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£754.2m"
+    },
+    "net_result": {
+     "v": -1.7,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-acc",
+      "f-ars-club",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's own accounts. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "-£1.4m"
+    },
+    "net_debt": {
+     "v": 359.4,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-ars-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Net debt at the balance date. From the club's own accounts. Includes £340.1m owed to the owner's company; cash was £56.0m. Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "חוב נטו ביום המאזן. מתוך הדוחות של המועדון. כולל 340.1 מיליון ליש\"ט שהמועדון חייב לחברת הבעלים; במזומן היו 56.0 מיליון. המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£302.3m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 229.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£198.1m"
+    }
+   }
+  },
+  "aston-villa": {
+   "2024-25": {
+    "revenue": {
+     "v": 442.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-avl-esk",
+      "f-sr-aston-villa",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£378.1m"
+    },
+    "matchday": {
+     "v": 45.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£38.5m"
+    },
+    "broadcast": {
+     "v": 281.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's filed accounts, as quoted by the source. £170.7m domestic broadcasting and £70.2m from UEFA. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. 170.7 מיליון ליש\"ט משידורים באנגליה ו-70.2 מיליון מאופ\"א. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£240.9m"
+    },
+    "commercial": {
+     "v": 106.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£91m"
+    },
+    "other": {
+     "v": 9.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Income from players on loan. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משחקנים מושאלים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£7.9m"
+    },
+    "transfer_income": {
+     "v": 60.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£52m"
+    },
+    "wages": {
+     "v": 319.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£273.4m"
+    },
+    "amortisation": {
+     "v": 116.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£99.7m"
+    },
+    "costs": {
+     "v": 605.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£518m"
+    },
+    "net_result": {
+     "v": 19.9,
+     "lo": -113.2,
+     "hi": 19.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-aston-villa",
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's filed accounts, as quoted by the source. NSWE Sports Limited shows this profit because it sold the women's team and a building to related companies for a gain of £113.6m. The wider group, NSWE UK Limited, removes those sales and shows a loss of £96.8m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. החברה NSWE Sports מציגה רווח זה כי מכרה את קבוצת הנשים ומבנה לחברות קשורות, ברווח של 113.6 מיליון ליש\"ט. הקבוצה הרחבה, NSWE UK, לא סופרת את המכירות האלה ומציגה הפסד של 96.8 מיליון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£17m"
+    },
+    "net_debt": {
+     "v": 120.3,
+     "lo": 119.2,
+     "hi": 145.9,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-avl-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Our subtraction: bank and other loans of £110.6m less cash of £7.7m. From the club's filed accounts, as quoted by the source. The high end uses £132.5m of drawn debt, which the same source also mentions. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "חישוב שלנו: הלוואות של 110.6 מיליון ליש\"ט פחות מזומן של 7.7 מיליון. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. הקצה הגבוה משתמש בחוב של 132.5 מיליון ליש\"ט, שגם הוא מופיע באותו מקור. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£102.9m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 211.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£182.1m"
+    }
+   }
+  },
+  "bournemouth": {
+   "2024-25": {
+    "revenue": {
+     "v": 212.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£181.7m"
+    },
+    "matchday": {
+     "v": 7.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£6.7m"
+    },
+    "broadcast": {
+     "v": 173.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£148m"
+    },
+    "commercial": {
+     "v": 31.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£27m"
+    },
+    "transfer_income": {
+     "v": 106.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£91m"
+    },
+    "wages": {
+     "v": 185.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£158.4m"
+    },
+    "amortisation": {
+     "v": 80.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£69.1m"
+    },
+    "costs": {
+     "v": 306.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£262m"
+    },
+    "net_result": {
+     "v": 17.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-bournemouth",
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's filed accounts, as quoted by the source. No tax was charged. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. לא נרשם מס. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£14.9m"
+    },
+    "net_debt": {
+     "v": 171.4,
+     "kind": "press",
+     "date": "2025-06-30",
+     "src": [
+      "f-bou-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Net debt at the balance date. From the club's filed accounts, as quoted by the source. The source does not explain what this net debt includes, and the loans it lists are smaller. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "חוב נטו ביום המאזן. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המקור לא מסביר מה כלול בחוב הזה, וההלוואות שהוא מפרט קטנות יותר. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£146.6m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 197.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£170.2m"
+    }
+   }
+  },
+  "brentford": {
+   "2024-25": {
+    "revenue": {
+     "v": 202.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bre-club",
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£173.1m"
+    },
+    "matchday": {
+     "v": 14.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£12.4m"
+    },
+    "broadcast": {
+     "v": 163.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£139.5m"
+    },
+    "commercial": {
+     "v": 24.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£21.2m"
+    },
+    "transfer_income": {
+     "v": 31.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bre-club",
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£27.2m"
+    },
+    "wages": {
+     "v": 152.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£130.8m"
+    },
+    "amortisation": {
+     "v": 55.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£47.8m"
+    },
+    "costs": {
+     "v": 271.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£232.1m"
+    },
+    "net_result": {
+     "v": -20.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-brentford",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's filed accounts, as quoted by the source. Before tax the loss was £20.5m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. לפני מס ההפסד היה 20.5 מיליון ליש\"ט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "-£17.7m"
+    },
+    "net_debt": {
+     "v": 83.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bre-club",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Net debt at the balance date. From the club's own accounts. Debt to third parties only, without the owner's loans. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "חוב נטו ביום המאזן. מתוך הדוחות של המועדון. רק חוב לגורמים חיצוניים, בלי הלוואות של הבעלים. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£71m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 186.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£160.8m"
+    }
+   }
+  },
+  "brighton": {
+   "2024-25": {
+    "revenue": {
+     "v": 283.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's own accounts. Includes £20.3m from a property project (New Monks Farm). Without it, turnover was about £222.4m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות של המועדון. כולל 20.3 מיליון ליש\"ט מפרויקט נדל\"ן (New Monks Farm). בלעדיו ההכנסות היו כ-222.4 מיליון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£242.7m"
+    },
+    "matchday": {
+     "v": 32.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£27.9m"
+    },
+    "broadcast": {
+     "v": 176.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£151.1m"
+    },
+    "commercial": {
+     "v": 26.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£22.8m"
+    },
+    "other": {
+     "v": 47.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Other income. From the club's own accounts. Includes £20.3m from the property project, and income from players on loan. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות אחרות. מתוך הדוחות של המועדון. כולל 20.3 מיליון ליש\"ט מפרויקט הנדל\"ן והכנסות משחקנים מושאלים. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£40.9m"
+    },
+    "transfer_income": {
+     "v": 66.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£57m"
+    },
+    "wages": {
+     "v": 192.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£164.6m"
+    },
+    "amortisation": {
+     "v": 95.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£82m"
+    },
+    "costs": {
+     "v": 419.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's own accounts. Cost of sales of £36.3m plus operating expenses of £322.9m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות של המועדון. עלות המכר, 36.3 מיליון ליש\"ט, ועוד הוצאות תפעוליות של 322.9 מיליון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£359.2m"
+    },
+    "net_result": {
+     "v": -59.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's own accounts. Before tax the loss was £55.8m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות של המועדון. לפני מס ההפסד היה 55.8 מיליון ליש\"ט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "-£50.9m"
+    },
+    "net_debt": {
+     "v": 427.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bha-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Net debt at the balance date. From the club's own accounts. All of it is an interest-free loan of £406.5m from the chairman, Tony Bloom, less cash of £40.9m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "חוב נטו ביום המאזן. מתוך הדוחות של המועדון. כולו הלוואה ללא ריבית של 406.5 מיליון ליש\"ט מהיושב ראש, טוני בלום, פחות מזומן של 40.9 מיליון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£365.6m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 187.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£161.7m"
+    }
+   }
+  },
+  "chelsea": {
+   "2024-25": {
+    "revenue": {
+     "v": 573.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-che-sky",
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£490.9m"
+    },
+    "matchday": {
+     "v": 101.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£87m"
+    },
+    "broadcast": {
+     "v": 237.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£203m"
+    },
+    "commercial": {
+     "v": 235.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£201m"
+    },
+    "transfer_income": {
+     "v": 67.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£58m"
+    },
+    "wages": {
+     "v": 419.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£359m"
+    },
+    "amortisation": {
+     "v": 247.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£212m"
+    },
+    "costs": {
+     "v": 875.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£749m"
+    },
+    "net_result": {
+     "v": -306.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-che-sky",
+      "f-sr-chelsea",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result before tax. From the club's filed accounts, as quoted by the source. Chelsea FC Holdings Limited. The figure after tax was not found. The owners' wider group lost more. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה לפני מס. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. החברה Chelsea FC Holdings. התוצאה אחרי מס לא נמצאה. הקבוצה הרחבה של הבעלים הפסידה יותר. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "-£262.4m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 189.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£163.4m"
+    }
+   }
+  },
+  "coventry": {
+   "2024-25": {
+    "revenue": {
+     "v": 40.5,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-cov-obs",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£34.1m"
+    },
+    "matchday": {
+     "v": 14.5,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£12.2m"
+    },
+    "broadcast": {
+     "v": 14.5,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£12.2m"
+    },
+    "commercial": {
+     "v": 11.7,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הכנסות מסחריות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£9.8m"
+    },
+    "transfer_income": {
+     "v": 3.7,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-cov-obs",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£3.1m"
+    },
+    "wages": {
+     "v": 31.5,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£26.5m"
+    },
+    "amortisation": {
+     "v": 16.8,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£14.1m"
+    },
+    "costs": {
+     "v": 70.0,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£58.9m"
+    },
+    "net_result": {
+     "v": -25.3,
+     "kind": "official",
+     "date": "2025-05-31",
+     "src": [
+      "f-sr-coventry",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's filed accounts, as quoted by the source. Before tax the loss was £21.6m. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. לפני מס ההפסד היה 21.6 מיליון ליש\"ט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "-£21.3m"
+    },
+    "net_debt": {
+     "v": 59.4,
+     "kind": "press",
+     "date": "2025-05-31",
+     "src": [
+      "f-cov-debt",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Net debt of \"almost £50m\", owed to the owner's company. From the club's filed accounts, as quoted by the source. The club played in the Championship (second division). Converted at the ECB rate of 30 May 2025 (1 euro = £0.84120).",
+      "he": "חוב נטו של \"כמעט 50 מיליון ליש\"ט\", לחברת הבעלים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המועדון שיחק בצ'מפיונשיפ (הליגה השנייה). המרה לפי השער של הבנק המרכזי האירופי מ-30 במאי 2025 (אירו אחד = 0.84120 ליש\"ט)."
+     },
+     "orig": "£50m"
+    }
+   }
+  },
+  "crystal-palace": {
+   "2024-25": {
+    "revenue": {
+     "v": 229.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£196.6m"
+    },
+    "matchday": {
+     "v": 18.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£15.6m"
+    },
+    "broadcast": {
+     "v": 166.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£142.3m"
+    },
+    "commercial": {
+     "v": 35.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's own accounts. Sponsorship of £19.4m and other commercial activities of £11.4m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות של המועדון. חסויות, 19.4 מיליון ליש\"ט, ופעילות מסחרית אחרת, 11.4 מיליון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£30.7m"
+    },
+    "other": {
+     "v": 9.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Other income. From the club's own accounts. Includes £4.4m of cup prize money. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות אחרות. מתוך הדוחות של המועדון. כולל 4.4 מיליון ליש\"ט של פרסי גביע. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£8m"
+    },
+    "transfer_income": {
+     "v": 77.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£66.1m"
+    },
+    "wages": {
+     "v": 173.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's own accounts. The players' wages alone were £110.8m. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות של המועדון. שכר השחקנים לבדו היה 110.8 מיליון ליש\"ט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£148.3m"
+    },
+    "amortisation": {
+     "v": 63.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£54.1m"
+    },
+    "costs": {
+     "v": 279.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£239.1m"
+    },
+    "net_result": {
+     "v": 9.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's own accounts. No tax was due. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות של המועדון. לא היה מס לתשלום. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£8.3m"
+    },
+    "net_debt": {
+     "v": 126.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cry-acc",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Net debt at the balance date. From the club's own accounts. Includes £26.5m owed to the parent company, which waived another £50m in the year. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "חוב נטו ביום המאזן. מתוך הדוחות של המועדון. כולל 26.5 מיליון ליש\"ט לחברת האם, שוויתרה השנה על 50 מיליון נוספים. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£108.2m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 158.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£136.4m"
+    }
+   }
+  },
+  "everton": {
+   "2024-25": {
+    "revenue": {
+     "v": 229.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-club",
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£196.7m"
+    },
+    "matchday": {
+     "v": 23.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-club",
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£20.3m"
+    },
+    "broadcast": {
+     "v": 151.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-club",
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£129.2m"
+    },
+    "commercial": {
+     "v": 55.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-club",
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£47.2m"
+    },
+    "transfer_income": {
+     "v": 36.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-club",
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's own accounts. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות של המועדון. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£31.3m"
+    },
+    "wages": {
+     "v": 177.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£152.1m"
+    },
+    "amortisation": {
+     "v": 59.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£50.9m"
+    },
+    "costs": {
+     "v": 305.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£261.4m"
+    },
+    "net_result": {
+     "v": -10.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-club",
+      "f-sr-everton",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Loss for the year. From the club's own accounts. It includes a one-off profit of £49.2m from selling the women's team and the Goodison Park company to the owner's company. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "ההפסד השנתי. מתוך הדוחות של המועדון. כולל רווח חד-פעמי של 49.2 מיליון ליש\"ט ממכירת קבוצת הנשים וחברת גודיסון פארק לחברת הבעלים. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "-£8.6m"
+    },
+    "net_debt": {
+     "v": 455.2,
+     "lo": 454.7,
+     "hi": 455.9,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-eve-esk",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Our subtraction: borrowings of £468.5m less cash of £79.1m. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "חישוב שלנו: הלוואות של 468.5 מיליון ליש\"ט פחות מזומן של 79.1 מיליון. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£389.4m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 170.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£147.1m"
+    }
+   }
+  },
+  "fulham": {
+   "2024-25": {
+    "revenue": {
+     "v": 227.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Turnover without player sales. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות בלי מכירת שחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£194.8m"
+    },
+    "matchday": {
+     "v": 21.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Matchday and gate income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מימי משחק ומכרטיסים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£18m"
+    },
+    "broadcast": {
+     "v": 165.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Broadcast income, with cups and Europe. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות משידורים, כולל גביעים ואירופה. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£141.6m"
+    },
+    "commercial": {
+     "v": 41.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Commercial income. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הכנסות מסחריות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£35.2m"
+    },
+    "transfer_income": {
+     "v": 47.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales, not the fees received. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "רווח חשבונאי ממכירת שחקנים, לא סכומי ההעברות. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£41m"
+    },
+    "wages": {
+     "v": 194.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Total staff costs, all employees. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "עלות השכר של כל העובדים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£166.5m"
+    },
+    "amortisation": {
+     "v": 71.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Amortisation of players' registrations. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הפחתת עלות הרכישה של השחקנים. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£61.5m"
+    },
+    "costs": {
+     "v": 327.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Operating expenses, before interest. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "הוצאות תפעוליות, לפני ריבית. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "£280.4m"
+    },
+    "net_result": {
+     "v": -52.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sr-fulham",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "Result for the year after tax. From the club's filed accounts, as quoted by the source. Converted at the ECB rate of 30 June 2025 (1 euro = £0.85550).",
+      "he": "התוצאה השנתית אחרי מס. מתוך הדוחות שהמועדון הגיש, כפי שהמקור מצטט. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2025 (אירו אחד = 0.85550 ליש\"ט)."
+     },
+     "orig": "-£44.5m"
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 179.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-pl2526",
+      "f-ecb-gbp"
+     ],
+     "note": {
+      "en": "The Premier League's central payment to the club, as published by the league and quoted by the source. It includes £11.2m of central commercial income and leaves out cups and Europe, so it is not the same measure as 2024-25. Converted at the ECB rate of 30 June 2026 (1 euro = £0.86178).",
+      "he": "התשלום המרכזי של הפרמייר ליג למועדון, כפי שהליגה פרסמה והמקור מצטט. כולל 11.2 מיליון ליש\"ט מהכנסות מסחריות של הליגה ולא כולל גביעים ואירופה, ולכן אינו אותו מדד כמו ב-2024-25. המרה לפי השער של הבנק המרכזי האירופי מ-30 ביוני 2026 (אירו אחד = 0.86178 ליש\"ט)."
+     },
+     "orig": "£154.5m"
+    }
+   }
+  }
+ },
+ "league": {}
+}

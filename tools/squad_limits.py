@@ -37,5 +37,5 @@ def main():
                 if k in ID: clubs.setdefault(ID[k], {})[s] = {"div": div, **{c: F(v[i]) for i, c in enumerate(("summer", "winter", "final")[:n])}}
         league[s] = {c: F(tot[i]) for i, c in enumerate(("summer", "winter", "final")[:n])}
     assert len(clubs) == 20; print({k: len(v) for k, v in clubs.items()})
-    (ROOT / "data/src/limits.json").write_text(json.dumps({"sources": src, "clubs": clubs, "league": league}, ensure_ascii=False, indent=0), encoding="utf-8")
+    (ROOT / "data/src/laliga/limits.json").write_text(json.dumps({"sources": src, "clubs": clubs, "league": league}, ensure_ascii=False, indent=0), encoding="utf-8")
 if __name__ == "__main__": main()

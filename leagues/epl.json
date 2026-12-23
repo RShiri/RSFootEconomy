@@ -1,0 +1,248 @@
+{
+ "key": "epl",
+ "name": {
+  "en": "Premier League",
+  "the": "the Premier League",
+  "he": "הפרמייר ליג"
+ },
+ "country": "ENG",
+ "tm": "GB1",
+ "clubs": [
+  {
+   "id": "arsenal",
+   "rs": "Arsenal",
+   "wiki": "Arsenal F.C.",
+   "en": "Arsenal",
+   "tm": 11,
+   "name": "Arsenal",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "aston-villa",
+   "rs": "Aston Villa",
+   "wiki": "Aston Villa F.C.",
+   "en": "Aston Villa",
+   "tm": 405,
+   "name": "Aston Villa",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "bournemouth",
+   "rs": "AFC Bournemouth",
+   "wiki": "AFC Bournemouth",
+   "en": "Bournemouth",
+   "tm": 989,
+   "name": "Bournemouth",
+   "aliases": [
+    "bournemouth"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "brentford",
+   "rs": "Brentford",
+   "wiki": "Brentford F.C.",
+   "en": "Brentford",
+   "tm": 1148,
+   "name": "Brentford",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "brighton",
+   "rs": "Brighton & Hove Albion",
+   "wiki": "Brighton & Hove Albion F.C.",
+   "en": "Brighton",
+   "tm": 1237,
+   "name": "Brighton & Hove Albion",
+   "aliases": [
+    "brighton",
+    "brighton hove albion",
+    "brighton and hove albion"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "chelsea",
+   "rs": "Chelsea",
+   "wiki": "Chelsea F.C.",
+   "en": "Chelsea",
+   "tm": 631,
+   "name": "Chelsea",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "coventry",
+   "rs": "Coventry City",
+   "wiki": "Coventry City F.C.",
+   "en": "Coventry City",
+   "tm": null,
+   "name": "Coventry City",
+   "aliases": [
+    "coventry"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "crystal-palace",
+   "rs": "Crystal Palace",
+   "wiki": "Crystal Palace F.C.",
+   "en": "Crystal Palace",
+   "tm": 873,
+   "name": "Crystal Palace",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "everton",
+   "rs": "Everton",
+   "wiki": "Everton F.C.",
+   "en": "Everton",
+   "tm": 29,
+   "name": "Everton",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "fulham",
+   "rs": "Fulham",
+   "wiki": "Fulham F.C.",
+   "en": "Fulham",
+   "tm": 931,
+   "name": "Fulham",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "hull",
+   "rs": "Hull City",
+   "wiki": "Hull City A.F.C.",
+   "en": "Hull City",
+   "tm": 3008,
+   "name": "Hull City",
+   "aliases": [
+    "hull"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "ipswich",
+   "rs": "Ipswich Town",
+   "wiki": "Ipswich Town F.C.",
+   "en": "Ipswich Town",
+   "tm": 677,
+   "name": "Ipswich Town",
+   "aliases": [
+    "ipswich"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "leeds",
+   "rs": "Leeds United",
+   "wiki": "Leeds United F.C.",
+   "en": "Leeds United",
+   "tm": 399,
+   "name": "Leeds United",
+   "aliases": [
+    "leeds"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "liverpool",
+   "rs": "Liverpool",
+   "wiki": "Liverpool F.C.",
+   "en": "Liverpool",
+   "tm": 31,
+   "name": "Liverpool",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "man-city",
+   "rs": "Manchester City",
+   "wiki": "Manchester City F.C.",
+   "en": "Manchester City",
+   "tm": 281,
+   "name": "Manchester City",
+   "aliases": [
+    "man city"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "man-united",
+   "rs": "Manchester United",
+   "wiki": "Manchester United F.C.",
+   "en": "Manchester United",
+   "tm": 985,
+   "name": "Manchester United",
+   "aliases": [
+    "man united",
+    "man utd"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "newcastle",
+   "rs": "Newcastle United",
+   "wiki": "Newcastle United F.C.",
+   "en": "Newcastle United",
+   "tm": 762,
+   "name": "Newcastle United",
+   "aliases": [
+    "newcastle"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "forest",
+   "rs": "Nottingham Forest",
+   "wiki": "Nottingham Forest F.C.",
+   "en": "Nottingham Forest",
+   "tm": 703,
+   "name": "Nottingham Forest",
+   "aliases": [
+    "nottm forest"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "sunderland",
+   "rs": "Sunderland",
+   "wiki": "Sunderland A.F.C.",
+   "en": "Sunderland",
+   "tm": 289,
+   "name": "Sunderland",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "tottenham",
+   "rs": "Tottenham Hotspur",
+   "wiki": "Tottenham Hotspur F.C.",
+   "en": "Tottenham Hotspur",
+   "tm": 148,
+   "name": "Tottenham Hotspur",
+   "aliases": [
+    "tottenham",
+    "spurs"
+   ],
+   "reserves": []
+  }
+ ],
+ "nation": "English",
+ "currency": "£",
+ "second_lists": [],
+ "foreign": [
+  "Spanish",
+  "Italian",
+  "French",
+  "German"
+ ],
+ "official": "arsenal\\.com|avfc|afcb\\.co|brentfordfc|brightonandhovealbion|chelseafc|ccfc\\.co|cpfc|evertonfc|fulhamfc|wearehullcity|hullcitytigers|itfc\\.co|leedsunited|liverpoolfc|mancity|manutd|newcastleunited|nufc|nottinghamforest|safc\\.com|tottenhamhotspur|spurs|premierleague\\.com|cnmv|sec\\.gov|londonstockexchange"
+}

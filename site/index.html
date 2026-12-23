@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>RSFootEconomy: La Liga</title>
-<meta name="description" content="Football money in La Liga: club income and spending, transfers and release clauses, every figure with its source and date.">
+<title>RSFootEconomy</title>
+<meta name="description" content="Football money, league by league: club income and spending, transfers and release clauses, every figure with its source and date.">
 <meta name="theme-color" content="#11140f">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <script>
@@ -22,7 +22,10 @@
 <main id="main" tabindex="-1"><noscript><p style="padding:24px">This site needs JavaScript to read its data file.</p></noscript></main>
 <footer class="foot" id="foot"></footer>
 <div class="slip" id="slip" role="dialog" aria-labelledby="slip-t" hidden></div>
-<script src="data/laliga.js"></script>
+<script src="data/leagues.js"></script>
+<script>
+(function () { var L = window.FM_LEAGUES || [], q = (/[?&]league=([a-z0-9]+)/.exec(location.search) || [])[1], k = L.some(function (x) { return x.key === q; }) ? q : "laliga"; window.FM_LEAGUE = k; document.write('<script src="data/' + k + '.js"><\/script>'); })();
+</script>
 <script src="js/config.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/core.js"></script>

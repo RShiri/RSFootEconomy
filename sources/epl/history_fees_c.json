@@ -1,0 +1,807 @@
+[
+ {
+  "club": "chelsea",
+  "season": "2022-23",
+  "in": false,
+  "player": "Romelu Lukaku",
+  "other": "Inter Milan",
+  "v": 8.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €8m, about €12m with bonuses (ESPN).",
+   "he": "דמי השאלה. לפי דיווחים: 8 מיליון אירו, וכ-12 מיליון עם בונוסים (ESPN)."
+  },
+  "src": [
+   {
+    "title": "Lukaku completes Inter return in €8m loan deal",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/news/lukaku-inter-transfer-loan-return-chelsea-8-million-deal/blt30c0dc8b2d06b77c",
+    "date": "2022-06-29"
+   },
+   {
+    "title": "Romelu Lukaku seals Inter Milan return on loan from Chelsea",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/37629465/romelu-lukaku-seals-inter-milan-return-loan-chelsea",
+    "date": "2022-06-29"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "tottenham",
+  "season": "2021-22",
+  "in": true,
+  "player": "Dejan Kulusevski",
+  "other": "Juventus",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. €10m for 18 months: €3m in 2021-22 and €7m in 2022-23. The whole sum is counted here.",
+   "he": "דמי השאלה. 10 מיליון אירו ל-18 חודשים: 3 מיליון ב-2021-22 ו-7 מיליון ב-2022-23. כל הסכום נספר כאן."
+  },
+  "src": [
+   {
+    "title": "Official: Kulusevski joins Tottenham on loan deal from Juventus",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-kulusevski-joins-tottenham-on-loan-deal-from-juventus/amp",
+    "date": "2022-01-31"
+   },
+   {
+    "title": "Tottenham sign Kulusevski and Bentancur from Juventus",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11095/12529098/tottenham-transfer-news-spurs-sign-dejan-kulusevski-and-rodrigo-bentancur-from-juventus-on-deadline-day",
+    "date": "2022-01-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "tottenham",
+  "season": "2024-25",
+  "in": true,
+  "player": "Mathys Tel",
+  "other": "Bayern Munich",
+  "v": 8.78,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: £7.3m. Converted at the ECB rate of 2025-02-03 (€1 = £0.83136).",
+   "he": "דמי השאלה. לפי דיווח: 7.3 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2025-02-03 (1 אירו = 0.83136 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Tottenham complete £30m signing of Mathys Tel",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11661/13383936/mathys-tel-transfer-tottenham-hotspur-complete-30m-deal-to-sign-bayern-munich-forward",
+    "date": "2025-06-15"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "everton",
+  "season": "2021-22",
+  "in": false,
+  "player": "Moise Kean",
+  "other": "Juventus",
+  "v": 7.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Stated by Juventus: €7m for two years, €3m in 2021-22 and €4m in 2022-23. The whole sum is counted here.",
+   "he": "דמי השאלה. לפי הודעת יובנטוס: 7 מיליון אירו לשנתיים, 3 מיליון ב-2021-22 ו-4 מיליון ב-2022-23. כל הסכום נספר כאן."
+  },
+  "src": [
+   {
+    "title": "Juventus sign Everton striker Kean on two-year loan",
+    "publisher": "Reuters (The Star)",
+    "url": "https://www.thestar.com.my/sport/football/2021/08/31/soccer-juventus-sign-everton-striker-kean-on-two-year-loan",
+    "date": "2021-08-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "aston-villa",
+  "season": "2024-25",
+  "in": true,
+  "player": "Axel Disasi",
+  "other": "Chelsea",
+  "v": 6.01,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. About £5m, according to Sky Sports. Converted at the ECB rate of 2025-02-03 (€1 = £0.83136).",
+   "he": "דמי השאלה. כ-5 מיליון ליש\"ט, לפי סקיי ספורטס. הומר לפי שער הבנק המרכזי האירופי מ-2025-02-03 (1 אירו = 0.83136 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Aston Villa sign defender Axel Disasi on loan from Chelsea",
+    "publisher": "Reuters (Deccan Herald)",
+    "url": "https://www.deccanherald.com/sports/football/aston-villa-sign-defender-axel-disasi-on-loan-from-chelsea-3388060",
+    "date": "2025-02-04"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "chelsea",
+  "season": "2024-25",
+  "in": false,
+  "player": "Axel Disasi",
+  "other": "Aston Villa",
+  "v": 6.01,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. About £5m, according to Sky Sports. Converted at the ECB rate of 2025-02-03 (€1 = £0.83136).",
+   "he": "דמי השאלה. כ-5 מיליון ליש\"ט, לפי סקיי ספורטס. הומר לפי שער הבנק המרכזי האירופי מ-2025-02-03 (1 אירו = 0.83136 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Aston Villa sign defender Axel Disasi on loan from Chelsea",
+    "publisher": "Reuters (Deccan Herald)",
+    "url": "https://www.deccanherald.com/sports/football/aston-villa-sign-defender-axel-disasi-on-loan-from-chelsea-3388060",
+    "date": "2025-02-04"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "chelsea",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jadon Sancho",
+  "other": "Manchester United",
+  "v": 0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. ESPN's sources: Chelsea paid no loan fee. The sum paid later to cancel the purchase is not included.",
+   "he": "דמי השאלה. לפי מקורות של ESPN: צ'לסי לא שילמה דמי השאלה. הסכום ששולם אחר כך על ביטול הרכישה לא כלול."
+  },
+  "src": [
+   {
+    "title": "Jadon Sancho excited to join Chelsea 'project' after transfer",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/41070937/jadon-sancho-excited-join-chelsea-project-transfer",
+    "date": "2024-08-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "man-united",
+  "season": "2024-25",
+  "in": false,
+  "player": "Jadon Sancho",
+  "other": "Chelsea",
+  "v": 0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. ESPN's sources: Chelsea paid no loan fee. The sum paid later to cancel the purchase is not included.",
+   "he": "דמי השאלה. לפי מקורות של ESPN: צ'לסי לא שילמה דמי השאלה. הסכום ששולם אחר כך על ביטול הרכישה לא כלול."
+  },
+  "src": [
+   {
+    "title": "Jadon Sancho excited to join Chelsea 'project' after transfer",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/41070937/jadon-sancho-excited-join-chelsea-project-transfer",
+    "date": "2024-08-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "forest",
+  "season": "2022-23",
+  "in": true,
+  "player": "Renan Lodi",
+  "other": "Atlético Madrid",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. €5m, according to Fabrizio Romano.",
+   "he": "דמי השאלה. 5 מיליון אירו, לפי פבריציו רומאנו."
+  },
+  "src": [
+   {
+    "title": "Nottingham Forest deal for Renan Lodi 'sealed'",
+    "publisher": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/?p=616923",
+    "date": "2022-08-28"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "tottenham",
+  "season": "2022-23",
+  "in": true,
+  "player": "Pedro Porro",
+  "other": "Sporting CP",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Stated by Sporting to the Portuguese market regulator: €5m.",
+   "he": "דמי השאלה. לפי הודעת ספורטינג לרשות ניירות הערך בפורטוגל: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Sporting confirma saída de Porro para o Tottenham: todos os valores do negócio",
+    "publisher": "Record",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/amp/sporting-confirma-saida-de-porro-para-o-tottenham-todos-os-valores-do-negocio",
+    "date": "2023-01-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "chelsea",
+  "season": "2024-25",
+  "in": false,
+  "player": "Renato Veiga",
+  "other": "Juventus",
+  "v": 3.8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Stated by Juventus: €3.8m, plus €0.2m in extra costs and up to €1.5m in bonuses.",
+   "he": "דמי השאלה. לפי הודעת יובנטוס: 3.8 מיליון אירו, ועוד 0.2 מיליון עלויות נלוות ועד 1.5 מיליון בונוסים."
+  },
+  "src": [
+   {
+    "title": "Juve, arriva Renato Veiga dal Chelsea: le cifre ufficiali del prestito",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/?p=178225",
+    "date": "2025-02-02"
+   },
+   {
+    "title": "Official: Juventus confirm Renato Veiga",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-juventus-confirm-renato-veiga-chelsea/",
+    "date": "2025-01-27"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "newcastle",
+  "season": "2024-25",
+  "in": false,
+  "player": "Lloyd Kelly",
+  "other": "Juventus",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Stated by Juventus: €3m. The later purchase price is not included.",
+   "he": "דמי השאלה. לפי הודעת יובנטוס: 3 מיליון אירו. מחיר הרכישה בהמשך לא כלול."
+  },
+  "src": [
+   {
+    "title": "Juventus signs Newcastle defender Lloyd Kelly on loan",
+    "publisher": "AP (FOX Sports)",
+    "url": "https://www.foxsports.com/articles/soccer/juventus-signs-newcastle-defender-lloyd-kelly-on-loan",
+    "date": "2025-02-03"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "chelsea",
+  "season": "2024-25",
+  "in": false,
+  "player": "João Félix",
+  "other": "AC Milan",
+  "v": 5.5,
+  "lo": 2.0,
+  "hi": 5.5,
+  "note": {
+   "en": "Loan fee. €5.5m, according to The Athletic. ESPN: €2m to €3m.",
+   "he": "דמי השאלה. 5.5 מיליון אירו, לפי The Athletic. לפי ESPN: 2 עד 3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Chelsea's Joao Felix completes loan move to AC Milan",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/epl/news/3208572",
+    "date": "2025-02-04"
+   },
+   {
+    "title": "João Félix: AC Milan complete loan move for Chelsea forward",
+    "publisher": "ESPN",
+    "url": "https://africa.espn.com/football/story/_/id/43689530/joao-felix-ac-milan-complete-loan-move-chelsea-forward",
+    "date": "2025-02-04"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "man-united",
+  "season": "2022-23",
+  "in": true,
+  "player": "Wout Weghorst",
+  "other": "Burnley",
+  "v": 2.93,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: £2.6m. Converted at the ECB rate of 2023-01-13 (€1 = £0.888).",
+   "he": "דמי השאלה. לפי דיווח: 2.6 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2023-01-13 (1 אירו = 0.888 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Manchester United complete loan deal for Wout Weghorst",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11667/12783402/wout-weghorst-manchester-united-complete-loan-deal-for-burnley-striker-after-besiktas-agreement-terminated",
+    "date": "2023-01-13"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "tottenham",
+  "season": "2020-21",
+  "in": true,
+  "player": "Carlos Vinícius",
+  "other": "Benfica",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Confirmed by Benfica: €3m.",
+   "he": "דמי השאלה. לפי אישור של בנפיקה: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Spurs bring in attacker Vinicius on loan from Benfica",
+    "publisher": "RTÉ",
+    "url": "https://www.rte.ie/sport/soccer/2020/1002/1169092-spurs-bring-in-attacker-vinicius-on-loan-from-benfica",
+    "date": "2020-10-02"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "crystal-palace",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jean-Philippe Mateta",
+  "other": "Mainz 05",
+  "v": 3.0,
+  "lo": 3.0,
+  "hi": 3.5,
+  "note": {
+   "en": "Loan fee. €3m (£2.7m) for 18 months, according to Sky Sports. Another report: €3.5m.",
+   "he": "דמי השאלה. 3 מיליון אירו ל-18 חודשים, לפי סקיי ספורטס. דיווח אחר: 3.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Jean-Philippe Mateta arrives for medical ahead of loan",
+    "publisher": "Sky Sports",
+    "url": "https://skysports.com/football/news/11706/12192726/crystal-palace-transfer-news-jean-philippe-mateta-arrives-for-medical-ahead-of-loan",
+    "date": "2021-01-19"
+   },
+   {
+    "title": "Crystal Palace talks to sign player 'lasted well past midnight'",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/?p=263519",
+    "date": "2021-01-22"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "arsenal",
+  "season": "2020-21",
+  "in": true,
+  "player": "Martin Ødegaard",
+  "other": "Real Madrid",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. €2m, according to Diario AS.",
+   "he": "דמי השאלה. 2 מיליון אירו, לפי AS."
+  },
+  "src": [
+   {
+    "title": "Real Madrid player sales and the Odegaard loan",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2021/01/26/clever-player-sales-fuelling-ammunition-for-real-madrid-to-gun-for-kylian-mbappe",
+    "date": "2021-01-26"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "leeds",
+  "season": "2022-23",
+  "in": true,
+  "player": "Weston McKennie",
+  "other": "Juventus",
+  "v": 1.25,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Confirmed by Juventus: €1.25m, up to €1.5m with bonuses.",
+   "he": "דמי השאלה. לפי אישור של יובנטוס: 1.25 מיליון אירו, ועד 1.5 מיליון עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Leeds bolster U.S. core by signing McKennie on initial loan from Juve",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/epl/news/2561803",
+    "date": "2023-01-30"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "man-united",
+  "season": "2020-21",
+  "in": false,
+  "player": "Jesse Lingard",
+  "other": "West Ham United",
+  "v": 1.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: £1.5m, without wages. Converted at the ECB rate of 2021-01-29 (€1 = £0.88383).",
+   "he": "דמי השאלה. לפי דיווח: 1.5 מיליון ליש\"ט, בלי שכר. הומר לפי שער הבנק המרכזי האירופי מ-2021-01-29 (1 אירו = 0.88383 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Jesse Lingard set to complete West Ham move",
+    "publisher": "Yahoo Sports",
+    "url": "https://uk.sports.yahoo.com/news/jesse-lingard-set-complete-west-095738045.html",
+    "date": "2021-01-29"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "man-united",
+  "season": "2022-23",
+  "in": true,
+  "player": "Martin Dúbravka",
+  "other": "Newcastle United",
+  "v": 2.31,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: £2m. Converted at the ECB rate of 2022-09-01 (€1 = £0.86473).",
+   "he": "דמי השאלה. לפי דיווחים: 2 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2022-09-01 (1 אירו = 0.86473 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Man United sign Newcastle goalkeeper Martin Dubravka on season-long loan",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/37631490/man-united-sign-newcastle-goalkeeper-martin-dubravka-season-long-loan",
+    "date": "2022-09-01"
+   },
+   {
+    "title": "Manchester United sign Martin Dubravka from Newcastle on loan",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/12685790/manchester-united-sign-martin-dubravka-from-newcastle-on-loan",
+    "date": "2022-09-01"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "newcastle",
+  "season": "2022-23",
+  "in": false,
+  "player": "Martin Dúbravka",
+  "other": "Manchester United",
+  "v": 2.31,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: £2m. Converted at the ECB rate of 2022-09-01 (€1 = £0.86473).",
+   "he": "דמי השאלה. לפי דיווחים: 2 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2022-09-01 (1 אירו = 0.86473 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Man United sign Newcastle goalkeeper Martin Dubravka on season-long loan",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/37631490/man-united-sign-newcastle-goalkeeper-martin-dubravka-season-long-loan",
+    "date": "2022-09-01"
+   },
+   {
+    "title": "Manchester United sign Martin Dubravka from Newcastle on loan",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/12685790/manchester-united-sign-martin-dubravka-from-newcastle-on-loan",
+    "date": "2022-09-01"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "everton",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jesper Lindstrøm",
+  "other": "Napoli",
+  "v": 2.5,
+  "lo": 2.5,
+  "hi": 3.0,
+  "note": {
+   "en": "Loan fee. Reported: €2.5m. Reuters, quoting Italian media: about €3m.",
+   "he": "דמי השאלה. לפי דיווח: 2.5 מיליון אירו. לפי רויטרס, בשם התקשורת באיטליה: כ-3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Official: Everton sign Lindstrom from Napoli",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/official-everton-sign-lindstrom-napoli-105800344.html",
+    "date": "2024-07-26"
+   },
+   {
+    "title": "Everton sign Lindstrom on loan from Napoli",
+    "publisher": "Reuters (The Star)",
+    "url": "https://thestar.com.my/sport/football/2024/07/26/soccer-everton-sign-lindstrom-on-loan-from-napoli",
+    "date": "2024-07-26"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "tottenham",
+  "season": "2021-22",
+  "in": false,
+  "player": "Tanguy Ndombele",
+  "other": "Lyon",
+  "v": 1.42,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Confirmed by Lyon: €1.42m.",
+   "he": "דמי השאלה. לפי אישור של ליון: 1.42 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Juventus pair Kulusevski and Bentancur seal moves to Tottenham",
+    "publisher": "Football365",
+    "url": "https://www.football365.com/news/juventus-pair-kulusevski-and-bentancur-seal-moves-to-tottenham",
+    "date": "2022-01-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "arsenal",
+  "season": "2021-22",
+  "in": false,
+  "player": "Lucas Torreira",
+  "other": "Fiorentina",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €1.5m.",
+   "he": "דמי השאלה. לפי דיווח: 1.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Official: Fiorentina sign Torreira from Arsenal",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/?p=605151",
+    "date": "2021-08-25"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "ipswich",
+  "season": "2024-25",
+  "in": true,
+  "player": "Jens Cajuste",
+  "other": "Napoli",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. €1.5m, according to Gianluca Di Marzio.",
+   "he": "דמי השאלה. 1.5 מיליון אירו, לפי ג'אנלוקה די מרציו."
+  },
+  "src": [
+   {
+    "title": "Done deal: Cajuste set to join Ipswich one year after Napoli move",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/cajuste-set-for-ipswich-one-year-after-napoli",
+    "date": "2024-08-16"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "fulham",
+  "season": "2020-21",
+  "in": true,
+  "player": "Joachim Andersen",
+  "other": "Lyon",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €1m.",
+   "he": "דמי השאלה. לפי דיווח: מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Joachim Andersen (Lyon) transféré à Crystal Palace",
+    "publisher": "Goal France",
+    "url": "https://www.goal.com/fr/news/mercato-joachim-andersen-lyon-transfert-crystal-palace/13n69h1wyesa21s0m2ixgjcpeo",
+    "date": "2021-07-28"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "chelsea",
+  "season": "2020-21",
+  "in": false,
+  "player": "Malang Sarr",
+  "other": "Porto",
+  "v": 2.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. €2m, according to Fabrizio Romano.",
+   "he": "דמי השאלה. 2 מיליון אירו, לפי פבריציו רומאנו."
+  },
+  "src": [
+   {
+    "title": "Chelsea will bank €2m fee from ace's loan",
+    "publisher": "CaughtOffside",
+    "url": "https://www.caughtoffside.com/2020/10/06/chelsea-will-bank-e2m-fee-from-aces-loan-and-wont-pay-any-wages-in-brilliant-deal/",
+    "date": "2020-10-06"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "leeds",
+  "season": "2022-23",
+  "in": false,
+  "player": "Diego Llorente",
+  "other": "Roma",
+  "v": 0.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Italian media: €500,000.",
+   "he": "דמי השאלה. לפי התקשורת באיטליה: 500 אלף אירו."
+  },
+  "src": [
+   {
+    "title": "Spain defender leaves Leeds with €18 million option to buy",
+    "publisher": "The 42",
+    "url": "https://the42.ie/spain-defender-leaves-leeds-with-e18-million-option-to-buy-5984267-Jan2023",
+    "date": "2023-01-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "bournemouth",
+  "season": "2022-23",
+  "in": true,
+  "player": "Matías Viña",
+  "other": "Roma",
+  "v": 0.75,
+  "lo": 0.75,
+  "hi": 1.0,
+  "note": {
+   "en": "Loan fee. €750,000, according to TMW. An earlier report: €1m.",
+   "he": "דמי השאלה. 750 אלף אירו, לפי TMW. דיווח מוקדם יותר: מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bournemouth finalising deal for Roma's Vina",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/bournemouth-finalising-deal-for-romas-vina/",
+    "date": "2023-01-30"
+   },
+   {
+    "title": "Viña set for Cherries loan",
+    "publisher": "Buzz (Bournemouth University)",
+    "url": "https://buzz.bournemouth.ac.uk/2023/01/vina-set-for-cherries-loan/",
+    "date": "2023-01-25"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "leeds",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jean-Kévin Augustin",
+  "other": "RB Leipzig",
+  "v": 21.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€21m, set by the Court of Arbitration for Sport in November 2022: Leeds had to buy after winning promotion in 2020. The player never played for Leeds after the loan.",
+   "he": "21 מיליון אירו, לפי פסיקת בית הדין לספורט בנובמבר 2022: לידס חויבה לרכוש אחרי העלייה ב-2020. אחרי ההשאלה השחקן לא שיחק עוד בלידס."
+  },
+  "src": [
+   {
+    "title": "Leeds lose CAS appeal and face €21m transfer fee for Augustin",
+    "publisher": "Inside World Football",
+    "url": "https://insideworldfootball.com/2022/11/04/leeds-lose-cas-appeal-face-e21m-transfer-fee-augustin-player-never-owned",
+    "date": "2022-11-04"
+   },
+   {
+    "title": "Media release: Leeds United v RB Leipzig",
+    "publisher": "Court of Arbitration for Sport",
+    "url": "https://www.tas-cas.org/fileadmin/user_upload/CAS_Media_Release_8229.pdf",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2021-22",
+  "in": true,
+  "player": "Enock Mwepu",
+  "other": "Red Bull Salzburg",
+  "v": 23.0,
+  "lo": 23.0,
+  "hi": 25.75,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs: €23m. 90min: £22m. Converted at the ECB rate of 2021-07-06 (€1 = £0.8545).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים: 23 מיליון אירו. לפי 90min: 22 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2021-07-06 (1 אירו = 0.8545 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Salzburg-Star wechselt auf die Insel",
+    "publisher": "Salzburg24",
+    "url": "https://www.salzburg24.at/sport/fussball/salzburg-star-wechselt-auf-die-insel-art-242779",
+    "date": "2021-07-06"
+   },
+   {
+    "title": "Enock Mwepu: Things to know about Brighton's new £22m midfielder",
+    "publisher": "90min",
+    "url": "https://www.90min.com/posts/enock-mwepu-things-to-know",
+    "date": "2021-07-07"
+   }
+  ]
+ },
+ {
+  "club": "brighton",
+  "season": "2020-21",
+  "in": true,
+  "player": "Michał Karbownik",
+  "other": "Legia Warsaw",
+  "v": 5.5,
+  "lo": 3.29,
+  "hi": 5.5,
+  "note": {
+   "en": "Reported fee, not confirmed by the clubs: €5.5m plus bonuses (Meczyki). Sky Sports: about £3m. Converted at the ECB rate of 2020-10-06 (€1 = £0.91058).",
+   "he": "סכום מדווח, לא אושר על ידי המועדונים: 5.5 מיליון אירו ועוד בונוסים (Meczyki). לפי סקיי ספורטס: כ-3 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2020-10-06 (1 אירו = 0.91058 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Jakub Moder i Michał Karbownik piłkarzami Brighton. Ile faktycznie kosztowali?",
+    "publisher": "Meczyki",
+    "url": "https://www.meczyki.pl/newsy/jakub-moder-i-michal-karbownik-pilkarzami-brighton-ile-faktycznie-kosztowali-nasz-news/152706-n",
+    "date": "2020-10-05"
+   },
+   {
+    "title": "Brighton sign Polish duo Jakub Moder and Michal Karbownik",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11741/12091405/brighton-sign-polish-duo-jakub-moder-and-michal-karbownik",
+    "date": "2020-10-06"
+   }
+  ]
+ }
+]

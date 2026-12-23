@@ -2,12 +2,12 @@
 A share of the fee = percentage x value. A share of the profit = percentage x (value - what the present club paid), never below zero; without a known price paid it is not
 calculated. No chance of a sale is included. Writes data/src/future.json."""
 import json, sys
-from build import CLUBS, ROOT, fold
-L = lambda n: json.loads((ROOT / "data/src" / (n + ".json")).read_text(encoding="utf-8"))
+from league import CLUBS, HAND, SRC, fold
+import build; L = build.load                                                   # clauses may be in two parts
 def r2(x): return round(x, 1) if x >= 1 else round(x, 2)
 def main():
     sys.stdout.reconfigure(encoding="utf-8"); V, C, T = L("values"), L("clauses"), L("transfers")["transfers"]; R = {p["pid"]: p for p in L("rsoccer")["players"]}; out = {}
-    f = ROOT / "sources/sellon_extra.json"; PAID = {(fold(x["player"]), x["holder_id"]): x["v"] for x in (json.loads(f.read_text(encoding="utf-8"))["paid"] if f.exists() else [])}
+    f = HAND / "sellon_extra.json"; PAID = {(fold(x["player"]), x["holder_id"]): x["v"] for x in (json.loads(f.read_text(encoding="utf-8"))["paid"] if f.exists() else [])}
     H = L("history")["clubs"]
     for p in C["players"]:
         n = fold(p["player"]); e = V["values"].get(str(p.get("pid"))) if p["club"] in CLUBS else V["elsewhere"].get(n)
@@ -32,5 +32,5 @@ def main():
                               "he": f"{q['v']:g}% " + (f"מהרווח מעל {paid:g} מ׳ אירו ששולמו" if paid else "מסכום המכירה") + f", אם יימכר היום לפי השווי שלנו ({e['v']:g} מ׳ אירו, טווח {e['lo']:g}-{e['hi']:g}). הסיכוי שיימכר לא נכלל."}}
             out.setdefault(h, []).append({"player": p["player"], "pid": p.get("pid"), "club": p["club"], "pct": q.get("v"), "basis": b.get("basis"), "get": f, "why": why})
     for h, l in sorted(out.items()): l.sort(key=lambda x: -(x["get"] or {"v": -1})["v"]); print(h, [(x["player"], x["get"]["v"], x["get"]["lo"], x["get"]["hi"]) if x["get"] else (x["player"], x["why"]) for x in l])
-    (ROOT / "data/src/future.json").write_text(json.dumps({"clubs": out}, ensure_ascii=False, indent=0), encoding="utf-8")
+    (SRC / "future.json").write_text(json.dumps({"clubs": out}, ensure_ascii=False, indent=0), encoding="utf-8")
 if __name__ == "__main__": main()

@@ -2,7 +2,7 @@
 (function () {
 "use strict";
 var FM = window.FM || {}, T = window.FM_T;
-var D = { meta: FM.meta || {}, clubs: FM.clubs || [], players: FM.players || [], transfers: FM.transfers || [], finance: (FM.finance && FM.finance.clubs) || {}, league: (FM.finance && FM.finance.league) || {}, clauses: FM.clauses || [], sources: FM.sources || {} };
+var D = { meta: FM.meta || {}, clubs: FM.clubs || [], players: FM.players || [], transfers: FM.transfers || [], finance: (FM.finance && FM.finance.clubs) || {}, league: (FM.finance && FM.finance.league) || {}, clauses: FM.clauses || [], pics: FM.pics || [], sources: FM.sources || {} };
 var X = window.X = { D: D, lang: document.documentElement.lang === "he" ? "he" : "en" };
 X.season = D.meta.season || "2026-27";
 /* SHOW_FOTMOB (config.js): off = the site behaves as if FotMob values and photos were never in the data */
@@ -13,8 +13,10 @@ if (!X.fotmob) { D.players = D.players.map(function (p) { return Object.assign({
 var ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 var esc = X.esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return ESC[c]; }); };
 /* t(): plain text, for attributes and textContent after esc(). th(): HTML; the values given are already safe HTML. */
-var t = X.t = function (k, v) { var s = T[X.lang][k]; if (s == null) s = T.en[k]; if (s == null) return k; return v ? s.replace(/\{(\w+)\}/g, function (m, n) { return v[n] == null ? m : v[n]; }) : s; };
-var th = X.th = function (k, v) { return esc(T[X.lang][k] == null ? T.en[k] : T[X.lang][k]).replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : m; }); };
+/* {lg}: the league's name inside a sentence, {lgn}: on its own, {nc}: how many clubs it has */
+var LG = X.league = D.meta.name || { en: "La Liga", the: "La Liga", he: "לה ליגה" }, G = function (n) { return n === "lg" ? (X.lang === "he" ? LG.he : LG.the) : n === "lgn" ? LG[X.lang] : n === "nc" ? D.clubs.length : null; };
+var t = X.t = function (k, v) { var s = T[X.lang][k]; if (s == null) s = T.en[k]; if (s == null) return k; return s.replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : G(n) == null ? m : G(n); }); };
+var th = X.th = function (k, v) { return esc(T[X.lang][k] == null ? T.en[k] : T[X.lang][k]).replace(/\{(\w+)\}/g, function (m, n) { return v && v[n] != null ? v[n] : G(n) == null ? m : esc(G(n)); }); };
 X.pick = function (o) { return o == null ? "" : typeof o === "string" ? o : o[X.lang] || o.en || o.he || ""; };
 X.url = function (u) { return /^https?:\/\/[^\s]+$/i.test(u || "") ? u : null; };
 X.img = function (u) { return u && (X.url(u) || (/^assets\/[\w\-./]+$/.test(u) && u.indexOf("..") < 0)) ? u : null; };
@@ -109,20 +111,23 @@ document.addEventListener("error", function (e) { if (e.target.tagName === "IMG"
 var C = X.C = {}; D.clubs.forEach(function (c) { C[c.id] = c; });
 X.cname = function (id, name) { return C[id] ? X.pick(C[id].name) : name || ""; };
 var ini = function (n) { var p = String(n || "").trim().split(/\s+/); return ((p[0] || "?")[0] + (p.length > 1 ? p[p.length - 1][0] : "")).toUpperCase(); };
+X.crestOf = function (u) { u = X.img(u); return u ? '<span class="crest"><img src="' + esc(u) + '" alt="" width="96" height="96" loading="lazy" decoding="async"></span>' : ""; };
+/* a club of another league on this site: its own page, in its own league */
+X.xhref = function (o) { return o && o.xid && (window.FM_LEAGUES || []).some(function (l) { return l.key === o.lg; }) ? (o.lg === "laliga" ? "./" : "?league=" + o.lg) + "#/club/" + o.xid : null; };
 X.crest = function (id) { var c = C[id], u = c && X.img(c.crest); return u ? '<span class="crest"><img src="' + esc(u) + '" alt="" width="96" height="96" loading="lazy" decoding="async"></span>' : ""; };
-X.photo = function (p, name) { var u = p && X.img(p.photo); return '<span class="ph" aria-hidden="true">' + esc(ini(name || (p && p.name))) + (u ? '<img src="' + esc(u) + '" alt="" width="150" height="150" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : "") + "</span>"; };
+X.photo = function (p, name, id) { id = id || (p && p.ph); var w = /^c/.test(id) && D.pics[+id.slice(1)], u = X.img(p && p.photo) || (w ? X.img(w[0]) : X.fotmob && id && X.img("https://images.fotmob.com/image_resources/playerimages/" + id + ".png")); return '<span class="ph" aria-hidden="true">' + esc(ini(name || (p && p.name))) + (u ? '<img' + (w ? ' class="cm"' : "") + ' src="' + esc(u) + '" alt="" width="150" height="150" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : "") + "</span>"; };
 X.clubLink = function (id, name) { return C[id] ? '<a class="who" href="#/club/' + esc(id) + '">' + X.crest(id) + "<span>" + bdi(X.cname(id)) + "</span></a>" : '<span class="who">' + (name ? bdi(name) : '<span class="none">' + esc(t("unknown_club")) + "</span>") + "</span>"; };
 /* one record per person, joined from squads, clauses and transfers */
 var P = X.P = Object.create(null);
 function person(pid, name) { var k = pid ? String(pid) : null; if (k && P[k]) return P[k]; var f = X.fold(name); if (!k) k = "x:" + f; /* tools/build.py already matched names within a club; the same name elsewhere may be someone else */ if (P[k]) return P[k]; return (P[k] = { key: k, name: name, rs: null, cl: null, tr: [] }); }
 D.players.forEach(function (p) { person(p.pid, p.name).rs = p; });
-D.clauses.forEach(function (c) { var o = person(c.pid, c.player); o.cl = c; c.key = o.key; });
-D.transfers.forEach(function (x) { var o = person(x.pid, x.player); o.tr.push(x); x.key = o.key; });
+D.clauses.forEach(function (c) { var o = person(c.pid, c.player); o.cl = c; c.key = o.key; if (c.ph) o.ph = c.ph; });
+D.transfers.forEach(function (x) { var o = person(x.pid, x.player); o.tr.push(x); x.key = o.key; if (x.ph) o.ph = x.ph; });
 Object.keys(P).forEach(function (k) { var o = P[k]; if (o.rs && o.rs.left && o.cl && o.cl.club === o.rs.club) o.cl = null; }); // the old club's clause and contract ended with the sale
 X.people = Object.keys(P).map(function (k) { return P[k]; });
 X.club = function (o) { return o.rs ? (o.rs.left ? null : o.rs.club) : o.cl ? o.cl.club : null; };
 X.phref = function (k) { return "#/player/" + encodeURIComponent(k); };
-X.who = function (o, sub, name) { return '<a class="who" href="' + esc(X.phref(o.key)) + '">' + X.photo(o.rs, name || o.name) + "<span>" + bdi(name || o.name) + (sub ? '<span class="sub">' + sub + "</span>" : "") + "</span></a>"; };
+X.who = function (o, sub, name) { return '<a class="who" href="' + esc(X.phref(o.key)) + '">' + X.photo(o.rs, name || o.name, o.ph) + "<span>" + bdi(name || o.name) + (sub ? '<span class="sub">' + sub + "</span>" : "") + "</span></a>"; };
 X.pos = function (p) { if (!p) return ""; p = String(p); var g = p === "GK" ? "GK" : /^Sub$/i.test(p) ? "sub" : /^D(C|L|R|F|EF)?$/.test(p) ? "D" : /^(FW|ST|CF|LW|RW|SS|F)/.test(p) ? "F" : /^(M|DM|AM|CM|CDM|CAM)/.test(p) ? "M" : /B$|^DF/.test(p) ? "D" : null; return g ? t("p_" + g) : p; };
 
 /* ---- transfer sums ---- */
@@ -152,7 +157,7 @@ X.fee = function (x, o) { // fee cell of a transfer; every row can show its sour
   if (!(f.src || []).length) f = Object.assign({}, f, { src: x.src || [] });
   return X.fig(f, { label: l, name: o.name }) + (X.has(x.fee_max) ? '<span class="sub">' + esc(t("upto")) + " " + X.fig(x.fee_max, { label: l + ", " + t("upto") }) + "</span>" : "");
 };
-X.route = function (x) { var s = function (o) { o = o || {}; return o.id && C[o.id] ? '<a href="#/club/' + esc(o.id) + '">' + X.crest(o.id) + bdi(X.cname(o.id)) + "</a>" : "<span>" + (o.name ? bdi(o.name) : '<span class="none">' + esc(t("noclub")) + "</span>") + "</span>"; }; return '<span class="route">' + s(x.from) + "<span>" + X.arrow + "</span>" + s(x.to) + "</span>"; };
+X.route = function (x) { var s = function (o) { o = o || {}; return o.id && C[o.id] ? '<a href="#/club/' + esc(o.id) + '">' + X.crest(o.id) + bdi(X.cname(o.id)) + "</a>" : X.xhref(o) ? '<a href="' + esc(X.xhref(o)) + '">' + X.crestOf("assets/crests/" + o.xid + ".png") + bdi(o.name) + "</a>" : "<span>" + (o.name ? bdi(o.name) : '<span class="none">' + esc(t("noclub")) + "</span>") + "</span>"; }; return '<span class="route">' + s(x.from) + "<span>" + X.arrow + "</span>" + s(x.to) + "</span>"; };
 
 /* ---- finance ---- */
 /* figures on another basis than the rest (docs/research/finance.md); the mark is written next to the figure wherever it is shown */

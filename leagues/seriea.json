@@ -1,0 +1,245 @@
+{
+ "key": "seriea",
+ "name": {
+  "en": "Serie A",
+  "the": "Serie A",
+  "he": "הסרייה א'"
+ },
+ "country": "ITA",
+ "tm": "IT1",
+ "nation": "Italian",
+ "currency": "€",
+ "second_lists": [],
+ "foreign": [
+  "Spanish",
+  "English",
+  "French",
+  "German"
+ ],
+ "official": "atalanta\\.it|bolognafc|cagliaricalcio|comofootball|acffiorentina|violachannel|frosinonecalcio|genoacfc|inter\\.it|juventus\\.com|sslazio|uslecce|acmilan|acmonza|sscnapoli|parmacalcio1913|asroma|sassuolocalcio|torinofc|udinese\\.it|veneziafc|legaseriea|cnmv|sec\\.gov|londonstockexchange|borsaitaliana",
+ "clubs": [
+  {
+   "id": "atalanta",
+   "rs": "Atalanta",
+   "wiki": "Atalanta BC",
+   "en": "Atalanta",
+   "tm": 800,
+   "name": "Atalanta",
+   "aliases": [],
+   "reserves": [
+    "atalanta u23",
+    "atalanta under 23"
+   ]
+  },
+  {
+   "id": "bologna",
+   "rs": "Bologna",
+   "wiki": "Bologna FC 1909",
+   "en": "Bologna",
+   "tm": 1025,
+   "name": "Bologna",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "cagliari",
+   "rs": "Cagliari",
+   "wiki": "Cagliari Calcio",
+   "en": "Cagliari",
+   "tm": 1390,
+   "name": "Cagliari",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "como",
+   "rs": "Como",
+   "wiki": "Como 1907",
+   "en": "Como",
+   "tm": 1047,
+   "name": "Como",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "fiorentina",
+   "rs": "Fiorentina",
+   "wiki": "ACF Fiorentina",
+   "en": "Fiorentina",
+   "tm": 430,
+   "name": "Fiorentina",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "frosinone",
+   "rs": "Frosinone",
+   "wiki": "Frosinone Calcio",
+   "en": "Frosinone",
+   "tm": 8970,
+   "name": "Frosinone",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "genoa",
+   "rs": "Genoa",
+   "wiki": "Genoa CFC",
+   "en": "Genoa",
+   "tm": 252,
+   "name": "Genoa",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "inter",
+   "rs": "Inter",
+   "wiki": "Inter Milan",
+   "en": "Inter Milan",
+   "tm": 46,
+   "name": "Inter",
+   "aliases": [
+    "internazionale",
+    "inter"
+   ],
+   "reserves": [
+    "inter milan u23",
+    "inter u23",
+    "inter milan under 23"
+   ]
+  },
+  {
+   "id": "juventus",
+   "rs": "Juventus",
+   "wiki": "Juventus FC",
+   "en": "Juventus",
+   "tm": 506,
+   "name": "Juventus",
+   "aliases": [
+    "juventus"
+   ],
+   "reserves": [
+    "juventus next gen",
+    "juventus u23"
+   ]
+  },
+  {
+   "id": "lazio",
+   "rs": "Lazio",
+   "wiki": "SS Lazio",
+   "en": "Lazio",
+   "tm": 398,
+   "name": "Lazio",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "lecce",
+   "rs": "Lecce",
+   "wiki": "US Lecce",
+   "en": "Lecce",
+   "tm": 1005,
+   "name": "Lecce",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "milan",
+   "rs": "Milan",
+   "wiki": "AC Milan",
+   "en": "AC Milan",
+   "tm": 5,
+   "name": "Milan",
+   "aliases": [
+    "milan"
+   ],
+   "reserves": [
+    "milan futuro"
+   ]
+  },
+  {
+   "id": "monza",
+   "rs": "Monza",
+   "wiki": "AC Monza",
+   "en": "Monza",
+   "tm": 2919,
+   "name": "Monza",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "napoli",
+   "rs": "Napoli",
+   "wiki": "SSC Napoli",
+   "en": "Napoli",
+   "tm": 6195,
+   "name": "Napoli",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "parma",
+   "rs": "Parma",
+   "wiki": "Parma Calcio 1913",
+   "en": "Parma",
+   "tm": 130,
+   "name": "Parma",
+   "aliases": [
+    "parma calcio"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "roma",
+   "rs": "Roma",
+   "wiki": "AS Roma",
+   "en": "Roma",
+   "tm": 12,
+   "name": "Roma",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "sassuolo",
+   "rs": "Sassuolo",
+   "wiki": "US Sassuolo Calcio",
+   "en": "Sassuolo",
+   "tm": 6574,
+   "name": "Sassuolo",
+   "aliases": [
+    "us sassuolo"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "torino",
+   "rs": "Torino",
+   "wiki": "Torino FC",
+   "en": "Torino",
+   "tm": 416,
+   "name": "Torino",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "udinese",
+   "rs": "Udinese",
+   "wiki": "Udinese Calcio",
+   "en": "Udinese",
+   "tm": 410,
+   "name": "Udinese",
+   "aliases": [],
+   "reserves": []
+  },
+  {
+   "id": "venezia",
+   "rs": "Venezia",
+   "wiki": "Venezia FC",
+   "en": "Venezia",
+   "tm": 607,
+   "name": "Venezia",
+   "aliases": [],
+   "reserves": []
+  }
+ ]
+}

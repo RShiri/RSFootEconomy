@@ -1,19 +1,14 @@
-"""Validate data/src/*.json against docs/CONTRACT.md and write site/data/laliga.js.  py tools/build.py [--check <file.json> | --no-fotmob]
+"""Validate data/src/*.json against docs/CONTRACT.md and write site/data/<league>.js (FM_LEAGUE, default laliga).  py tools/build.py [--check <file.json> | --no-fotmob]
 --no-fotmob leaves FotMob's values and photos out of the file itself (set SHOW_FOTMOB to false in site/js/config.js too)."""
-import json, re, sys, unicodedata
+import json, re, sys
 from datetime import date
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "data" / "src"
-CLUBS = "alaves athletic atletico barcelona betis celta deportivo elche espanyol getafe levante malaga osasuna racing rayo real-madrid real-sociedad sevilla valencia villarreal".split()
+from league import CLUBS, KEY, LEAGUES, L as LG, ROOT, SRC, fold
+ORDER = ("laliga", "epl", "seriea", "bundesliga", "ligue1")
 KINDS = {"official", "press", "market", "estimate"}
 TYPES = {"transfer", "loan", "free", "loan-end", "release", "option", "academy", "retired"}
 FIN = set("revenue matchday broadcast commercial other transfer_income wages amortisation costs net_result net_debt budget_income squad_limit".split())
 DAY = re.compile(r"^\d{4}(-\d\d(-\d\d)?)?$")
-
-def fold(s):
-    s = s.replace("ø", "o").replace("Ø", "O").replace("ł", "l").replace("ı", "i").replace("đ", "d").replace("ß", "ss")
-    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()).strip()
 
 def figure(f, where, S, err, text=False):
     if f is None: return
@@ -38,7 +33,7 @@ def check(name, d):
         if not s.get("title") or not s.get("url"): err.append(f"source {k}: title/url missing")
     F = lambda f, w, **k: figure(f, w, S, err, **k)
     if name == "rsoccer":
-        if sorted(c["id"] for c in d["clubs"]) != sorted(CLUBS): err.append("clubs are not the 20 ids")
+        if sorted(c["id"] for c in d["clubs"]) != sorted(CLUBS): err.append("clubs are not the league's ids")
         for p in d["players"]:
             if p["club"] not in CLUBS: err.append(f"{p['name']}: club {p['club']}")
             F(p.get("mv"), p["name"] + " mv")
@@ -49,7 +44,7 @@ def check(name, d):
             if t["id"] in seen: err.append(w + ": id twice")
             seen.add(t["id"])
             if t["type"] not in TYPES: err.append(f"{w}: type {t['type']}")
-            if not any((t[k] or {}).get("id") in CLUBS for k in ("from", "to")): err.append(w + ": no La Liga club")
+            if not any((t[k] or {}).get("id") in CLUBS for k in ("from", "to")): err.append(w + ": no club of this league")
             for k in ("from", "to"):
                 if (t[k] or {}).get("id") not in CLUBS + [None]: err.append(f"{w}: {k}.id")
             F(t.get("fee"), w + " fee"); F(t.get("fee_max"), w + " fee_max")
@@ -88,14 +83,46 @@ def check(name, d):
             for b in p.get("sellon") or []: F(b.get("pct"), w + " sellon")
     return err
 
+def load(n):
+    """data/src/<league>/<n>.json, or its parts <n>_a.json, <n>_b.json... joined; the same source id for two different pages gets a new name"""
+    f = SRC / (n + ".json")
+    if f.exists(): return json.loads(f.read_text(encoding="utf-8"))
+    out = None
+    for g in sorted(SRC.glob(n + "_?.json")):
+        t = g.read_text(encoding="utf-8"); d = json.loads(t)
+        if out is None: out = d; continue
+        for k, x in list(d["sources"].items()):
+            if k in out["sources"] and out["sources"][k]["url"] != x["url"]: t = t.replace(json.dumps(k), json.dumps(k + g.stem[-1]))
+        d = json.loads(t); out["sources"].update(d["sources"])
+        for k, v in d.items():
+            if k == "sources": continue
+            if isinstance(v, list): out[k] = out.get(k, []) + v
+            elif isinstance(v, dict): out.setdefault(k, {}).update(v)
+    if n == "clauses" and out:                                                            # one man in two parts: one record
+        seen, keep = {}, []
+        for p in out["players"]:
+            q = seen.get((fold(p["player"]), p["club"]))
+            if not q: seen[fold(p["player"]), p["club"]] = p; keep.append(p); continue
+            for a, v in p.items():
+                if isinstance(v, list) and isinstance(q.get(a), list): q[a] += [x for x in v if not any((x.get("holder_id") or x.get("holder")) == (z.get("holder_id") or z.get("holder")) for z in q[a])]
+                elif not q.get(a) or (isinstance(q[a], dict) and q[a].get("v") is None and isinstance(v, dict) and v.get("v") is not None): q[a] = v
+        out["players"] = keep
+    return out
+
+def tests():
+    """the value model's test results shown on the method page: [text key, sales, median error, range holds]"""
+    f = ROOT / "docs" / "research" / ("values.json" if KEY == "laliga" else f"values_{KEY}.json")
+    if not f.exists(): return []
+    T = json.loads(f.read_text(encoding="utf-8"))["test"]; p = lambda x: f"{round(x * 100)}%"
+    return [[k, x["ours"]["n"], p(x["ours"]["median_error"]), p(x["range_holds"])] for k, x in zip(("me_val_all", "me_val_ll"), T.values())]
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     only = Path(sys.argv[2]).stem if len(sys.argv) > 2 and sys.argv[1] == "--check" else None
     D, bad = {}, 0
     for n in ("rsoccer", "transfers", "finance", "clauses", "values", "limits", "history", "future"):
-        f = SRC / (n + ".json")
-        if (only and n != only) or not f.exists(): continue
-        D[n] = json.loads(f.read_text(encoding="utf-8")); e = check(n, D[n]); bad += len(e)
+        if only and n != only or (x := load(n)) is None: continue
+        D[n] = x; e = check(n, D[n]); bad += len(e)
         print(f"{n}: {'OK' if not e else str(len(e)) + ' problem(s)'}")
         for x in e[:60]: print("  -", x)
     if only or bad: sys.exit(1 if bad else 0)
@@ -119,11 +146,31 @@ def main():
     for p in C.get("players", []):
         p["pid"] = link(p["player"], p.get("pid"), {p["club"]})
         if p["club"] in CLUBS and p["pid"] not in ids: miss.append(f"{p['player']} ({p['club']})")
+    pf, cf = SRC / "photos.json", ROOT / "sources/commons.json"; ph = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}; W = json.loads(cf.read_text(encoding="utf-8")) if cf.exists() else {}; pics, at = [], {}
+    def face(o, k):
+        i = ph.get(k); o.pop("ph", None)
+        if isinstance(i, str):                                                          # a Commons picture: address, author and licence go along
+            if i not in at: w = W[i[2:]]; at[i] = len(pics); pics.append([w["thumb"], i[2:], w["author"], w["licence"], w["page"]])
+            i = "c%d" % at[i]
+        if i: o["ph"] = i
+    for t in T.get("transfers", []): face(t, "t:" + t["id"])
+    for p in C.get("players", []): face(p, f"c:{p['player']}|{p['club']}")
+    for p in R.get("players", []): face(p, "p:" + p["pid"])
+    for c, ys in D.get("history", {}).get("clubs", {}).items():
+        for y, h in ys.items():
+            for d in h["deals"]: face(d, f"h:{c}|{y}|{'in' if d['in'] else 'out'}|{d['p']}")
     src = {}
     for n in D: src.update(D[n].get("sources") or {})
-    out = {"meta": {"league": "laliga", "season": "2026-27", "built": date.today().isoformat(), "rsoccer": R.get("generated")},
+    out = {"meta": {"league": KEY, "season": "2026-27", "name": LG["name"], "test": tests(), "built": date.today().isoformat(), "rsoccer": R.get("generated")},
            "clubs": R.get("clubs", []), "players": R.get("players", []), "transfers": T.get("transfers", []),
-           "finance": {k: v for k, v in D.get("finance", {}).items() if k != "sources"}, "limits": {k: v for k, v in D.get("limits", {}).items() if k != "sources"}, "clauses": C.get("players", []), "history": {"clubs": D.get("history", {}).get("clubs", {})}, "future": D.get("future", {}), "sources": src}
+           "finance": {k: v for k, v in D.get("finance", {}).items() if k != "sources"}, "limits": {k: v for k, v in D.get("limits", {}).items() if k != "sources"}, "clauses": C.get("players", []), "history": {"clubs": D.get("history", {}).get("clubs", {})}, "future": D.get("future", {}), "pics": pics, "sources": src}
+    for ys in out["history"]["clubs"].values():                                           # the pages draw no loan without a fee, and no source for a missing or zero fee
+        for h in ys.values():
+            h["deals"] = [d for d in h["deals"] if d["ty"] != "loan" or d["v"] is not None]
+            for d in h["deals"]:
+                if not d["v"]: d.pop("ref", None); d.pop("note", None)
+    names = set(re.findall(r'"([a-z]+-[^"]+)"', json.dumps([out[k] for k in ("transfers", "finance", "clauses", "players", "limits", "history", "future")], ensure_ascii=False)))
+    for k in [k for k in src if k not in names and not k.startswith("v-")]: del src[k]
     if "--no-fotmob" in sys.argv:
         for p in out["players"]:
             p["mv"] = None
@@ -131,8 +178,10 @@ def main():
         used = set(re.findall(r'"([^"]+)"', json.dumps([out[k] for k in ("transfers", "finance", "clauses", "players", "limits", "history", "future")], ensure_ascii=False)))
         for k in [k for k, v in src.items() if "fotmob" in v["url"].lower()]:
             if k not in used: del src[k]
-    f = ROOT / "site" / "data" / "laliga.js"; f.parent.mkdir(parents=True, exist_ok=True)
+    f = ROOT / "site" / "data" / (KEY + ".js"); f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text("// GENERATED by tools/build.py\nwindow.FM=" + json.dumps(out, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    live = [k for k in ORDER if k in LEAGUES and (f.parent / (k + ".js")).exists()] + [k for k in LEAGUES if k not in ORDER and (f.parent / (k + ".js")).exists()]
+    (f.parent / "leagues.js").write_text("// GENERATED by tools/build.py\nwindow.FM_LEAGUES=" + json.dumps([{"key": k, "name": LEAGUES[k]["name"]} for k in live], ensure_ascii=False) + ";\n", encoding="utf-8")
     print("wrote", f.name, round(f.stat().st_size / 1024), "KB;", len(src), "sources")
     if miss: print("clause players not in RSoccer's squads:", "; ".join(miss))
 if __name__ == "__main__": main()

@@ -1,0 +1,99 @@
+{
+ "sales": 10600,
+ "test": {
+  "big five leagues, value 1m+": {
+   "ours": {
+    "n": 576,
+    "median_error": 0.318,
+    "within_30": 0.481,
+    "bias": -0.013,
+    "rmse_log": 0.6
+   },
+   "raw valuation": {
+    "n": 576,
+    "median_error": 0.3,
+    "within_30": 0.498,
+    "bias": 0.0,
+    "rmse_log": 0.668
+   },
+   "range_holds": 0.832,
+   "range_width_times": 4.37
+  },
+  "Premier League sellers": {
+   "ours": {
+    "n": 125,
+    "median_error": 0.251,
+    "within_30": 0.552,
+    "bias": -0.036,
+    "rmse_log": 0.617
+   },
+   "raw valuation": {
+    "n": 125,
+    "median_error": 0.286,
+    "within_30": 0.536,
+    "bias": -0.067,
+    "rmse_log": 0.687
+   },
+   "range_holds": 0.824,
+   "range_width_times": 4.1
+  },
+  "value 40m+": {
+   "ours": {
+    "n": 36,
+    "median_error": 0.161,
+    "within_30": 0.75,
+    "bias": -0.023,
+    "rmse_log": 0.429
+   },
+   "raw valuation": {
+    "n": 36,
+    "median_error": 0.201,
+    "within_30": 0.75,
+    "bias": -0.102,
+    "rmse_log": 0.438
+   },
+   "range_holds": 0.917,
+   "range_width_times": 3.38
+  }
+ },
+ "sources": {
+  "reference": {
+   "n": 461,
+   "error_log": 0.37
+  },
+  "ci": {
+   "n": 48,
+   "median_gap": 0.423,
+   "error_log": 0.34
+  },
+  "fb": {
+   "n": 2,
+   "not_used": true
+  }
+ },
+ "players": {
+  "squad": 469,
+  "valued": 430,
+  "elsewhere": 31,
+  "two_or_more_sources": 46,
+  "namesakes_dropped": 0,
+  "no_value_500min": [
+   "Oliver McBurnie",
+   "Mohamed Belloumi",
+   "Jack Rudoni",
+   "Tatsuhiro Sakamoto",
+   "Regan Slater",
+   "Brandon Thomas-Asante",
+   "Stephen Mfuni",
+   "Ryan Giles",
+   "Bobby Thomas",
+   "Matt Crooks",
+   "Milan van Ewijk",
+   "Victor Torp",
+   "Christian Walton",
+   "Lewie Coyle",
+   "Matt Grimes",
+   "Hayden Hackney"
+  ]
+ }
+}

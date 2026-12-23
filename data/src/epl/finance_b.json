@@ -1,0 +1,1786 @@
+{
+ "sources": {
+  "f-dl26": {
+   "title": "Annual Review of Football Finance 2026, data appendices (club accounts 2024/25)",
+   "publisher": "Deloitte",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/industries/financial-services/2026/deloitte-annual-review-of-football-finance-2026.pdf",
+   "date": "2026-07",
+   "kind": "press"
+  },
+  "f-sr-hull": {
+   "title": "Hull City finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/hull-city-finances-202425",
+   "date": "2026-01-05",
+   "kind": "press"
+  },
+  "f-sr-ipswich": {
+   "title": "Ipswich Town finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/ipswich-town-finances-202425",
+   "date": "2026-06-30",
+   "kind": "press"
+  },
+  "f-sr-leeds": {
+   "title": "Leeds United finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/leeds-united-finances-202425",
+   "date": "2026-04-09",
+   "kind": "press"
+  },
+  "f-sr-liverpool": {
+   "title": "Liverpool finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/liverpool-finances-202425",
+   "date": "2026-03-09",
+   "kind": "press"
+  },
+  "f-sr-newcastle": {
+   "title": "Newcastle United finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/newcastle-united-finances-202425",
+   "date": "2026-04-13",
+   "kind": "press"
+  },
+  "f-sr-forest": {
+   "title": "Nottingham Forest finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/nottingham-forest-finances-202425",
+   "date": "2026-04-02",
+   "kind": "press"
+  },
+  "f-sr-sunderland": {
+   "title": "Sunderland finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/sunderland-finances-202425",
+   "date": "2026-05",
+   "kind": "press"
+  },
+  "f-sr-tottenham": {
+   "title": "Tottenham Hotspur finances 2024/25",
+   "publisher": "The Swiss Ramble",
+   "url": "https://swissramble.substack.com/p/tottenham-hotspur-finances-202425",
+   "date": "2026-04",
+   "kind": "press"
+  },
+  "f-lfc": {
+   "title": "LFC announces financial results for Premier League title-winning season",
+   "publisher": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-announces-financial-results-premier-league-title-winning-season",
+   "date": "2026-02",
+   "kind": "official"
+  },
+  "f-mcfc": {
+   "title": "Manchester City financial report 2024-25",
+   "publisher": "Manchester City",
+   "url": "https://www.mancity.com/meta/media/d4cd0k1u/mcfc_financial_report_2025.pdf",
+   "date": "2025-12-16",
+   "kind": "official"
+  },
+  "f-mufc": {
+   "title": "Fourth quarter and full year fiscal 2026 results",
+   "publisher": "Manchester United plc",
+   "url": "https://ir.manutd.com/~/media/Files/M/Manutd-IR/Governance%20Document/4q-2026-earnings-release.pdf",
+   "date": "2026-09-23",
+   "kind": "official"
+  },
+  "f-nufc": {
+   "title": "Newcastle United announces record income",
+   "publisher": "Newcastle United",
+   "url": "https://www.newcastleunited.com/en/news/newcastle-united-announces-record-income",
+   "date": "2026-03-31",
+   "kind": "official"
+  },
+  "f-thfc": {
+   "title": "Financial results, year ended 30 June 2025",
+   "publisher": "Tottenham Hotspur",
+   "url": "https://www.tottenhamhotspur.com/news/2026/march/financial-results-year-ended-30-june-2025/",
+   "date": "2026-03-31",
+   "kind": "official"
+  },
+  "f-twtd": {
+   "title": "Town accounts show £4m profit in Premier League season",
+   "publisher": "TWTD",
+   "url": "https://www.twtd.co.uk/ipswich-town-news/51744",
+   "date": "2026-03-31",
+   "kind": "press"
+  },
+  "f-saf-fcb": {
+   "title": "Sunderland posts increased turnover in latest accounts",
+   "publisher": "fcbusiness",
+   "url": "https://fcbusiness.co.uk/news/sunderland-posts-increased-turnover-in-latest-accounts",
+   "date": "2026",
+   "kind": "press"
+  },
+  "f-saf-fb": {
+   "title": "Sunderland AFC: a controlled rebuild now facing the Premier League test",
+   "publisher": "Football Benchmark",
+   "url": "https://footballbenchmark.com/w/sunderland-afc-a-controlled-rebuild-now-facing-the-premier-league-test",
+   "date": "2026",
+   "kind": "press"
+  },
+  "f-tv-esk": {
+   "title": "Premier League central payments 2025/26, by club",
+   "publisher": "The Esk",
+   "url": "https://theesk.org/2026/11/29/the-analysis-series-premier-league-central-payments-2025-26-merit-facility-fees-efl/",
+   "date": "2026-11-29",
+   "kind": "press"
+  },
+  "f-tv-pl": {
+   "title": "Premier League central payments to clubs 2025/26 (table published as an image)",
+   "publisher": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4683702/premier-league-central-payments-to-clubs-202526",
+   "date": "2026-11-26",
+   "kind": "official"
+  }
+ },
+ "clubs": {
+  "hull": {
+   "2024-25": {
+    "wages": {
+     "v": 42.9,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£36.678m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 12.2,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£10.407m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 89.4,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£76.466m",
+     "note": {
+      "en": "Deloitte's figure from the balance sheet, loans from owners included. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הנתון של דלויט מתוך המאזן, כולל הלוואות מהבעלים. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 30.2,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-hull"
+     ],
+     "orig": "£25.822m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 8.4,
+     "kind": "official",
+     "date": "2026-01-05",
+     "src": [
+      "f-sr-hull"
+     ],
+     "orig": "£7.2m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 14.6,
+     "kind": "official",
+     "date": "2026-01-05",
+     "src": [
+      "f-sr-hull"
+     ],
+     "orig": "£12.5m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 7.1,
+     "kind": "official",
+     "date": "2026-01-05",
+     "src": [
+      "f-sr-hull"
+     ],
+     "orig": "£6.1m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 38.6,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-hull"
+     ],
+     "orig": "£33.052m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 78.9,
+     "kind": "official",
+     "date": "2026-01-05",
+     "src": [
+      "f-sr-hull"
+     ],
+     "orig": "£67.5m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -12.0,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-hull"
+     ],
+     "orig": "-£10.224m",
+     "note": {
+      "en": "Result before tax. From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה לפני מס. מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "ipswich": {
+   "2024-25": {
+    "wages": {
+     "v": 90.2,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£77.141m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 39.8,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£34.054m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Includes write-downs of players' value; without them £29.8m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. כולל ירידות ערך של שחקנים; בלעדיהן 29.8 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": -6.5,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "-£5.57m",
+     "note": {
+      "en": "Negative = more cash than debt. Deloitte's figure from the balance sheet. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "שלילי = יותר מזומן מחוב. הנתון של דלויט מתוך המאזן. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 181.7,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-twtd"
+     ],
+     "orig": "£155.418m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 13.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sr-ipswich",
+      "f-twtd"
+     ],
+     "orig": "£11.2m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 125.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sr-ipswich",
+      "f-twtd"
+     ],
+     "orig": "£107.6m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 42.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sr-ipswich",
+      "f-twtd"
+     ],
+     "orig": "£36.6m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 18.0,
+     "lo": 18.0,
+     "hi": 21.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sr-ipswich",
+      "f-dl26"
+     ],
+     "orig": "£15.4m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Deloitte prints £18.2m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. דלויט כותבים 18.2 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 194.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sr-ipswich"
+     ],
+     "orig": "£166.2m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": 4.7,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-twtd"
+     ],
+     "orig": "£4.011m",
+     "note": {
+      "en": "Result before tax. From the filed accounts, read in Deloitte. The club company only, not its parent company. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה לפני מס. מתוך הדוחות שהוגשו, נקרא ב-Deloitte. חברת המועדון בלבד, לא חברת האם. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "leeds": {
+   "2024-25": {
+    "wages": {
+     "v": 120.1,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£102.724m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 57.7,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£49.393m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Includes write-downs of players' value; without them £46m. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. כולל ירידות ערך של שחקנים; בלעדיהן 46 מיליון ליש\"ט. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 29.1,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£24.872m",
+     "note": {
+      "en": "Deloitte's figure from the balance sheet, loans from owners included. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הנתון של דלויט מתוך המאזן, כולל הלוואות מהבעלים. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 160.1,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-leeds"
+     ],
+     "orig": "£136.989m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 37.4,
+     "kind": "official",
+     "date": "2026-04-09",
+     "src": [
+      "f-sr-leeds"
+     ],
+     "orig": "£32m",
+     "note": {
+      "en": "Gate receipts. From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הכנסות משערים. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 67.8,
+     "kind": "official",
+     "date": "2026-04-09",
+     "src": [
+      "f-sr-leeds"
+     ],
+     "orig": "£58m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 54.9,
+     "lo": 53.8,
+     "hi": 56.1,
+     "kind": "estimate",
+     "date": "2026-04-09",
+     "src": [
+      "f-sr-leeds"
+     ],
+     "orig": "£47m",
+     "note": {
+      "en": "Our calculation: total revenue less gate receipts and commercial income, all rounded. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "חישוב שלנו: סך ההכנסות פחות שערים ומסחר, במספרים מעוגלים. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 28.9,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-leeds"
+     ],
+     "orig": "£24.766m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 239.6,
+     "kind": "official",
+     "date": "2026-04-09",
+     "src": [
+      "f-sr-leeds"
+     ],
+     "orig": "£205m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -57.5,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-leeds"
+     ],
+     "orig": "-£49.178m",
+     "note": {
+      "en": "Result before tax. From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה לפני מס. מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 167.3,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£144.2m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "liverpool": {
+   "2024-25": {
+    "wages": {
+     "v": 508.5,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£427.727m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 139.5,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£117.348m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 414.2,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£348.413m",
+     "note": {
+      "en": "Deloitte's figure from the balance sheet, loans from owners included. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "הנתון של דלויט מתוך המאזן, כולל הלוואות מהבעלים. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 835.4,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-lfc"
+     ],
+     "orig": "£702.722m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Year to 31 May 2025. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. השנה עד 31 במאי 2025. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 137.9,
+     "kind": "official",
+     "date": "2026-02",
+     "src": [
+      "f-lfc"
+     ],
+     "orig": "£116m",
+     "note": {
+      "en": "As the club states it. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "כפי שמסר המועדון. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 313.8,
+     "kind": "official",
+     "date": "2026-02",
+     "src": [
+      "f-lfc"
+     ],
+     "orig": "£264m",
+     "note": {
+      "en": "As the club states it. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "כפי שמסר המועדון. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 384.0,
+     "kind": "official",
+     "date": "2026-02",
+     "src": [
+      "f-lfc"
+     ],
+     "orig": "£323m",
+     "note": {
+      "en": "As the club states it. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "כפי שמסר המועדון. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 63.3,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-liverpool"
+     ],
+     "orig": "£53.268m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 885.6,
+     "kind": "official",
+     "date": "2026-03-09",
+     "src": [
+      "f-sr-liverpool"
+     ],
+     "orig": "£745m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": 9.5,
+     "kind": "official",
+     "date": "2026-02",
+     "src": [
+      "f-lfc"
+     ],
+     "orig": "£8m",
+     "note": {
+      "en": "Result after tax. ECB rate of 30 May 2025: £0.8412 per euro.",
+      "he": "התוצאה אחרי מס. שער הבנק המרכזי האירופי ל-30 במאי 2025: 0.8412 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 210.7,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£181.6m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "man-city": {
+   "2024-25": {
+    "revenue": {
+     "v": 811.3,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£694.094m",
+     "note": {
+      "en": "From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 87.8,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£75.084m",
+     "note": {
+      "en": "From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 325.7,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£278.627m",
+     "note": {
+      "en": "UEFA money (£70.7m) included. From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כולל כספי UEFA (70.7 מיליון ליש\"ט). מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 397.9,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£340.383m",
+     "note": {
+      "en": "The shops are run by another company, so only the net income counts. From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "החנויות מופעלות בידי חברה אחרת, ולכן נספרת רק ההכנסה נטו. מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 111.3,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£95.21m",
+     "note": {
+      "en": "From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "wages": {
+     "v": 477.4,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£408.403m",
+     "note": {
+      "en": "From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 198.2,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£169.546m",
+     "note": {
+      "en": "Amortisation and write-downs. From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הפחתות וירידות ערך. מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 923.7,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "£790.231m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -11.6,
+     "kind": "official",
+     "date": "2025-12-16",
+     "src": [
+      "f-mcfc"
+     ],
+     "orig": "-£9.916m",
+     "note": {
+      "en": "Result after tax. From the club's financial report. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה אחרי מס. מתוך הדוח הכספי של המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": -2.4,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "-£2.027m",
+     "note": {
+      "en": "Negative = more cash than debt. Deloitte's figure from the balance sheet. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "שלילי = יותר מזומן מחוב. הנתון של דלויט מתוך המאזן. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 223.6,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£192.7m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "man-united": {
+   "2024-25": {
+    "revenue": {
+     "v": 779.1,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£666.514m",
+     "note": {
+      "en": "Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 187.4,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£160.3m",
+     "note": {
+      "en": "Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 202.1,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£172.9m",
+     "note": {
+      "en": "Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 389.6,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£333.3m",
+     "note": {
+      "en": "Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 57.0,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£48.742m",
+     "note": {
+      "en": "Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "wages": {
+     "v": 366.2,
+     "lo": 366.2,
+     "hi": 385.9,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc",
+      "f-dl26"
+     ],
+     "orig": "£313.3m",
+     "note": {
+      "en": "Worked out from the release: £302.0m in 2025-26 after a fall of £11.3m. Deloitte counts £330.2m, with restructuring costs. Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מחושב מההודעה: 302.0 מיליון ליש\"ט ב-2025-26 אחרי ירידה של 11.3 מיליון. דלויט מונים 330.2 מיליון ליש\"ט, כולל עלויות ארגון מחדש. עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 857.6,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£733.686m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -38.6,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "-£33.023m",
+     "note": {
+      "en": "Result after tax. Comparison column of the 2025-26 release. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה אחרי מס. עמודת ההשוואה בהודעת התוצאות של 2025-26. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 225.7,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£193.109m",
+     "note": {
+      "en": "Players only. From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "שחקנים בלבד. מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 653.8,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-mufc"
+     ],
+     "orig": "£559.34m",
+     "note": {
+      "en": "Borrowings and leases less cash; Deloitte's figure. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הלוואות וחכירות פחות מזומן; הנתון של דלויט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 786.3,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£677.649m",
+     "note": {
+      "en": "Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 178.1,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£153.5m",
+     "note": {
+      "en": "Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 240.0,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£206.8m",
+     "note": {
+      "en": "Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 368.2,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£317.3m",
+     "note": {
+      "en": "Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 54.4,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£46.881m",
+     "note": {
+      "en": "Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "wages": {
+     "v": 350.4,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£302m",
+     "note": {
+      "en": "Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 245.8,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£211.813m",
+     "note": {
+      "en": "All intangible assets, nearly all of it players. Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "כל הנכסים הבלתי מוחשיים, כמעט כולם שחקנים. הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 814.5,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£701.895m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -49.8,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "-£42.954m",
+     "note": {
+      "en": "Result after tax. Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "התוצאה אחרי מס. הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 725.2,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£624.978m",
+     "note": {
+      "en": "Our sum of the balance sheet: borrowings and leases less cash. Unaudited full-year release. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "סכום שלנו מתוך המאזן: הלוואות וחכירות פחות מזומן. הודעת תוצאות שנתית לא מבוקרת. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 872.6,
+     "lo": 861.0,
+     "hi": 884.2,
+     "kind": "official",
+     "date": "2026-09-23",
+     "src": [
+      "f-mufc"
+     ],
+     "orig": "£750m",
+     "note": {
+      "en": "The club's revenue forecast: £740m to £760m, middle shown. Without player sales. ECB rate of 23 Sep 2026: £0.8595 per euro.",
+      "he": "תחזית ההכנסות של המועדון: 740 עד 760 מיליון ליש\"ט, מוצג האמצע. ללא מכירת שחקנים. שער הבנק המרכזי האירופי ל-23 בספטמבר 2026: 0.8595 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "newcastle": {
+   "2024-25": {
+    "wages": {
+     "v": 284.6,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£243.477m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 116.7,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£99.868m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 53.3,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£45.613m",
+     "note": {
+      "en": "Deloitte's figure from the balance sheet, loans from owners included. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הנתון של דלויט מתוך המאזן, כולל הלוואות מהבעלים. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 392.0,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-nufc"
+     ],
+     "orig": "£335.322m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 60.3,
+     "kind": "official",
+     "date": "2026-04-13",
+     "src": [
+      "f-sr-newcastle"
+     ],
+     "orig": "£51.6m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 188.2,
+     "kind": "official",
+     "date": "2026-04-13",
+     "src": [
+      "f-sr-newcastle"
+     ],
+     "orig": "£161m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 143.8,
+     "kind": "official",
+     "date": "2026-04-13",
+     "src": [
+      "f-sr-newcastle"
+     ],
+     "orig": "£123m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 23.2,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-newcastle"
+     ],
+     "orig": "£19.875m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 520.2,
+     "kind": "official",
+     "date": "2026-04-13",
+     "src": [
+      "f-sr-newcastle"
+     ],
+     "orig": "£445m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": 40.6,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-nufc",
+      "f-dl26"
+     ],
+     "orig": "£34.7m",
+     "note": {
+      "en": "Result after tax. Includes £133.2m from selling St James' Park and another company inside the owners' group. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה אחרי מס. כולל 133.2 מיליון ליש\"ט ממכירת סנט ג'יימס פארק וחברה נוספת בתוך קבוצת הבעלים. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 178.4,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£153.7m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "forest": {
+   "2024-25": {
+    "wages": {
+     "v": 196.8,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£168.325m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 86.7,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£74.214m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Includes write-downs of players' value; without them £69m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. כולל ירידות ערך של שחקנים; בלעדיהן 69 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 410.5,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£351.196m",
+     "note": {
+      "en": "Deloitte's figure from the balance sheet, loans from owners included. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "הנתון של דלויט מתוך המאזן, כולל הלוואות מהבעלים. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 255.5,
+     "lo": 255.5,
+     "hi": 259.5,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-forest"
+     ],
+     "orig": "£218.598m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. The club's £222m also counts £4m from lending players. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. 222 מיליון ליש\"ט של המועדון כוללים גם 4 מיליון מהשאלת שחקנים. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 23.4,
+     "kind": "official",
+     "date": "2026-04-02",
+     "src": [
+      "f-sr-forest"
+     ],
+     "orig": "£20m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 185.9,
+     "kind": "official",
+     "date": "2026-04-02",
+     "src": [
+      "f-sr-forest"
+     ],
+     "orig": "£159m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 45.6,
+     "kind": "official",
+     "date": "2026-04-02",
+     "src": [
+      "f-sr-forest"
+     ],
+     "orig": "£39m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 8.2,
+     "lo": 8.2,
+     "hi": 13.3,
+     "kind": "official",
+     "date": "2026-04-02",
+     "src": [
+      "f-sr-forest",
+      "f-dl26"
+     ],
+     "orig": "£7m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Deloitte prints £11.4m, which seems to include player loans. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. דלויט כותבים 11.4 מיליון ליש\"ט, כנראה כולל השאלות שחקנים. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 335.5,
+     "kind": "official",
+     "date": "2026-04-02",
+     "src": [
+      "f-sr-forest"
+     ],
+     "orig": "£287m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -92.3,
+     "lo": -92.3,
+     "hi": -83.1,
+     "kind": "official",
+     "date": "2026-04-02",
+     "src": [
+      "f-sr-forest",
+      "f-dl26"
+     ],
+     "orig": "-£79m",
+     "note": {
+      "en": "Result before tax. From the filed accounts, read in Swiss Ramble. Deloitte prints a loss of £71.1m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה לפני מס. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. דלויט כותבים הפסד של 71.1 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 157.7,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£135.9m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "sunderland": {
+   "2024-25": {
+    "wages": {
+     "v": 62.3,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£53.847m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 12.0,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£10.409m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 28.1,
+     "kind": "press",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£24.29m",
+     "note": {
+      "en": "Deloitte's figure from the balance sheet, loans from owners included. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "הנתון של דלויט מתוך המאזן, כולל הלוואות מהבעלים. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 46.6,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-saf-fcb"
+     ],
+     "orig": "£40.294m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Year to 31 July 2025. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. השנה עד 31 ביולי 2025. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 15.4,
+     "kind": "official",
+     "date": "2026-05",
+     "src": [
+      "f-sr-sunderland"
+     ],
+     "orig": "£13.3m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 13.9,
+     "kind": "official",
+     "date": "2026-05",
+     "src": [
+      "f-sr-sunderland"
+     ],
+     "orig": "£12m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 17.3,
+     "kind": "official",
+     "date": "2026-05",
+     "src": [
+      "f-sr-sunderland"
+     ],
+     "orig": "£15m",
+     "note": {
+      "en": "From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 53.0,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-saf-fcb"
+     ],
+     "orig": "£45.853m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 100.8,
+     "kind": "official",
+     "date": "2026-05",
+     "src": [
+      "f-sr-sunderland"
+     ],
+     "orig": "£87.2m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -3.8,
+     "kind": "official",
+     "date": "2026",
+     "src": [
+      "f-saf-fb",
+      "f-dl26"
+     ],
+     "orig": "-£3.3m",
+     "note": {
+      "en": "Result after tax. From the filed accounts, read in Football Benchmark. Before tax: a loss of £4.0m. Championship season (second division). ECB rate of 31 July 2025: £0.8649 per euro.",
+      "he": "התוצאה אחרי מס. מתוך הדוחות שהוגשו, נקרא ב-Football Benchmark. לפני מס: הפסד של 4.0 מיליון ליש\"ט. עונה בליגת הצ'מפיונשיפ (הליגה השנייה). שער הבנק המרכזי האירופי ל-31 ביולי 2025: 0.8649 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 194.6,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£167.7m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  },
+  "tottenham": {
+   "2024-25": {
+    "wages": {
+     "v": 299.2,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£255.964m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "amortisation": {
+     "v": 165.0,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26"
+     ],
+     "orig": "£141.18m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "revenue": {
+     "v": 660.8,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-thfc",
+      "f-dl26"
+     ],
+     "orig": "£565.3m",
+     "note": {
+      "en": "As the club states it. Other income included. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כפי שמסר המועדון. כולל הכנסות אחרות. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "matchday": {
+     "v": 147.9,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-thfc"
+     ],
+     "orig": "£126.5m",
+     "note": {
+      "en": "As the club states it. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כפי שמסר המועדון. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "broadcast": {
+     "v": 189.0,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-thfc"
+     ],
+     "orig": "£161.7m",
+     "note": {
+      "en": "Our sum of two lines: television £127.0m and UEFA prize money £34.7m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "סכום שלנו של שתי שורות: טלוויזיה 127.0 ופרסי UEFA 34.7 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "commercial": {
+     "v": 323.9,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-thfc"
+     ],
+     "orig": "£277.1m",
+     "note": {
+      "en": "As the club states it. Other income included. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כפי שמסר המועדון. כולל הכנסות אחרות. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "transfer_income": {
+     "v": 55.8,
+     "lo": 55.8,
+     "hi": 62.0,
+     "kind": "official",
+     "date": "2026-07",
+     "src": [
+      "f-dl26",
+      "f-sr-tottenham"
+     ],
+     "orig": "£47.696m",
+     "note": {
+      "en": "From the filed accounts, read in Deloitte. Swiss Ramble counts £53m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "מתוך הדוחות שהוגשו, נקרא ב-Deloitte. Swiss Ramble מונה 53 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "costs": {
+     "v": 780.8,
+     "kind": "official",
+     "date": "2026-04",
+     "src": [
+      "f-sr-tottenham"
+     ],
+     "orig": "£668m",
+     "note": {
+      "en": "All operating costs, wages and amortisation included. From the filed accounts, read in Swiss Ramble. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כל הוצאות התפעול, כולל שכר והפחתות. מתוך הדוחות שהוגשו, נקרא ב-Swiss Ramble. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_result": {
+     "v": -110.7,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-thfc",
+      "f-sr-tottenham"
+     ],
+     "orig": "-£94.7m",
+     "note": {
+      "en": "Result after tax. Before tax: a loss of £121m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "התוצאה אחרי מס. לפני מס: הפסד של 121 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    },
+    "net_debt": {
+     "v": 971.6,
+     "lo": 971.6,
+     "hi": 994.5,
+     "kind": "official",
+     "date": "2026-03-31",
+     "src": [
+      "f-thfc",
+      "f-dl26"
+     ],
+     "orig": "£831.2m",
+     "note": {
+      "en": "As the club states it. Mostly the stadium loans. Deloitte counts £850.8m. ECB rate of 30 June 2025: £0.8555 per euro.",
+      "he": "כפי שמסר המועדון. רובו הלוואות האצטדיון. דלויט מונים 850.8 מיליון ליש\"ט. שער הבנק המרכזי האירופי ל-30 ביוני 2025: 0.8555 ליש\"ט לאירו."
+     }
+    }
+   },
+   "2025-26": {
+    "broadcast": {
+     "v": 158.5,
+     "kind": "official",
+     "date": "2026-11-29",
+     "src": [
+      "f-tv-esk",
+      "f-tv-pl"
+     ],
+     "orig": "£136.6m",
+     "note": {
+      "en": "Premier League central payments only, central sponsorship share included; UEFA money is not here. The club's accounts are not out yet. League table, read in The Esk. ECB rate of 30 June 2026: £0.8618 per euro.",
+      "he": "תשלומי הפרמייר ליג בלבד, כולל החלק בחסויות המרכזיות; כספי UEFA לא כלולים. דוחות המועדון טרם פורסמו. טבלת הליגה, נקרא ב-The Esk. שער הבנק המרכזי האירופי ל-30 ביוני 2026: 0.8618 ליש\"ט לאירו."
+     }
+    }
+   }
+  }
+ },
+ "league": {}
+}
