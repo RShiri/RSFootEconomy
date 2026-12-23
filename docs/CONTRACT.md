@@ -53,8 +53,12 @@ each column checked against the printed total. 2026-27 stays in `finance.json` (
 - Order: `parse_transfers.py`, `add_sellon.py`, `value_model.py`, `history.py`, `future_sales.py`, `build.py`. `"list": 1` marks a season whose list may miss deals.
 
 ## Several leagues
-`FM_LEAGUE=<key>` chooses the league for every tool. Order: from_rsoccer, fetch_wikidata, parse_transfers, history (all leagues), then across, then per league value_model, future_sales, commons, photos, build.
+`py tools/all.py` runs everything. `FM_LEAGUE=<key>` chooses the league for one tool. Order: from_rsoccer, fetch_wikidata, parse_transfers, history (all leagues), then across, then per league value_model, future_sales, commons, photos, build.
 - finance and clauses may be in parts (`finance_a.json`, `finance_b.json`); `build.load()` joins them.
 - `tools/across.py`: a deal between clubs of two leagues has the same `xd` id and the same fee in both files. League totals are per league, so it is counted once in each and never added together.
 - `photos.json` (tools/photos.py): FotMob ids RSoccer already holds, accepted only with proof (club or career); then Wikimedia Commons pictures (tools/commons.py) reached through the link in the club's own Wikipedia page. No proof = initials.
 - `private/tm_pages/` pages saved by hand from Transfermarkt: `tools/tm_page.py` compares them with our deals. Internal check, never shown.
+- Loans: a sum in an article's table is often the option's price. `tools/loan_check.py` lists those in `sources/not_loan_fees.json`; history.py and parse_transfers.py then leave the fee unknown, or call the deal a purchase.
+- Shares and buy-backs between clubs of two leagues are written in one file and shared by `build.share()`.
+- `flag` on a figure (finance): a different basis, marked next to it (`fl_total` = income that may include player sales; most German clubs).
+- `private/held_bundesliga_*.json`: fees from lists that repeat Transfermarkt without saying so. Not on the site until the owner decides.

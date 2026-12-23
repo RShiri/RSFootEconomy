@@ -1,0 +1,4181 @@
+{
+ "updated": "2026-12-23",
+ "sources": {
+  "c-lb-tm-mar": {
+   "title": "OM: six players at the end of their contracts",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2153968-mercato-om-6-joueurs-en-fin-de-contrat-et-une-revolution-a-attendre-dans-les-buts/",
+   "date": "2026-11-08",
+   "kind": "press"
+  },
+  "c-lb-tm-nic": {
+   "title": "Nice: players whose contracts end in June 2027",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2123543-nice-les-4-joueurs-en-fin-de-contrat-en-juin-2027-que-le-gym-doit-absolument-vendre-au-mercato-dete/",
+   "date": "2026-07-29",
+   "kind": "press"
+  },
+  "c-lb-tm-pfc": {
+   "title": "Paris FC: ten players at the end of their contracts",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2159344-mercato-10-joueurs-en-fin-de-contrat-le-paris-fc-peut-craindre-une-enorme-saignee-a-lete-2027/",
+   "date": "2026-11-27",
+   "kind": "press"
+  },
+  "c-lb-tm-ren": {
+   "title": "Rennes: players whose contracts end in June 2027",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2155684-rennes-4-joueurs-en-fin-de-contrat-en-juin-2027-mais-un-mercato-loin-detre-chamboule/",
+   "date": "2026-11-18",
+   "kind": "press"
+  },
+  "c-lb-tm-tou": {
+   "title": "Toulouse: five players at the end of their contracts",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2159547-5-joueurs-en-fin-de-contrat-en-juin-2027-mais-toulouse-naura-pas-forcement-besoin-de-revolutionner-son-effectif/",
+   "date": "2026-11-29",
+   "kind": "press"
+  },
+  "c-lb-tm-tro": {
+   "title": "Troyes: eleven players at the end of their contracts",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2161173-mercato-11-joueurs-en-fin-de-contrat-a-troyes-florian-maurice-face-a-6-dossiers-prioritaires/",
+   "date": "2026-12-08",
+   "kind": "press"
+  },
+  "c-lb-l1ext": {
+   "title": "Contract extensions and first professional contracts, club by club",
+   "publisher": "Ligue 1",
+   "url": "https://ligue1.com/fr/articles/l1_article_5539-",
+   "date": "2026-08-06",
+   "kind": "official"
+  },
+  "c-lb-amine-gouiri": {
+   "title": "OM sign Gouiri (official)",
+   "publisher": "Maxifoot",
+   "url": "https://www.maxifoot.fr/football/article-60269.htm",
+   "date": "2025-01-31",
+   "kind": "press"
+  },
+  "c-lwp-timothy-weah": {
+   "title": "Timothy Weah (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timothy_Weah",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-igor-paixao": {
+   "title": "Official: Igor Paixao joins OM",
+   "publisher": "GOAL",
+   "url": "https://www.goal.com/fr/listes/officiel-igor-paixao-rejoint-l-om/bltf6c6b7b7906789a6",
+   "date": "2025-08-01",
+   "kind": "press"
+  },
+  "c-lwp-nayef-aguerd": {
+   "title": "Nayef Aguerd (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nayef_Aguerd",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-tochukwu-nnadi": {
+   "title": "Tochukwu Nnadi (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tochukwu_Nnadi",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-angel-gomes": {
+   "title": "Angel Gomes (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Angel_Gomes",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-ulisses-garcia": {
+   "title": "Ulisses Garcia (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ulisses_Garcia",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-lukas-hradecky": {
+   "title": "Lukas Hradecky (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lukas_Hradecky",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-sadibou-sane": {
+   "title": "Sadibou Sané joins AS Monaco",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/en/news/sadibou-sane-joins-as-monaco",
+   "date": "2026-07-08",
+   "kind": "official"
+  },
+  "c-lb-lamine-camara": {
+   "title": "Lamine Camara is Monegasque!",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/en/news/lamine-camara-is-monegasque",
+   "date": "2024-07-30",
+   "kind": "official"
+  },
+  "c-lwp-eric-dier": {
+   "title": "Eric Dier (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eric_Dier",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-vanderson": {
+   "title": "Vanderson extends until 2028",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/en/news/vanderson-extends-until-2028",
+   "date": "2024-02-02",
+   "kind": "official"
+  },
+  "c-lwp-denis-zakaria": {
+   "title": "Denis Zakaria (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Denis_Zakaria",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-flavio-nazinho": {
+   "title": "Flávio Nazinho joins AS Monaco for four seasons",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/fr/news/flavio-nazinho-rejoint-l-as-monaco-pour-quatre-saisons",
+   "date": "2026-06-30",
+   "kind": "official"
+  },
+  "c-lb-aleksandr-golovin": {
+   "title": "Aleksandr Golovin, red and white until 2029",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/en/news/aleksandr-golovin-red-and-white-until-2029",
+   "date": "2024-10-04",
+   "kind": "official"
+  },
+  "c-lb-matthis-abline": {
+   "title": "Matthis Abline is red and white",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/fr/news/communique-matthis-abline-est-rouge-et-blanc",
+   "date": "2026-07-30",
+   "kind": "official"
+  },
+  "c-lb-paris-brunner": {
+   "title": "Paris Brunner signs for AS Monaco",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/fr/news/paris-brunner-sengage-avec-las-monaco-et-rejoint-en-pret-le-cercle-bruges",
+   "date": "2024-08-16",
+   "kind": "official"
+  },
+  "c-lb-jordan-teze": {
+   "title": "Monaco signs Netherlands defender Jordan Teze",
+   "publisher": "KSL (AP)",
+   "url": "https://www.ksl.com/article/51104771/monaco-signs-netherlands-defender-jordan-teze-from-psv-eindhoven-ahead-of-champions-league-return",
+   "date": "2024-08-20",
+   "kind": "press"
+  },
+  "c-lwp-folarin-balogun": {
+   "title": "Folarin Balogun (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Folarin_Balogun",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-stanis-idumbo": {
+   "title": "Stanis Idumbo (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stanis_Idumbo",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-mamadou-coulibaly": {
+   "title": "Official: AS Monaco prospect signs contract extension",
+   "publisher": "Yahoo Sports (Get French Football News)",
+   "url": "https://ca.sports.yahoo.com/news/official-monaco-prospect-signs-contract-132000637.html",
+   "date": "2024-10-10",
+   "kind": "press"
+  },
+  "c-lb-christian-mawissa": {
+   "title": "Christian Mawissa is Monegasque!",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/en/news/christian-mawissa-is-monegasque",
+   "date": "2024-08-11",
+   "kind": "official"
+  },
+  "c-lb-ansu-fati": {
+   "title": "Ansu Fati signs with AS Monaco until 2030",
+   "publisher": "AS Monaco",
+   "url": "https://www.asmonaco.com/en/news/ansu-fati-avec-l-as-monaco-jusqu-en-2030",
+   "date": "2026-06-30",
+   "kind": "official"
+  },
+  "c-lb-yehvann-diouf": {
+   "title": "Yehvann Diouf signs for OGC Nice for five years",
+   "publisher": "Soccerway News",
+   "url": "https://fr.soccerway.com/actualites/football-ligue-1-le-gardien-remois-yehvann-diouf-s-engage-avec-l-ogc-nice-pour-cinq-ans/Cr0X7UHi",
+   "date": "2025-07",
+   "kind": "press"
+  },
+  "c-lb-jonathan-clauss": {
+   "title": "Jonathan Clauss extends contract to 2028",
+   "publisher": "OGC Nice",
+   "url": "https://www.ogcnice.com/en/article/129724/jonathan-clauss-extends-contract-to-2028.html",
+   "date": "2026-01-08",
+   "kind": "official"
+  },
+  "c-lwp-mohamed-abdelmonem": {
+   "title": "Mohamed Abdelmonem (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mohamed_Abdelmonem",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-gauthier-hein": {
+   "title": "Gauthier Hein is red and black",
+   "publisher": "OGC Nice",
+   "url": "https://www.ogcnice.com/fr/article/130639/gauthier-hein-est-rouge-et-noir.html",
+   "date": "2026-08-04",
+   "kind": "official"
+  },
+  "c-lb-axel-witsel": {
+   "title": "Welcome to Nice, Axel Witsel",
+   "publisher": "OGC Nice",
+   "url": "https://www.ogcnice.com/fr/article/130681/bienvenue-a-nice-axel-witsel.html",
+   "date": "2026-08-18",
+   "kind": "official"
+  },
+  "c-lb-diego-coppola": {
+   "title": "Diego Coppola is officially Parisian",
+   "publisher": "Paris FC",
+   "url": "https://parisfc.fr/equipe-pro/diego-coppola-est-officiellement-parisien/",
+   "date": "2026-07-16",
+   "kind": "official"
+  },
+  "c-lb-luca-koleosho": {
+   "title": "Luca Koleosho is permanently Parisian",
+   "publisher": "Paris FC",
+   "url": "https://parisfc.fr/equipe-pro/luka-koleosho-est-definitivement-parisien/",
+   "date": "2026-07-29",
+   "kind": "official"
+  },
+  "c-lb-kevin-trapp": {
+   "title": "Kevin Trapp signs for three years at Paris FC",
+   "publisher": "L'Équipe",
+   "url": "https://www.lequipe.fr/Football/Actualites/Mercato-kevin-trapp-signe-pour-trois-ans-au-paris-fc/1586199",
+   "date": "2025-08",
+   "kind": "press"
+  },
+  "c-lb-lassine-sinayoko": {
+   "title": "Lassine Sinayoko signed a three-year contract with Paris FC",
+   "publisher": "L'Équipe",
+   "url": "https://www.lequipe.fr/Football/Actualites/Mercato-lassine-sinayoko-va-passer-sa-visite-medicale-avec-le-paris-fc/1705889",
+   "date": "2026-07-20",
+   "kind": "press"
+  },
+  "c-lb-pablo-pagis": {
+   "title": "Pablo Pagis signs for Paris FC for five years",
+   "publisher": "L'Équipe",
+   "url": "https://www.lequipe.fr/Football/Actualites/Mercato-l-ailier-pablo-pagis-signe-au-paris-fc-pour-cinq-ans/1704540",
+   "date": "2026-07-15",
+   "kind": "press"
+  },
+  "c-lb-otavio": {
+   "title": "Paris FC make Otavio official until 2030",
+   "publisher": "L'Équipe",
+   "url": "https://www.lequipe.fr/Football/Actualites/Le-paris-fc-officialise-l-arrivee-du-defenseur-central-otavio-jusqu-en-2030/1580275",
+   "date": "2025-07",
+   "kind": "press"
+  },
+  "c-lb-ilan-kebbal": {
+   "title": "Paris FC: Kebbal wants to stay",
+   "publisher": "Maxifoot",
+   "url": "https://www.maxifoot.fr/paris-fc/kebbal-veut-rester-foot-446039.htm",
+   "date": "2025-12-08",
+   "kind": "press"
+  },
+  "c-lb-adama-camara": {
+   "title": "Paris FC: Adama Camara officially extends",
+   "publisher": "Foot Africa",
+   "url": "https://foot-africa.com/actualites/paris-fc-adama-camara-prolonge-officiellement-1381007/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-rudy-matondo": {
+   "title": "Paris FC: already a new contract for Matondo",
+   "publisher": "Maxifoot",
+   "url": "https://m.maxifoot.fr/pfc/deja-un-nouveau-contrat-pour-matondo-foot-465374.htm",
+   "date": "2026-10-10",
+   "kind": "press"
+  },
+  "c-lb-moustapha-mbow": {
+   "title": "Moustapha Mbow opens up on Paris FC future",
+   "publisher": "Africa Soccer",
+   "url": "https://africasoccer.com/moustapha-mbow-paris-fc-ambitions-future/",
+   "date": "2026-05-11",
+   "kind": "press"
+  },
+  "c-lwp-moses-simon": {
+   "title": "Moses Simon (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moses_Simon",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-psg-2627": {
+   "title": "2026–27 Paris Saint-Germain FC season (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392774217",
+   "date": "2026-12-22",
+   "kind": "press"
+  },
+  "c-lb-maghnes-akliouche": {
+   "title": "Maghnes Akliouche signs for Paris Saint-Germain until 2031",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/en/content/maghnes-akliouche-signs-for-paris-saint-germain-20262027",
+   "date": "2026-08-06",
+   "kind": "official"
+  },
+  "c-lb-lucas-digne": {
+   "title": "Lucas Digne signs for Paris Saint-Germain for three seasons",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/en/content/lucas-digne-signs-for-paris-saint-germain-for-three-seasons",
+   "date": "2026-08-09",
+   "kind": "official"
+  },
+  "c-lb-illia-zabarnyi": {
+   "title": "Illia Zabarnyi joins Paris Saint-Germain for five seasons",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/en/content/illia-zabarnyi-joins-paris-saint-germain-for-five-seasons",
+   "date": "2025-08",
+   "kind": "official"
+  },
+  "c-lb-dro-fernandez": {
+   "title": "Dro Fernández joins Paris Saint-Germain on a deal until 2030",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/en/content/pr-dro-fernandez-joins-paris-saint-germain-on-a-deal-until-2030-psg-news-transfers-2025-2026",
+   "date": "2026-01",
+   "kind": "official"
+  },
+  "c-lb-lucas-hernandez": {
+   "title": "Lucas Hernández signs for Paris Saint-Germain until 2028",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/equipes/equipe-premiere/content/lucas-hernandez-sengage-avec-le-paris-saint-germain-jusquen-2028",
+   "date": "2023-07",
+   "kind": "official"
+  },
+  "c-lwp-valentin-rongier": {
+   "title": "Valentin Rongier (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Valentin_Rongier",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-aboubakar-nagida": {
+   "title": "Aboubakar Nagida (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aboubakar_Nagida",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-anthony-rouault": {
+   "title": "Anthony Rouault (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Rouault",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-adrien-thomasson": {
+   "title": "Adrien Thomasson (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adrien_Thomasson",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-sebastian-szymanski": {
+   "title": "Sebastian Szymanski (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sebastian_Szyma%C5%84ski",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-mahdi-camara": {
+   "title": "Mahdi Camara (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mahdi_Camara",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-bryan-reynolds": {
+   "title": "Bryan Reynolds (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bryan_Reynolds_(soccer)",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-quentin-merlin": {
+   "title": "Quentin Merlin (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quentin_Merlin",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-mousa-al-tamari": {
+   "title": "Mousa Al-Tamari, Red and Black until 2028",
+   "publisher": "Stade Rennais FC",
+   "url": "https://www.staderennais.com/en/news/mousa-al-tamari-rouge-et-noir-jusquen-2028",
+   "date": "2025-02",
+   "kind": "official"
+  },
+  "c-lb-eliezer-mayenda": {
+   "title": "Who is Eliezer Mayenda?",
+   "publisher": "Ligue 1",
+   "url": "https://ligue1.com/en/articles/l1_article_5484-",
+   "date": "2026-07-09",
+   "kind": "official"
+  },
+  "c-lb-issa-soumare": {
+   "title": "Rennes: striker Soumaré signs for four years",
+   "publisher": "Orange Sports",
+   "url": "https://sports.orange.fr/football/ligue-1/rennes/article/rennes-le-buteur-soumare-s-engage-pour-4-ans-exclu-CNT000002q1X3d.html",
+   "date": "2026-07-01",
+   "kind": "press"
+  },
+  "c-lb-abdelhamid-ait-boudlal": {
+   "title": "Ait Boudlal agrees Rennes contract extension",
+   "publisher": "Africa Soccer",
+   "url": "https://africasoccer.com/ait-boudlal-agrees-rennes-contract-extension/",
+   "date": "2026-10-12",
+   "kind": "press"
+  },
+  "c-lb-jeyland-mitchell": {
+   "title": "Jeyland Mitchell joins Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/jeyland-mitchell-rejoint-le-racing/",
+   "date": "2026-08-19",
+   "kind": "official"
+  },
+  "c-lb-giovanni-reyna": {
+   "title": "Giovanni Reyna joins Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/giovanni-reyna-rejoint-le-racing/",
+   "date": "2026-08-04",
+   "kind": "official"
+  },
+  "c-lb-jacobo-ortega": {
+   "title": "Jacobo Ortega joins Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/jacobo-ortega-rejoint-le-racing/",
+   "date": "2026-08-17",
+   "kind": "official"
+  },
+  "c-lb-karim-coulibaly": {
+   "title": "Karim Coulibaly is Strasbourgeois",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/karim-coulibaly-est-strasbourgeois/",
+   "date": "2026-08-21",
+   "kind": "official"
+  },
+  "c-lb-oso": {
+   "title": "Oso joins Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/oso-rejoint-le-racing/",
+   "date": "2026-08-30",
+   "kind": "official"
+  },
+  "c-lb-pape-diop": {
+   "title": "Pape Demba Diop is Strasbourgeois",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/pape-demba-diop-est-strasbourgeois/",
+   "date": "2025-06-27",
+   "kind": "official"
+  },
+  "c-lb-lucas-hogsberg": {
+   "title": "Lucas Høgsberg to Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/lucas-hogsberg-au-racing/",
+   "date": "2025-08-09",
+   "kind": "official"
+  },
+  "c-lb-sam-amo-ameyaw": {
+   "title": "Option taken up for Samuel Amo-Ameyaw",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/option-levee-pour-samuel-amo-ameyaw/",
+   "date": "2025-06-26",
+   "kind": "official"
+  },
+  "c-lb-sebastian-nanasi": {
+   "title": "Sebastian Nanasi to Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/sebastian-nanasi-au-racing/",
+   "date": "2024-08-23",
+   "kind": "official"
+  },
+  "c-lb-diogo-sousa": {
+   "title": "Diogo Sousa joins Racing",
+   "publisher": "RC Strasbourg Alsace",
+   "url": "https://www.rcstrasbourgalsace.fr/diogo-sousa-rejoint-le-racing/",
+   "date": "2026-06-24",
+   "kind": "official"
+  },
+  "c-lb-samir-el-mourabet": {
+   "title": "Strasbourg: El Mourabet extends (official)",
+   "publisher": "Maxifoot",
+   "url": "https://m.maxifoot.fr/strasbourg/el-mourabet-a-prolonge-officiel-foot-466653.htm",
+   "date": "2026-10-28",
+   "kind": "press"
+  },
+  "c-lb-gessime-yassine": {
+   "title": "Yassine Gessime signs for Strasbourg until 2030",
+   "publisher": "Aujourd'hui le Maroc",
+   "url": "https://aujourdhui.ma/sports/la-pepite-marocaine-retrouve-la-ligue-1-yassine-gessime-signe-a-strasbourg-jusquen-2030",
+   "date": "2026-01-19",
+   "kind": "press"
+  },
+  "c-lwp-ismael-doukoure": {
+   "title": "Ismael Doukoure (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Isma%C3%ABl_Doukour%C3%A9",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lwp-martial-godo": {
+   "title": "Martial Godo (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Martial_Godo",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-guela-doue": {
+   "title": "Guéla Doué at Strasbourg until 2029",
+   "publisher": "L'Équipe",
+   "url": "https://www.lequipe.fr/Football/Actualites/Guela-doue-a-strasbourg-jusqu-en-2029/1485358",
+   "date": "2024-08",
+   "kind": "press"
+  },
+  "c-lb-cristian-casseres": {
+   "title": "Toulouse: Casseres Jr. extends (official)",
+   "publisher": "Orange Sports",
+   "url": "https://sports.orange.fr/football/mercato/article/toulouse-l-aventure-continue-pour-casseres-jr-officiel-exclu-CNT000002rLOOl.html",
+   "date": "2026-09-07",
+   "kind": "press"
+  },
+  "c-lb-christ-tape": {
+   "title": "TFC: Tapé done (official)",
+   "publisher": "Maxifoot",
+   "url": "https://m.maxifoot.fr/tfc/c-est-fait-pour-tape-officiel-foot-459685.htm",
+   "date": "2026-07-09",
+   "kind": "press"
+  },
+  "c-lb-thomas-jorgensen": {
+   "title": "Toulouse sign Danish midfielder in record deal",
+   "publisher": "Flashscore",
+   "url": "https://www.flashscore.com/news/soccer-superliga-toulouse-strengthen-squad-with-promising-danish-midfielder-in-record-deal/vo0ov9UI/",
+   "date": "2026-08-19",
+   "kind": "press"
+  },
+  "c-lb-guillaume-restes": {
+   "title": "TFC: the club tries to extend Restes",
+   "publisher": "Maxifoot",
+   "url": "https://m.maxifoot.fr/tfc/le-club-tente-de-prolonger-restes-foot-466406.htm",
+   "date": "2026-10-25",
+   "kind": "press"
+  },
+  "c-lb-niko-sigur": {
+   "title": "Sigur set to join Toulouse on deadline day",
+   "publisher": "TSN",
+   "url": "https://www.tsn.ca/soccer/article/sigur-set-to-join-toulouse-on-deadline-day/",
+   "date": "2026-09-01",
+   "kind": "press"
+  },
+  "c-lb-rasmus-nicolaisen": {
+   "title": "TFC: Nicolaisen extends (official)",
+   "publisher": "Maxifoot",
+   "url": "https://www.maxifoot.fr/tfc/prolongation-de-nicolaisen-officiel-foot-456750.htm",
+   "date": "2026-05-28",
+   "kind": "press"
+  },
+  "c-lb-seny-koumbassa": {
+   "title": "Seny Koumbassa extends contract with Toulouse",
+   "publisher": "Daily Sports",
+   "url": "https://dailysports.net/news/seny-koumbassa-extends-his-contract-with-toulouse-fc/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-sion-oppong": {
+   "title": "Sion Oppong signs for Toulouse",
+   "publisher": "Toulouse FC",
+   "url": "https://www.toulousefc.com/play/blog/2026/08/sion-oppong-s-engage-avec-le-toulouse-football-club",
+   "date": "2026-08-07",
+   "kind": "official"
+  },
+  "c-lb-santiago-hidalgo": {
+   "title": "Official: Santiago Hidalgo signed for TFC",
+   "publisher": "Les Violets",
+   "url": "https://www.lesviolets.com/actu/officiel-santiago-hidalgo-a-signe-au-tfc,78247.html",
+   "date": "2025-07-31",
+   "kind": "press"
+  },
+  "c-lb-dermane-karim": {
+   "title": "Dermane Karim, new Troyes signing",
+   "publisher": "ESTAC Troyes",
+   "url": "https://www.estac.fr/dermane-karim-nouvelle-recrue-troyenne/",
+   "date": "2026-08-21",
+   "kind": "official"
+  },
+  "c-lb-patrick-beach": {
+   "title": "Patrick Beach is Troyen",
+   "publisher": "ESTAC Troyes",
+   "url": "https://www.estac.fr/patrick-beach-est-troyen/",
+   "date": "2026-07-19",
+   "kind": "official"
+  },
+  "c-lb-iron-gomis": {
+   "title": "Iron Gomis joins ESTAC",
+   "publisher": "ESTAC Troyes",
+   "url": "https://www.estac.fr/iron-gomis-rejoint-lestac/",
+   "date": "2026-07-16",
+   "kind": "official"
+  },
+  "c-lwp-antoine-mille": {
+   "title": "Antoine Mille (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Antoine_Mille",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-lb-ounahi": {
+   "title": "OM: a nice cheque to come from Ounahi",
+   "publisher": "Maxifoot",
+   "url": "https://m.maxifoot.fr/om/un-joli-cheque-a-venir-grace-a-ounahi-foot-463086.htm",
+   "date": "2026-09-01",
+   "kind": "press"
+  },
+  "c-lb-ounahi2": {
+   "title": "OM's share on Ounahi (citing L'Équipe)",
+   "publisher": "Le10Sport",
+   "url": "https://le10sport.com/football/mercato/coupe-du-monde-2026-mercatoom-75meur-recuperes-grace-a-la-vente-dun-ancien-flop-788490",
+   "date": "2026-07-12",
+   "kind": "press"
+  },
+  "c-lb-lago": {
+   "title": "OM give up a player for free with a big sell-on share (citing La Provence)",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2128120-lom-va-ceder-un-joueur-gratuitement-et-miser-sur-un-gros-pourcentage-a-la-revente/",
+   "date": "2026-08-28",
+   "kind": "press"
+  },
+  "c-lb-bonus": {
+   "title": "Three bonuses in sight for OM",
+   "publisher": "Maxifoot",
+   "url": "https://www.maxifoot.fr/football/article-65842.htm",
+   "date": "2026-09-01",
+   "kind": "press"
+  },
+  "c-lb-mcamara": {
+   "title": "Monaco sell Mohamed Camara to Al Sadd",
+   "publisher": "DailyMercato",
+   "url": "https://www.dailymercato.com/news/mercato-monaco-20-meur-dans-les-caisses-grace-a-cette-vente",
+   "date": "2024-07-28",
+   "kind": "press"
+  },
+  "c-lb-bamba": {
+   "title": "Newcastle sign Aladji Bamba from Monaco",
+   "publisher": "GOAL",
+   "url": "https://www.goal.com/en-gb/lists/newcastle-gbp35m-midfielder-ligue-1-monaco-aladji-bamba/blt1b066a3361acfbcd",
+   "date": "2026-07-23",
+   "kind": "press"
+  },
+  "c-lb-edoue": {
+   "title": "PSG: the aborted move of Eddy Doué and the special clause",
+   "publisher": "Top Mercato",
+   "url": "https://www.topmercato.com/2133133-mercato-psg-le-transfert-avorte-qui-aurait-pu-augmenter-le-record-de-vente-avec-une-clause-speciale/",
+   "date": "2026-09-06",
+   "kind": "press"
+  },
+  "c-lb-bitshiabu": {
+   "title": "Bitshiabu: a buy-back priority and a big sell-on share for PSG",
+   "publisher": "CulturePSG",
+   "url": "https://www.culturepsg.com/en/news/mercato/une-priorite-de-rachat-et-un-gros-pourcentage-a-la-revente-pour-le-psg-sur-bitshiabu/47966",
+   "date": "2023-07-18",
+   "kind": "press"
+  },
+  "c-wp-adrien-truffert": {
+   "title": "Adrien Truffert (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385344833",
+   "date": "2026-11-12",
+   "kind": "press"
+  },
+  "c-lb-moreira": {
+   "title": "Diego Moreira to AC Milan",
+   "publisher": "Foot01",
+   "url": "https://www.foot01.com/strasbourg/rcsa-diego-moreira-file-a-lac-milan-pour-un-prix-ahruissant",
+   "date": "2026-08-17",
+   "kind": "press"
+  },
+  "c-lb-diarra": {
+   "title": "Sunderland beat Leeds and Milan to Habib Diarra (citing Fabrizio Romano)",
+   "publisher": "101 Great Goals",
+   "url": "https://www.101greatgoals.com/football/premier-league/sunderland-beat-leeds-and-milan-to-senegal-star-diarra/",
+   "date": "2025-06-28",
+   "kind": "press"
+  },
+  "c-lb-balogun-so": {
+   "title": "Arsenal and the Balogun sell-on at Monaco",
+   "publisher": "Daily Cannon",
+   "url": "https://dailycannon.com/2026/06/arsenal-balogun-sell-on-monaco/",
+   "date": "2026-06-24",
+   "kind": "press"
+  },
+  "c-a-ra-balogun": {
+   "title": "Folarin Balogun sell-on clause",
+   "publisher": "Read Arsenal",
+   "url": "https://readarsenal.com/2026/06/23/folarin-balogun-sell-on-clause-arsenal-transfer-windfall/",
+   "date": "2026-06-23",
+   "kind": "press"
+  },
+  "c-fcbansu": {
+   "title": "Ansu Fati transferred to AS Monaco",
+   "publisher": "FC Barcelona",
+   "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4528731/ansu-fati-traspasado-al-as-monaco",
+   "date": "2026-06-30",
+   "kind": "official"
+  },
+  "c-egansu": {
+   "title": "Ansu Fati and Monaco: option and buy-back",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/fc-barcelona/ansu-fati-monaco-opcion-compra-11-millones-barca-clausula-recompra-28-acuerdo-definitivo-2026/",
+   "date": "2026-05-06",
+   "kind": "press"
+  },
+  "c-feansu": {
+   "title": "Ansu Fati buy-back clause (citing Mundo Deportivo)",
+   "publisher": "Football España",
+   "url": "https://www.football-espana.net/2026/06/13/ansu-fati-buy-back-clause-barcelona-monaco-transfer",
+   "date": "2026-06-13",
+   "kind": "press"
+  },
+  "c-lwp-nice-2425": {
+   "title": "2024–25 OGC Nice season (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388507244",
+   "date": "2026-11-28",
+   "kind": "press"
+  },
+  "c-fcbfaye": {
+   "title": "Mika Faye to join Stade Rennais",
+   "publisher": "FC Barcelona",
+   "url": "https://www.fcbarcelona.com/en/news/4095813/mika-faye-to-join-stade-rennais-fc",
+   "date": "2024-08-25",
+   "kind": "official"
+  },
+  "c-egortega": {
+   "title": "Jacobo Ortega to Strasbourg",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/real-madrid-cf/jacobo-ortega-real-madrid-estrasburgo-fichaje/",
+   "date": "2026-08-05",
+   "kind": "press"
+  },
+  "w-af7f8497": {
+   "title": "Oso, del Sevilla al Estrasburgo por 10 millones",
+   "publisher": "El Gol Digital",
+   "url": "https://www.elgoldigital.com/futbol/sevilla-fc/oso-sevilla-estrasburgo-traspaso-10-millones-2026/",
+   "date": "2026-08-28",
+   "kind": "press"
+  },
+  "c-lb-coulibaly-so": {
+   "title": "Werder Bremen complete Karim Coulibaly sale",
+   "publisher": "Get German Football News",
+   "url": "https://www.getfootballnewsgermany.com/2026/karim-coulibaly-sale-official/",
+   "date": "2026-08-21",
+   "kind": "press"
+  },
+  "c-a-vv-kellyman": {
+   "title": "The transfer business of Chelsea and Strasbourg",
+   "publisher": "VAVEL",
+   "url": "https://www.vavel.com/en/football/2026/09/30/chelsea-fc/1272745-the-transfer-business-of-chlesea-and-strasbourg.html",
+   "date": "2026-09-30",
+   "kind": "press"
+  },
+  "c-lb-russellrowe": {
+   "title": "Crew transfer Jacen Russell-Rowe to Toulouse FC",
+   "publisher": "Columbus Crew",
+   "url": "https://www.columbuscrew.com/news/columbus-crew-transfer-jacen-russell-rowe-to-french-ligue-1-side-toulouse-fc",
+   "date": "2026-02-02",
+   "kind": "official"
+  }
+ },
+ "players": [
+  {
+   "pid": null,
+   "player": "Jeffrey de Lange",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-08",
+    "src": [
+     "c-lb-tm-mar"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Amine Harit",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-08",
+    "src": [
+     "c-lb-tm-mar"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Emerson",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-08",
+    "src": [
+     "c-lb-tm-mar"
+    ],
+    "note": {
+     "en": "There is an option for one more year.",
+     "he": "יש אופציה לעונה נוספת."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Geoffrey Kondogbia",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-08",
+    "src": [
+     "c-lb-tm-mar"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Amine Gouiri",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2025-01-31",
+    "src": [
+     "c-lb-amine-gouiri"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Timothy Weah",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-06-08",
+    "src": [
+     "c-lwp-timothy-weah"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites SBI Soccer.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את SBI Soccer."
+    },
+    "cited_url": "https://sbisoccer.com/2026/06/tim-weah-joins-marseille-after-french-club-exercises-purchase-option"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Igor Paixao",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2025-08-01",
+    "src": [
+     "c-lb-igor-paixao"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nayef Aguerd",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2025-09-01",
+    "src": [
+     "c-lwp-nayef-aguerd"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Morocco World News.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Morocco World News."
+    },
+    "cited_url": "https://www.moroccoworldnews.com/2025/09/256299/aguerd-completes-marseille-move/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tochukwu Nnadi",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-02-02",
+    "src": [
+     "c-lwp-tochukwu-nnadi"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Olympique de Marseille.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Olympique de Marseille."
+    },
+    "cited_url": "https://www.om.fr/en/news/4803/1st-team/107108-tochukwu-nnadi-joins-om"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Angel Gomes",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2025-07-04",
+    "src": [
+     "c-lwp-angel-gomes"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Olympique de Marseille. End date worked out from the signing date and the length (three-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Olympique de Marseille. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים)."
+    },
+    "cited_url": "https://www.om.fr/fr/actualites/4803/equipe-1ere/99699-angel-gomes-en-bleu-et-blanc"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ulisses Garcia",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2024-01-16",
+    "src": [
+     "c-lwp-ulisses-garcia"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Get French Football News. End date worked out from the signing date and the length (four-and-a-half-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Get French Football News. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים וחצי)."
+    },
+    "cited_url": "https://www.getfootballnewsfrance.com/2024/official-ulisses-garcia-joins-marseille-on-four-and-a-half-year-deal/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kelyann Bezahaf",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nouhoum Kamissoko",
+   "club": "marseille",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lukas Hradecky",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "official",
+    "date": "2025-08-08",
+    "src": [
+     "c-lwp-lukas-hradecky"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites AS Monaco. There is an option for one more year.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את AS Monaco. יש אופציה לעונה נוספת."
+    },
+    "cited_url": "https://www.asmonaco.com/en/lukas-hradecky-is-monegasque/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sadibou Sane",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07-08",
+    "src": [
+     "c-lb-sadibou-sane"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lamine Camara",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-07-30",
+    "src": [
+     "c-lb-lamine-camara"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Eric Dier",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2025-05-14",
+    "src": [
+     "c-lwp-eric-dier"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites AS Monaco. End date worked out from the signing date and the length (three-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את AS Monaco. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים)."
+    },
+    "cited_url": "https://www.asmonaco.com/en/eric-dier-joins-as-monaco/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Vanderson",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2024-02-02",
+    "src": [
+     "c-lb-vanderson"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Denis Zakaria",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2023-08-14",
+    "src": [
+     "c-lwp-denis-zakaria"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites AS Monaco. End date worked out from the signing date and the length (five-year). Top Mercato also wrote June 2028.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את AS Monaco. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים). גם Top Mercato כתב יוני 2028."
+    },
+    "cited_url": "https://www.asmonaco.com/en/news/denis-zakaria-is-monegasque"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Flavio Nazinho",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-06-30",
+    "src": [
+     "c-lb-flavio-nazinho"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Aleksandr Golovin",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-10-04",
+    "src": [
+     "c-lb-aleksandr-golovin"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Matthis Abline",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07-30",
+    "src": [
+     "c-lb-matthis-abline"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Paris Brunner",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2024-08-16",
+    "src": [
+     "c-lb-paris-brunner"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jordan Teze",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2024-08-20",
+    "src": [
+     "c-lb-jordan-teze"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Folarin Balogun",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2023-08-30",
+    "src": [
+     "c-lwp-folarin-balogun"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites AS Monaco. End date worked out from the signing date and the length (five-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את AS Monaco. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים)."
+    },
+    "cited_url": "https://www.asmonaco.com/en/folarin-balogun-is-a-monegasque/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Arsenal",
+     "holder_id": null,
+     "pct": {
+      "v": 17.5,
+      "kind": "press",
+      "date": "2026-06-24",
+      "src": [
+       "c-lb-balogun-so",
+       "c-a-ra-balogun"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Stanis Idumbo",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2025-08-30",
+    "src": [
+     "c-lwp-stanis-idumbo"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites AS Monaco. End date worked out from the signing date and the length (five-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את AS Monaco. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים)."
+    },
+    "cited_url": "https://www.asmonaco.com/en/stanis-idumbo-joins-as-monaco/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mamadou Coulibaly",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2024-10-10",
+    "src": [
+     "c-lb-mamadou-coulibaly"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Christian Mawissa",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-08-11",
+    "src": [
+     "c-lb-christian-mawissa"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ansu Fati",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-06-30",
+    "src": [
+     "c-lb-ansu-fati"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Barcelona",
+     "holder_id": null,
+     "fee": {
+      "v": 28,
+      "kind": "press",
+      "date": "2026-06-13",
+      "src": [
+       "c-egansu",
+       "c-feansu"
+      ],
+      "lo": 28,
+      "hi": 29
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "€28M or €29M, both from the press; not in the club statement.",
+      "he": "28 או 29 מיליון, שניהם מהתקשורת; לא בהודעת המועדון."
+     }
+    }
+   ],
+   "sellon": [
+    {
+     "holder": "Barcelona",
+     "holder_id": null,
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-06-30",
+      "src": [
+       "c-fcbansu"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The club confirms a share without a number. Football España says there is only a buy-back.",
+      "he": "המועדון מאשר אחוזים בלי מספר. לפי Football España יש רק זכות רכישה חזרה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Pape Cabral",
+   "club": "monaco",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Youssouf Ndayishimiye",
+   "club": "nice",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-07-29",
+    "src": [
+     "c-lb-tm-nic"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hicham Boudaoui",
+   "club": "nice",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-07-29",
+    "src": [
+     "c-lb-tm-nic"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sofiane Diop",
+   "club": "nice",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-07-29",
+    "src": [
+     "c-lb-tm-nic"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Morgan Sanson",
+   "club": "nice",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-07-29",
+    "src": [
+     "c-lb-tm-nic"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ali Abdi",
+   "club": "nice",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-07-29",
+    "src": [
+     "c-lb-tm-nic"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Yehvann Diouf",
+   "club": "nice",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2025-07",
+    "src": [
+     "c-lb-yehvann-diouf"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jonathan Clauss",
+   "club": "nice",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2026-01-08",
+    "src": [
+     "c-lb-jonathan-clauss"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mohamed Abdelmonem",
+   "club": "nice",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2024-08-29",
+    "src": [
+     "c-lwp-mohamed-abdelmonem"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites OGC Nice.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את OGC Nice."
+    },
+    "cited_url": "https://www.ogcnice.com/en/article/127449/mohamed-abdelmonem-joins-les-aiglons.html"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Al Ahly",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2024-08-29",
+      "src": [
+       "c-lwp-nice-2425"
+      ]
+     },
+     "basis": "fee",
+     "note": {
+      "en": "Read in a note in Wikipedia's season article.",
+      "he": "נקרא בהערה בערך העונה בוויקיפדיה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Gauthier Hein",
+   "club": "nice",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-04",
+    "src": [
+     "c-lb-gauthier-hein"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Axel Witsel",
+   "club": "nice",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "official",
+    "date": "2026-08-18",
+    "src": [
+     "c-lb-axel-witsel"
+    ],
+    "note": {
+     "en": "Signed for one season, with an option for one more.",
+     "he": "החתימה לעונה אחת, עם אופציה לעונה נוספת."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Pierre Lees-Melou",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maxime Lopez",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hamari Traore",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ],
+    "note": {
+     "en": "The table marks the player as on loan, but the player belongs to the club.",
+     "he": "הטבלה מסמנת את השחקן כמושאל, אבל השחקן שייך למועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Samir Chergui",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ],
+    "note": {
+     "en": "The table marks the player as on loan, but the player belongs to the club.",
+     "he": "הטבלה מסמנת את השחקן כמושאל, אבל השחקן שייך למועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jonathan Ikone",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Obed Nkambadio",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Omar Sissoko",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Thibault De Smet",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Vincent Marchetti",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-27",
+    "src": [
+     "c-lb-tm-pfc"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Diego Coppola",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07-16",
+    "src": [
+     "c-lb-diego-coppola"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luca Koleosho",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07-29",
+    "src": [
+     "c-lb-luca-koleosho"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kevin Trapp",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2025-08",
+    "src": [
+     "c-lb-kevin-trapp"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (three-year). Read in the headline cited by Wikipedia.",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים). נקרא בכותרת שמצוטטת בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lassine Sinayoko",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-07-20",
+    "src": [
+     "c-lb-lassine-sinayoko"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (three-year). Read in the headline cited by Wikipedia.",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים). נקרא בכותרת שמצוטטת בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Pablo Pagis",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-07-15",
+    "src": [
+     "c-lb-pablo-pagis"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (five-year). Read in the headline cited by Wikipedia.",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים). נקרא בכותרת שמצוטטת בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Otavio",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2025-07",
+    "src": [
+     "c-lb-otavio"
+    ],
+    "note": {
+     "en": "Read in the headline cited by Wikipedia.",
+     "he": "נקרא בכותרת שמצוטטת בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ilan Kebbal",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2025-12-08",
+    "src": [
+     "c-lb-ilan-kebbal"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Adama Camara",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-lb-adama-camara"
+    ],
+    "note": {
+     "en": "Read in search results; the page itself did not open. The date is the day we read it.",
+     "he": "נקרא בתוצאות חיפוש; הדף עצמו לא נפתח. התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Rudy Matondo",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-10",
+    "src": [
+     "c-lb-rudy-matondo"
+    ],
+    "note": {
+     "en": "The site, quoting L'Équipe, wrote that an extension to 2030 is agreed; we found no club statement.",
+     "he": "האתר, שמצטט את L'Équipe, כתב שסוכמה הארכה עד 2030; לא מצאנו הודעת מועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Moustapha Mbow",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-05-11",
+    "src": [
+     "c-lb-moustapha-mbow"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Moses Simon",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2025-06-25",
+    "src": [
+     "c-lwp-moses-simon"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Get French Football News. End date worked out from the signing date and the length (three-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Get French Football News. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים)."
+    },
+    "cited_url": "https://www.getfootballnewsfrance.com/2025/official-moses-simon-joins-paris-fc-from-nantes/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Emmanuel Mbemba",
+   "club": "paris-fc",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Matvey Safonov",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Warren Zaire-Emery",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Vitinha",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ferran Torres",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Willian Pacho",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Achraf Hakimi",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marquinhos",
+   "club": "psg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Joao Neves",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mika Godts",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fabian Ruiz",
+   "club": "psg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Desire Doue",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ousmane Dembele",
+   "club": "psg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Senny Mayulu",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nuno Mendes",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Khvicha Kvaratskhelia",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lucas Beraldo",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Quentin Ndjantou",
+   "club": "psg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "David Boly",
+   "club": "psg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article, which gives only the year; the date is the version's.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה, שנותנת רק שנה; התאריך הוא של גרסת הדף."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maghnes Akliouche",
+   "club": "psg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-maghnes-akliouche",
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the club's headline; Wikipedia's squad table gives the same year.",
+     "he": "נקרא בכותרת של המועדון; טבלת הסגל בוויקיפדיה נותנת אותה שנה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lucas Digne",
+   "club": "psg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-09",
+    "src": [
+     "c-lb-lucas-digne",
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (three-year). Read in the club's headline; Wikipedia's squad table gives the same year.",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים). נקרא בכותרת של המועדון; טבלת הסגל בוויקיפדיה נותנת אותה שנה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Illia Zabarnyi",
+   "club": "psg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2025-08",
+    "src": [
+     "c-lb-illia-zabarnyi",
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (five-year). Read in the club's headline; Wikipedia's squad table gives the same year.",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים). נקרא בכותרת של המועדון; טבלת הסגל בוויקיפדיה נותנת אותה שנה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Dro Fernandez",
+   "club": "psg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-01",
+    "src": [
+     "c-lb-dro-fernandez",
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the club's headline; Wikipedia's squad table gives the same year.",
+     "he": "נקרא בכותרת של המועדון; טבלת הסגל בוויקיפדיה נותנת אותה שנה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lucas Hernandez",
+   "club": "psg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2023-07",
+    "src": [
+     "c-lb-lucas-hernandez",
+     "c-lwp-psg-2627"
+    ],
+    "note": {
+     "en": "Read in the address of the club's page; Wikipedia's squad table gives the same year.",
+     "he": "נקרא בכתובת הדף של המועדון; טבלת הסגל בוויקיפדיה נותנת אותה שנה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ludovic Blas",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-18",
+    "src": [
+     "c-lb-tm-ren"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Valentin Rongier",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2025-07-21",
+    "src": [
+     "c-lwp-valentin-rongier"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Stade Rennais FC. End date worked out from the signing date and the length (three-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Stade Rennais FC. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים)."
+    },
+    "cited_url": "https://www.staderennais.com/actualites/mercato/valentin-rongier-rejoint-le-stade-rennais-fc"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Aboubakar Nagida",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2023-08-22",
+    "src": [
+     "c-lwp-aboubakar-nagida"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Kick442. End date worked out from the signing date and the length (five-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Kick442. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים)."
+    },
+    "cited_url": "https://kick442.com/naguida-aboubakar-switch-from-efbc-to-rennes/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Anthony Rouault",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2025-02-03",
+    "src": [
+     "c-lwp-anthony-rouault"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Stade Rennais FC. End date worked out from the signing date and the length (four-and-a-half-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Stade Rennais FC. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים וחצי)."
+    },
+    "cited_url": "https://www.staderennais.com/en/news/anthony-rouault-nouveau-renfort-defensif-du-srfc"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Adrien Thomasson",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-05-28",
+    "src": [
+     "c-lwp-adrien-thomasson"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Tribal Football. End date worked out from the signing date and the length (three-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Tribal Football. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים)."
+    },
+    "cited_url": "https://www.tribalfootball.com/article/soccer-ligue-1-adrien-thomasson-joins-rennes-on-free-transfer-e058c40b-6f6c-441f-80b9-b92bbe48e639"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sebastian Szymanski",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-01-22",
+    "src": [
+     "c-lwp-sebastian-szymanski"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Stade Rennais FC. End date worked out from the signing date and the length (three-and-a-half-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Stade Rennais FC. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים וחצי)."
+    },
+    "cited_url": "https://www.staderennais.com/actualites/mercato/sebastian-szymanski-nouveau-createur-rouge-et-noir"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mahdi Camara",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2025-08-13",
+    "src": [
+     "c-lwp-mahdi-camara"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Get French Football News. End date worked out from the signing date and the length (four-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Get French Football News. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים)."
+    },
+    "cited_url": "https://www.getfootballnewsfrance.com/2025/official-rennes-sign-brest-midfielder-mahdi-camara/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Bryan Reynolds",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-07-09",
+    "src": [
+     "c-lwp-bryan-reynolds"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Stade Rennais FC. End date worked out from the signing date and the length (four-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Stade Rennais FC. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים)."
+    },
+    "cited_url": "https://www.staderennais.com/en/news/linternational-americain-bryan-reynolds-en-renfort"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Quentin Merlin",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2025-07-21",
+    "src": [
+     "c-lwp-quentin-merlin"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Stade Rennais FC. End date worked out from the signing date and the length (four-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Stade Rennais FC. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים)."
+    },
+    "cited_url": "https://www.staderennais.com/actualites/mercato/quentin-merlin-nouvel-atout-rouge-et-noir"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mousa Al Tamari",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2025-02",
+    "src": [
+     "c-lb-mousa-al-tamari"
+    ],
+    "note": {
+     "en": "Read in the club's headline cited by Wikipedia.",
+     "he": "נקרא בכותרת של המועדון שמצוטטת בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Eliezer Mayenda",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07-09",
+    "src": [
+     "c-lb-eliezer-mayenda"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Issa Soumare",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-07-01",
+    "src": [
+     "c-lb-issa-soumare"
+    ],
+    "note": {
+     "en": "Read in search results; the page itself did not open. The date is the day the move took effect.",
+     "he": "נקרא בתוצאות חיפוש; הדף עצמו לא נפתח. התאריך הוא יום תחילת ההעברה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Abdelhamid Ait Boudlal",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-12",
+    "src": [
+     "c-lb-abdelhamid-ait-boudlal"
+    ],
+    "note": {
+     "en": "The site wrote that an extension is agreed; we found no club statement with its length.",
+     "he": "האתר כתב שסוכמה הארכה; לא מצאנו הודעת מועדון עם אורכה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Esteban Lepaul",
+   "club": "rennes",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jeyland Mitchell",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-19",
+    "src": [
+     "c-lb-jeyland-mitchell"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Giovanni Reyna",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-04",
+    "src": [
+     "c-lb-giovanni-reyna"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jacobo Ortega",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-17",
+    "src": [
+     "c-lb-jacobo-ortega"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Real Madrid",
+     "holder_id": null,
+     "fee": {
+      "v": null,
+      "kind": null,
+      "date": "2026-08-05",
+      "src": [
+       "c-egortega"
+      ],
+      "status": "undisclosed"
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "Reported without a price.",
+      "he": "דווח בלי סכום."
+     }
+    }
+   ],
+   "sellon": [
+    {
+     "holder": "Real Madrid",
+     "holder_id": null,
+     "pct": {
+      "v": 50,
+      "kind": "press",
+      "date": "2026-08-05",
+      "src": [
+       "c-egortega"
+      ],
+      "lo": 30,
+      "hi": 50
+     },
+     "basis": "fee",
+     "note": {
+      "en": "A later report (fichajes.net, September 2026) says Strasbourg bought 70%, leaving 30%.",
+      "he": "דיווח מאוחר יותר (fichajes.net, ספטמבר 2026) אומר ששטרסבורג קנתה 70%, כך שנשארו 30%."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Karim Coulibaly",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-21",
+    "src": [
+     "c-lb-karim-coulibaly"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Werder Bremen",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2026-08-21",
+      "src": [
+       "c-lb-coulibaly-so"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Oso",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-30",
+    "src": [
+     "c-lb-oso"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Sevilla",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2026-08-28",
+      "src": [
+       "w-af7f8497"
+      ]
+     },
+     "basis": "fee",
+     "note": null
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Pape Diop",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2025-06-27",
+    "src": [
+     "c-lb-pape-diop"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lucas Hogsberg",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2025-08-09",
+    "src": [
+     "c-lb-lucas-hogsberg"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sam Amo-Ameyaw",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2025-06-26",
+    "src": [
+     "c-lb-sam-amo-ameyaw"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sebastian Nanasi",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-08-23",
+    "src": [
+     "c-lb-sebastian-nanasi"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Diogo Sousa",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-06-24",
+    "src": [
+     "c-lb-diogo-sousa"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (five-year).",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים)."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Samir El Mourabet",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-10-28",
+    "src": [
+     "c-lb-samir-el-mourabet"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Gessime Yassine",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-01-19",
+    "src": [
+     "c-lb-gessime-yassine"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ismael Doukoure",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2025-08-20",
+    "src": [
+     "c-lwp-ismael-doukoure"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Yahoo Sports.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Yahoo Sports."
+    },
+    "cited_url": "https://sports.yahoo.com/article/official-isma-l-doukour-extends-182000150.html"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Martial Godo",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2025-09-01",
+    "src": [
+     "c-lwp-martial-godo"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites West London Sport. End date worked out from the signing date and the length (five-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את West London Sport. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לחמש שנים)."
+    },
+    "cited_url": "https://www.westlondonsport.com/fulham/fulhams-godo-strasbourg-move"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Guela Doue",
+   "club": "strasbourg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2024-08",
+    "src": [
+     "c-lb-guela-doue"
+    ],
+    "note": {
+     "en": "Read in the headline cited by Wikipedia.",
+     "he": "נקרא בכותרת שמצוטטת בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mark McKenzie",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-29",
+    "src": [
+     "c-lb-tm-tou"
+    ],
+    "note": {
+     "en": "The site wrote that a move to Philadelphia Union from 1 January 2027 is agreed in principle.",
+     "he": "האתר כתב שיש הסכמה עקרונית על מעבר לפילדלפיה יוניון ב-1 בינואר 2027."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Aron Donnum",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-29",
+    "src": [
+     "c-lb-tm-tou"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Niklas Schmidt",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-11-29",
+    "src": [
+     "c-lb-tm-tou"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Cristian Casseres",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-09-07",
+    "src": [
+     "c-lb-cristian-casseres"
+    ],
+    "note": {
+     "en": "Read in search results; the page itself did not open.",
+     "he": "נקרא בתוצאות חיפוש; הדף עצמו לא נפתח."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Christ Tape",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-07-09",
+    "src": [
+     "c-lb-christ-tape"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Thomas Jorgensen",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-08-19",
+    "src": [
+     "c-lb-thomas-jorgensen"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Guillaume Restes",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-25",
+    "src": [
+     "c-lb-guillaume-restes"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Niko Sigur",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-09-01",
+    "src": [
+     "c-lb-niko-sigur"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (four-year).",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים)."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Rasmus Nicolaisen",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-05-28",
+    "src": [
+     "c-lb-rasmus-nicolaisen"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Seny Koumbassa",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-lb-seny-koumbassa"
+    ],
+    "note": {
+     "en": "Read in search results; the page itself did not open. The date is the day we read it.",
+     "he": "נקרא בתוצאות חיפוש; הדף עצמו לא נפתח. התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sion Oppong",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-08-07",
+    "src": [
+     "c-lb-sion-oppong"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Santiago Hidalgo",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2025-07-31",
+    "src": [
+     "c-lb-santiago-hidalgo"
+    ],
+    "note": {
+     "en": "End date worked out from the signing date and the length (four-year).",
+     "he": "תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לארבע שנים)."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alexis Vossah",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mathys Niflore",
+   "club": "toulouse",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Adrien Monfray",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-08",
+    "src": [
+     "c-lb-tm-tro"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lucas Maronnier",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-08",
+    "src": [
+     "c-lb-tm-tro"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Merwan Ifnaoui",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-08",
+    "src": [
+     "c-lb-tm-tro"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kandet Diawara",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-08",
+    "src": [
+     "c-lb-tm-tro"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ismael Boura",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-08",
+    "src": [
+     "c-lb-tm-tro"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Paolo Gozzi",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-08",
+    "src": [
+     "c-lb-tm-tro"
+    ],
+    "note": {
+     "en": "Info.fr wrote that promotion extended the contract to 2028; this later list still gives 2027.",
+     "he": "Info.fr כתב שהעלייה האריכה את החוזה עד 2028; הרשימה המאוחרת יותר עדיין נותנת 2027."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Renaud Ripart",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Junior Diaz",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hillel Konate",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Yvann Titi",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Idrissa Soukouna",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Yacouba Kone",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-06",
+    "src": [
+     "c-lb-l1ext"
+    ],
+    "note": {
+     "en": "Read in the league's list of extensions; the date is the day of the list.",
+     "he": "נקרא ברשימת ההארכות של הליגה; התאריך הוא יום פרסום הרשימה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Dermane Karim",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-08-21",
+    "src": [
+     "c-lb-dermane-karim"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Patrick Beach",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07-19",
+    "src": [
+     "c-lb-patrick-beach"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Iron Gomis",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2026-07-16",
+    "src": [
+     "c-lb-iron-gomis"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Antoine Mille",
+   "club": "troyes",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2025-07-30",
+    "src": [
+     "c-lwp-antoine-mille"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites La République des Pyrénées. End date worked out from the signing date and the length (three-year).",
+     "he": "נקרא בוויקיפדיה, שמצטטת את La République des Pyrénées. תאריך הסיום חושב מתאריך החתימה ומאורך החוזה (לשלוש שנים)."
+    },
+    "cited_url": "https://www.larepubliquedespyrenees.fr/sport/football/pau-fc/foot-ligue-2-revelation-de-la-saison-derniere-antoine-quitte-deja-le-pau-fc-25422628.php"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Azzedine Ounahi",
+   "club": "Panathinaikos",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Marseille",
+     "holder_id": "marseille",
+     "pct": {
+      "v": 30,
+      "kind": "press",
+      "date": "2026-09-01",
+      "src": [
+       "c-lb-ounahi",
+       "c-lb-ounahi2"
+      ]
+     },
+     "basis": "profit",
+     "note": {
+      "en": "On loan from Girona with an obligation to buy, so the share comes due with that sale. Le10Sport was not sure if it is of the profit or of the whole fee.",
+      "he": "מושאל מג׳ירונה עם חובת רכישה, כך שהחלק ישולם במכירה הזו. Le10Sport לא היה בטוח אם מדובר ברווח או בכל הסכום."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Ange Lago",
+   "club": "Dijon",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Marseille",
+     "holder_id": "marseille",
+     "fee": {
+      "v": 2,
+      "kind": "press",
+      "date": "2026-08-28",
+      "src": [
+       "c-lb-lago"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "Reported as a possible option.",
+      "he": "דווח כאופציה אפשרית."
+     }
+    }
+   ],
+   "sellon": [
+    {
+     "holder": "Marseille",
+     "holder_id": "marseille",
+     "pct": {
+      "v": 50,
+      "kind": "press",
+      "date": "2026-08-28",
+      "src": [
+       "c-lb-lago"
+      ]
+     },
+     "basis": "fee",
+     "note": {
+      "en": "A share of the next transfer, according to the post the site quotes.",
+      "he": "חלק מההעברה הבאה, לפי הפוסט שהאתר מצטט."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Jonathan Rowe",
+   "club": "Atalanta",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Marseille",
+     "holder_id": "marseille",
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-09-01",
+      "src": [
+       "c-lb-bonus"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage. On loan from Bologna.",
+      "he": "דווח בלי אחוז. מושאל מבולוניה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Ismaila Sarr",
+   "club": "Crystal Palace",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Marseille",
+     "holder_id": "marseille",
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-09-01",
+      "src": [
+       "c-lb-bonus"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "profit",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Mohamed Camara",
+   "club": "Al Sadd",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Monaco",
+     "holder_id": "monaco",
+     "pct": {
+      "v": 20,
+      "kind": "press",
+      "date": "2024-07-28",
+      "src": [
+       "c-lb-mcamara"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit. Still at Al Sadd according to Wikipedia.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח. עדיין באל-סאד לפי ויקיפדיה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Aladji Bamba",
+   "club": "Newcastle United",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Monaco",
+     "holder_id": "monaco",
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-07-23",
+      "src": [
+       "c-lb-bamba"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Eddy Doué",
+   "club": "Estrela Amadora",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "PSG",
+     "holder_id": "psg",
+     "pct": {
+      "v": 50,
+      "kind": "press",
+      "date": "2026-09-06",
+      "src": [
+       "c-lb-edoue"
+      ]
+     },
+     "basis": "fee",
+     "note": {
+      "en": "The site counted €3M for PSG from an offer of €6M.",
+      "he": "האתר חישב 3 מיליון לפריז מתוך הצעה של 6 מיליון."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "El Chadaille Bitshiabu",
+   "club": "Galatasaray",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "PSG",
+     "holder_id": "psg",
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2023-07-18",
+      "src": [
+       "c-lb-bitshiabu"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage. Read in the headline. On loan from RB Leipzig.",
+      "he": "דווח בלי אחוז. נקרא בכותרת. מושאל מלייפציג."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Adrien Truffert",
+   "club": "Bournemouth",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Rennes",
+     "holder_id": "rennes",
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2025-06-16",
+      "src": [
+       "c-wp-adrien-truffert"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit. Read in Wikipedia, which cites the BBC.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח. נקרא בוויקיפדיה, שמצטטת את BBC."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Diego Moreira",
+   "club": "AC Milan",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Strasbourg",
+     "holder_id": "strasbourg",
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-08-17",
+      "src": [
+       "c-lb-moreira"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Habib Diarra",
+   "club": "Sunderland",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Strasbourg",
+     "holder_id": "strasbourg",
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2025-06-28",
+      "src": [
+       "c-lb-diarra"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Mikayil Faye",
+   "club": "rennes",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Barcelona",
+     "holder_id": null,
+     "fee": {
+      "v": 25,
+      "kind": "official",
+      "date": "2024-08-25",
+      "src": [
+       "c-fcbfaye"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "On loan from Rennes this season.",
+      "he": "מושאל מרן העונה."
+     }
+    }
+   ],
+   "sellon": [
+    {
+     "holder": "Barcelona",
+     "holder_id": null,
+     "pct": {
+      "v": 30,
+      "kind": "official",
+      "date": "2024-08-25",
+      "src": [
+       "c-fcbfaye"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit. On loan from Rennes this season.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח. מושאל מרן העונה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Omari Kellyman",
+   "club": "strasbourg",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Chelsea",
+     "holder_id": null,
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-09-30",
+      "src": [
+       "c-a-vv-kellyman"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The share was not published. The site writes that a clause is believed to exist.",
+      "he": "האחוז לא פורסם. האתר כותב שככל הנראה יש סעיף."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Jacen Russell-Rowe",
+   "club": "toulouse",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Columbus Crew",
+     "holder_id": null,
+     "pct": {
+      "v": null,
+      "kind": null,
+      "date": "2026-02-02",
+      "src": [
+       "c-lb-russellrowe"
+      ],
+      "status": "undisclosed"
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The club says it keeps a share of future transfer fees, without a number.",
+      "he": "המועדון אומר שהוא שומר חלק מדמי ההעברה הבאים, בלי מספר."
+     }
+    }
+   ]
+  }
+ ]
+}

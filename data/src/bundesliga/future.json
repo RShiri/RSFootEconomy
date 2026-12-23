@@ -1,0 +1,268 @@
+{
+"clubs": {
+"frankfurt": [
+{
+"player": "Igor Matanovic",
+"pid": null,
+"club": "freiburg",
+"pct": 15,
+"basis": "unknown",
+"get": {
+"v": 4.3,
+"lo": 2.1,
+"hi": 7.0,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-ba-li-matan"
+],
+"note": {
+"en": "15% of the fee, if sold today at our value (€29m, range 14-47). The chance that he is sold is not included.",
+"he": "15% מסכום המכירה, אם יימכר היום לפי השווי שלנו (29 מ׳ אירו, טווח 14-47). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Hugo Larsson",
+"pid": null,
+"club": "Fulham",
+"pct": 15,
+"basis": "unknown",
+"get": {
+"v": 4.2,
+"lo": 1.6,
+"hi": 8.4,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-ba-90-sge"
+],
+"note": {
+"en": "15% of the fee, if sold today at our value (€28m, range 11-56). The chance that he is sold is not included.",
+"he": "15% מסכום המכירה, אם יימכר היום לפי השווי שלנו (28 מ׳ אירו, טווח 11-56). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Jean-Mattéo Bahoya",
+"pid": null,
+"club": "Leeds United",
+"pct": 15,
+"basis": "unknown",
+"get": {
+"v": 4.2,
+"lo": 1.6,
+"hi": 7.8,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-ba-90-sge"
+],
+"note": {
+"en": "15% of the fee, if sold today at our value (€28m, range 11-52). The chance that he is sold is not included.",
+"he": "15% מסכום המכירה, אם יימכר היום לפי השווי שלנו (28 מ׳ אירו, טווח 11-52). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+}
+],
+"bremen": [
+{
+"player": "Karim Coulibaly",
+"pid": null,
+"club": "Strasbourg",
+"pct": 10,
+"basis": "unknown",
+"get": {
+"v": 3.6,
+"lo": 1.6,
+"hi": 7.7,
+"kind": "estimate",
+"date": "2026-12-13",
+"src": [
+"v-own",
+"c-lb-coulibaly-so-ligue1"
+],
+"note": {
+"en": "10% of the fee, if sold today at our value (€36m, range 16-77). The chance that he is sold is not included.",
+"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (36 מ׳ אירו, טווח 16-77). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Mio Backhaus",
+"pid": null,
+"club": "freiburg",
+"pct": null,
+"basis": "unknown",
+"get": null,
+"why": "no_pct"
+}
+],
+"leverkusen": [
+{
+"player": "Piero Hincapié",
+"pid": null,
+"club": "Arsenal",
+"pct": 10,
+"basis": "unknown",
+"get": {
+"v": 6.1,
+"lo": 3.5,
+"hi": 8.2,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-ba-tf-hinc"
+],
+"note": {
+"en": "10% of the fee, if sold today at our value (€61m, range 35-82). The chance that he is sold is not included.",
+"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (61 מ׳ אירו, טווח 35-82). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+}
+],
+"dortmund": [
+{
+"player": "Karim Adeyemi",
+"pid": null,
+"club": "Barcelona",
+"pct": 35,
+"basis": "unknown",
+"get": {
+"v": 10.2,
+"lo": 6.7,
+"hi": 17.1,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-ba-li-adey"
+],
+"note": {
+"en": "35% of the fee, if sold today at our value (€29m, range 19-49). The chance that he is sold is not included.",
+"he": "35% מסכום המכירה, אם יימכר היום לפי השווי שלנו (29 מ׳ אירו, טווח 19-49). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Youssoufa Moukoko",
+"pid": null,
+"club": "FC Copenhagen",
+"pct": 12,
+"basis": "fee",
+"get": {
+"v": 0.8,
+"lo": 0.3,
+"hi": 2.2,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-ba-90-mouk"
+],
+"note": {
+"en": "12% of the fee, if sold today at our value (€6.7m, range 2.5-18). The chance that he is sold is not included.",
+"he": "12% מסכום המכירה, אם יימכר היום לפי השווי שלנו (6.7 מ׳ אירו, טווח 2.5-18). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+}
+],
+"augsburg": [
+{
+"player": "Ricardo Pepi",
+"pid": null,
+"club": "PSV Eindhoven",
+"pct": 20,
+"basis": "profit",
+"get": {
+"v": 3.8,
+"lo": 0.6,
+"hi": 8.8,
+"kind": "estimate",
+"date": "2026-12-20",
+"src": [
+"v-own",
+"c-ba-lt-pepi"
+],
+"note": {
+"en": "20% of the profit over the €11m paid, if sold today at our value (€30m, range 14-55). The chance that he is sold is not included.",
+"he": "20% מהרווח מעל 11 מ׳ אירו ששולמו, אם יימכר היום לפי השווי שלנו (30 מ׳ אירו, טווח 14-55). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+}
+],
+"gladbach": [
+{
+"player": "Giovanni Reyna",
+"pid": null,
+"club": "Strasbourg",
+"pct": null,
+"basis": "unknown",
+"get": null,
+"why": "no_pct"
+}
+],
+"hoffenheim": [
+{
+"player": "Bazoumana Toure",
+"pid": null,
+"club": "Newcastle United",
+"pct": 10,
+"basis": "unknown",
+"get": {
+"v": 5.4,
+"lo": 2.2,
+"hi": 8.7,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-bb-h24-toure"
+],
+"note": {
+"en": "10% of the fee, if sold today at our value (€54m, range 22-87). The chance that he is sold is not included.",
+"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (54 מ׳ אירו, טווח 22-87). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+}
+],
+"leipzig": [
+{
+"player": "Benjamin Sesko",
+"pid": null,
+"club": "Manchester United",
+"pct": 10,
+"basis": "unknown",
+"get": {
+"v": 9.1,
+"lo": 5.1,
+"hi": 14.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-bb-gf-sesko"
+],
+"note": {
+"en": "10% of the fee, if sold today at our value (€91m, range 51-140). The chance that he is sold is not included.",
+"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (91 מ׳ אירו, טווח 51-140). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+}
+]
+}
+}

@@ -13,5 +13,6 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8"); L = sys.argv[1:] or [k for k in LEAGUES if any((ROOT / f"data/src/{k}/finance{s}.json").exists() for s in ("", "_a")) and any((ROOT / f"data/src/{k}/clauses{s}.json").exists() for s in ("", "_a"))]
     with ThreadPoolExecutor(5) as p:
         print(*p.map(lambda k: run(k, "parse_transfers", "history"), L), sep="\n"); print(run(L[0], "across"))
-        print(*p.map(lambda k: run(k, *(["add_sellon"] if (ROOT / f"sources/{k}/sellon_extra.json").exists() else []), "value_model", "future_sales", "photos --missing", "build"), L), sep="\n")
+        print(*p.map(lambda k: run(k, *(["add_sellon"] if (ROOT / f"sources/{k}/sellon_extra.json").exists() else []), "value_model"), L), sep="\n")
+        print(*p.map(lambda k: run(k, "future_sales", "photos --missing", "build"), L), sep="\n")
 if __name__ == "__main__": main()

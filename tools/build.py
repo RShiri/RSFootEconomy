@@ -83,10 +83,46 @@ def check(name, d):
             for b in p.get("sellon") or []: F(b.get("pct"), w + " sellon")
     return err
 
-def load(n):
+def clubs():
+    """club name in any spelling -> (league, id, name)"""
+    from parse_transfers import ckey; M = {}
+    for k, l in LEAGUES.items():
+        for c in l["clubs"]:
+            for n in [c["rs"], c["wiki"], c["en"], *c.get("aliases", [])]: M[fold(n)] = M[ckey(n)] = (k, c["id"], c["en"])
+    return lambda n: M.get(fold(n or "")) or M.get(ckey(n or ""))
+def share(out):
+    """a share or buy-back between clubs of two leagues is written in one league's file: the other league gets it too"""
+    where = clubs(); mine = lambda n: n in CLUBS
+    for p in out["players"]:                                                              # "Inter" as plain text -> no id here, but the same name everywhere
+        for b in (p.get("sellon") or []) + (p.get("buyback") or []):
+            w = where(b.get("holder"));
+            if not b.get("holder_id") and w and w[0] == KEY: b["holder_id"] = w[1]
+    for k in LEAGUES:
+        if k == KEY or not ((ROOT / f"data/src/{k}/clauses.json").exists() or (ROOT / f"data/src/{k}/clauses_a.json").exists()): continue
+        d = load("clauses", ROOT / f"data/src/{k}"); ids = {c["id"]: c["en"] for c in LEAGUES[k]["clubs"]}
+        for p in d["players"]:
+            at = (k, p["club"], ids[p["club"]]) if p["club"] in ids else where(p["club"]); take = {}
+            for f in ("sellon", "buyback"):
+                for b in p.get(f) or []:
+                    h = (k, b["holder_id"], ids.get(b["holder_id"])) if b.get("holder_id") in ids else where(b.get("holder"))
+                    if (h and h[0] == KEY) or (at and at[0] == KEY): take.setdefault(f, []).append({**b, "holder": h[2] if h else b.get("holder"), "holder_id": h[1] if h and h[0] == KEY else None})
+            if not take: continue
+            club = at[1] if at and at[0] == KEY else at[2] if at else p["club"]
+            q = next((x for x in out["players"] if fold(x["player"]) == fold(p["player"]) and (x["club"] == club or (at and (where(x["club"]) or [0, 0])[1] == at[1]))), None)
+            if not q: q = {"pid": None, "player": p["player"], "club": club, "contract_until": None, "release": None, "release_notes": None, "buyback": [], "sellon": []}; out["players"].append(q)
+            for f, l in take.items():
+                for b in l:
+                    if any((x.get("holder_id") or fold(x.get("holder") or "")) == (b["holder_id"] or fold(b["holder"] or "")) for x in q.get(f) or []): continue
+                    b = json.loads(json.dumps(b))
+                    for g in [x for x in (b.get("pct"), b.get("fee"), b) if isinstance(x, dict) and x.get("src")]:
+                        for i in g["src"]: out["sources"][i + "-" + k] = d["sources"][i]
+                        g["src"] = [i + "-" + k for i in g["src"]]
+                    q[f] = (q.get(f) or []) + [b]
+    return out
+def load(n, SRC=SRC):
     """data/src/<league>/<n>.json, or its parts <n>_a.json, <n>_b.json... joined; the same source id for two different pages gets a new name"""
     f = SRC / (n + ".json")
-    if f.exists(): return json.loads(f.read_text(encoding="utf-8"))
+    if f.exists(): d = json.loads(f.read_text(encoding="utf-8")); return share(d) if n == "clauses" and f.parent.name == KEY else d
     out = None
     for g in sorted(SRC.glob(n + "_?.json")):
         t = g.read_text(encoding="utf-8"); d = json.loads(t)
@@ -107,6 +143,7 @@ def load(n):
                 if isinstance(v, list) and isinstance(q.get(a), list): q[a] += [x for x in v if not any((x.get("holder_id") or x.get("holder")) == (z.get("holder_id") or z.get("holder")) for z in q[a])]
                 elif not q.get(a) or (isinstance(q[a], dict) and q[a].get("v") is None and isinstance(v, dict) and v.get("v") is not None): q[a] = v
         out["players"] = keep
+        if SRC.name == KEY: share(out)
     return out
 
 def tests():
@@ -161,6 +198,8 @@ def main():
             for d in h["deals"]: face(d, f"h:{c}|{y}|{'in' if d['in'] else 'out'}|{d['p']}")
     src = {}
     for n in D: src.update(D[n].get("sources") or {})
+    for k, x in src.items():                                                              # a club site with foreign code in its pages (seen 2026-12-23): named, not linked
+        if "lemansfc.fr" in x["url"]: src[k] = {**x, "url": "", "title": x["title"] + " (no link: the site looks hacked)"}
     out = {"meta": {"league": KEY, "season": "2026-27", "name": LG["name"], "test": tests(), "built": date.today().isoformat(), "rsoccer": R.get("generated")},
            "clubs": R.get("clubs", []), "players": R.get("players", []), "transfers": T.get("transfers", []),
            "finance": {k: v for k, v in D.get("finance", {}).items() if k != "sources"}, "limits": {k: v for k, v in D.get("limits", {}).items() if k != "sources"}, "clauses": C.get("players", []), "history": {"clubs": D.get("history", {}).get("clubs", {})}, "future": D.get("future", {}), "pics": pics, "sources": src}

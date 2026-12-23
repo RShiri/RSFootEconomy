@@ -1,0 +1,2898 @@
+{
+ "updated": "2026-12-23",
+ "sources": {
+  "c-bb-li-hamburg": {
+   "title": "Hamburger SV: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/hamburger-sv/9/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-hoffenheim": {
+   "title": "TSG Hoffenheim: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/tsg-hoffenheim/10/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-mainz": {
+   "title": "1. FSV Mainz 05: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/1-fsv-mainz-05/17/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-paderborn": {
+   "title": "SC Paderborn 07: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/sc-paderborn-07/1249/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-leipzig": {
+   "title": "RB Leipzig: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/rb-leipzig/1311/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-union-berlin": {
+   "title": "1. FC Union Berlin: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/1-fc-union-berlin/1246/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-stuttgart": {
+   "title": "VfB Stuttgart: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/vfb-stuttgart/12/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-li-bremen": {
+   "title": "SV Werder Bremen: squad 2026/27",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/sv-werder-bremen/2/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-wp-schalke": {
+   "title": "2026–27 FC Schalke 04 season (Wikipedia, CC BY-SA 4.0)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392885802",
+   "date": "2026-12-22",
+   "kind": "press"
+  },
+  "c-bb-s04-aouchiche": {
+   "title": "Adil Aouchiche signs long-term Schalke deal without release clause",
+   "publisher": "FC Schalke 04",
+   "url": "https://schalke04.de/en/team/aouchiche-contract-extension-2030/",
+   "date": "2026-09-01",
+   "kind": "official"
+  },
+  "c-bb-vfb-pejcinovic": {
+   "title": "VfB verpflichtet Dzenan Pejcinovic",
+   "publisher": "VfB Stuttgart",
+   "url": "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/vfb-verpflichtet-dzenan-pejcinovic/",
+   "date": "2026-08-10",
+   "kind": "official"
+  },
+  "c-bb-vfb-jeltsch": {
+   "title": "Finn Jeltsch joins VfB",
+   "publisher": "VfB Stuttgart",
+   "url": "https://www.vfb.de/en/vfb/latest/news/professionals/2425/vfb-verpflichtet-finn-jeltsch-/",
+   "date": "2026-12-23",
+   "kind": "official"
+  },
+  "c-bb-vfb-jaquez": {
+   "title": "VfB sign Luca Jaquez",
+   "publisher": "VfB Stuttgart",
+   "url": "https://www.vfb.de/en/vfb/latest/news/professionals/2425/vfb-verpflichtet-luca-jaquez/",
+   "date": "2026-12-23",
+   "kind": "official"
+  },
+  "c-bb-vfb-undav": {
+   "title": "Deniz Undav extends",
+   "publisher": "VfB Stuttgart",
+   "url": "https://www.vfb.de/en/vfb/latest/news/professionals/2526/verlaengerung-deniz-undav/",
+   "date": "2026-06-01",
+   "kind": "official"
+  },
+  "c-bb-vfb-elk": {
+   "title": "Permanent signing of Bilal El Khannouss",
+   "publisher": "VfB Stuttgart",
+   "url": "https://www.vfb.de/en/vfb/latest/news/professionals/2526/feste-verpflichtung-von-bilal-el-khannouss-/",
+   "date": "2026-12-23",
+   "kind": "official"
+  },
+  "c-bb-90-vfb": {
+   "title": "14 contracts at VfB run out in 2028",
+   "publisher": "90min",
+   "url": "https://www.90min.de/14-auslaufende-vertrage-mit-diesen-5-stars-sollte-der-vfb-nicht-verlangern",
+   "date": "2026-10-08",
+   "kind": "press"
+  },
+  "c-bb-sky-elk": {
+   "title": "When the obligation to buy El Khannouss applies",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/exklusive-details-dann-greift-die-vfb-kaufpflicht-bei-el-khannouss/13481007/34089",
+   "date": "2025-12-08",
+   "kind": "press"
+  },
+  "c-bb-vs-stiller": {
+   "title": "Hoeness believes Stiller will stay",
+   "publisher": "Volksstimme (dpa)",
+   "url": "https://www.volksstimme.de/panorama/hoeness-glaubt-an-stiller-verbleib-vieles-spricht-dafur-4286695",
+   "date": "2026-07-16",
+   "kind": "press"
+  },
+  "c-bb-sky-avd": {
+   "title": "Hoffenheim extend with Avdullahu and Hajdari",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/transfer/news/34132/13535659/hoffenheim-verlaengert-mit-avdullahu-und-hajdari-kramaric-kurz-vor-neuem-vertrag",
+   "date": "2026-04-23",
+   "kind": "press"
+  },
+  "c-bb-sky-asllani": {
+   "title": "Asllani: new release clause in the summer",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/asllani-zukunft-weiter-offen-neue-ausstiegsklausel-im-sommer/13621269/34130",
+   "date": "2026-12-07",
+   "kind": "press"
+  },
+  "c-bb-li-sano": {
+   "title": "Heidel on Sano",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/kaishu-sano_36958/bdquo-nicht-bei-edeka-ldquo-heidel-macht-ansage-bei-sano-412903/",
+   "date": "2026-05-06",
+   "kind": "press"
+  },
+  "c-bb-li-amiri": {
+   "title": "Nadiem Amiri extends at Mainz",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/nadiem-amiri_5815/nadiem-amiri-verlaengert-vertrag-bei-mainz-05-357915/",
+   "date": "2024-05-21",
+   "kind": "press"
+  },
+  "c-bb-bl-zentner": {
+   "title": "Robin Zentner extends until 2028",
+   "publisher": "Bundesliga.com",
+   "url": "https://www.bundesliga.com/de/bundesliga/news/1-fsv-mainz-05-robin-zentner-vertrag-verlangerung-2028-29922",
+   "date": "2024-12-01",
+   "kind": "official"
+  },
+  "c-bb-bl-reitz": {
+   "title": "Rocco Reitz to join RB Leipzig",
+   "publisher": "Bundesliga.com",
+   "url": "https://bundesliga.com/en/bundesliga/news/rocco-reitz-joins-rb-leipzig-borussia-monchengladbach-36346",
+   "date": "2026-03-16",
+   "kind": "official"
+  },
+  "c-bb-rbl-nusa": {
+   "title": "Antonio Nusa joins RB Leipzig",
+   "publisher": "RB Leipzig",
+   "url": "https://rbleipzig.com/en/news/2024-2025/antonio-nusa-rb-leipzig-transfer-signing-rbl-attacker-2024-25-season",
+   "date": "2024-08",
+   "kind": "official"
+  },
+  "c-bb-s1-orban": {
+   "title": "Orban on the future at RB",
+   "publisher": "SPORT1",
+   "url": "https://www.sport1.de/tv-video/video/rb-zukunft-das-sagt-orban__809E84E3-4AD6-4061-9433-CD18F47ABEDC",
+   "date": "2026-05-26",
+   "kind": "press"
+  },
+  "c-bb-bl-raum": {
+   "title": "Leipzig confirm extension talks with Raum",
+   "publisher": "Bundesliga.com",
+   "url": "https://bundesliga.com/en/bundesliga/news/david-raum-rb-leipzig-confirm-contract-extension-talks-39021",
+   "date": "2026-09-05",
+   "kind": "press"
+  },
+  "c-bb-bn-raum": {
+   "title": "Raum release clause to drop below €40m",
+   "publisher": "Bulinews",
+   "url": "https://bulinews.com/leipzig-defender-release-clause-drop-below-40m-next-summer",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-bb-sky-rbl": {
+   "title": "Release clauses at RB Leipzig",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/a/13372331",
+   "date": "2025-05-21",
+   "kind": "press"
+  },
+  "c-bb-sky-lukeba": {
+   "title": "Castello Lukeba has three release clauses",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/castello-lukeba-von-rb-leipzig-hat-drei-ausstiegsklauseln-in-seinem-vertrag/13241059/34943",
+   "date": "2024-10-25",
+   "kind": "press"
+  },
+  "c-bb-li-lukeba": {
+   "title": "Lukeba: release clause and next step",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/castello-lukeba_27079/ausstiegsklausel-lukeba-peilt-naechsten-schritt-an-411856/",
+   "date": "2026-04-14",
+   "kind": "press"
+  },
+  "c-bb-bn-vdb": {
+   "title": "Union Berlin sign Zeno Van den Bosch",
+   "publisher": "Bulinews",
+   "url": "https://bulinews.com/union-berlin-complete-signing-centre-half-zeno-van-den-bosch",
+   "date": "2026-06-15",
+   "kind": "press"
+  },
+  "c-bb-li-querfeld": {
+   "title": "Two clauses: the price of Querfeld",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/leopold-querfeld_27234/zwei-klauseln-so-teuer-ist-querfeld-414410/",
+   "date": "2026-06-22",
+   "kind": "press"
+  },
+  "c-bb-yh-rothe": {
+   "title": "Details of Dortmund's buyback clause for Rothe",
+   "publisher": "Yahoo Sports (Bulinews)",
+   "url": "https://ca.sports.yahoo.com/news/details-dortmunds-buyback-clause-rothe-105400414.html",
+   "date": "2024-10-30",
+   "kind": "press"
+  },
+  "c-bb-sky-reis": {
+   "title": "Ludovit Reis joins Werder Bremen",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/ludovit-reis-wechselt-zu-werder-bremen/13573023/35311",
+   "date": "2026-08-14",
+   "kind": "press"
+  },
+  "c-bb-sp-elo": {
+   "title": "El Ouahdi leaves Genk for HSV",
+   "publisher": "Sporza",
+   "url": "https://sporza.be/nl/2026/09/01/na-emotioneel-afscheid-op-het-veld-verlaat-el-ouahdi-genk-voor-hsv-ik-vertrek-met-enorm-veel-respect~1788242009988/",
+   "date": "2026-09-01",
+   "kind": "press"
+  },
+  "c-bb-as-elo": {
+   "title": "El Ouahdi completes Bundesliga switch",
+   "publisher": "AfricaSoccer",
+   "url": "https://africasoccer.com/?p=603238",
+   "date": "2026-09-01",
+   "kind": "press"
+  },
+  "c-bb-sw-elk": {
+   "title": "Player leaves Leicester City permanently",
+   "publisher": "Sport Witness",
+   "url": "https://sportwitness.co.uk/player-leaves-leicester-city-permanently-deal-helps-championship-club-raise-funds/",
+   "date": "2026-03-11",
+   "kind": "press"
+  },
+  "c-bb-to-sylla": {
+   "title": "Schalke: Sylla and the New York deal",
+   "publisher": "t-online",
+   "url": "https://www.t-online.de/sport/fussball/2-bundesliga/id_101098958/schalke-04-sylla-fluechtet-nach-dzeko-verpflichtung-und-kassiert-ab.html",
+   "date": "2026-01-25",
+   "kind": "press"
+  },
+  "c-bb-90-mbangula": {
+   "title": "What Juventus get if Werder sell Mbangula",
+   "publisher": "90min",
+   "url": "https://www.90min.de/top-transfer-mbangula-so-viel-kassiert-juve-bei-einem-werder-verkauf",
+   "date": "2025-08-03",
+   "kind": "press"
+  },
+  "c-bb-h24-toure": {
+   "title": "Hoffenheim close to a record sale",
+   "publisher": "Heidelberg24",
+   "url": "https://www.heidelberg24.de/sport/fussball/tsg-hoffenheim-steht-vor-neuem-rekord-transfer-94379112.html",
+   "date": "2026-07-02",
+   "kind": "press"
+  },
+  "c-bb-gf-sesko": {
+   "title": "Details of Manchester United's package for Sesko",
+   "publisher": "Get Football News Germany",
+   "url": "https://www.getfootballnewsgermany.com/2025/details-of-manchester-uniteds-transfer-package-for-benjamin-sesko/",
+   "date": "2025-08-13",
+   "kind": "press"
+  },
+  "c-bb-90-backhaus": {
+   "title": "Werder boss Fritz on the transfer business",
+   "publisher": "90min",
+   "url": "https://www.90min.de/werder-boss-fritz-gibt-einblicke-ins-grunweisse-transfer-business",
+   "date": "2026-05-27",
+   "kind": "press"
+  }
+ },
+ "players": [
+  {
+   "pid": null,
+   "player": "Miro Muheim",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Patson Daka",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nicolas Capaldo",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mario Vuskovic",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Daniel Heuer Fernandes",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jordan Torunarigha",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Albert Sambi Lokonga",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Louis Lemke",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nicolai Remberg",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Otto Stange",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Terem Moffi",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Albert Gronbaek",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Shafiq Nandja",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Warmed Omari",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alexander Rossing-Lelesiit",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Martin Adeline",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hamburg"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Bernardo",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alexander Prass",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Vladimir Coufal",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Andrej Kramaric",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Oliver Baumann",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Robin Hranac",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Adam Hlozek",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Koki Machida",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fisnik Asllani",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": {
+    "v": 30,
+    "kind": "press",
+    "date": "2026-12-07",
+    "src": [
+     "c-bb-sky-asllani"
+    ],
+    "lo": 25,
+    "hi": 30,
+    "note": {
+     "en": "Reported as €25m to €30m.",
+     "he": "דווח על 25 עד 30 מיליון אירו."
+    }
+   },
+   "release_notes": {
+    "en": "Valid in summer 2027, by Sky Germany.",
+    "he": "בתוקף בקיץ 2027, לפי Sky גרמניה."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ozan Kabak",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Adam Daghim",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tim Lemperle",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Patrick Wimmer",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-hoffenheim"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Danny da Costa",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Silvan Widmer",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Phillip Tietz",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Anthony Caci",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Eric Martel",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fabio Gruber",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Steffen Tigges",
+   "club": "paderborn",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-paderborn"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Laurin Curda",
+   "club": "paderborn",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-paderborn"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tom Baack",
+   "club": "paderborn",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-paderborn"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marvin Pieringer",
+   "club": "paderborn",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-paderborn"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Gabriel Vidovic",
+   "club": "paderborn",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-paderborn"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ridle Baku",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Christoph Baumgartner",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Benjamin Henrichs",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nicolas Seiwald",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tidiam Gomis",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Romulo",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ezechiel Banzuzi",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maarten Vandevoordt",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maxime Esteve",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-leipzig"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Janik Haberer",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Leopold Querfeld",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": {
+    "v": 15,
+    "kind": "press",
+    "date": "2026-06-22",
+    "src": [
+     "c-bb-li-querfeld"
+    ],
+    "lo": 11,
+    "hi": 15,
+    "note": {
+     "en": "€15m for a club in England, €11m for a Bundesliga club, by Bild.",
+     "he": "15 מיליון אירו למועדון באנגליה, 11 מיליון למועדון בבונדסליגה, לפי Bild."
+    }
+   },
+   "release_notes": {
+    "en": "Two prices, under certain conditions that were not published.",
+    "he": "שני מחירים, בתנאים שלא פורסמו."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Andras Schafer",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Rani Khedira",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tom Rothe",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Borussia Dortmund",
+     "holder_id": "dortmund",
+     "fee": {
+      "v": 18,
+      "kind": "press",
+      "date": "2024-10-30",
+      "src": [
+       "c-bb-yh-rothe"
+      ],
+      "lo": 12,
+      "hi": 18
+     },
+     "from": "2026",
+     "until": null,
+     "note": {
+      "en": "€12m to €18m by playing time: at most €14m in summer 2026, up to €18m from 2027. By Sport Bild. Dortmund can also match an offer from another club.",
+      "he": "12 עד 18 מיליון אירו לפי דקות משחק: עד 14 מיליון בקיץ 2026, עד 18 מיליון מ-2027. לפי Sport Bild. לדורטמונד יש גם זכות להשוות הצעה של מועדון אחר."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marvin Friedrich",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Derrick Kohn",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Oliver Burke",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Aljoscha Kemlein",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fabian Bredlow",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-stuttgart"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jamie Leweling",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-stuttgart"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Dennis Seimen",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-stuttgart"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Bilal El Khannouss",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-stuttgart",
+     "c-bb-sky-elk"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Leicester City",
+     "holder_id": null,
+     "pct": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-03-11",
+      "src": [
+       "c-bb-sw-elk"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Marco Grull",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marco Friedl",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Olivier Deman",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mick Schmetgens",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Amos Pieper",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Chuki",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Karl Hein",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Senne Lynen",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-bremen"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Loris Karius",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2026-06-09",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Schalke 04.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את שאלקה 04."
+    },
+    "cited_url": "https://schalke04.de/en/team/karius-contract-2028/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Soufiane El-Faouzi",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-07-03",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Schalke 04.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את שאלקה 04."
+    },
+    "cited_url": "https://schalke04.de/en/team/el-faouzi-extends-until-2030/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mertcan Ayhan",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-07-29",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Schalke 04.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את שאלקה 04."
+    },
+    "cited_url": "https://schalke04.de/en/team/ayhan-contract-2030/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Edin Dzeko",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "official",
+    "date": "2026-08-03",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Schalke 04.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את שאלקה 04."
+    },
+    "cited_url": "https://schalke04.de/en/team/dzeko-contract-2027/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Vitalie Becker",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-08-18",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Schalke 04.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את שאלקה 04."
+    },
+    "cited_url": "https://schalke04.de/en/team/vitalie-becker-contract-2030/"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kenan Karaman",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Junior Adamu",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Moussa Sylla",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Pau FC",
+     "holder_id": null,
+     "pct": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-01-25",
+      "src": [
+       "c-bb-to-sylla"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "No percentage was published. Pau would have received €0.9m from a sale of about €7m to New York City FC in January 2026, but the player is still at Schalke.",
+      "he": "לא פורסם אחוז. פאו הייתה אמורה לקבל 0.9 מיליון אירו ממכירה בכ-7 מיליון לניו יורק סיטי בינואר 2026, אבל השחקן עדיין בשאלקה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Nikola Katic",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Timo Becker",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hasan Kurucay",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Junior Dina Ebimbe",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Satoshi Tanaka",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Dejan Ljubicic",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-22",
+    "src": [
+     "c-bb-wp-schalke"
+    ],
+    "note": {
+     "en": "Read in the squad table of Wikipedia's season article.",
+     "he": "נקרא בטבלת הסגל בערך העונה בוויקיפדיה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Adil Aouchiche",
+   "club": "schalke",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-09-01",
+    "src": [
+     "c-bb-s04-aouchiche"
+    ]
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause: the club said so when the contract was extended.",
+    "he": "אין סעיף שחרור: כך הודיע המועדון עם הארכת החוזה."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Dzenan Pejcinovic",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-08-10",
+    "src": [
+     "c-bb-vfb-pejcinovic"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Finn Jeltsch",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-vfb-jeltsch"
+    ],
+    "note": {
+     "en": "The date is the day we read the club page.",
+     "he": "התאריך הוא יום הקריאה בדף המועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luca Jaquez",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-vfb-jaquez"
+    ],
+    "note": {
+     "en": "The date is the day we read the club page.",
+     "he": "התאריך הוא יום הקריאה בדף המועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Deniz Undav",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-06-01",
+    "src": [
+     "c-bb-vfb-undav"
+    ],
+    "note": {
+     "en": "With an option for one more season.",
+     "he": "עם אופציה לעונה נוספת."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Grischa Promel",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-vfb-elk"
+    ],
+    "note": {
+     "en": "Stated on the club page about another signing. The date is the day we read it.",
+     "he": "מופיע בדף המועדון על החתמה אחרת. התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ermedin Demirovic",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maximilian Mittelstadt",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Chris Fuhrich",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Josha Vagnoman",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jeff Chabot",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Angelo Stiller",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb",
+     "c-bb-vs-stiller"
+    ]
+   },
+   "release": null,
+   "release_notes": {
+    "en": "A clause of €36.5m was valid only until 15 July 2026 and has expired, by Kicker and Bild (Volksstimme, 16 July 2026).",
+    "he": "סעיף של 36.5 מיליון אירו היה בתוקף רק עד 15 ביולי 2026 ופג, לפי Kicker ו-Bild (Volksstimme, 16 ביולי 2026)."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ramon Hendriks",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Atakan Karazor",
+   "club": "stuttgart",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-10-08",
+    "src": [
+     "c-bb-90-vfb"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Leon Avdullahu",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-04-23",
+    "src": [
+     "c-bb-sky-avd"
+    ]
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause in the contract, by Sky Germany (April 2026).",
+    "he": "אין סעיף שחרור בחוזה, לפי Sky גרמניה (אפריל 2026)."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Albian Hajdari",
+   "club": "hoffenheim",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-04-23",
+    "src": [
+     "c-bb-sky-avd"
+    ]
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause in the contract, by Sky Germany (April 2026).",
+    "he": "אין סעיף שחרור בחוזה, לפי Sky גרמניה (אפריל 2026)."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kaishu Sano",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-05-06",
+    "src": [
+     "c-bb-li-sano"
+    ]
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause in the contract, by LigaInsider (May 2026).",
+    "he": "אין סעיף שחרור בחוזה, לפי LigaInsider (מאי 2026)."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nadiem Amiri",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2024-05-21",
+    "src": [
+     "c-bb-li-amiri",
+     "c-bb-li-mainz"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Robin Zentner",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2024-12-01",
+    "src": [
+     "c-bb-bl-zentner"
+    ],
+    "note": {
+     "en": "Published by the league.",
+     "he": "פורסם על ידי הליגה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kacper Potulski",
+   "club": "mainz",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-bb-li-mainz"
+    ],
+    "note": {
+     "en": "The year is from the site's squad page; the date is the day we read it.",
+     "he": "השנה מדף הסגל של האתר; התאריך הוא יום הקריאה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Rocco Reitz",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-03-16",
+    "src": [
+     "c-bb-bl-reitz"
+    ],
+    "note": {
+     "en": "Published by the league.",
+     "he": "פורסם על ידי הליגה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Antonio Nusa",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-08",
+    "src": [
+     "c-bb-rbl-nusa"
+    ],
+    "note": {
+     "en": "Five-year contract. Read in search results.",
+     "he": "חוזה לחמש שנים. נקרא בתוצאות חיפוש."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Willi Orban",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-05-26",
+    "src": [
+     "c-bb-s1-orban",
+     "c-bb-li-leipzig"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "David Raum",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-09-05",
+    "src": [
+     "c-bb-bl-raum",
+     "c-bb-li-leipzig"
+    ]
+   },
+   "release": {
+    "v": null,
+    "kind": null,
+    "date": "2025-05-21",
+    "src": [
+     "c-bb-bn-raum",
+     "c-bb-sky-rbl"
+    ],
+    "note": {
+     "en": "€50m in summer 2025; Sky Germany then reported a drop below €40m from summer 2026, without an exact figure.",
+     "he": "50 מיליון אירו בקיץ 2025; אחר כך דיווחה Sky גרמניה על ירידה אל מתחת ל-40 מיליון מקיץ 2026, בלי סכום מדויק."
+    },
+    "status": "undisclosed"
+   },
+   "release_notes": {
+    "en": "Below €40m from summer 2026 (Sky Germany). We found nothing on whether it still holds.",
+    "he": "פחות מ-40 מיליון אירו מקיץ 2026 (Sky גרמניה). לא מצאנו אם הסעיף עדיין בתוקף."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Castello Lukeba",
+   "club": "leipzig",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-04-14",
+    "src": [
+     "c-bb-sky-lukeba",
+     "c-bb-li-lukeba"
+    ]
+   },
+   "release": {
+    "v": 65,
+    "kind": "press",
+    "date": "2024-10-25",
+    "src": [
+     "c-bb-sky-lukeba"
+    ],
+    "note": {
+     "en": "The price for 2027; it was €80m for 2026.",
+     "he": "המחיר ל-2027; ל-2026 הוא היה 80 מיליון אירו."
+    }
+   },
+   "release_notes": {
+    "en": "Three steps by Sky Germany: €90m in 2025, €80m in 2026, €65m in 2027. In April 2026 LigaInsider quoted €75m to €80m.",
+    "he": "שלוש מדרגות לפי Sky גרמניה: 90 מיליון אירו ב-2025, 80 ב-2026 ו-65 ב-2027. באפריל 2026 LigaInsider ציטט 75 עד 80 מיליון."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Zeno Van den Bosch",
+   "club": "union-berlin",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-06-15",
+    "src": [
+     "c-bb-bn-vdb",
+     "c-bb-li-union-berlin"
+    ],
+    "note": {
+     "en": "The club did not publish the length.",
+     "he": "המועדון לא פרסם את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ludovit Reis",
+   "club": "bremen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-08-14",
+    "src": [
+     "c-bb-sky-reis"
+    ]
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Zakaria El Ouahdi",
+   "club": "hamburg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-09-01",
+    "src": [
+     "c-bb-sp-elo"
+    ],
+    "note": {
+     "en": "Five-year contract.",
+     "he": "חוזה לחמש שנים."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Genk",
+     "holder_id": null,
+     "pct": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-09-01",
+      "src": [
+       "c-bb-as-elo"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Samuel Mbangula",
+   "club": "bremen",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Juventus",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2025-08-03",
+      "src": [
+       "c-bb-90-mbangula"
+      ]
+     },
+     "basis": "profit",
+     "note": {
+      "en": "A share of the profit, by Bild. On loan at Bologna this season.",
+      "he": "חלק מהרווח, לפי Bild. מושאל לבולוניה העונה."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Bazoumana Toure",
+   "club": "Newcastle United",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "TSG Hoffenheim",
+     "holder_id": "hoffenheim",
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2026-07-02",
+      "src": [
+       "c-bb-h24-toure"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Benjamin Sesko",
+   "club": "Manchester United",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "RB Leipzig",
+     "holder_id": "leipzig",
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2025-08-13",
+      "src": [
+       "c-bb-gf-sesko"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "By Sport Bild. The source does not say if it is a share of the fee or of the profit.",
+      "he": "לפי Sport Bild. המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Mio Backhaus",
+   "club": "freiburg",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Werder Bremen",
+     "holder_id": "bremen",
+     "pct": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-05-27",
+      "src": [
+       "c-bb-90-backhaus"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported by Bild without a percentage.",
+      "he": "דווח ב-Bild בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Christopher Olivier",
+   "club": "Brøndby IF",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "VfB Stuttgart",
+     "holder_id": "stuttgart",
+     "fee": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-10-08",
+      "src": [
+       "c-bb-90-vfb"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "Reported without a price.",
+      "he": "דווח בלי סכום."
+     }
+    }
+   ],
+   "sellon": []
+  }
+ ]
+}

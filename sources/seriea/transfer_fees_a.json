@@ -1,0 +1,1547 @@
+[
+ {
+  "window": "2026-summer",
+  "player": "Diego Moreira",
+  "v": 51.3,
+  "date": "2026-08-20",
+  "kind": "press",
+  "to": "milan",
+  "max": 67.8,
+  "src": [
+   {
+    "title": "CF: Fixed fee, bonuses and tiered resale clause – the figures of Moreira's Milan move",
+    "publisher": "SempreMilan",
+    "url": "https://sempremilan.com/figures-moreira-milan-fixed-bonus-resale",
+    "date": "2026-10-07"
+   },
+   {
+    "title": "Belgium talent Moreira completes €50m move to Milan",
+    "publisher": "beIN Sports",
+    "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/belgium-talent-moreira-completes-50m-move-to-milan-2026-08-20",
+    "date": "2026-08-20"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €51.3m, up to €67.8m with bonuses. The first reports said €50m.",
+   "he": "לפי דיווחים: 51.3 מיליון אירו, ועד 67.8 מיליון עם בונוסים. בדיווחים הראשונים: 50 מיליון."
+  },
+  "other": "RC Strasbourg Alsace"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Nico González",
+  "v": 25.0,
+  "date": "2025-07-01",
+  "kind": "official",
+  "max": 30.0,
+  "to": "juventus",
+  "from": "fiorentina",
+  "src": [
+   {
+    "title": "Nico Gonzalez è della Juventus: il comunicato ufficiale e i dettagli sulle cifre",
+    "publisher": "90min",
+    "url": "https://www.90min.com/it/posts/nico-gonzalez-e-della-juventus-il-comunicato-ufficiale-e-i-dettagli-sulle-cifre",
+    "date": "2024-08-25"
+   },
+   {
+    "title": "Riscatti fissati o da inventarsi. Da Kelly a Conceicao e Kolo Muani: il punto sulla Juve",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/riscatti-fissati-o-da-inventarsi-da-kelly-a-conceicao-e-kolo-muani-il-punto-sulla-juve-2081905",
+    "date": "2025-03-20"
+   }
+  ],
+  "note": {
+   "en": "Stated by Juventus: €25m, plus up to €5m in bonuses. Side costs of €3.1m are not included. The conditional obligation was agreed in 2024 and was reported as triggered in the 2024-25 season; the 2024-25 loan fee is not included.",
+   "he": "לפי הודעת יובנטוס: 25 מיליון אירו, ועוד עד 5 מיליון בבונוסים. עלויות נלוות של 3.1 מיליון לא כלולות. חובת הרכישה המותנית סוכמה ב-2024, ודווח שהופעלה בעונת 2024-25; דמי ההשאלה של 2024-25 לא כלולים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Théo Hernandez",
+  "v": 25.0,
+  "date": "2025-07-10",
+  "kind": "press",
+  "from": "milan",
+  "src": [
+   {
+    "title": "Theo Hernandez leaves Milan for Al-Hilal in reported €25M deal",
+    "publisher": "theScore",
+    "url": "https://thescore.com/topsn/news/3310239",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €25m.",
+   "he": "לפי דיווחים: 25 מיליון אירו."
+  },
+  "other": "Al-Hilal SFC"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Taty Castellanos",
+  "v": 30.0,
+  "date": "2026-01-05",
+  "kind": "press",
+  "lo": 29.0,
+  "hi": 30.0,
+  "from": "lazio",
+  "src": [
+   {
+    "title": "Ufficiale, la Lazio cede Castellanos al West Ham: plusvalenza per i biancocelesti",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2026/01/05/castellanos-plusvalenza-lazio-quanto-incassa/",
+    "date": "2026-01-05"
+   },
+   {
+    "title": "West Ham sign Castellanos from Lazio for reported €29M fee",
+    "publisher": "theScore",
+    "url": "https://thescore.com/news/3446491",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €30m. Another report: €29m.",
+   "he": "לפי דיווחים: 30 מיליון אירו. דיווח אחר: 29 מיליון."
+  },
+  "other": "West Ham United"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Koni De Winter",
+  "v": 20.0,
+  "date": "2025-08-13",
+  "kind": "press",
+  "to": "milan",
+  "lo": 18.0,
+  "hi": 20.0,
+  "from": "genoa",
+  "src": [
+   {
+    "title": "Milan, ufficiale De Winter: l'impatto del nuovo acquisto a bilancio",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2025/08/13/de-winter-stipendio-milan-quanto-guadagna/",
+    "date": "2025-08-13"
+   },
+   {
+    "title": "Milan, nelle prossime ore visite e firme di De Winter: i dettagli dell'affare",
+    "publisher": "Fantacalcio",
+    "url": "https://www.fantacalcio.it/calciomercato/12_08_2025/milan-nelle-prossime-ore-visite-e-firme-di-de-winter-i-dettagli-dell-affare-480745",
+    "date": "2025-08-12"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €20m. Bonuses are extra. Another report: €18m plus €2m in bonuses.",
+   "he": "לפי דיווחים: 20 מיליון אירו. בתוספת בונוסים. דיווח אחר: 18 מיליון ועוד 2 מיליון בבונוסים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Nicolas Kühn",
+  "v": 19.06,
+  "date": "2025-07-11",
+  "kind": "press",
+  "to": "como",
+  "orig": "£16.5m",
+  "src": [
+   {
+    "title": "Celtic transfer news: Nicolas Kuhn joins Italian side Como for initial £16.5m fee",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11095/13395463/celtic-transfer-news-nicolas-kuhn-joins-italian-side-como-for-initial-16-5m-fee",
+    "date": "2025-07-11"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €19.06m. Initial fee of £16.5m, converted at the ECB rate of 2025-07-11 (€1 = £0.8657).",
+   "he": "לפי דיווחים: 19.06 מיליון אירו. תשלום ראשוני של 16.5 מיליון ליש\"ט, הומר לפי שער הבנק המרכזי האירופי מ-2025-07-11 (1 אירו = 0.8657 ליש\"ט)."
+  },
+  "other": "Celtic FC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Martin Baturina",
+  "v": 18.0,
+  "date": "2025-07-01",
+  "kind": "press",
+  "to": "como",
+  "lo": 17.0,
+  "hi": 18.0,
+  "max": 25.0,
+  "src": [
+   {
+    "title": "Baturina ha firmato col Como: cifre e dettagli del colpo dalla Dinamo Zagabria",
+    "publisher": "Calciomercato.com",
+    "url": "https://www.calciomercato.com/notizie/baturina-ha-firmato-col-como-cifre-e-dettagli-del-colpo-dalla-di/1609065",
+    "date": "2025-06-14"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €18m, up to €25m with bonuses. A Croatian report: €17m, up to €22m.",
+   "he": "לפי דיווחים: 18 מיליון אירו, ועד 25 מיליון עם בונוסים. דיווח קרואטי: 17 מיליון, ועד 22 מיליון."
+  },
+  "other": "GNK Dinamo Zagreb"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Albert Guðmundsson",
+  "v": 13.0,
+  "date": "2025-06-24",
+  "kind": "press",
+  "to": "fiorentina",
+  "lo": 13.0,
+  "hi": 14.0,
+  "from": "genoa",
+  "src": [
+   {
+    "title": "Fiorentina, capolavoro Gudmundsson. Riscatto con lo sconto",
+    "publisher": "La Nazione",
+    "url": "https://www.lanazione.it/firenze/sport/fiorentina/fiorentina-gudmundsson-riscatto-86f3277c",
+    "date": "2025-06-24"
+   },
+   {
+    "title": "Gudmundsson-Fiorentina, ufficiale il riscatto dal Genoa: cifre, contratto e ingaggio",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/gudmundsson-fiorentina-ufficiale-il-riscatto-dal-genoa-cifre-contratto-e-ingaggio/blt545a57fc2450f030",
+    "date": "2025-06-24"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €13m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 13 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Petar Sučić",
+  "v": 14.0,
+  "date": "2025-06-04",
+  "kind": "press",
+  "to": "inter",
+  "max": 16.5,
+  "src": [
+   {
+    "title": "Inter signs Sucic ahead of Club World Cup",
+    "publisher": "beIN Sports",
+    "url": "https://prod.beinsports.com/en-au/football/fifa-club-world-cup/articles-video/inter-signs-sucic-ahead-of-club-world-cup-2025-06-04",
+    "date": "2025-06-04"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €14m, up to €16.5m with bonuses.",
+   "he": "לפי דיווחים: 14 מיליון אירו, ועד 16.5 מיליון עם בונוסים."
+  },
+  "other": "GNK Dinamo Zagreb"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Michele Di Gregorio",
+  "v": 13.5,
+  "date": "2025-07-01",
+  "kind": "official",
+  "max": 15.5,
+  "to": "juventus",
+  "from": "monza",
+  "src": [
+   {
+    "title": "Juventus, ecco Di Gregorio: cifre ufficiali e impatto a bilancio dell'affare",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2024/07/05/michele-di-gregorio-stipendio-juventus/",
+    "date": "2024-07-05"
+   },
+   {
+    "title": "Riscatti fissati o da inventarsi. Da Kelly a Conceicao e Kolo Muani: il punto sulla Juve",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/riscatti-fissati-o-da-inventarsi-da-kelly-a-conceicao-e-kolo-muani-il-punto-sulla-juve-2081905",
+    "date": "2025-03-20"
+   }
+  ],
+  "note": {
+   "en": "Stated by Juventus: €13.5m, plus up to €2m in bonuses. Side costs of €0.8m are not included. The conditional obligation was agreed in 2024 and was reported as triggered in the 2024-25 season; the 2024-25 loan fee is not included.",
+   "he": "לפי הודעת יובנטוס: 13.5 מיליון אירו, ועוד עד 2 מיליון בבונוסים. עלויות נלוות של 0.8 מיליון לא כלולות. חובת הרכישה המותנית סוכמה ב-2024, ודווח שהופעלה בעונת 2024-25; דמי ההשאלה של 2024-25 לא כלולים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Pierre Kalulu",
+  "v": 14.3,
+  "date": "2025-06-05",
+  "kind": "official",
+  "max": 17.3,
+  "to": "juventus",
+  "from": "milan",
+  "src": [
+   {
+    "title": "Juventus FC, esercitato il diritto di opzione per l'acquisto di Pierre Kalulu",
+    "publisher": "Soldionline",
+    "url": "https://www.soldionline.it/notizie/azioni-italia/juventus-fc-esercitato-diritto-opzione-acquisto-kalulu",
+    "date": "2025-06-05"
+   }
+  ],
+  "note": {
+   "en": "Stated by Juventus: €14.3m, plus up to €3m in bonuses. Side costs of €0.3m are not included. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי הודעת יובנטוס: 14.3 מיליון אירו, ועוד עד 3 מיליון בבונוסים. עלויות נלוות של 0.3 מיליון לא כלולות. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Nehuén Pérez",
+  "v": 13.3,
+  "date": "2025-05-05",
+  "kind": "official",
+  "from": "udinese",
+  "src": [
+   {
+    "title": "FC Porto investe €13,3 milhões para adquirir Nehuén Pérez em definitivo",
+    "publisher": "A Bola",
+    "url": "https://www.abola.pt/noticias/fc-porto-investe-euro133-milhoes-para-adquirir-nehuen-perez-em-definitivo-2025050519250187888",
+    "date": "2025-05-05"
+   }
+  ],
+  "note": {
+   "en": "Stated by FC Porto to the market authority: €13.3m for 90% of the rights. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווח פורטו לרשות ניירות הערך: 13.3 מיליון אירו עבור 90% מהזכויות. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "FC Porto"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Álvaro Morata",
+  "v": 12.0,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "como",
+  "from": "milan",
+  "src": [
+   {
+    "title": "Como, quando si attiva il riscatto di Morata. Le opzioni per il futuro e la sua posizione",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/como-attiva-riscatto-morata-opzioni-posizione-2244643",
+    "date": "2026-06-16"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €12m. The loan of the season before became permanent; the earlier loan fee is not included. The reports of 2025 also named €9m and €10m.",
+   "he": "לפי דיווחים: 12 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים. בדיווחים מ-2025 הוזכרו גם 9 ו-10 מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Zachary Athekame",
+  "v": 10.0,
+  "date": "2025-08-15",
+  "kind": "press",
+  "to": "milan",
+  "src": [
+   {
+    "title": "Milan, ufficiale Athekame: l'impatto del nuovo acquisto a bilancio",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2025/08/15/milan-stipendio-athekame-quanto-guadagna/",
+    "date": "2025-08-15"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €10m.",
+   "he": "לפי דיווחים: 10 מיליון אירו."
+  },
+  "other": "BSC Young Boys"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Christian Ordóñez",
+  "v": 8.5,
+  "date": "2025-06-07",
+  "kind": "press",
+  "to": "parma",
+  "src": [
+   {
+    "title": "Official: Parma sign talent Ordonez from Velez Sarsfield in 8.5m deal",
+    "publisher": "Football Italia (via Ground News)",
+    "url": "https://ground.news/article/official-parma-sign-talent-ordonez-from-velez-sarsfield-in-85m-deal",
+    "date": "2025-06-07"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €8.5m. An Argentine report: $9.6m net for Vélez.",
+   "he": "לפי דיווחים: 8.5 מיליון אירו. דיווח ארגנטינאי: 9.6 מיליון דולר נטו לוולס."
+  },
+  "other": "CA Vélez Sarsfield"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Jacopo Fazzini",
+  "v": 9.0,
+  "date": "2025-06-25",
+  "kind": "press",
+  "to": "fiorentina",
+  "max": 10.0,
+  "src": [
+   {
+    "title": "Quanto ha pagato la Fiorentina Fazzini",
+    "publisher": "Calciomercato.com",
+    "url": "https://www.calciomercato.com/notizie/quanto-ha-pagato-la-fiorentina-fazzini/1610660",
+    "date": "2025-06-27"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €9m, up to €10m with bonuses.",
+   "he": "לפי דיווחים: 9 מיליון אירו, ועד 10 מיליון עם בונוסים."
+  },
+  "other": "FC Empoli"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Emerson Royal",
+  "v": 9.0,
+  "date": "2025-07-26",
+  "kind": "press",
+  "from": "milan",
+  "src": [
+   {
+    "title": "Milan, ufficiale la cessione di Emerson Royal al Flamengo: l'impatto dell'operazione a bilancio",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2025/07/27/emerson-royal-minusvalenza-milan-cessione-impatto/",
+    "date": "2025-07-27"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €9m.",
+   "he": "לפי דיווחים: 9 מיליון אירו."
+  },
+  "other": "CR Flamengo"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Romano Schmid",
+  "v": 8.5,
+  "date": "2026-08-12",
+  "kind": "press",
+  "to": "frosinone",
+  "max": 10.5,
+  "src": [
+   {
+    "title": "Official | Austrian attacker Romano Schmidt departs Werder Bremen after seven years in German football",
+    "publisher": "Get German Football News",
+    "url": "https://www.getfootballnewsgermany.com/2026/romano-schmid-sale-official/",
+    "date": "2026-08-12"
+   },
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €8.5m, up to €10.5m with bonuses. The report quotes Kicker and Sky Germany.",
+   "he": "לפי דיווחים: 8.5 מיליון אירו, ועד 10.5 מיליון עם בונוסים. הדיווח מצטט את קיקר ואת סקיי גרמניה."
+  },
+  "other": "SV Werder Bremen"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Oliver Sørensen",
+  "v": 8.0,
+  "date": "2025-08-12",
+  "kind": "press",
+  "to": "parma",
+  "max": 10.0,
+  "src": [
+   {
+    "title": "Sorensen and Muric join Serie A, Giannetti is sold",
+    "publisher": "Football Italia (Yardbarker)",
+    "url": "https://www.yardbarker.com/soccer/articles/sorensen_and_muric_join_serie_a_giannetti_is_sold/s1_17344_42581518",
+    "date": "2025-08-13"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €8m, up to €10m with bonuses.",
+   "he": "לפי דיווחים: 8 מיליון אירו, ועד 10 מיליון עם בונוסים."
+  },
+  "other": "FC Midtjylland"
+ },
+ {
+  "window": "2025-summer",
+  "player": "David Odogu",
+  "v": 8.0,
+  "date": "2025-09-01",
+  "kind": "press",
+  "to": "milan",
+  "lo": 7.0,
+  "hi": 8.0,
+  "max": 10.0,
+  "src": [
+   {
+    "title": "36.000 Euro pro Minute in der Bundesliga! Ein völlig unbekannter Deutscher spielt plötzlich bei der AC Mailand",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/36-000-euro-pro-minute-in-der-bundesliga-ein-voellig-unbekannter-deutscher-spielt-ploetzlich-bei-der-ac-mailand/blt5ee72b20abb833ac",
+    "date": "2025-09-08"
+   },
+   {
+    "title": "Milan sign David Odogu from Wolfsburg",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/milan_sign_david_odogu_from_wolfsburg/s1_17344_42671855",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €8m, up to €10m with bonuses. Another report: €7m plus €3m in bonuses.",
+   "he": "לפי דיווחים: 8 מיליון אירו, ועד 10 מיליון עם בונוסים. דיווח אחר: 7 מיליון ועוד 3 מיליון בבונוסים."
+  },
+  "other": "VfL Wolfsburg"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Mariano Troilo",
+  "v": 8.25,
+  "date": "2025-08-21",
+  "kind": "official",
+  "to": "parma",
+  "orig": "$9.6m",
+  "src": [
+   {
+    "title": "Belgrano confirmó la venta de Troilo por una cifra récord para el club",
+    "publisher": "Cadena 3",
+    "url": "https://www.cadena3.com/noticia/futbol/belgrano-confirmo-la-venta-de-troilo-por-una-cifra-record-para-el-club_456733",
+    "date": "2025-08-21"
+   }
+  ],
+  "note": {
+   "en": "Stated by Belgrano: $9.6m in all. The sum includes variable payments; the fixed part was not given. Converted at the ECB rate of 2025-08-21 (€1 = $1.1639).",
+   "he": "לפי הודעת בלגראנו: 9.6 מיליון דולר בסך הכול. הסכום כולל תשלומים משתנים; החלק הקבוע לא פורסם. הומר לפי שער הבנק המרכזי האירופי מ-2025-08-21 (1 אירו = 1.1639 דולר)."
+  },
+  "other": "Club Atlético Belgrano"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Zakaria Aboukhlal",
+  "v": 8.0,
+  "date": "2025-07-29",
+  "kind": "press",
+  "to": "torino",
+  "max": 10.0,
+  "src": [
+   {
+    "title": "Torino, è fatta per Aboukhlal: le cifre",
+    "publisher": "Fantacalcio",
+    "url": "https://www.fantacalcio.it/calciomercato/26_07_2025/torino-e-fatta-per-aboukhlal-le-cifre-480136",
+    "date": "2025-07-26"
+   },
+   {
+    "title": "Italie : Zakaria Aboukhlal rejoint officiellement le Torino",
+    "publisher": "Hespress",
+    "url": "https://fr.hespress.com/435469-435469.html",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €8m, up to €10m with bonuses.",
+   "he": "לפי דיווחים: 8 מיליון אירו, ועד 10 מיליון עם בונוסים."
+  },
+  "other": "FC Toulouse"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Yacine Adli",
+  "v": 7.0,
+  "date": "2025-09-10",
+  "kind": "press",
+  "lo": 7.0,
+  "hi": 8.0,
+  "from": "milan",
+  "src": [
+   {
+    "title": "Adli all'Al Shabab, è ufficiale: la formula, le cifre e quanto incassa il Milan",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/adli-all-al-shabab-e-fatta-la-formula-le-cifre-e-quanto-incassa-il-milan/blt54b4a9810aed4ceb",
+    "date": "2025-09-10"
+   },
+   {
+    "title": "How much Milan will earn from selling Adli to Al-Shabab",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/how_much_milan_will_earn_from_selling_adli_to_al_shabab/s1_17344_42704799",
+    "date": "2025-09-08"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €7m. This sum includes bonuses. An earlier report: about €8m.",
+   "he": "לפי דיווחים: 7 מיליון אירו. הסכום כולל בונוסים. דיווח מוקדם יותר: כ-8 מיליון."
+  },
+  "other": "Al-Shabab FC"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Yannik Engelhardt",
+  "v": 7.0,
+  "date": "2026-07-18",
+  "kind": "press",
+  "from": "como",
+  "src": [
+   {
+    "title": "Einigung zwischen den Klubs! Yannik Engelhardt kurz vor Wechsel zum SC Freiburg",
+    "publisher": "Sky Sport",
+    "url": "https://sport.sky.de/fussball/artikel/einigung-zwischen-den-klubs-yannik-engelhardt-kurz-vor-wechsel-zum-sc-freiburg/13564165/35311",
+    "date": null
+   },
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €7m.",
+   "he": "לפי דיווחים: 7 מיליון אירו."
+  },
+  "other": "SC Freiburg"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Idrissa Gueye",
+  "v": 6.0,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "udinese",
+  "src": [
+   {
+    "title": "Mercato - La pépite sénégalaise Idrissa Gueye définitivement transféré à l'Udinese",
+    "publisher": "Le Soleil (AllAfrica)",
+    "url": "https://fr.allafrica.com/stories/202605120586.html",
+    "date": "2026-05-12"
+   },
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €6m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 6 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "FC Metz"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mattia Liberali",
+  "v": 6.0,
+  "date": "2026-07-15",
+  "kind": "press",
+  "to": "como",
+  "src": [
+   {
+    "title": "Liberali al Como, quanto entra nelle casse del Milan grazie al 50% sulla rivendita",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/liberali-como-entra-casse-milan-50-rivendita-2253987",
+    "date": "2026-07-15"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €6m. This is the release clause; half of it goes to Milan.",
+   "he": "לפי דיווחים: 6 מיליון אירו. זהו סעיף השחרור; מחציתו עוברת למילאן."
+  },
+  "other": "US Catanzaro"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Giovanni Daffara",
+  "v": 6.0,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "parma",
+  "lo": 5.0,
+  "hi": 6.0,
+  "from": "juventus",
+  "src": [
+   {
+    "title": "Daffara lascia la Juventus a titolo definitivo e firma con il Parma. Ci sono i comunicati",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/daffara-lascia-juventus-definitivo-firma-parma-comunicati-2249327",
+    "date": "2026-07-01"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €6m. An earlier report: €5m.",
+   "he": "לפי דיווחים: 6 מיליון אירו. דיווח מוקדם יותר: 5 מיליון."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Brenner",
+  "v": 5.0,
+  "date": "2026-01-28",
+  "kind": "press",
+  "from": "udinese",
+  "src": [
+   {
+    "title": "Vasco vai pagar 5 milhões de euros pela contratação de Brenner",
+    "publisher": "ge (via NetVasco)",
+    "url": "https://www.netvasco.com.br/n/377344/vasco-vai-pagar-5-milhoes-de-euros-pela-contratacao-de-brenner",
+    "date": "2026-01-21"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €5m. Paid in instalments over about three years.",
+   "he": "לפי דיווחים: 5 מיליון אירו. ישולם בתשלומים לאורך כשלוש שנים."
+  },
+  "other": "Clube de Regatas Vasco da Gama"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Ignace Van der Brempt",
+  "v": 5.0,
+  "date": "2025-07-01",
+  "kind": "press",
+  "to": "como",
+  "src": [
+   {
+    "title": "Nico Paz è (più o meno) tutto del Como. Due riscatti in ponte, Samp in A porta 4,5 mln",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/nico-paz-e-piu-o-meno-tutto-del-como-due-riscatti-in-ponte-samp-in-a-porta-4-5-mln-2023831",
+    "date": "2024-10-16"
+   },
+   {
+    "title": "Perrone, Van der Brempt, Valle e Ikoné: chi resta e chi va via dal Como",
+    "publisher": "Fantamaster",
+    "url": "https://www.fantamaster.it/riscatti-como-van-der-brempt-ikone-valle-perrone-calciomercato-seriea-2025-2026",
+    "date": "2025-04-28"
+   }
+  ],
+  "note": {
+   "en": "Reported price of the purchase obligation: €5m. It was triggered in April 2025, when Como stayed up. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "מחיר חובת הרכישה לפי דיווחים: 5 מיליון אירו. היא הופעלה באפריל 2025, כשקומו נשארה בליגה. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "Red Bull Salzburg"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Nicolò Zaniolo",
+  "v": 5.0,
+  "date": "2026-06-15",
+  "kind": "press",
+  "to": "udinese",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €5m. The loan of the season before became permanent; the earlier loan fee is not included. Other reports before the deadline named €9m to €10m for all the rights and about half of that for 50%.",
+   "he": "לפי דיווחים: 5 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים. דיווחים לפני המועד האחרון נקבו ב-9 עד 10 מיליון עבור כל הזכויות, ובכמחצית מזה עבור 50%."
+  },
+  "other": "Galatasaray"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Hans Nicolussi Caviglia",
+  "v": 4.5,
+  "date": "2025-07-01",
+  "kind": "press",
+  "to": "venezia",
+  "lo": 4.0,
+  "hi": 4.5,
+  "from": "juventus",
+  "src": [
+   {
+    "title": "Nicolussi Caviglia lascia la Juventus, resta in Serie A: cessione ufficiale",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/nicolussi-caviglia-lascia-la-juventus-resta-in-serie-a-cessione-a-titolo-definitivo/bltebd2e51f8113f82c",
+    "date": "2024-08-22"
+   },
+   {
+    "title": "La Juventus e i riscatti: spesa fino a 52 milioni, più Conceicao",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/la-juventus-e-i-riscatti-spesa-fino-a-52-milioni-piu-conceicao-ne-possono-entrare-32-2023842",
+    "date": "2024-10-16"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4.5m. A loan of August 2024 with an obligation to buy, reported as permanent after the winter window of 2025. Another report: €4m plus €1m in bonuses.",
+   "he": "לפי דיווחים: 4.5 מיליון אירו. השאלה מאוגוסט 2024 עם חובת רכישה, שלפי הדיווחים הפכה לקבועה אחרי חלון החורף של 2025. דיווח אחר: 4 מיליון ועוד מיליון בבונוסים."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Branimir Mlačić",
+  "v": 4.5,
+  "date": "2026-02-02",
+  "kind": "press",
+  "to": "udinese",
+  "lo": 4.5,
+  "hi": 5.5,
+  "src": [
+   {
+    "title": "Prije par mjeseci napustio Hajduk za 4.5 mil. eura. Sad ide u drugu englesku ligu?",
+    "publisher": "Index.hr",
+    "url": "https://www.index.hr/clanak.aspx?id=2817740",
+    "date": "2026-07-26"
+   },
+   {
+    "title": "Branimir Mlacic leaves Hajduk in 5.5m Udinese transfer",
+    "publisher": "Nogomania",
+    "url": "https://en.nogomania.com/read/Branimir-Mlacic-leaves-Hajduk-in-5-5m-Udinese-transfer",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4.5m. Another report: €5.5m.",
+   "he": "לפי דיווחים: 4.5 מיליון אירו. דיווח אחר: 5.5 מיליון."
+  },
+  "other": "HNK Hajduk Split"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Tino Anjorin",
+  "v": 4.5,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "torino",
+  "src": [
+   {
+    "title": "Torino, con la salvezza matematica scattano i riscatti di Kulenovic e Anjorin: le cifre",
+    "publisher": "SOS Fanta",
+    "url": "https://www.sosfanta.com/squadra/torino/torino-con-la-salvezza-matematica-scattano-i-riscatto-di-kulenovic-e-anjorin/amp/",
+    "date": "2026-04-27"
+   },
+   {
+    "title": "Anjorin, stagione complicata ma scatta il riscatto del Torino: all'Empoli 4,5 milioni",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/anjorin-stagione-complicata-ma-scatta-il-riscatto-del-torino-all-empoli-4-5-milioni-2228092",
+    "date": "2026-04-27"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4.5m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 4.5 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "FC Empoli"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Saba Goglichidze",
+  "v": 4.0,
+  "date": "2025-08-05",
+  "kind": "press",
+  "to": "udinese",
+  "lo": 4.0,
+  "hi": 5.0,
+  "src": [
+   {
+    "title": "Udinese buy Goglichidze from Empoli for €4m",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/udinese_buy_goglichidze_from_empoli_for_4m/s1_17344_42545657",
+    "date": null
+   },
+   {
+    "title": "Un acquisto e due cessioni per l'Udinese: arriva Goglichidze, partono Thauvin e Giannetti",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/acquisto-e-cessione-per-l-udinese-arriva-goglichidze-parte-thauvin/bltac5f6e9c9f76abc6",
+    "date": "2025-08-05"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4m. Another report: €5m.",
+   "he": "לפי דיווחים: 4 מיליון אירו. דיווח אחר: 5 מיליון."
+  },
+  "other": "FC Empoli"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Benja Cremaschi",
+  "v": 4.0,
+  "date": "2026-06-27",
+  "kind": "press",
+  "to": "parma",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Former Inter Miami star Benjamin Cremaschi reportedly makes Parma move permanent",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en-us/lists/former-inter-miami-star-benjamin-cremaschi-reportedly-makes-parma-move-permanent-after-serie-a-club-activate-buy-option/bltcb04614c3659c992",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4m. The loan of the season before became permanent; the earlier loan fee is not included. Bonuses are extra.",
+   "he": "לפי דיווחים: 4 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים. בתוספת בונוסים."
+  },
+  "other": "Inter Miami CF"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Sebastiano Esposito",
+  "v": 4.0,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "cagliari",
+  "from": "inter",
+  "src": [
+   {
+    "title": "Il Cagliari si salva e riscatta Sebastiano Esposito: plusvalenza per l'Inter",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2026/05/18/inter-plusvalenza-esposito-sebastiano-cifre/",
+    "date": "2026-05-18"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 4 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Yanis Massolin",
+  "v": 3.5,
+  "date": "2026-02-02",
+  "kind": "press",
+  "to": "inter",
+  "lo": 3.5,
+  "hi": 8.0,
+  "src": [
+   {
+    "title": "Donadoni on Massolin: how much did Inter pay, his position and attributes",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en-us/lists/donadoni-on-massolin-you-don-t-need-a-rocket-scientist-to-assess-his-qualities-how-much-inter-paid-his-position-and-characteristics/bltbb25edcd0a47f62a",
+    "date": "2026-03-13"
+   },
+   {
+    "title": "Massolin a big investment for Inter",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/massolin_a_big_investment_for_inter/s1_17344_43416853",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3.5m. Another report: €8m with bonuses.",
+   "he": "לפי דיווחים: 3.5 מיליון אירו. דיווח אחר: 8 מיליון כולל בונוסים."
+  },
+  "other": "Modena FC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Marcus Pedersen",
+  "v": 3.5,
+  "date": "2025-07-01",
+  "kind": "press",
+  "to": "torino",
+  "src": [
+   {
+    "title": "La rivoluzione granata è appena cominciata: Torino, la prima settimana di mercato",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/la-rivoluzione-granata-e-appena-cominciata-torino-la-prima-settimana-di-mercato-2122376",
+    "date": "2025-07-08"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3.5m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 3.5 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "Feyenoord Rotterdam"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Tiago Djaló",
+  "v": 3.5,
+  "date": "2025-08-27",
+  "kind": "official",
+  "max": 4.5,
+  "from": "juventus",
+  "src": [
+   {
+    "title": "Tiago Djalò va al Besiktas, è ufficiale: quanto incassa la Juventus dalla cessione del difensore",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/tiago-djalo-besiktas-ufficiale-quanto-incassa-la-juventus-dalla-cessione/blt6a9c8271a88f3767",
+    "date": "2025-08-27"
+   }
+  ],
+  "note": {
+   "en": "Stated by Juventus: €3.5m, plus up to €1m in bonuses.",
+   "he": "לפי הודעת יובנטוס: 3.5 מיליון אירו, ועוד עד 1 מיליון בבונוסים."
+  },
+  "other": "Beşiktaş JK"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Ruan Tressoldi",
+  "v": 3.5,
+  "date": "2026-07-01",
+  "kind": "press",
+  "from": "sassuolo",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Atlético-MG fecha contratação de R$ 20 milhões para a zaga",
+    "publisher": "NSC Total",
+    "url": "https://www.nsctotal.com.br/noticias/atletico-mg-fecha-contratacao-de-r-20-milhoes-para-a-zaga",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3.5m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 3.5 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "Clube Atlético Mineiro"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Federico Baschirotto",
+  "v": 3.0,
+  "date": "2025-07-30",
+  "kind": "press",
+  "from": "lecce",
+  "src": [
+   {
+    "title": "Cremonese, dopo Baschirotto e Zerbin parte l'assalto a Sanabria: il Torino fissa il prezzo",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/cremonese-dopo-baschirotto-e-zerbin-parte-l-assalto-a-sanabria-il-torino-fissa-il-prezzo-2129948",
+    "date": "2025-07-30"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3m.",
+   "he": "לפי דיווחים: 3 מיליון אירו."
+  },
+  "other": "US Cremonese"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Juan David Arizala",
+  "v": 3.0,
+  "date": "2026-01-05",
+  "kind": "press",
+  "to": "udinese",
+  "src": [
+   {
+    "title": "Los equipos antioqueños son los que más futbolistas han vendido en Colombia en los últimos años",
+    "publisher": "El Colombiano",
+    "url": "https://www.elcolombiano.com/deportes/futbol/dim-atletico-nacional-equipos-que-mas-venden-futbol-colombiano-al-exterior-2026-NE32415976",
+    "date": "2026-01-10"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3m.",
+   "he": "לפי דיווחים: 3 מיליון אירו."
+  },
+  "other": "Independiente Medellín"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Sandro Kulenović",
+  "v": 3.0,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "torino",
+  "src": [
+   {
+    "title": "Torino, con la salvezza matematica scattano i riscatti di Kulenovic e Anjorin: le cifre",
+    "publisher": "SOS Fanta",
+    "url": "https://www.sosfanta.com/squadra/torino/torino-con-la-salvezza-matematica-scattano-i-riscatto-di-kulenovic-e-anjorin/amp/",
+    "date": "2026-04-27"
+   },
+   {
+    "title": "Insajder: Torino šalje Kulenovića na posudbu",
+    "publisher": "Index.hr",
+    "url": "https://www.index.hr/clanak.aspx?id=2826440",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 3 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "GNK Dinamo Zagreb"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Diego Carlos",
+  "v": 3.0,
+  "date": "2025-08-30",
+  "kind": "press",
+  "loan": true,
+  "to": "como",
+  "src": [
+   {
+    "title": "Como secure Diego Carlos from Fenerbahce",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/como_secure_diego_carlos_from_fenerbahce/s1_17344_42662396",
+    "date": "2025-08-30"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €3m. No option to buy.",
+   "he": "דמי השאלה לפי דיווחים: 3 מיליון אירו. ללא אופציית רכישה."
+  },
+  "other": "Fenerbahce"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Antonio Sanabria",
+  "v": 2.5,
+  "date": "2025-08-21",
+  "kind": "press",
+  "from": "torino",
+  "src": [
+   {
+    "title": "Colpo in attacco della Cremonese: ufficiale l'arrivo di Sanabria dal Torino, il costo dell'operazione",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/colpo-in-attacco-della-cremonese-ufficiale-l-arrivo-di-sanabria-dal-torino-il-costo-dell-operazione/blt33a5b56fee7c9d3b",
+    "date": "2025-08-21"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2.5m. Bonuses are extra.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו. בתוספת בונוסים."
+  },
+  "other": "US Cremonese"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Aleksa Terzić",
+  "v": 2.5,
+  "date": "2026-08-14",
+  "kind": "press",
+  "to": "frosinone",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2.5m.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו."
+  },
+  "other": "Red Bull Salzburg"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Joël Monteiro",
+  "v": 3.0,
+  "date": "2026-08-31",
+  "kind": "press",
+  "to": "lecce",
+  "src": [
+   {
+    "title": "Com'è stato il primo mercato senza Corvino: Lecce, acquisti e cessioni ufficiali",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/com-mercato-corvino-lecce-acquisti-cessioni-ufficiali-2269540",
+    "date": "2026-09-02"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3m.",
+   "he": "לפי דיווחים: 3 מיליון אירו."
+  },
+  "other": "BSC Young Boys"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Mehdi Taremi",
+  "v": 2.5,
+  "date": "2025-08-31",
+  "kind": "press",
+  "lo": 2.0,
+  "hi": 2.5,
+  "from": "inter",
+  "src": [
+   {
+    "title": "Revealed – How Much Iran Star's Transfer To Olympiacos Is Worth To Inter Milan",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/revealed_how_much_iran_stars_transfer_to_olympiacos_is_worth_to_inter_milan/s1_17130_42665348",
+    "date": "2025-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2.5m. The report quotes Corriere dello Sport. A Greek report: about €2m.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו. הדיווח מצטט את קוריירה דלו ספורט. דיווח יווני: כ-2 מיליון."
+  },
+  "other": "Olympiacos Piraeus"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Fabio Miretti",
+  "v": 2.0,
+  "date": "2026-08-28",
+  "kind": "official",
+  "loan": true,
+  "from": "juventus",
+  "src": [
+   {
+    "title": "Juventus FC, Fabio Miretti ceduto (in prestito) al Beşiktaş",
+    "publisher": "Soldionline",
+    "url": "https://www.soldionline.it/?p=169079",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Loan fee stated by Juventus: €2m. The price of a later purchase is not included. Side costs of €0.1m are not included.",
+   "he": "דמי השאלה לפי הודעת יובנטוס: 2 מיליון אירו. מחיר רכישה בהמשך לא כלול. עלויות נלוות של 0.1 מיליון לא כלולות."
+  },
+  "other": "Beşiktaş JK"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Oumar Ngom",
+  "v": 4.0,
+  "date": "2026-01-13",
+  "kind": "press",
+  "to": "lecce",
+  "max": 5.5,
+  "src": [
+   {
+    "title": "Mercado oficial: Oumar Ngom ruma a Itália e deixa milhões na Reboleira",
+    "publisher": "A Bola",
+    "url": "https://www.abola.pt/noticias/mercado-oficial-oumar-ngom-ruma-a-italia-e-deixa-milhoes-na-reboleira-2026011314591560598",
+    "date": "2026-01-13"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4m, up to €5.5m with bonuses.",
+   "he": "לפי דיווחים: 4 מיליון אירו, ועד 5.5 מיליון עם בונוסים."
+  },
+  "other": "CF Estrela Amadora"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Sankhoun Diawara",
+  "v": 3.0,
+  "date": "2026-07-29",
+  "kind": "press",
+  "to": "milan",
+  "src": [
+   {
+    "title": "Milan, official: Diawara signed. Figures and contract length",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/lists/milan-official-diawara-signed-figures-and-contract-length/bltc4e77024180fb3ee",
+    "date": "2026-07-29"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €3m. Bonuses are extra.",
+   "he": "לפי דיווחים: 3 מיליון אירו. בתוספת בונוסים."
+  },
+  "other": "ESTAC Troyes"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Jesper Lindstrøm",
+  "v": 1.5,
+  "date": "2025-09-02",
+  "kind": "press",
+  "loan": true,
+  "from": "napoli",
+  "src": [
+   {
+    "title": "Napoli, nove acquisti tra presente e futuro: superato anche il maxi-imprevisto",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/napoli-nove-acquisti-tra-presente-e-futuro-superato-anche-il-maxi-imprevisto-2141726",
+    "date": "2025-09-02"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m. The price of a later purchase is not included.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול."
+  },
+  "other": "VfL Wolfsburg"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Álex Jiménez",
+  "v": 1.5,
+  "date": "2025-09-01",
+  "kind": "press",
+  "loan": true,
+  "from": "milan",
+  "src": [
+   {
+    "title": "Jimenez lascia il Milan e va al Bounemouth, è ufficiale: la formula e le cifre dell'operazione",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/jimenez-lascia-il-milan-e-va-al-bounemouth-e-ufficiale-la-formula-e-le-cifre-dell-operazione/bltce244cf8db7fd220",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m. The price of a later purchase is not included.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול."
+  },
+  "other": "AFC Bournemouth"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mërgim Vojvoda",
+  "v": 1.5,
+  "date": "2026-08-01",
+  "kind": "press",
+  "to": "udinese",
+  "from": "como",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1.5m.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Samuele Ricci",
+  "v": 1.5,
+  "date": "2026-08-29",
+  "kind": "press",
+  "loan": true,
+  "to": "como",
+  "max": 2.0,
+  "from": "milan",
+  "src": [
+   {
+    "title": "Ricci dal Milan al Como, ci siamo. Il centrocampista è arrivato nella città lariana",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/ricci-milan-como-siamo-centrocampista-arrivato-lariana-2267507",
+    "date": "2026-08-28"
+   },
+   {
+    "title": "Como, domani le visite mediche di Ricci: i dettagli",
+    "publisher": "Fantacalcio",
+    "url": "https://www.fantacalcio.it/calciomercato/27_08_2026/como-domani-le-visite-mediche-di-ricci-i-dettagli-497078",
+    "date": "2026-08-27"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m, up to €2m with bonuses. The price of a later purchase is not included.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו, ועד 2 מיליון עם בונוסים. מחיר רכישה בהמשך לא כלול."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Bartosz Mrozek",
+  "v": 1.5,
+  "date": "2026-08-28",
+  "kind": "press",
+  "to": "udinese",
+  "src": [
+   {
+    "title": "Oficjalnie: Bartosz Mrozek zarejestrowany w Serie A, wzmacnia Udinese",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.pl/wiadomosci/oficjalnie-bartosz-mrozek-zarejestrowany-w-serie-a-wzmacnia-udinese/Cl7c48dT/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1.5m. Bonuses are extra.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו. בתוספת בונוסים."
+  },
+  "other": "Lech Poznań"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Giovanni Simeone",
+  "v": 1.5,
+  "date": "2025-08-07",
+  "kind": "press",
+  "loan": true,
+  "to": "torino",
+  "from": "napoli",
+  "src": [
+   {
+    "title": "Simeone al Torino è ufficiale, nuovo attaccante per i granata: le cifre dell'operazione col Napoli",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/simeone-al-torino-e-ufficiale-nuovo-attaccante-per-i-granata-le-cifre-dell-operazione-col-napoli/bltc377ebda56364239",
+    "date": "2025-08-07"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m. The price of a later purchase is not included.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Ben Lhassine Kone",
+  "v": 1.3,
+  "date": "2026-07-01",
+  "kind": "press",
+  "to": "frosinone",
+  "from": "como",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1.3m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 1.3 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Jens Cajuste",
+  "v": 2.0,
+  "date": "2025-09-02",
+  "kind": "press",
+  "loan": true,
+  "from": "napoli",
+  "src": [
+   {
+    "title": "Napoli, nove acquisti tra presente e futuro: superato anche il maxi-imprevisto",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/napoli-nove-acquisti-tra-presente-e-futuro-superato-anche-il-maxi-imprevisto-2141726",
+    "date": "2025-09-02"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €2m. The price of a later purchase is not included.",
+   "he": "דמי השאלה לפי דיווחים: 2 מיליון אירו. מחיר רכישה בהמשך לא כלול."
+  },
+  "other": "Ipswich Town"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Tjaš Begić",
+  "v": 1.2,
+  "date": "2026-07-01",
+  "kind": "press",
+  "from": "parma",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1.2m. The loan of the season before became permanent; the earlier loan fee is not included.",
+   "he": "לפי דיווחים: 1.2 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים."
+  },
+  "other": "UC Sampdoria"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Daniel Bragança",
+  "v": 1.0,
+  "date": "2026-09-01",
+  "kind": "press",
+  "loan": true,
+  "to": "torino",
+  "src": [
+   {
+    "title": "Torino compra Daniel Bragança ao Sporting em janeiro: veja os valores",
+    "publisher": "A Bola",
+    "url": "https://abola.pt/noticias/torino-compra-daniel-braganca-ao-sporting-em-janeiro-veja-os-valores-2026111111454625755",
+    "date": "2026-11-11"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1m. The price of a later purchase is not included.",
+   "he": "דמי השאלה לפי דיווחים: 1 מיליון אירו. מחיר רכישה בהמשך לא כלול."
+  },
+  "other": "Sporting CP"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Nik Prelec",
+  "v": 1.0,
+  "date": "2026-07-01",
+  "kind": "press",
+  "from": "cagliari",
+  "src": [
+   {
+    "title": "Due settimane esatte alla fine del mercato, i trasferimenti ufficiali in Serie A",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/settimane-esatte-mercato-trasferimenti-ufficiali-serie-2264141",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1m. The loan of the season before became permanent; the earlier loan fee is not included. The option was used in February 2026.",
+   "he": "לפי דיווחים: 1 מיליון אירו. ההשאלה מהעונה הקודמת הפכה לקבועה; דמי ההשאלה הקודמים לא כלולים. האופציה מומשה בפברואר 2026."
+  },
+  "other": "Oxford United"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Ylber Ramadani",
+  "v": 1.0,
+  "date": "2026-09-02",
+  "kind": "press",
+  "from": "lecce",
+  "src": [
+   {
+    "title": "Com'è stato il primo mercato senza Corvino: Lecce, acquisti e cessioni ufficiali",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/com-mercato-corvino-lecce-acquisti-cessioni-ufficiali-2269540",
+    "date": "2026-09-02"
+   },
+   {
+    "title": "Serie A summer transfer window - every in and out for each club ahead of 2026-27 season",
+    "publisher": "DAZN",
+    "url": "https://www.dazn.com/en-CA/news/soccer/serie-a-summer-transfer-window-2026-27/px7cv6syblhv1jb0v9l8d2hfh",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1m.",
+   "he": "לפי דיווחים: 1 מיליון אירו."
+  },
+  "other": "Corum FK"
+ }
+]

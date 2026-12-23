@@ -35,7 +35,7 @@ function year(id, s) { var k = id + s; if (MEMO[k] !== undefined) return MEMO[k]
 function value(id) { var l = X.people.filter(function (o) { return X.club(o) === id && has(est(o)); }), v = 0, a = 0, b = 0; l.forEach(function (o) { var e = est(o); v += e.v; a += Math.pow(e.v - e.lo, 2); b += Math.pow(e.hi - e.v, 2); }); return l.length ? { v: Math.round(v), lo: Math.round(v - Math.sqrt(a)), hi: Math.round(v + Math.sqrt(b)), kind: "estimate", date: D.meta.rsoccer || D.meta.built, src: ["v-own"], list: l, note: { en: "Our value for " + l.length + " players, added up. The range treats each player's error as independent of the others.", he: "סכום השווי שלנו ל־" + l.length + " שחקנים. הטווח מניח שהטעות בכל שחקן לא תלויה באחרים." } } : null; }
 function limit(id) { var y = D.finance[id] && D.finance[id][S]; return (y && y.squad_limit) || null; }
 var MET = [
-  { k: "revenue", l: "revenue", f: function (id) { var q = X.latest(id, "revenue"); return q && { f: q.f, s: q.s, flag: X.flag(id, q.s, "revenue") }; } },
+  { k: "revenue", l: "revenue", f: function (id) { var q = X.income(id); return q && { f: q.f, s: q.s, flag: X.flag(id, q.s, "revenue") }; } },
   { k: "wages", l: "wages", f: function (id) { var q = X.latest(id, "wages", true); return q && { f: q.f, s: q.s }; } },
   { k: "limit", l: "squad_limit", f: function (id) { var q = limit(id); return q && { f: q, s: S }; } },
   { k: "value", l: "kp_value", f: function (id) { var q = value(id); return q && { f: q }; } },
@@ -45,7 +45,7 @@ var RK = {}; function rank(m, id) { var l = RK[m.k] || (RK[m.k] = D.clubs.map(fu
 W.kpis = function (id) {
   var who = X.cname(id), f = X.flows(id, S), v = value(id), fs = future(id), g = function (k) { return MET.filter(function (m) { return m.k === k; })[0]; };
   var r = function (lab, h, sub) { return "<div><dt>" + esc(lab) + "</dt><dd>" + h + (sub ? '<span class="sub">' + sub + "</span>" : "") + "</dd></div>"; }, place = function (k) { var q = rank(g(k), id); return q.r > 0 ? esc(t("kp_rank", { r: q.r, n: q.n })) : ""; };
-  var rv = X.latest(id, "revenue"), sp = f.out.total ? f.out : { v: 0, kind: "calc", src: [], date: D.meta.built };
+  var rv = X.income(id), sp = f.out.total ? f.out : { v: 0, kind: "calc", src: [], date: D.meta.built };
   return '<dl class="kpis">' + r(t("spent") + ", " + S, fig(sp, { label: who + ", " + t("spent") }), [place("spent"), X.disc(f.out)].filter(Boolean).join(". ")) + r(t("received") + ", " + S, fig(f.inn, { label: who + ", " + t("received") }), [place("received"), X.disc(f.inn)].filter(Boolean).join(". ")) + r(t("balance") + ", " + S, fig(f.net, { label: who + ", " + t("balance") }), esc(t("kp_net"))) +
     r(t("kp_value"), fig(v, { label: who + ", " + t("kp_value") }), place("value")) + (X.hasLimit ? r(t("squad_limit"), fig(limit(id), { label: who + ", " + t("squad_limit") }), place("limit")) : r(t("revenue"), rv ? fig(rv.f, { label: who + ", " + t("revenue") }) : fig(null, { label: who + ", " + t("revenue") }), [rv ? ltr(rv.s) : "", place("revenue")].filter(Boolean).join(", "))) + r(t("kp_future"), fs.f ? fig(fs.f, { label: who + ", " + t("kp_future") }) : '<span class="none">' + esc(t(fs.l.length ? "fu_unk_s" : "fu_none_s")) + "</span>", esc(t("kp_future_p"))) + "</dl>";
 };
@@ -80,7 +80,7 @@ W.future = function (id) {
 };
 
 /* side by side with another club and the middle club of the league */
-W.versus = function (id, v) { if (v !== id && C[v]) return v; if (id === "barcelona") return "real-madrid"; if (id === "real-madrid") return "barcelona"; var z = X.hasLimit ? limit : function (i) { var r = X.latest(i, "revenue"); return r && r.f; }, a = z(id); a = has(a) ? Math.log(a.v) : 0; return (D.clubs.filter(function (c) { return c.id !== id && has(z(c.id)); }).sort(function (x, y) { return Math.abs(Math.log(z(x.id).v) - a) - Math.abs(Math.log(z(y.id).v) - a); })[0] || D.clubs.filter(function (c) { return c.id !== id; })[0]).id; };
+W.versus = function (id, v) { if (v !== id && C[v]) return v; if (id === "barcelona") return "real-madrid"; if (id === "real-madrid") return "barcelona"; var z = X.hasLimit ? limit : function (i) { var r = X.income(i); return r && r.f; }, a = z(id); a = has(a) ? Math.log(a.v) : 0; return (D.clubs.filter(function (c) { return c.id !== id && has(z(c.id)); }).sort(function (x, y) { return Math.abs(Math.log(z(x.id).v) - a) - Math.abs(Math.log(z(y.id).v) - a); })[0] || D.clubs.filter(function (c) { return c.id !== id; })[0]).id; };
 W.compare = function (id, v) {
   var M = MET.filter(function (m) { return m.k !== "limit" || X.hasLimit; });
   var row = function (m) { var p = m.f(id), q = m.f(v), k = rank(m, id), mx = Math.max(p && has(p.f) ? p.f.v : 0, q && has(q.f) ? q.f.v : 0, k.med) || 1;

@@ -1,0 +1,1363 @@
+[
+ {
+  "club": "torino",
+  "season": "2022-23",
+  "in": false,
+  "player": "Gleison Bremer",
+  "other": "Juventus FC",
+  "v": 41.0,
+  "lo": null,
+  "hi": 49.0,
+  "note": {
+   "en": "Stated by Juventus: €41m, paid over three financial years, plus up to €8m in bonuses.",
+   "he": "לפי הודעת יובנטוס: 41 מיליון אירו, בתשלום על פני שלוש שנות כספים, ועוד עד 8 מיליון בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Juventus statement on the signing of Bremer",
+    "publisher": "Juventus",
+    "url": "https://www.juventus.com/images/image/upload/dev/y0fjhibwzmvei9qtgsem.pdf",
+    "date": "2022-07-20"
+   },
+   {
+    "title": "Juve complete deal for Torino defender Bremer",
+    "publisher": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/sports/2022/07/21/juve-complete-deal-for-torino-defender-bremer",
+    "date": "2022-07-21"
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2023-24",
+  "in": false,
+  "player": "Giacomo Raspadori",
+  "other": "SSC Napoli",
+  "v": 26.0,
+  "lo": 25.0,
+  "hi": 30.0,
+  "note": {
+   "en": "The 2022 loan became permanent. Reported: €26m plus up to €4m in bonuses, after a €5m loan fee the year before. Other reports say €25m.",
+   "he": "ההשאלה מ-2022 הפכה לקבועה. לפי דיווחים: 26 מיליון אירו ועוד עד 4 מיליון בבונוסים, אחרי דמי השאלה של 5 מיליון שנה קודם. דיווחים אחרים: 25 מיליון."
+  },
+  "src": [
+   {
+    "title": "Official: Raspadori extends Napoli contract",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-raspadori-extends-napoli-contract/",
+    "date": "2023-08-01"
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2020-21",
+  "in": false,
+  "player": "Stefano Sensi",
+  "other": "Inter Milan",
+  "v": 20.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The 2019 loan became permanent. Reported price: €20m. Reports from 2019 put the option at €22-25m. The loan fee of €5m is not included.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. המחיר לפי דיווח: 20 מיליון אירו. דיווחים מ-2019 נקבו באופציה של 22-25 מיליון. דמי ההשאלה, 5 מיליון, לא כלולים."
+  },
+  "src": [
+   {
+    "title": "Riscatto Sensi, l'Inter ha deciso e non cambia idea: alcuni nodi da sciogliere",
+    "publisher": "90min",
+    "url": "https://www.90min.com/it/posts/riscatto-stefano-sensi-inter-conte-e-marotta-hanno-deciso",
+    "date": "2020-06-21"
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2022-23",
+  "in": false,
+  "player": "Jérémie Boga",
+  "other": "Atalanta BC",
+  "v": 22.0,
+  "lo": 18.0,
+  "hi": null,
+  "note": {
+   "en": "The January 2022 loan became permanent under an obligation to buy. Reports differ: €22m or €18m.",
+   "he": "ההשאלה מינואר 2022 הפכה לקבועה לפי חובת רכישה. הדיווחים חלוקים: 22 או 18 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Atalanta Finally Announce Boga, Weigh Departures Up Front",
+    "publisher": "Cult of Calcio",
+    "url": "https://cultofcalcio.com/atalanta-finally-announce-boga-weigh-departures-up-front/",
+    "date": "2022-01-25"
+   },
+   {
+    "title": "Official: Atalanta sign Boga from Sassuolo",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-atalanta-sign-boga-from-sassuolo/",
+    "date": "2022-01-24"
+   }
+  ]
+ },
+ {
+  "club": "juventus",
+  "season": "2020-21",
+  "in": true,
+  "player": "Álvaro Morata",
+  "other": "Atlético de Madrid",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Stated by Juventus: €10m for 2020-21.",
+   "he": "דמי השאלה. לפי הודעת יובנטוס: 10 מיליון אירו לעונת 2020-21."
+  },
+  "src": [
+   {
+    "title": "Official: Juventus sign Morata",
+    "publisher": "Football Italia",
+    "url": "https://www.football-italia.net/159264/official-juventus-sign-morata",
+    "date": "2020-09-22"
+   },
+   {
+    "title": "Alvaro Morata returns to Juventus on loan from Atletico Madrid",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12961/12079051/alvaro-morata-returns-to-juventus-on-loan-from-atletico-madrid",
+    "date": "2020-09-22"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "lazio",
+  "season": "2023-24",
+  "in": true,
+  "player": "Taty Castellanos",
+  "other": "New York City FC",
+  "v": 15.0,
+  "lo": null,
+  "hi": 20.0,
+  "note": {
+   "en": "Reported: about €15m plus €5m in add-ons.",
+   "he": "לפי דיווחים: כ-15 מיליון אירו ועוד 5 מיליון בתוספות."
+  },
+  "src": [
+   {
+    "title": "Lazio sign Argentine striker Valentin Castellanos from MLS side New York City",
+    "publisher": "Flashscore News",
+    "url": "https://www.flashscore.com/news/soccer-serie-a-lazio-sign-argentine-striker-valentin-castellanos-from-mls-side-new-york-city/GQWDsmh5",
+    "date": null
+   },
+   {
+    "title": "Lazio agree deal for Castellanos with New York City FC",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/lazio-agree-deal-for-castellanos-with-new-york-city-fc/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2023-24",
+  "in": true,
+  "player": "Ivan Ilić",
+  "other": "Hellas Verona",
+  "v": 15.0,
+  "lo": null,
+  "hi": 16.0,
+  "note": {
+   "en": "The January 2023 loan became permanent. Reported obligation to buy: €15m plus €1m in bonuses.",
+   "he": "ההשאלה מינואר 2023 הפכה לקבועה. חובת הרכישה לפי דיווח: 15 מיליון אירו ועוד מיליון בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Ilic explains why he chose Torino over Marseille",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/ilic-explains-why-he-chose-torino-over-marseille/",
+    "date": "2023-01-30"
+   }
+  ]
+ },
+ {
+  "club": "genoa",
+  "season": "2020-21",
+  "in": false,
+  "player": "Christian Kouamé",
+  "other": "ACF Fiorentina",
+  "v": 11.0,
+  "lo": null,
+  "hi": 15.0,
+  "note": {
+   "en": "The January 2020 loan became permanent. Reported: about €11m plus bonuses that could take it to about €15m.",
+   "he": "ההשאלה מינואר 2020 הפכה לקבועה. לפי דיווחים: כ-11 מיליון אירו, ובונוסים שיכלו להעלות את הסכום לכ-15 מיליון."
+  },
+  "src": [
+   {
+    "title": "Ufficiale, Kouamè alla Fiorentina: le cifre dell'affare",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2020/01/31/kouame-fiorentina-quanto-e-costato/",
+    "date": "2020-01-31"
+   },
+   {
+    "title": "Official | Christian Kouamé signs for Fiorentina from Genoa",
+    "publisher": "Get Football News Italy",
+    "url": "https://www.getfootballnewsitaly.com/2020/official-christian-kouame-signs-for-fiorentina-from-genoa/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "napoli",
+  "season": "2020-21",
+  "in": false,
+  "player": "Marko Rog",
+  "other": "Cagliari Calcio",
+  "v": 13.0,
+  "lo": null,
+  "hi": 15.0,
+  "note": {
+   "en": "The 2019 loan became permanent. Reported: an obligation of €13m after a €2m loan fee in 2019, €15m in total.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. לפי דיווחים: חובת רכישה של 13 מיליון אירו אחרי דמי השאלה של 2 מיליון ב-2019, 15 מיליון בסך הכול."
+  },
+  "src": [
+   {
+    "title": "Calciomercato Napoli, Rog verso il Cagliari: prestito con obbligo di riscatto a 15 milioni",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/notizie/calciomercato-napoli-rog-verso-il-cagliari-prestito-con-obbligo-di-riscatto-a-15-milioni/ibb9p0p2wls71eab35aavh2qs",
+    "date": "2019-07-17"
+   },
+   {
+    "title": "Napoli, agreement reached with Cagliari for Rog",
+    "publisher": "Gianluca Di Marzio",
+    "url": "https://gianlucadimarzio.com/en/napoli-agreement-reached-with-cagliari-for-rog-while-theyre-set-to-close-deal-for-elmas",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "cagliari",
+  "season": "2020-21",
+  "in": true,
+  "player": "Giovanni Simeone",
+  "other": "ACF Fiorentina",
+  "v": 12.0,
+  "lo": null,
+  "hi": 13.0,
+  "note": {
+   "en": "The 2019 loan became permanent. Reported: an obligation of €12m and a €1m bonus, after a €3m loan fee in 2019.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. לפי דיווח: חובת רכישה של 12 מיליון אירו ובונוס של מיליון, אחרי דמי השאלה של 3 מיליון ב-2019."
+  },
+  "src": [
+   {
+    "title": "Simeone al Cagliari, l'argentino è arrivato in città: \"Scelta di cuore\"",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/notizie/simeone-al-cagliari-largentino-e-arrivato-in-citta-scelta-di-cuore/k09v2sbrvie917sh9qifb318h",
+    "date": "2019-08-30"
+   }
+  ]
+ },
+ {
+  "club": "lazio",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jean-Daniel Akpa Akpro",
+  "other": "US Salernitana 1919",
+  "v": 12.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The value in Lazio's accounts, as reported by Domani. Both clubs had the same owner. Claudio Lotito said in 2021 that the sum had not been paid yet and depended on targets.",
+   "he": "הערך שנרשם בדוחות של לאציו, לפי העיתון Domani. לשני המועדונים היה אותו בעלים. קלאודיו לוטיטו אמר ב-2021 שהסכום עדיין לא שולם ושהוא תלוי ביעדים."
+  },
+  "src": [
+   {
+    "title": "La \"ricca\" Salernitana è ancora alla ricerca di un acquirente",
+    "publisher": "Domani",
+    "url": "https://www.editorialedomani.it/fatti/la-ricca-salernitana-e-ancora-alla-ricerca-di-un-acquirente-iy52qmcn",
+    "date": "2021-10-16"
+   },
+   {
+    "title": "Lazio President Lotito Explains True Costs of Akpa Akpro, \"Nothing Has Been Paid Yet\"",
+    "publisher": "The Laziali",
+    "url": "https://thelaziali.com/2021/09/23/lazio-lotito-costs-akpa-akpro/",
+    "date": "2021-09-23"
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2021-22",
+  "in": false,
+  "player": "Marlon",
+  "other": "Shakhtar Donetsk",
+  "v": 12.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €12m plus bonuses.",
+   "he": "לפי דיווח: 12 מיליון אירו ועוד בונוסים."
+  },
+  "src": [
+   {
+    "title": "Marlon allo Shakhtar con De Zerbi: al Sassuolo 12 milioni più bonus",
+    "publisher": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2021/06/20/marlon-shakhtar-donetsk-calciomercato-news",
+    "date": "2021-06-20"
+   }
+  ]
+ },
+ {
+  "club": "atalanta",
+  "season": "2024-25",
+  "in": false,
+  "player": "Aleksey Miranchuk",
+  "other": "Atlanta United FC",
+  "v": 12.01,
+  "lo": null,
+  "hi": 15.0,
+  "note": {
+   "en": "Reported: about $13m, converted at the ECB rate of 2024-07-30 (€1 = $1.0824). Another report says €15m.",
+   "he": "לפי דיווח: כ-13 מיליון דולר. הומר לפי שער הבנק המרכזי האירופי מ-2024-07-30 (1 אירו = 1.0824 דולר). דיווח אחר: 15 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Atlanta United sign Aleksei Miranchuk from Atalanta - report",
+    "publisher": "90min",
+    "url": "https://90min.com/posts/atlanta-united-sign-aleksei-miranchuk-from-atalanta-report",
+    "date": "2024-07-24"
+   },
+   {
+    "title": "Miranchuk swaps Atalanta for Atlanta in €15m switch",
+    "publisher": "beIN Sports",
+    "url": "https://www.beinsports.com/en-us/soccer/mls/articles/miranchuk-swaps-atalanta-for-atlanta-in-15m-switch-2024-07-30",
+    "date": "2024-07-30"
+   }
+  ],
+  "orig": "$13m"
+ },
+ {
+  "club": "torino",
+  "season": "2020-21",
+  "in": false,
+  "player": "Kevin Bonifazi",
+  "other": "SPAL",
+  "v": 12.0,
+  "lo": 11.0,
+  "hi": 13.0,
+  "note": {
+   "en": "The January 2020 loan became permanent. Reports before the deal was signed put the obligation to buy at €11-13m.",
+   "he": "ההשאלה מינואר 2020 הפכה לקבועה. דיווחים מלפני החתימה נקבו בחובת רכישה של 11-13 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Spal mercato, addio ufficiale a Kurtic. Ottimismo per Bonifazi",
+    "publisher": "Il Resto del Carlino",
+    "url": "https://www.ilrestodelcarlino.it/archive/mercato-f8ad8815",
+    "date": "2020-01-11"
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2022-23",
+  "in": true,
+  "player": "Samuele Ricci",
+  "other": "FC Empoli",
+  "v": 11.0,
+  "lo": 8.5,
+  "hi": 13.0,
+  "note": {
+   "en": "The January 2022 loan became permanent. Reported: about €11m for the loan and the obligation together, plus €2m in bonuses. Another report says €8.5m fixed.",
+   "he": "ההשאלה מינואר 2022 הפכה לקבועה. לפי דיווח: כ-11 מיליון אירו להשאלה ולחובת הרכישה יחד, ועוד 2 מיליון בבונוסים. דיווח אחר: 8.5 מיליון קבועים."
+  },
+  "src": [
+   {
+    "title": "Quanto guadagna Ricci al Torino",
+    "publisher": "Calciomercato.com",
+    "url": "https://www.calciomercato.com/news/quanto-guadagna-ricci-al-torino-62945",
+    "date": "2024-12-22"
+   },
+   {
+    "title": "La storia (mercato) di Samuele Ricci",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/editoriale/la-storia-mercato-di-samuele-ricci-e-esattamente-quello-che-il-torino-deve-e-dovra-fare-per-questo-cairo-ha-scelto-di-puntare-ancora-su-vagnati-ora-il-2052360",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2022-23",
+  "in": true,
+  "player": "Kristian Thorstvedt",
+  "other": "KRC Genk",
+  "v": 10.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: Sassuolo paid the €10m release clause.",
+   "he": "לפי דיווח: ססואולו שילמה את סעיף השחרור, 10 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Sassuolo secure KRC Genk talent Thorstvedt",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/sassuolo-secure-krc-genk-talent-thorstvedt/",
+    "date": "2022-07-11"
+   }
+  ]
+ },
+ {
+  "club": "udinese",
+  "season": "2023-24",
+  "in": true,
+  "player": "Brenner",
+  "other": "FC Cincinnati",
+  "v": 9.06,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported by ESPN: $10m plus incentives. Converted at the ECB rate of 2023-04-26 (€1 = $1.1039).",
+   "he": "לפי ESPN: 10 מיליון דולר ועוד תמריצים. הומר לפי שער הבנק המרכזי האירופי מ-2023-04-26 (1 אירו = 1.1039 דולר)."
+  },
+  "src": [
+   {
+    "title": "FC Cincinnati's Brenner to join Serie A's Udinese in $10m deal",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/soccer/story/_/id/37638309/fc-cincinnati-brenner-join-udinese-10m-transfer",
+    "date": "2023-04-26"
+   }
+  ],
+  "orig": "$10m"
+ },
+ {
+  "club": "parma",
+  "season": "2020-21",
+  "in": true,
+  "player": "Valentin Mihăilă",
+  "other": "Universitatea Craiova",
+  "v": 8.5,
+  "lo": null,
+  "hi": 9.1,
+  "note": {
+   "en": "Reported: €8.5m. A later report says €9.1m.",
+   "he": "לפי דיווח: 8.5 מיליון אירו. דיווח מאוחר יותר: 9.1 מיליון."
+  },
+  "src": [
+   {
+    "title": "Valentin Mihăilă, tot mai aproape de un transfer de 8,5 milioane de euro la Parma",
+    "publisher": "ProSport",
+    "url": "https://www.prosport.ro/fotbal-intern/valentin-mihaila-tot-mai-aproape-de-un-transfer-de-85-milioane-de-euro-la-parma-19110665",
+    "date": "2020-10-03"
+   },
+   {
+    "title": "Mihăilă, mutare spectaculoasă, de Liga Campionilor",
+    "publisher": "Adevărul",
+    "url": "https://adevarul.ro/sport/mihaila-mutare-spectaculoasa-de-liga-2146876.html",
+    "date": "2022-01-30"
+   }
+  ]
+ },
+ {
+  "club": "bologna",
+  "season": "2022-23",
+  "in": false,
+  "player": "Mattias Svanberg",
+  "other": "VfL Wolfsburg",
+  "v": 9.0,
+  "lo": 8.0,
+  "hi": 10.0,
+  "note": {
+   "en": "Reported range: €8-10m. The middle is used here.",
+   "he": "הטווח לפי דיווח: 8-10 מיליון אירו. כאן נרשם האמצע."
+  },
+  "src": [
+   {
+    "title": "Official | Wolfsburg sign Mattias Svanberg from Bologna",
+    "publisher": "Get German Football News",
+    "url": "https://www.getfootballnewsgermany.com/2022/official-wolfsburg-sign-mattias-svanberg-from-bologna/",
+    "date": "2022-07-16"
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2022-23",
+  "in": true,
+  "player": "Perr Schuurs",
+  "other": "Ajax Amsterdam",
+  "v": 9.0,
+  "lo": null,
+  "hi": 11.3,
+  "note": {
+   "en": "Stated by Ajax: €9m, up to €11.3m with variables.",
+   "he": "לפי הודעת אייאקס: 9 מיליון אירו, ועד 11.3 מיליון עם משתנים."
+  },
+  "src": [
+   {
+    "title": "Ajax and Torino FC reach agreement on Perr Schuurs",
+    "publisher": "Ajax",
+    "url": "https://english.ajax.nl/articles/ajax-and-torino-fc-reach-agreement-on-perr-schuurs",
+    "date": "2022-08-18"
+   }
+  ]
+ },
+ {
+  "club": "udinese",
+  "season": "2020-21",
+  "in": false,
+  "player": "Seko Fofana",
+  "other": "RC Lens",
+  "v": 8.5,
+  "lo": null,
+  "hi": 10.0,
+  "note": {
+   "en": "Reported: €8.5m. L'Équipe was quoted at the time with €10m including bonuses.",
+   "he": "לפי דיווח: 8.5 מיליון אירו. L'Équipe צוטט אז עם 10 מיליון כולל בונוסים."
+  },
+  "src": [
+   {
+    "title": "Transfert historique au RC Lens, il lâche ses vérités",
+    "publisher": "Le 10 Sport",
+    "url": "https://le10sport.com/football/mercato/transfert-historique-au-rc-lens-il-lache-ses-verites-647399",
+    "date": "2023-05-27"
+   }
+  ]
+ },
+ {
+  "club": "parma",
+  "season": "2020-21",
+  "in": true,
+  "player": "Yann Karamoh",
+  "other": "Inter Milan",
+  "v": 8.0,
+  "lo": null,
+  "hi": 13.0,
+  "note": {
+   "en": "The 2019 loan became permanent. The value in Parma's accounts of 30 June 2019 was €8m, as reported by Calcio e Finanza. Press reports in 2019 said close to €13m.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. הערך בדוחות של פארמה ל-30 ביוני 2019 היה 8 מיליון אירו, לפי Calcio e Finanza. דיווחים ב-2019 נקבו בכמעט 13 מיליון."
+  },
+  "src": [
+   {
+    "title": "Quanto ha incassato l'Inter dalla cessione di Karamoh",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2019/12/18/quanto-ha-incassato-inter-da-karamoh/",
+    "date": "2019-12-18"
+   },
+   {
+    "title": "Parma agree Karamoh deal",
+    "publisher": "Football Italia",
+    "url": "https://www.football-italia.net/140632/parma-agree-karamoh-deal",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "genoa",
+  "season": "2023-24",
+  "in": true,
+  "player": "Ruslan Malinovskyi",
+  "other": "Olympique Marseille",
+  "v": 7.0,
+  "lo": null,
+  "hi": 10.0,
+  "note": {
+   "en": "The loan was made permanent early, in January 2024. Reported: about €7m instead of the €10m first agreed.",
+   "he": "ההשאלה הפכה לקבועה מוקדם, בינואר 2024. לפי דיווח: כ-7 מיליון אירו במקום 10 מיליון שסוכמו תחילה."
+  },
+  "src": [
+   {
+    "title": "Genoa, le cifre del riscatto anticipato di Malinovskyi",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/genoa-le-cifre-del-riscatto-anticipato-di-malinovskyi-e-la-nuova-scadenza-sul-contratto-1932399",
+    "date": "2024-02-07"
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2020-21",
+  "in": true,
+  "player": "Karol Linetty",
+  "other": "UC Sampdoria",
+  "v": 7.5,
+  "lo": null,
+  "hi": 9.0,
+  "note": {
+   "en": "Reported: €7.5m plus bonuses, up to €9m.",
+   "he": "לפי דיווחים: 7.5 מיליון אירו ועוד בונוסים, עד 9 מיליון."
+  },
+  "src": [
+   {
+    "title": "Official: Linetty moves to Toro",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-linetty-moves-to-toro/",
+    "date": "2020-08-26"
+   },
+   {
+    "title": "Torino reach agreement with Sampdoria for Linetty: the figures",
+    "publisher": "Gianluca Di Marzio",
+    "url": "https://amp.gianlucadimarzio.com/en/torino-reach-agreement-with-sampdoria-for-linetty-the-figures",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2021-22",
+  "in": false,
+  "player": "Lyanco",
+  "other": "Southampton FC",
+  "v": 7.5,
+  "lo": null,
+  "hi": 10.0,
+  "note": {
+   "en": "Reported: €7.5m guaranteed plus up to €2.5m in add-ons.",
+   "he": "לפי דיווח: 7.5 מיליון אירו מובטחים ועוד עד 2.5 מיליון בתוספות."
+  },
+  "src": [
+   {
+    "title": "Torino defender Lyanco set for Southampton",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/torino-defender-lyanco-set-for-southampton/",
+    "date": "2021-08-21"
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2022-23",
+  "in": true,
+  "player": "Matheus Henrique",
+  "other": "Grêmio Foot-Ball Porto Alegrense",
+  "v": 10.0,
+  "lo": null,
+  "hi": 13.0,
+  "note": {
+   "en": "The 2021 loan became permanent. Reported: €10m in all, of which €4m had been paid by April 2022, and up to €3m in bonuses.",
+   "he": "ההשאלה מ-2021 הפכה לקבועה. לפי דיווחים: 10 מיליון אירו בסך הכול, מהם 4 מיליון שולמו עד אפריל 2022, ועוד עד 3 מיליון בבונוסים."
+  },
+  "src": [
+   {
+    "title": "Sassuolo é obrigado a pagar 10 milhões de euros ao Grêmio por Matheus Henrique",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/br/not%C3%ADcias/sassuolo-e-obrigado-a-pagar-10-milhoes-de-euros-ao-gremio-por-matheus-henrique/blt32a2619d40af5a7d",
+    "date": "2022-04-13"
+   },
+   {
+    "title": "Grêmio acerta vendas de Matheus Henrique e Ruan ao Sassuolo, da Itália",
+    "publisher": "Folha Vitória",
+    "url": "https://www.folhavitoria.com.br/esportes/gremio-acerta-vendas-de-matheus-henrique-e-ruan-ao-sassuolo-da-italia/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "bologna",
+  "season": "2022-23",
+  "in": true,
+  "player": "Arthur Theate",
+  "other": "KV Oostende (-2024)",
+  "v": 6.0,
+  "lo": null,
+  "hi": 9.0,
+  "note": {
+   "en": "The 2021 loan became permanent. Reported obligation to buy: €6m. RTBF put the whole deal at about €9m with bonuses.",
+   "he": "ההשאלה מ-2021 הפכה לקבועה. חובת הרכישה לפי דיווח: 6 מיליון אירו. לפי RTBF העסקה כולה שווה כ-9 מיליון עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Arthur Theate, Bologna and Oostende (report)",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/?p=699086",
+    "date": null
+   },
+   {
+    "title": "Officiel : Le prometteur Arthur Theate quitte Ostende et signe à Bologne, en Serie A",
+    "publisher": "RTBF",
+    "url": "https://www.rtbf.be/article/officiel-le-prometteur-arthur-theate-quitte-ostende-et-signe-a-bologne-en-serie-a-10815381",
+    "date": "2021-08-26"
+   }
+  ]
+ },
+ {
+  "club": "parma",
+  "season": "2020-21",
+  "in": true,
+  "player": "Hernani",
+  "other": "Zenit St. Petersburg",
+  "v": 6.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The 2019 loan became permanent. Reported: €6m in total for the loan and the obligation to buy.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. לפי דיווח: 6 מיליון אירו בסך הכול להשאלה ולחובת הרכישה."
+  },
+  "src": [
+   {
+    "title": "Calciomercato Parma, fatta per Hernani: arriva dallo Zenit",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/notizie/calciomercato-parma-hernani-zenit/pnh25m9wqyai1kjwzlxtiby3r",
+    "date": "2019-07-09"
+   }
+  ]
+ },
+ {
+  "club": "parma",
+  "season": "2020-21",
+  "in": true,
+  "player": "Simon Sohm",
+  "other": "FC Zürich",
+  "v": 6.5,
+  "lo": 6.03,
+  "hi": null,
+  "note": {
+   "en": "Reported: €6.5m. Blick wrote CHF 6.5m, which is €6.03m at the ECB rate of 2020-10-05 (€1 = CHF 1.0781).",
+   "he": "לפי דיווח: 6.5 מיליון אירו. Blick כתב 6.5 מיליון פרנק, שהם 6.03 מיליון אירו לפי שער הבנק המרכזי האירופי מ-2020-10-05 (1 אירו = 1.0781 פרנק)."
+  },
+  "src": [
+   {
+    "title": "Official: Sohm signs for Parma",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-sohm-signs-for-parma/",
+    "date": "2020-10-04"
+   },
+   {
+    "title": "«Mein Preisschild interessiert mich nicht!»",
+    "publisher": "Blick",
+    "url": "https://www.blick.ch/-id16127931.html",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "venezia",
+  "season": "2021-22",
+  "in": true,
+  "player": "Gianluca Busio",
+  "other": "Sporting Kansas City",
+  "v": 5.49,
+  "lo": null,
+  "hi": 8.86,
+  "note": {
+   "en": "Reported: $6.5m plus $4m in bonuses. Converted at the ECB rate of 2021-08-05 (€1 = $1.185).",
+   "he": "לפי דיווח: 6.5 מיליון דולר ועוד 4 מיליון בבונוסים. הומר לפי שער הבנק המרכזי האירופי מ-2021-08-05 (1 אירו = 1.185 דולר)."
+  },
+  "src": [
+   {
+    "title": "Sporting KC MF Gianluca Busio headed to Italy on club-record transfer",
+    "publisher": "KSHB 41",
+    "url": "https://www.kshb.com/sports/sporting-kc-mf-gianluca-busio-headed-to-italy-on-club-record-transfer",
+    "date": "2021-08-05"
+   }
+  ],
+  "orig": "$6.5m"
+ },
+ {
+  "club": "torino",
+  "season": "2021-22",
+  "in": false,
+  "player": "Soualiho Meïté",
+  "other": "SL Benfica",
+  "v": 7.0,
+  "lo": 6.0,
+  "hi": null,
+  "note": {
+   "en": "Reported: €7m. Portuguese reports say €6-7m.",
+   "he": "לפי דיווח: 7 מיליון אירו. דיווחים בפורטוגל: 6-7 מיליון."
+  },
+  "src": [
+   {
+    "title": "Torino midfielder Meite arrives for Benfica medical",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/torino-midfielder-meite-arrives-for-benfica-medical/",
+    "date": "2021-07-22"
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2021-22",
+  "in": true,
+  "player": "David Zima",
+  "other": "SK Slavia Prague",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "לפי דיווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Official: Zima joins Torino, Amrabat over?",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-zima-joins-torino-amrabat-over/",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ {
+  "club": "parma",
+  "season": "2020-21",
+  "in": true,
+  "player": "Giuseppe Pezzella",
+  "other": "Udinese Calcio",
+  "v": 4.5,
+  "lo": null,
+  "hi": 5.0,
+  "note": {
+   "en": "The 2019 loan became permanent. Reported price: €4.5m, or about €5m.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. המחיר לפי דיווחים: 4.5 מיליון אירו, או כ-5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Official: Parma acquire Pezzella",
+    "publisher": "Calciomercato.com",
+    "url": "https://www.calciomercato.com/en/news/official-parma-acquire-pezzella-63873",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "atalanta",
+  "season": "2021-22",
+  "in": false,
+  "player": "Lennart Czyborra",
+  "other": "Genoa CFC",
+  "v": 5.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The 2020 loan became permanent. Reported obligation to buy: €5.5m.",
+   "he": "ההשאלה מ-2020 הפכה לקבועה. חובת הרכישה לפי דיווח: 5.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Genoa o Cagliari? Sky: \"Czyborra ha scelto, trovato l'accordo: ora è fatta\"",
+    "publisher": "SOS Fanta",
+    "url": "https://www.sosfanta.com/news/genoa-o-cagliari-sky-czyborra-ha-scelto-trovato-laccordo-ora-e-fatta/",
+    "date": "2020-09-07"
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2023-24",
+  "in": false,
+  "player": "Rogério",
+  "other": "VfL Wolfsburg",
+  "v": 6.0,
+  "lo": 5.5,
+  "hi": 8.0,
+  "note": {
+   "en": "Reported: €6m plus €2m in bonuses. German reports before the deal said €5.5m.",
+   "he": "לפי דיווחים: 6 מיליון אירו ועוד 2 מיליון בבונוסים. דיווחים בגרמניה לפני העסקה: 5.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Ufficiale, Rogerio al Wolfsburg: lascia il Sassuolo dopo 6 anni",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/ufficiale-rogerio-wolfsburg-cifre-milioni/blt9ed9e1cb975f7a41",
+    "date": "2023-08-05"
+   },
+   {
+    "title": "Sassuolo, UFFICIALE: Rogerio passa al Wolfsburg",
+    "publisher": "Calciomercato.com",
+    "url": "https://www.calciomercato.com/news/sassuolo-ufficiale-rogerio-passa-al-wolfsburg",
+    "date": "2023-08-05"
+   }
+  ]
+ },
+ {
+  "club": "torino",
+  "season": "2020-21",
+  "in": true,
+  "player": "Mërgim Vojvoda",
+  "other": "Standard Liège",
+  "v": 5.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5.5m plus bonuses.",
+   "he": "לפי דיווחים: 5.5 מיליון אירו ועוד בונוסים."
+  },
+  "src": [
+   {
+    "title": "Vojvoda quitte le Standard pour Torino (officiel)",
+    "publisher": "La Dernière Heure",
+    "url": "https://www.dhnet.be/sports/football/division-1a/standard/2020/08/24/vojvoda-quitte-le-standard-pour-torino-officiel-SNR6NPPYBND7HOJ5TNQPUAKNIQ/",
+    "date": "2020-08-24"
+   },
+   {
+    "title": "Vojvoda: 'I chose Torino for history'",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/vojvoda-i-chose-torino-for-history/",
+    "date": "2020-08-28"
+   }
+  ]
+ },
+ {
+  "club": "udinese",
+  "season": "2021-22",
+  "in": false,
+  "player": "Samir",
+  "other": "Watford FC",
+  "v": 5.38,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: £4.5m. Converted at the ECB rate of 2022-01-06 (€1 = £0.83593).",
+   "he": "לפי דיווח: 4.5 מיליון ליש\"ט. הומר לפי שער הבנק המרכזי האירופי מ-2022-01-06 (1 אירו = 0.83593 ליש\"ט)."
+  },
+  "src": [
+   {
+    "title": "Watford: Transfer ins and outs - January 2022",
+    "publisher": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/watford/transfer-talk/feature/watford-transfer-ins-and-outs-january-2022_472913.html",
+    "date": "2022-01-01"
+   }
+  ],
+  "orig": "£4.5m"
+ },
+ {
+  "club": "napoli",
+  "season": "2022-23",
+  "in": true,
+  "player": "Giacomo Raspadori",
+  "other": "US Sassuolo",
+  "v": 5.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €5m for 2022-23.",
+   "he": "דמי השאלה. לפי דיווחים: 5 מיליון אירו לעונת 2022-23."
+  },
+  "src": [
+   {
+    "title": "Official: Raspadori extends Napoli contract",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-raspadori-extends-napoli-contract/",
+    "date": "2023-08-01"
+   },
+   {
+    "title": "Raspadori è del Napoli, arriva dal Sassuolo: ora è ufficiale",
+    "publisher": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2022/08/20/raspadori-napoli-calciomercato-news",
+    "date": "2022-08-20"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "parma",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jasmin Kurtić",
+  "other": "SPAL",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The January 2020 loan became permanent. Reported: €4m in total.",
+   "he": "ההשאלה מינואר 2020 הפכה לקבועה. לפי דיווח: 4 מיליון אירו בסך הכול."
+  },
+  "src": [
+   {
+    "title": "Spal mercato, addio ufficiale a Kurtic. Ottimismo per Bonifazi",
+    "publisher": "Il Resto del Carlino",
+    "url": "https://www.ilrestodelcarlino.it/archive/mercato-f8ad8815",
+    "date": "2020-01-11"
+   }
+  ]
+ },
+ {
+  "club": "napoli",
+  "season": "2020-21",
+  "in": false,
+  "player": "Luigi Sepe",
+  "other": "Parma Calcio 1913",
+  "v": 4.5,
+  "lo": null,
+  "hi": 5.0,
+  "note": {
+   "en": "An earlier loan became permanent. Reported: €4.5-5m.",
+   "he": "השאלה קודמת הפכה לקבועה. לפי דיווח: 4.5-5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Parma, dopo la salvezza arrivano i riscatti: Inglese, Grassi e Sepe dal Napoli per circa 32 milioni",
+    "publisher": "Sportface",
+    "url": "https://www.sportface.it/calcio/serie-a/parma-dopo-salvezza-arrivano-riscatti-inglese-grassi-sepe-napoli-circa-32-milioni/1085112",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "genoa",
+  "season": "2020-21",
+  "in": false,
+  "player": "Gianluca Lapadula",
+  "other": "Benevento Calcio",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "לפי דיווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Lapadula al Benevento, ora è ufficiale: accordo con il Genoa a 4 milioni",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/notizie/lapadula-al-benevento-ora-e-ufficiale-accordo-con-il-genoa-a-4-milioni/9fpyg4cdlwi81arvl4k7cyuh9",
+    "date": "2020-09-02"
+   }
+  ]
+ },
+ {
+  "club": "roma",
+  "season": "2020-21",
+  "in": false,
+  "player": "Maxime Gonalons",
+  "other": "Granada CF",
+  "v": 4.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The 2019 loan became permanent. The price was €4m.",
+   "he": "ההשאלה מ-2019 הפכה לקבועה. המחיר היה 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Official: Gonalons moves to Granada",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-gonalons-moves-to-granada/",
+    "date": "2020-08-11"
+   }
+  ]
+ },
+ {
+  "club": "udinese",
+  "season": "2022-23",
+  "in": true,
+  "player": "Enzo Ebosse",
+  "other": "Angers SCO",
+  "v": 4.0,
+  "lo": 3.0,
+  "hi": null,
+  "note": {
+   "en": "Reported: about €4m. Other French reports say about €3m.",
+   "he": "לפי דיווח: כ-4 מיליון אירו. דיווחים אחרים בצרפת: כ-3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Mercato Angers : Ebosse vendu à l'Udinese (off.)",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/football-rss372677/mercato-angers.php",
+    "date": "2022-07-29"
+   },
+   {
+    "title": "Mercato Angers : Ebosse file à l'Udinese (officiel)",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/mercato-angers-ebosse-file-a-ludinese-officiel",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "sassuolo",
+  "season": "2022-23",
+  "in": false,
+  "player": "Francesco Caputo",
+  "other": "UC Sampdoria",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The 2021 loan became permanent. Reported obligation to buy: €3.5m, after a €0.5m loan fee.",
+   "he": "ההשאלה מ-2021 הפכה לקבועה. חובת הרכישה לפי דיווח: 3.5 מיליון אירו, אחרי דמי השאלה של חצי מיליון."
+  },
+  "src": [
+   {
+    "title": "Sampdoria, rinforzo last minute: arriva Caputo dal Sassuolo",
+    "publisher": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2021/08/31/caputo-sampdoria-calciomercato-news",
+    "date": "2021-08-31"
+   }
+  ]
+ },
+ {
+  "club": "juventus",
+  "season": "2023-24",
+  "in": true,
+  "player": "Charly Alcaraz",
+  "other": "Southampton FC",
+  "v": 3.7,
+  "lo": null,
+  "hi": 5.8,
+  "note": {
+   "en": "Loan fee. Reported: €3.7m, up to €5.8m with add-ons and costs.",
+   "he": "דמי השאלה. לפי דיווחים: 3.7 מיליון אירו, ועד 5.8 מיליון עם תוספות ועלויות."
+  },
+  "src": [
+   {
+    "title": "Figures behind Juventus' deal with Southampton for Alcaraz revealed",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/figures-behind-juventus-deal-with-southampton-for-alcaraz-revealed/",
+    "date": "2024-01-31"
+   },
+   {
+    "title": "Juventus confirm Carlos Alcaraz loan signing from Southampton",
+    "publisher": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/juventus/transfer-talk/news/juventus-confirm-carlos-alcaraz-loan-signing-from-southampton_535470.html",
+    "date": "2024-01-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "milan",
+  "season": "2020-21",
+  "in": true,
+  "player": "Simon Kjaer",
+  "other": "Sevilla FC",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The January 2020 loan became permanent. Reported price: €3.5m.",
+   "he": "ההשאלה מינואר 2020 הפכה לקבועה. המחיר לפי דיווחים: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ufficiale, il Milan riscatta Kjaer dal Siviglia",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2020/07/15/milan-riscatto-kjaer-milioni-siviglia/",
+    "date": "2020-07-15"
+   }
+  ]
+ },
+ {
+  "club": "venezia",
+  "season": "2021-22",
+  "in": true,
+  "player": "Tanner Tessmann",
+  "other": "FC Dallas",
+  "v": 3.65,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.65m plus bonuses. Sports Illustrated wrote just over $4m.",
+   "he": "לפי דיווח: 3.65 מיליון אירו ועוד בונוסים. Sports Illustrated כתב מעט יותר מ-4 מיליון דולר."
+  },
+  "src": [
+   {
+    "title": "Venezia clinch deal for SKC starlet Busio",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/venezia-clinch-deal-for-skc-starlet-busio/",
+    "date": "2021-07-16"
+   },
+   {
+    "title": "Venezia Signs Gianluca Busio, Secures Transfer for Second USMNT Midfielder",
+    "publisher": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/2021/08/05/gianluca-busio-transfer-venezia-sporting-kansas-city-usmnt-tessmann",
+    "date": "2021-08-05"
+   }
+  ]
+ },
+ {
+  "club": "genoa",
+  "season": "2021-22",
+  "in": true,
+  "player": "Johan Vásquez",
+  "other": "UNAM Pumas",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.5m, as a loan with an obligation to buy.",
+   "he": "לפי דיווח: 3.5 מיליון אירו, כהשאלה עם חובת רכישה."
+  },
+  "src": [
+   {
+    "title": "Official: Genoa sign Mexico defender Vasquez",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-genoa-sign-mexico-defender-vasquez/",
+    "date": "2021-08-16"
+   }
+  ]
+ },
+ {
+  "club": "atalanta",
+  "season": "2022-23",
+  "in": false,
+  "player": "Matteo Pessina",
+  "other": "AC Monza",
+  "v": 3.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €3m, with an obligation to buy for €12m if Monza stayed up.",
+   "he": "דמי השאלה. לפי דיווח: 3 מיליון אירו, עם חובת רכישה ב-12 מיליון אם מונצה תישאר בליגה."
+  },
+  "src": [
+   {
+    "title": "Il Monza \"scommette\" sulla salvezza: 23 mln in obblighi di riscatto",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2022/07/13/il-monza-scommette-sulla-salvezza-gia-23-milioni-in-obblighi-di-riscatto/",
+    "date": "2022-07-13"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "napoli",
+  "season": "2022-23",
+  "in": true,
+  "player": "Giovanni Simeone",
+  "other": "Hellas Verona",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €3.5m.",
+   "he": "דמי השאלה. לפי דיווחים: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Simeone-Napoli, l'impatto dell'affare a bilancio",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2022/08/18/simeone-stipendio-napoli-impatto-a-bilancio/",
+    "date": "2022-08-18"
+   },
+   {
+    "title": "Napoli-Simeone, è fatta: visite mediche nelle prossime ore",
+    "publisher": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2022/08/12/simeone-napoli-calciomercato-news",
+    "date": "2022-08-12"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "milan",
+  "season": "2021-22",
+  "in": true,
+  "player": "Brahim Díaz",
+  "other": "Real Madrid",
+  "v": 3.0,
+  "lo": null,
+  "hi": 3.5,
+  "note": {
+   "en": "Loan fee. Reported: €3m for two years, 2021-22 and 2022-23. The whole sum is counted here. Another report says €3.5m.",
+   "he": "דמי השאלה. לפי דיווחים: 3 מיליון אירו לשנתיים, 2021-22 ו-2022-23. כל הסכום נספר כאן. דיווח אחר: 3.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "OFFICIAL: AC Milan Completes Deal for Real Madrid's Brahim Diaz",
+    "publisher": "Notjustok",
+    "url": "https://notjustok.com/sports/official-ac-milan-completes-deal-for-real-madrids-brahim-diaz/",
+    "date": "2021-07-19"
+   },
+   {
+    "title": "Milan find agreement with Real Madrid for Brahim Diaz",
+    "publisher": "Gianluca Di Marzio",
+    "url": "https://gianlucadimarzio.com/en/milan-find-agreement-with-real-madrid-for-brahim-diaz-the-latest-on-the-rossoneri-s-transfer-market",
+    "date": "2021-07-15"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "juventus",
+  "season": "2022-23",
+  "in": false,
+  "player": "Denis Zakaria",
+  "other": "Chelsea FC",
+  "v": 3.0,
+  "lo": null,
+  "hi": 4.0,
+  "note": {
+   "en": "Loan fee. Stated by Juventus: €3m plus up to €1m in bonuses.",
+   "he": "דמי השאלה. לפי הודעת יובנטוס: 3 מיליון אירו ועוד עד מיליון בבונוסים."
+  },
+  "src": [
+   {
+    "title": "La Juve cede Zakaria al Chelsea: le cifre ufficiali",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2022/09/02/zakaria-chelsea-cifre-ufficiali/",
+    "date": "2022-09-02"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "torino",
+  "season": "2023-24",
+  "in": true,
+  "player": "Adrien Tameze",
+  "other": "Hellas Verona",
+  "v": 2.8,
+  "lo": 2.5,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.8m, paid over two years. Another report says €2.5m.",
+   "he": "לפי דיווח: 2.8 מיליון אירו, בתשלום על פני שנתיים. דיווח אחר: 2.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Torino, già tre club di Premier su Tameze. Ai granata è costato 3 milioni, può partire per 10",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/torino-gia-tre-club-di-premier-su-tameze-ai-granata-e-costato-3-milioni-puo-partire-per-10-1903407",
+    "date": "2023-11-23"
+   }
+  ]
+ },
+ {
+  "club": "napoli",
+  "season": "2022-23",
+  "in": false,
+  "player": "Andrea Petagna",
+  "other": "AC Monza",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €2.5m, with an obligation to buy for €10m if Monza stayed up.",
+   "he": "דמי השאלה. לפי דיווח: 2.5 מיליון אירו, עם חובת רכישה ב-10 מיליון אם מונצה תישאר בליגה."
+  },
+  "src": [
+   {
+    "title": "Monza, è fatta per Petagna, tutti i dettagli dell'operazione",
+    "publisher": "FantaMaster",
+    "url": "https://www.fantamaster.it/petagna-monza-fatta-prestito-oneroso-operazione-milioni-stroppa-napoli/",
+    "date": "2022-08-09"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "milan",
+  "season": "2021-22",
+  "in": true,
+  "player": "Junior Messias",
+  "other": "FC Crotone",
+  "v": 2.6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee. Reported: €2.6m.",
+   "he": "דמי השאלה. לפי דיווח: 2.6 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Milan, ufficiale Messias dal Crotone: le news di calciomercato",
+    "publisher": "Sky Sport Italia",
+    "url": "https://sport.sky.it/calciomercato/2021/08/30/messias-milan-calciomercato-news",
+    "date": "2021-08-31"
+   }
+  ],
+  "loan": true
+ }
+]

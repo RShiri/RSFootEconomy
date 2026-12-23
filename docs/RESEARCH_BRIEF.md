@@ -29,3 +29,11 @@ Sell-on shares fill a chart on each club page: search every club for "sell-on cl
 List of `{"window","player","v","date","kind","max?","lo?","hi?","from?","to?","orig?","not_loan?","src":[{title,publisher,url,date}],"note":{en,he}}` (from / to are club ids of this league), example `sources/laliga/transfer_fees.json`.
 Past seasons: `{"club","season","in","player","other","v","lo","hi","note","src"}`, example `sources/laliga/history_fees_a.json`.
 A guaranteed fee goes in `v`, with add-ons in `max`. A loan's option price is not a fee. Free = `v: 0` only when a source says free.
+
+### Fee worklists (`private/work/<league>_<letter>.txt`)
+One line per deal, biggest first: season | player | club | direction and other club | "loan fee" when the money was for a loan | "not in our list" when we lack the deal itself.
+Several players per search turn; look for the announcement or a good report (club statement, listed clubs' filings such as Juventus, Lazio, Dortmund and Lyon, BBC, Guardian, ESPN, Sky, Kicker, L'Équipe, Gazzetta, Fabrizio Romano quoted by name). One page often gives a whole club's window: use it for every line it settles.
+"in from" with a second season often means an earlier loan that became permanent: give the price paid, and say so in the note. Loan fees: add `"loan": true`. Check that the page is about this move and this year.
+Current seasons (2025-26, 2026-27): list format of `sources/epl/transfer_fees_r2.json`. `window` is "2025-summer", "2026-winter" (January 2026) or "2026-summer". Past seasons: format of `sources/epl/history_fees_c.json`.
+`club`, `from` and `to` are club ids of the league you work on. Stop at about 60 searches, save every 15 deals, and report in at most 8 lines.
+Not usable either, although they do not say so: the transfer lists of Flashscore and Bulinews (their figures equal Transfermarkt's, checked 2026-12-23). Check any other list that gives fees without a source the same way before using it.

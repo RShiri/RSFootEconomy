@@ -1,0 +1,1577 @@
+[
+ {
+  "club": "freiburg",
+  "season": "2022-23",
+  "in": false,
+  "player": "Nico Schlotterbeck",
+  "other": "Borussia Dortmund",
+  "v": 20,
+  "lo": null,
+  "hi": 21,
+  "note": {
+   "en": "Reported fee: €20m. Sources differ: €20m to €21m.",
+   "he": "לפי דיווחים: 20 מיליון אירו. המקורות חלוקים: 20 עד 21 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2022-23",
+  "in": false,
+  "player": "Sasa Kalajdzic",
+  "other": "Wolverhampton Wanderers",
+  "v": 18,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €18m.",
+   "he": "לפי דיווחים: 18 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "leverkusen",
+  "season": "2022-23",
+  "in": true,
+  "player": "Adam Hložek",
+  "other": "Sparta Prague",
+  "v": 13,
+  "lo": null,
+  "hi": 18,
+  "note": {
+   "en": "Reported fee: €13m. Sources differ: €13m to €18m.",
+   "he": "לפי דיווחים: 13 מיליון אירו. המקורות חלוקים: 13 עד 18 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "freiburg",
+  "season": "2022-23",
+  "in": true,
+  "player": "Ritsu Doan",
+  "other": "PSV Eindhoven",
+  "v": 8.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €8.5m.",
+   "he": "לפי דיווחים: 8.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "mainz",
+  "season": "2022-23",
+  "in": false,
+  "player": "Jeremiah St. Juste",
+  "other": "Sporting CP",
+  "v": 9.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €9.5m.",
+   "he": "לפי דיווחים: 9.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2021-22",
+  "in": true,
+  "player": "Taiwo Awoniyi",
+  "other": "Liverpool",
+  "v": 7.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €7.5m. Reported as £6.5m (€7.5m). One source.",
+   "he": "לפי דיווחים: 7.5 מיליון אירו. דווח 6.5 מיליון ליש\"ט (7.5 מיליון אירו). מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Liverpool striker Awoniyi completes Union Berlin transfer",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/news/liverpool-striker-awoniyi-union-berlin-transfer/1lb7vkl5nk1qt1405ljsvjttv8",
+    "date": "2021-07-20"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jordan Siebatcheu",
+  "other": "Young Boys",
+  "v": 6,
+  "lo": 5,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €6m. Sources differ: €5m to €6m.",
+   "he": "לפי דיווחים: 6 מיליון אירו. המקורות חלוקים: 5 עד 6 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "koln",
+  "season": "2022-23",
+  "in": false,
+  "player": "Anthony Modeste",
+  "other": "Borussia Dortmund",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €5m.",
+   "he": "לפי דיווחים: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "augsburg",
+  "season": "2022-23",
+  "in": true,
+  "player": "Arne Maier",
+  "other": "Hertha BSC",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €5m.",
+   "he": "לפי דיווחים: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "freiburg",
+  "season": "2022-23",
+  "in": true,
+  "player": "Daniel-Kofi Kyereh",
+  "other": "FC St. Pauli",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €4.5m.",
+   "he": "לפי דיווחים: 4.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2022-23",
+  "in": true,
+  "player": "Josha Vagnoman",
+  "other": "Hamburger SV",
+  "v": 3.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3.7m.",
+   "he": "לפי דיווחים: 3.7 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jamie Leweling",
+  "other": "Greuther Fürth",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €4m.",
+   "he": "לפי דיווחים: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "bremen",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jens Stage",
+  "other": "FC Copenhagen",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €4m.",
+   "he": "לפי דיווחים: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2022-23",
+  "in": false,
+  "player": "Darko Churlinov",
+  "other": "Burnley",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3.5m.",
+   "he": "לפי דיווחים: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "leverkusen",
+  "season": "2022-23",
+  "in": false,
+  "player": "Joel Pohjanpalo",
+  "other": "Venezia",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.5m.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2022-23",
+  "in": true,
+  "player": "Morten Thorsby",
+  "other": "Sampdoria",
+  "v": 3,
+  "lo": null,
+  "hi": 4,
+  "note": {
+   "en": "Reported fee: €3m. Sources differ: €3m to €4m.",
+   "he": "לפי דיווחים: 3 מיליון אירו. המקורות חלוקים: 3 עד 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2022-23",
+  "in": false,
+  "player": "Pablo Maffeo",
+  "other": "Mallorca",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3m. The price of the permanent move after an earlier loan.",
+   "he": "לפי דיווחים: 3 מיליון אירו. מחיר הרכישה לאחר השאלה קודמת."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "schalke",
+  "season": "2022-23",
+  "in": false,
+  "player": "Rabbi Matondo",
+  "other": "Rangers",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3m.",
+   "he": "לפי דיווחים: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "freiburg",
+  "season": "2022-23",
+  "in": true,
+  "player": "Merlin Röhl",
+  "other": "FC Ingolstadt 04",
+  "v": 2.9,
+  "lo": 1.2,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.9m. Sources differ: €1.2m to €2.9m.",
+   "he": "לפי דיווחים: 2.9 מיליון אירו. המקורות חלוקים: 1.2 עד 2.9 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2022-23",
+  "in": true,
+  "player": "Luca Pfeiffer",
+  "other": "FC Midtjylland",
+  "v": 2.9,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.9m.",
+   "he": "לפי דיווחים: 2.9 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2022-23",
+  "in": true,
+  "player": "Juan José Perea",
+  "other": "PAS Giannina",
+  "v": 2.2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.2m.",
+   "he": "לפי דיווחים: 2.2 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "schalke",
+  "season": "2022-23",
+  "in": true,
+  "player": "Thomas Ouwejan",
+  "other": "AZ Alkmaar",
+  "v": 2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2m. The price of the permanent move after an earlier loan. One source.",
+   "he": "לפי דיווחים: 2 מיליון אירו. מחיר הרכישה לאחר השאלה קודמת. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "bremen",
+  "season": "2022-23",
+  "in": false,
+  "player": "Jan-Niklas Beste",
+  "other": "1. FC Heidenheim",
+  "v": 0.35,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €0.35m.",
+   "he": "לפי דיווחים: 0.35 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "koln",
+  "season": "2022-23",
+  "in": false,
+  "player": "Yann Aurel Bisseck",
+  "other": "Aarhus GF",
+  "v": 0.67,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €0.67m.",
+   "he": "לפי דיווחים: 0.67 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "augsburg",
+  "season": "2022-23",
+  "in": true,
+  "player": "Elvis Rexhbeçaj",
+  "other": "VfL Wolfsburg",
+  "v": 1.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.7m.",
+   "he": "לפי דיווחים: 1.7 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "leipzig",
+  "season": "2022-23",
+  "in": true,
+  "player": "Abdou Diallo",
+  "other": "Paris Saint-Germain",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €1.5m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "koln",
+  "season": "2022-23",
+  "in": false,
+  "player": "Kingsley Ehizibue",
+  "other": "Udinese",
+  "v": 1.5,
+  "lo": 1,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.5m. Sources differ: €1m to €1.5m.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו. המקורות חלוקים: 1 עד 1.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "schalke",
+  "season": "2022-23",
+  "in": true,
+  "player": "Sebastian Polter",
+  "other": "VfL Bochum",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.5m.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "bremen",
+  "season": "2022-23",
+  "in": false,
+  "player": "Maik Nawrocki",
+  "other": "Legia Warsaw",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.5m.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "leipzig",
+  "season": "2022-23",
+  "in": false,
+  "player": "Noah Ohio",
+  "other": "Standard Liège",
+  "v": 1.2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.2m.",
+   "he": "לפי דיווחים: 1.2 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "schalke",
+  "season": "2022-23",
+  "in": true,
+  "player": "Tobias Mohr",
+  "other": "1. FC Heidenheim",
+  "v": 1,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1m.",
+   "he": "לפי דיווחים: 1 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   },
+   {
+    "title": "Bundesliga-Transfers Sommer 2022: alle Wechsel auf einen Blick",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856466526/bundesliga-transfers-sommer-2022-alle-wechsel-im-profi-fussball-zu-und-abgaenge-bei-bayern-muenchen-borussia-dortmund-bvb-rb-leipzig/1/",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2021-22",
+  "in": true,
+  "player": "Tymoteusz Puchacz",
+  "other": "Lech Poznań",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3.5m. One source.",
+   "he": "לפי דיווחים: 3.5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Hammer-Transfer! Der 1. FC Union will Taiwo Awoniyi zurück nach Köpenick holen",
+    "publisher": "Berliner Kurier",
+    "url": "https://www.berliner-kurier.de/article/hammer-transfer-der-1-fc-union-holt-taiwo-awoniyi-zurueck-171912",
+    "date": "2021-07-20"
+   }
+  ]
+ },
+ {
+  "club": "frankfurt",
+  "season": "2024-25",
+  "in": true,
+  "player": "Arthur Theate",
+  "other": "Rennes",
+  "v": 16,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €16m. Up to €19m with bonuses. The price of the permanent move after an earlier loan. Of the €16m, about €13.5m is the purchase option, according to hr. Sky reported less.",
+   "he": "לפי דיווחים: 16 מיליון אירו. עד 19 מיליון עם בונוסים. מחיר הרכישה לאחר השאלה קודמת. מתוך 16 המיליון, כ-13.5 מיליון הם אופציית הרכישה, לפי hr. סקיי דיווח על פחות."
+  },
+  "src": [
+   {
+    "title": "Eintracht verpflichtet Theate fest",
+    "publisher": "hessenschau",
+    "url": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/eintracht-frankfurt-verpflichtet-arthur-theate-fest-v1,theate-128.html",
+    "date": "2025-02-02"
+   },
+   {
+    "title": "Offiziell: Eintracht verpflichtet belgischen Nationalspieler",
+    "publisher": "90min",
+    "url": "https://www.90min.de/posts/offiziell-eintracht-verpflichtet-belgischen-nationalspieler",
+    "date": "2024-08-18"
+   }
+  ],
+  "max": 19
+ },
+ {
+  "club": "mainz",
+  "season": "2021-22",
+  "in": false,
+  "player": "Jean-Philippe Mateta",
+  "other": "Crystal Palace",
+  "v": 10.82,
+  "lo": 9.62,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €10.82m. Sources differ: €9.62m to €10.82m. Reported as £9m, converted at the ECB rate of 2022-01-31, €1 = £0.83153. The price of the permanent move after an earlier loan.",
+   "he": "לפי דיווחים: 10.82 מיליון אירו. המקורות חלוקים: 9.62 עד 10.82 מיליון אירו. דווח £9m, הומר לפי שער הבנק המרכזי האירופי (2022-01-31, €1 = £0.83153). מחיר הרכישה לאחר השאלה קודמת."
+  },
+  "src": [
+   {
+    "title": "Crystal Palace sign Jean-Philippe Mateta permanently",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11706/12529990/crystal-palace-sign-jean-philippe-mateta-permanently-and-derby-teenager-luke-plange-on-deadline-day",
+    "date": "2022-01-31"
+   },
+   {
+    "title": "Crystal Palace make deadline-day move by turning Mateta loan into permanent deal",
+    "publisher": "Evening Standard (Inkl)",
+    "url": "https://inkl.com/news/crystal-palace-make-deadline-day-move-by-turning-jean-philippe-mateta-loan-into-permanent-deal",
+    "date": "2022-01-31"
+   }
+  ],
+  "orig": "£9m"
+ },
+ {
+  "club": "mainz",
+  "season": "2020-21",
+  "in": false,
+  "player": "Ridle Baku",
+  "other": "VfL Wolfsburg",
+  "v": 10,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €10m.",
+   "he": "לפי דיווחים: 10 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "All Bundesliga transfers during the summer transfer window (2020)",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/news/6311/all-bundesliga-transfers-during-summer-transfer-window",
+    "date": "2020-10-05"
+   },
+   {
+    "title": "Wolfsburgs Nationalspieler Baku wird zu «Air Ridle»",
+    "publisher": "Nau.ch",
+    "url": "https://www.nau.ch/sport/fussball-int/wolfsburgs-nationalspieler-baku-wird-zu-air-ridle-65858049",
+    "date": "2021-01-24"
+   }
+  ]
+ },
+ {
+  "club": "gladbach",
+  "season": "2020-21",
+  "in": true,
+  "player": "Manu Koné",
+  "other": "Toulouse",
+  "v": 9,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €9m. One source.",
+   "he": "לפי דיווחים: 9 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Gladbach sign Manu Koné for €9m",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2021/gladbach-sign-manu-kone-for-e9m",
+    "date": "2021-01-21"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2021-22",
+  "in": false,
+  "player": "Robert Andrich",
+  "other": "Bayer Leverkusen",
+  "v": 6.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €6.5m. One source.",
+   "he": "לפי דיווחים: 6.5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Union verliert Robert Andrich! Eiserner Abräumer wechselt für 6,5 Mio zu Leverkusen",
+    "publisher": "Berliner Kurier",
+    "url": "https://www.berliner-kurier.de/article/amtlich-andrich-wechselt-fuer-65-mio-sofort-zu-leverkusen-177326",
+    "date": "2021-08-16"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2024-25",
+  "in": true,
+  "player": "Luca Jaquez",
+  "other": "FC Luzern",
+  "v": 6,
+  "lo": null,
+  "hi": 7,
+  "note": {
+   "en": "Reported fee: €6m. Sources differ: €6m to €7m. One source.",
+   "he": "לפי דיווחים: 6 מיליון אירו. המקורות חלוקים: 6 עד 7 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Offiziell: VfB Stuttgart verpflichtet Rouault-Nachfolger",
+    "publisher": "90min",
+    "url": "https://www.90min.de/vfb-stuttgart-verpflichtet-luca-jaquez",
+    "date": "2025-02-03"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2021-22",
+  "in": false,
+  "player": "Marvin Friedrich",
+  "other": "Borussia Mönchengladbach",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €5m. One source.",
+   "he": "לפי דיווחים: 5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers im Januar 2022",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856062572/bundesliga-wechsel-2022-news-ticker-fc-bayern-muenchen-hertha-bsc-buli-transfers-max-kruse-verlaesst-union-berlin-fuer-vfl-wolfsburg/1/",
+    "date": "2022-02-01"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2021-22",
+  "in": false,
+  "player": "Max Kruse",
+  "other": "VfL Wolfsburg",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €5m. One source.",
+   "he": "לפי דיווחים: 5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Bundesliga-Transfers im Januar 2022",
+    "publisher": "news.de",
+    "url": "https://www.news.de/sport/856062572/bundesliga-wechsel-2022-news-ticker-fc-bayern-muenchen-hertha-bsc-buli-transfers-max-kruse-verlaesst-union-berlin-fuer-vfl-wolfsburg/1/",
+    "date": "2022-02-01"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2021-22",
+  "in": true,
+  "player": "Florian Müller",
+  "other": "Mainz 05",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €5m. One source.",
+   "he": "לפי דיווחים: 5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "VfB Stuttgart: Florian Müller kommt aus Mainz",
+    "publisher": "90min",
+    "url": "https://www.90min.de/posts/vfb-stuttgart-transfer-news-florian-muller-fsv-mainz-wechsel-ablose",
+    "date": "2021-06-16"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2021-22",
+  "in": true,
+  "player": "Chris Führich",
+  "other": "SC Paderborn",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.5m. One source.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Offiziell: Führich schließt sich Stuttgart an",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/chris-fuehrich_18542/offiziell-fuehrich-schliesst-sich-stuttgart-an-306091/",
+    "date": "2021-07-19"
+   }
+  ]
+ },
+ {
+  "club": "mainz",
+  "season": "2021-22",
+  "in": true,
+  "player": "Anton Stach",
+  "other": "Greuther Fürth",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3.5m.",
+   "he": "לפי דיווחים: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Official | Anton Stach (22) joins Mainz 05",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2021/official-anton-stach-22-joins-mainz-05/",
+    "date": "2021-07-31"
+   },
+   {
+    "title": "Reports: Mainz near €3.5 million purchase of Fürth's Anton Stach",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/news/9407/reports-mainz-near-3-5-million-purchase-fürths-anton-stach",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "dortmund",
+  "season": "2024-25",
+  "in": true,
+  "player": "Yan Couto",
+  "other": "Manchester City",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €4m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 4 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "BVB-Neuzugang Couto offenbar günstiger als gedacht",
+    "publisher": "90min",
+    "url": "https://www.90min.de/bvb-neuzugang-couto-offenbar-gunstiger-als-gedacht",
+    "date": "2024-10-10"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "dortmund",
+  "season": "2024-25",
+  "in": true,
+  "player": "Carney Chukwuemeka",
+  "other": "Chelsea",
+  "v": 1,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €1m. A later purchase price is not included. Reported as almost €1m. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1 מיליון אירו. מחיר רכישה בהמשך לא כלול. דווח כמעט מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Borussia Dortmund: Carney Chukwuemeka wechselt offiziell zum BVB",
+    "publisher": "LigaInsider",
+    "url": "https://ligainsider.de/carney-chukwuemeka_26083/borussia-dortmund-carney-chukwuemeka-wechselt-offiziell-zum-bvb-371645/",
+    "date": "2025-02-03"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "dortmund",
+  "season": "2024-25",
+  "in": true,
+  "player": "Daniel Svensson",
+  "other": "FC Nordsjælland",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €1.5m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "BVB: Daniel Svensson nach Leihe fest verpflichtet",
+    "publisher": "ran",
+    "url": "https://ran.joyn.de/sports/fussball/bundesliga/bvb-daniel-svensson-nach-leihe-fest-verpflichtet-77838",
+    "date": null
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "mainz",
+  "season": "2021-22",
+  "in": true,
+  "player": "Silvan Widmer",
+  "other": "FC Basel",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.5m. One source.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Offiziell: FSV Mainz verpflichtet EM-Fahrer Widmer",
+    "publisher": "90min",
+    "url": "https://www.90min.de/posts/transfer-news-widmer-mainz-offiziell-abloese-vertrag",
+    "date": "2021-07-09"
+   }
+  ]
+ },
+ {
+  "club": "union-berlin",
+  "season": "2024-25",
+  "in": false,
+  "player": "Aïssa Laïdouni",
+  "other": "Al-Wakrah",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €3m. Reported as nearly €3m. One source.",
+   "he": "לפי דיווחים: 3 מיליון אירו. דווח מעט פחות מ-3 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "So viel kassiert der 1. FC Union für Aissa Laidouni",
+    "publisher": "Berliner Kurier",
+    "url": "https://www.berliner-kurier.de/article/wenig-aber-wichtig-so-viel-kassiert-der-1-fc-union-fuer-aissa-laidouni-2234786",
+    "date": "2024-07-13"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2021-22",
+  "in": true,
+  "player": "Wahid Faghir",
+  "other": "Vejle Boldklub",
+  "v": 4,
+  "lo": null,
+  "hi": 4.5,
+  "note": {
+   "en": "Reported fee: €4m. Sources differ: €4m to €4.5m.",
+   "he": "לפי דיווחים: 4 מיליון אירו. המקורות חלוקים: 4 עד 4.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Der große Schlussknall bleibt aus: „Deadline Day“ verläuft unspektakulär, aber der VfB Stuttgart schlägt nochmal zu",
+    "publisher": "Schwäbische Zeitung",
+    "url": "https://www.schwaebische.de/sport/der-grosse-schlussknall-bleibt-aus-122571",
+    "date": "2021-08-31"
+   },
+   {
+    "title": "Confirmed: young Danish attacker signs in Swabia through 2026",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/news/9850/confirmed-young-danish-attacker-signs-swabia-through-2026",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "freiburg",
+  "season": "2022-23",
+  "in": false,
+  "player": "Ermedin Demirović",
+  "other": "FC Augsburg",
+  "v": 0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €0m. Swapped for Michael Gregoritsch, with no fee (Kicker).",
+   "he": "לפי דיווחים: 0 מיליון אירו. הוחלף במיכאל גרגוריטש, ללא תשלום (קיקר)."
+  },
+  "src": [
+   {
+    "title": "Official: Augsburg and Freiburg conclude Gregoritsch - Demirovic swap deal",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2022/official-augsburg-and-freiburg-conclude-michael-gregoritsch-ermedin-demirovic-swap-deal/",
+    "date": "2022-07-08"
+   },
+   {
+    "title": "Alle Transfers der Bundesliga im Sommer 2022",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/alle-transfer-bundesliga-sommer-2022-wechsel/blt62bbe52734dcd573",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "augsburg",
+  "season": "2022-23",
+  "in": false,
+  "player": "Sergio Córdova",
+  "other": "Vancouver Whitecaps",
+  "v": 2.1,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2.1m. One source.",
+   "he": "לפי דיווחים: 2.1 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Augsburg confirm Cordova sale",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/news/16361/augsburg-confirm-cordova-sale",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "leipzig",
+  "season": "2022-23",
+  "in": false,
+  "player": "Alexander Sørloth",
+  "other": "Real Sociedad",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €1.5m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "RB Leipzig: Sørloth-Leihe zu Real Sociedad",
+    "publisher": "90min",
+    "url": "https://www.90min.de/posts/rb-leipzig-transfer-leihe-sorloth-real-sociedad",
+    "date": "2022-08-29"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "gladbach",
+  "season": "2021-22",
+  "in": true,
+  "player": "Luca Netz",
+  "other": "Hertha BSC",
+  "v": 4,
+  "lo": 2,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €4m. Sources differ: €2m to €4m.",
+   "he": "לפי דיווחים: 4 מיליון אירו. המקורות חלוקים: 2 עד 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Wechsel perfekt: Gladbach angelt sich Hertha-Talent Netz",
+    "publisher": "t-online",
+    "url": "https://www.t-online.de/sport/fussball/bundesliga/id_90581212/transfers-wechsel-perfekt-gladbach-angelt-sich-hertha-talent-netz.html",
+    "date": "2021-08-06"
+   },
+   {
+    "title": "Ein Berliner auf dem Gladbacher Weg: Luca Netz gastiert bei Hertha BSC",
+    "publisher": "Berliner Zeitung",
+    "url": "https://www.berliner-zeitung.de/article/315919",
+    "date": "2023-02-10"
+   }
+  ]
+ },
+ {
+  "club": "mainz",
+  "season": "2021-22",
+  "in": false,
+  "player": "Pierre Kunde",
+  "other": "Olympiacos",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.5m. Plus bonuses of unknown size. One source.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו. ובנוסף בונוסים בסכום לא ידוע. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Confirmed: Mainz's Malong departs for Olympiacos",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/news/8935/confirmed-mainz-malong-departs-olympiacos",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2021-22",
+  "in": true,
+  "player": "Enzo Millot",
+  "other": "Monaco",
+  "v": 1.75,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.75m. One source.",
+   "he": "לפי דיווחים: 1.75 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Klub aus Saudi-Arabien grätscht wohl dazwischen: Star des VfB Stuttgart vor Überraschungs-Transfer",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/de/listen/klub-aus-saudi-arabien-graetscht-wohl-dazwischen-star-des-vfb-stuttgart-vor-ueberraschungs-transfer/blt552b1925a846b743",
+    "date": "2025-08-04"
+   }
+  ]
+ },
+ {
+  "club": "frankfurt",
+  "season": "2021-22",
+  "in": true,
+  "player": "Jens Petter Hauge",
+  "other": "AC Milan",
+  "v": 2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €2m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 2 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Milan, l'Eintracht riscatta Hauge: l'impatto sui conti",
+    "publisher": "Calcio e Finanza",
+    "url": "https://www.calcioefinanza.it/2022/04/18/milan-plusvalenza-hauge-riscatto-eintracht/",
+    "date": "2022-04-18"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "koln",
+  "season": "2020-21",
+  "in": true,
+  "player": "Emmanuel Dennis",
+  "other": "Club Brugge",
+  "v": 1.2,
+  "lo": 1,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €1.2m. A later purchase price is not included. Sources differ: €1m to €1.2m.",
+   "he": "דמי השאלה לפי דיווחים: 1.2 מיליון אירו. מחיר רכישה בהמשך לא כלול. המקורות חלוקים: 1 עד 1.2 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Confirmed: FC Köln grab Club Brugge striker Dennis on loan",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/news/7229/confirmed-fc-koln-grab-club-brugge-striker-dennis-loan",
+    "date": null
+   },
+   {
+    "title": "1. FC Köln holt Brügge-Knipser Emmanuel Dennis",
+    "publisher": "Sport1",
+    "url": "https://www.sport1.de/transfermarkt/2021/01/1-fc-koeln-holt-bruegge-knipser-emmanuel-dennis",
+    "date": "2021-01-25"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "mainz",
+  "season": "2024-25",
+  "in": false,
+  "player": "Ludovic Ajorque",
+  "other": "Brest",
+  "v": 2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported loan fee: €2m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 2 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Confirmed: Mainz finalize lucrative sale of Ajorque",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/confirmed-mainz-finalize-lucrative-sale-ajorque",
+    "date": null
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "union-berlin",
+  "season": "2021-22",
+  "in": true,
+  "player": "Sven Michel",
+  "other": "SC Paderborn",
+  "v": 2,
+  "lo": 1.5,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €2m. Sources differ: €1.5m to €2m. One source.",
+   "he": "לפי דיווחים: 2 מיליון אירו. המקורות חלוקים: 1.5 עד 2 מיליון אירו. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "Sven Michel kommt als Kruse-Ersatz aus Paderborn",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/sven-michel_2391/1-fc-union-berlin-sven-michel-kommt-als-kruse-ersatz-aus-paderborn-315931/",
+    "date": "2022-01-31"
+   }
+  ]
+ },
+ {
+  "club": "stuttgart",
+  "season": "2021-22",
+  "in": true,
+  "player": "Naouirou Ahamada",
+  "other": "Juventus",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €1.5m. The price of the permanent move after an earlier loan. One source.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו. מחיר הרכישה לאחר השאלה קודמת. מקור אחד."
+  },
+  "src": [
+   {
+    "title": "VfB Stuttgart: Mislintat bestätigt - Ahamada von Juventus Turin fest verpflichtet!",
+    "publisher": "Echo24",
+    "url": "https://www.echo24.de/sport/fussball/vfb-stuttgart-naouirou-ahamada-sven-mislintat-talent-kauf-verpflichtung-transfer-juventus-turin-leihspieler-verbleib-90657952.html",
+    "date": "2022-06-15"
+   }
+  ]
+ },
+ {
+  "club": "leipzig",
+  "season": "2020-21",
+  "in": false,
+  "player": "Jean-Kévin Augustin",
+  "other": "Leeds United",
+  "v": 21,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee: €21m. The purchase price in the contract, as stated in the CAS ruling.",
+   "he": "לפי דיווחים: 21 מיליון אירו. מחיר הרכישה בחוזה, כפי שנכתב בפסיקת בית הדין לספורט."
+  },
+  "src": [
+   {
+    "title": "CAS media release: appeal of Leeds United dismissed",
+    "publisher": "Court of Arbitration for Sport",
+    "url": "https://www.tas-cas.org/fileadmin/user_upload/CAS_Media_Release_8229.pdf",
+    "date": "2022-11-04"
+   },
+   {
+    "title": "CAS reject Leeds United's appeal over transfer fee for Jean-Kévin Augustin",
+    "publisher": "RB Leipzig",
+    "url": "https://rbleipzig.com/en/news/2022-2023/cas-rejects-leeds-united-appeal-over-jean-kevin-augustin/",
+    "date": "2022-11-04"
+   }
+  ],
+  "kind": "official"
+ }
+]

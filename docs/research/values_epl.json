@@ -58,7 +58,7 @@
  },
  "sources": {
   "reference": {
-   "n": 461,
+   "n": 465,
    "error_log": 0.37
   },
   "ci": {
@@ -74,7 +74,7 @@
  "players": {
   "squad": 469,
   "valued": 430,
-  "elsewhere": 31,
+  "elsewhere": 35,
   "two_or_more_sources": 46,
   "namesakes_dropped": 0,
   "no_value_500min": [

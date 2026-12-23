@@ -2,15 +2,24 @@
 A share of the fee = percentage x value. A share of the profit = percentage x (value - what the present club paid), never below zero; without a known price paid it is not
 calculated. No chance of a sale is included. Writes data/src/future.json."""
 import json, sys
-from league import CLUBS, HAND, SRC, fold
+from league import CLUBS, HAND, ROOT, SRC, fold
 import build; L = build.load                                                   # clauses may be in two parts
 def r2(x): return round(x, 1) if x >= 1 else round(x, 2)
+OTHER = {}
+def other(k):
+    if k not in OTHER:
+        f, g = ROOT / f"data/src/{k}/values.json", ROOT / f"data/src/{k}/rsoccer.json"
+        OTHER[k] = (json.loads(f.read_text(encoding="utf-8"))["values"], json.loads(g.read_text(encoding="utf-8"))["players"]) if f.exists() else None
+    return OTHER[k]
 def main():
+    where = build.clubs()
     sys.stdout.reconfigure(encoding="utf-8"); V, C, T = L("values"), L("clauses"), L("transfers")["transfers"]; R = {p["pid"]: p for p in L("rsoccer")["players"]}; out = {}
     f = HAND / "sellon_extra.json"; PAID = {(fold(x["player"]), x["holder_id"]): x["v"] for x in (json.loads(f.read_text(encoding="utf-8"))["paid"] if f.exists() else [])}
     H = L("history")["clubs"]
     for p in C["players"]:
         n = fold(p["player"]); e = V["values"].get(str(p.get("pid"))) if p["club"] in CLUBS else V["elsewhere"].get(n)
+        if p["club"] not in CLUBS and (w := where(p["club"])) and (o := other(w[0])):      # at a club of another league here: the value that league's pages show
+            z = [r["pid"] for r in o[1] if fold(r["name"]) == n and r["club"] == w[1] and r["pid"] in o[0]]; e = o[0][z[0]] if len(z) == 1 else e
         if not e:                                                                       # sold this season, so still valued inside his old squad
             z = [r["pid"] for r in R.values() if fold(r["name"]) == n and r["pid"] in V["values"]]; e = V["values"][z[0]] if len(z) == 1 else None
         for b in p.get("sellon") or []:

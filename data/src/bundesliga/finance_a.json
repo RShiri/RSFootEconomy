@@ -1,0 +1,1337 @@
+{
+ "sources": {
+  "f-dfl25": {
+   "title": "Finanzkennzahlen: Clubs der Bundesliga 2026-27, Geschäftsjahresende 2025",
+   "publisher": "DFL",
+   "url": "https://report.bundesliga.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+   "date": "2026-05-26",
+   "kind": "official"
+  },
+  "f-dfl24": {
+   "title": "Finanzkennzahlen: Clubs der Bundesliga 2025-26, Geschäftsjahresende 2024",
+   "publisher": "DFL",
+   "url": "https://media.bundesliga-gruppe.de/sites/2/2025/07/clubs-der-bundesliga-2025-2026-geschaeftsjahresende-2024.pdf",
+   "date": "2025-05-27",
+   "kind": "official"
+  },
+  "f-dfl24-2": {
+   "title": "Finanzkennzahlen: Clubs der 2. Bundesliga 2025-26, Geschäftsjahresende 2024",
+   "publisher": "DFL",
+   "url": "https://media.bundesliga-gruppe.de/sites/2/2025/07/clubs-der-2-bundesliga-2025-2026-geschaeftsjahresende-2024.pdf",
+   "date": "2025-05-28",
+   "kind": "official"
+  },
+  "f-bvb25": {
+   "title": "Annual report 2024/2025: group management report",
+   "publisher": "Borussia Dortmund",
+   "url": "https://bericht.bvb.de/geschaeftsbericht/2024-2025/_assets/downloads/mgr-konzernlagebericht-bvb-gb2425.pdf",
+   "date": "2025-08-15",
+   "kind": "official"
+  },
+  "f-bvb26": {
+   "title": "Annual report 2025/2026: group management report",
+   "publisher": "Borussia Dortmund",
+   "url": "https://bericht.bvb.de/geschaeftsbericht/2025-2026/_assets/downloads/mgr-konzernlagebericht-bvb-gb2526.pdf",
+   "date": "2026-08-21",
+   "kind": "official"
+  },
+  "f-sge25": {
+   "title": "Die Finanzdaten 2024/25",
+   "publisher": "Eintracht Frankfurt",
+   "url": "https://en.eintracht.de/news/die-finanzdaten-2024-25-172834",
+   "date": "2025-10-30",
+   "kind": "official"
+  },
+  "f-sge-sky26": {
+   "title": "Eintracht Frankfurt erzielt Rekordumsatz von 429 Millionen Euro",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/eintracht-frankfurt-erzielt-rekordumsatz-von-429-millionen-euro/13618722/33895",
+   "date": "2026-12-01",
+   "kind": "press"
+  },
+  "f-koe25": {
+   "title": "2024/25 financial report: FC come out on top sporting and financially",
+   "publisher": "1. FC Köln",
+   "url": "https://fc.de/en/news/all-news/2024-25-financial-report-fc-come-out-on-top-sporting-and-financially",
+   "date": "2025-09-27",
+   "kind": "official"
+  },
+  "f-koe-90min26": {
+   "title": "Rekordzahlen beim FC: Köln schafft Spielraum für Transfers und Zukunftsprojekt",
+   "publisher": "90min",
+   "url": "https://www.90min.de/rekordzahlen-beim-fc-koln-schafft-spielraum-fur-transfers-und-zukunftsprojekt",
+   "date": "2026-11-13",
+   "kind": "press"
+  },
+  "f-scf25": {
+   "title": "Successful financial year for SC",
+   "publisher": "SC Freiburg",
+   "url": "https://www.scfreiburg.com/en/latest/news/club/2025-26/successful-financial-year-for-sc/",
+   "date": "2025-10-09",
+   "kind": "official"
+  },
+  "f-scf-ran26": {
+   "title": "SC Freiburg: Millionengewinn und Rekordumsatz im Breisgau",
+   "publisher": "ran",
+   "url": "https://ran.joyn.de/sports/fussball/bundesliga/bundesliga-sc-freiburg-nicht-nur-sportlich-erfolgreich-millionengewinn-und-rekordumsatz-im-breisgau-198615",
+   "date": "2026-10-08",
+   "kind": "press"
+  },
+  "f-bmg-sky26": {
+   "title": "Rainer Bonhof bricht bei Jahreshauptversammlung in Tränen aus",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/rainer-bonhof-bricht-bei-jahreshauptversammlung-angesichts-der-lage-von-borussia-moenchengladbach-in-traenen-aus/13537304/34943",
+   "date": "2026-04-27",
+   "kind": "press"
+  },
+  "f-bmg-dpa25": {
+   "title": "Weniger Transfers: Mönchengladbach macht wieder Verlust",
+   "publisher": "news.de / dpa",
+   "url": "https://www.news.de/sport/858567058/weniger-transfers-moenchengladbach-macht-wieder-verlust-borussia-moenchengladbach-news-der-dpa-aktuell-zu-bundesliga/1/",
+   "date": "2025-04-28",
+   "kind": "press"
+  },
+  "f-fca-eu25": {
+   "title": "FC Augsburg: Rekordumsatz von fast 150 Millionen Euro",
+   "publisher": "europesays.com",
+   "url": "https://www.europesays.com/de/732951/",
+   "date": "2025-11-25",
+   "kind": "press"
+  },
+  "f-fcb25": {
+   "title": "Jahresabschluss der Saison 2024/25",
+   "publisher": "FC Bayern München",
+   "url": "https://fcbayern.com/de/news/2025/11/pm-jahresabschluss-der-saison-2024-25",
+   "date": "2025-11-02",
+   "kind": "official"
+  },
+  "f-fcb25es": {
+   "title": "Nota de prensa: cierre anual FC Bayern, asamblea general 2025",
+   "publisher": "FC Bayern München",
+   "url": "https://fcbayern.com/es/noticias/2025/11/nota-prensa-cierre-anual-fc-bayern-asamblea-general-anual-2025",
+   "date": "2025-11-02",
+   "kind": "official"
+  },
+  "f-fcb-web25": {
+   "title": "Bayerns Vorstandschef: hinken Auslandsvermarktung dramatisch hinterher",
+   "publisher": "web.de",
+   "url": "https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/bayerns-vorstandschef-hinken-auslandsvermarktung-dramatisch-41548162",
+   "date": "2025-11-03",
+   "kind": "press"
+  },
+  "f-fcb-drweb": {
+   "title": "FC Bayern München",
+   "publisher": "Dr. Web",
+   "url": "https://www.drweb.de/fc-bayern-muenchen/",
+   "date": "2026-01-14",
+   "kind": "press"
+  },
+  "f-fcb26": {
+   "title": "FC Bayern’s annual financial statements for the 2025/26 season",
+   "publisher": "FC Bayern München",
+   "url": "https://fcbayern.com/en/news/2026/11/fc-bayern’s-annual-financial-statements-for-the-2025-26-season",
+   "date": "2026-11-21",
+   "kind": "official"
+  },
+  "f-fcb26ceo": {
+   "title": "CEO Jan-Christian Dreesen at the 2026 AGM",
+   "publisher": "FC Bayern München",
+   "url": "https://fcbayern.com/en/news/2026/11/ceo-jan-christian-dreesen-at-the-2026-agm",
+   "date": "2026-11-21",
+   "kind": "official"
+  },
+  "f-fcb26es": {
+   "title": "Jan-Christian Dreesen: el FC Bayern sigue siendo de primera categoría, también en lo económico",
+   "publisher": "FC Bayern München",
+   "url": "https://fcbayern.com/es/noticias/2026/11/jan-christian-dreesen-el-fc-bayern-sigue-siendo-de-primera-categoria-tambien-lo-economico",
+   "date": "2026-11-21",
+   "kind": "official"
+  }
+ },
+ "clubs": {
+  "koln": {
+   "2024-25": {
+    "wages": {
+     "v": 55.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Season in the 2. Bundesliga. Accounts to 30 June 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. עונה בליגה השנייה. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 125.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Season in the 2. Bundesliga. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. עונה בליגה השנייה. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": 5.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Season in the 2. Bundesliga. Accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. עונה בליגה השנייה. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "revenue": {
+     "v": 150.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-koe25"
+     ],
+     "note": {
+      "en": "Most likely includes player sales: the club names the sales of Chabot and Urbig among the drivers but gives no sum for them. Season in the 2. Bundesliga. Accounts to 30 June 2025.",
+      "he": "כנראה כולל מכירת שחקנים: המועדון מזכיר את מכירות שאבו ואורביג בין הגורמים, אבל לא נותן להן סכום. עונה בליגה השנייה. חשבונות עד 30 ביוני 2025."
+     },
+     "flag": "fl_total"
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 194.3,
+     "kind": "press",
+     "date": "2026-06-30",
+     "src": [
+      "f-koe-90min26"
+     ],
+     "note": {
+      "en": "Includes player sales; their sum was not given. The club's figure as reported by Bild and quoted by 90min. Accounts to 30 June 2026.",
+      "he": "כולל מכירת שחקנים; הסכום שלהן לא נמסר. הנתון של המועדון כפי שדיווח Bild ומצוטט ב-90min. חשבונות עד 30 ביוני 2026."
+     },
+     "flag": "fl_total"
+    },
+    "net_result": {
+     "v": 3.1,
+     "kind": "press",
+     "date": "2026-06-30",
+     "src": [
+      "f-koe-90min26"
+     ],
+     "note": {
+      "en": "Profit for the year. The club's figure as reported by Bild and quoted by 90min. Accounts to 30 June 2026.",
+      "he": "הרווח השנתי. הנתון של המועדון כפי שדיווח Bild ומצוטט ב-90min. חשבונות עד 30 ביוני 2026."
+     }
+    }
+   }
+  },
+  "augsburg": {
+   "2024-25": {
+    "wages": {
+     "v": 61.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Accounts to 30 June 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 125.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": 18.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "revenue": {
+     "v": 101.7,
+     "lo": 101.7,
+     "hi": 105.0,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25",
+      "f-fca-eu25"
+     ],
+     "note": {
+      "en": "Our estimate without player sales: 146.7m in the DFL table (after cost of goods) less about 45m of player sales reported in the press. The top of the range starts from the total of almost 150m given at the members' meeting. Accounts to 30 June 2025.",
+      "he": "הערכה שלנו בלי מכירת שחקנים: 146.7 מיליון בטבלת ה-DFL (אחרי עלות הסחורה) פחות כ-45 מיליון ממכירת שחקנים לפי התקשורת. קצה הטווח העליון מתחיל מסך של כמעט 150 מיליון שנמסר באסיפת החברים. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "transfer_income": {
+     "v": 45,
+     "kind": "press",
+     "date": "2025-06-30",
+     "src": [
+      "f-fca-eu25"
+     ],
+     "note": {
+      "en": "About 45m from player sales, as reported from the members' meeting. It may be before the players' remaining book value. Accounts to 30 June 2025.",
+      "he": "כ-45 מיליון ממכירת שחקנים, לפי דיווח מאסיפת החברים. ייתכן שזה לפני ניכוי הערך שנותר לשחקנים בספרים. חשבונות עד 30 ביוני 2025."
+     }
+    }
+   }
+  },
+  "leverkusen": {
+   "2024-25": {
+    "revenue": {
+     "v": 387.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "Includes income from player sales, and is after the cost of goods (\"Rohergebnis\" in the DFL table). No figure without player sales was found. Calendar year 2024.",
+      "he": "כולל הכנסות ממכירת שחקנים, ואחרי עלות הסחורה (\"Rohergebnis\" בטבלת ה-DFL). לא נמצא סכום בלי מכירת שחקנים. שנת הלוח 2024."
+     },
+     "flag": "fl_total"
+    },
+    "wages": {
+     "v": 191.5,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Calendar year 2024.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. שנת הלוח 2024."
+     }
+    },
+    "costs": {
+     "v": 383.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Calendar year 2024.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. שנת הלוח 2024."
+     }
+    },
+    "net_result": {
+     "v": 3.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "Profit after tax, from the DFL table. The table assigns all of it to other shareholders, so the group result after that is zero. Calendar year 2024.",
+      "he": "הרווח אחרי מס, מטבלת ה-DFL. הטבלה מייחסת את כולו לבעלי מניות אחרים, ולכן התוצאה של הקבוצה אחרי זה היא אפס. שנת הלוח 2024."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 565.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Includes income from player sales, and is after the cost of goods (\"Rohergebnis\" in the DFL table). No figure without player sales was found. Calendar year 2025.",
+      "he": "כולל הכנסות ממכירת שחקנים, ואחרי עלות הסחורה (\"Rohergebnis\" בטבלת ה-DFL). לא נמצא סכום בלי מכירת שחקנים. שנת הלוח 2025."
+     },
+     "flag": "fl_total"
+    },
+    "wages": {
+     "v": 207.5,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Calendar year 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. שנת הלוח 2025."
+     }
+    },
+    "costs": {
+     "v": 431.2,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Calendar year 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. שנת הלוח 2025."
+     }
+    },
+    "net_result": {
+     "v": 133.2,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Profit after tax, from the DFL table. The table assigns all of it to other shareholders, so the group result after that is zero. Calendar year 2025.",
+      "he": "הרווח אחרי מס, מטבלת ה-DFL. הטבלה מייחסת את כולו לבעלי מניות אחרים, ולכן התוצאה של הקבוצה אחרי זה היא אפס. שנת הלוח 2025."
+     }
+    }
+   }
+  },
+  "bayern": {
+   "2024-25": {
+    "wages": {
+     "v": 443.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Accounts to 30 June 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 881.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": 27.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "revenue": {
+     "v": 860.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fcb25",
+      "f-fcb25es"
+     ],
+     "note": {
+      "en": "Group income without player sales. Our subtraction: 978.3m total less 117.7m of transfer income. Read in search extracts of the club's page. Accounts to 30 June 2025.",
+      "he": "הכנסות הקבוצה בלי מכירת שחקנים. חיסור שלנו: 978.3 מיליון בסך הכול פחות 117.7 מיליון מהעברות. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "transfer_income": {
+     "v": 117.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fcb25es"
+     ],
+     "note": {
+      "en": "Income from player sales as the club states it. It may be before the players' remaining book value. Read in search extracts of the club's page. Accounts to 30 June 2025.",
+      "he": "הכנסות ממכירת שחקנים כפי שהמועדון מציג. ייתכן שזה לפני ניכוי הערך שנותר לשחקנים בספרים. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "broadcast": {
+     "v": 105.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fcb-web25"
+     ],
+     "note": {
+      "en": "Central media marketing only. UEFA prize money is not included. The club's figure, read at web.de. Accounts to 30 June 2025.",
+      "he": "רק שיווק המדיה המרכזי. כספי הפרסים של אופ\"א לא כלולים. הנתון של המועדון, נקרא ב-web.de. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "commercial": {
+     "v": 390.9,
+     "kind": "press",
+     "date": "2025-06-30",
+     "src": [
+      "f-fcb-drweb",
+      "f-fcb25"
+     ],
+     "note": {
+      "en": "Our sum: sponsorship 240.4m and merchandising 150.5m. The sponsorship figure is from an article that quotes the annual report. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: חסויות 240.4 מיליון ומרצ'נדייז 150.5 מיליון. נתון החסויות מכתבה שמצטטת את הדוח השנתי. חשבונות עד 30 ביוני 2025."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 878.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fcb26",
+      "f-fcb26ceo"
+     ],
+     "note": {
+      "en": "Group income without player sales. Our subtraction: 988.2m total less 109.3m of transfer income. Read in search extracts of the club's page. Accounts to 30 June 2026.",
+      "he": "הכנסות הקבוצה בלי מכירת שחקנים. חיסור שלנו: 988.2 מיליון בסך הכול פחות 109.3 מיליון מהעברות. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "transfer_income": {
+     "v": 109.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fcb26ceo"
+     ],
+     "note": {
+      "en": "Income from player sales as the club states it. It may be before the players' remaining book value. Read in search extracts of the club's page. Accounts to 30 June 2026.",
+      "he": "הכנסות ממכירת שחקנים כפי שהמועדון מציג. ייתכן שזה לפני ניכוי הערך שנותר לשחקנים בספרים. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "broadcast": {
+     "v": 110.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fcb26es"
+     ],
+     "note": {
+      "en": "Central media marketing only (93.0m of it from the DFL). UEFA prize money is not included. Read in search extracts of the club's page. Accounts to 30 June 2026.",
+      "he": "רק שיווק המדיה המרכזי (93.0 מיליון מתוכו מה-DFL). כספי הפרסים של אופ\"א לא כלולים. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "commercial": {
+     "v": 421.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fcb26"
+     ],
+     "note": {
+      "en": "Our sum: sponsorship 268.4m and merchandising 152.8m. Read in search extracts of the club's page. Accounts to 30 June 2026.",
+      "he": "סכום שלנו: חסויות 268.4 מיליון ומרצ'נדייז 152.8 מיליון. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "wages": {
+     "v": 418.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fcb26ceo"
+     ],
+     "note": {
+      "en": "Staff of FC Bayern München AG only, not the whole group. Do not compare with 443.5m for the group in 2024-25; the AG figure that year was 408.3m. Read in search extracts of the club's page. Accounts to 30 June 2026.",
+      "he": "רק עובדי FC Bayern München AG, לא כל הקבוצה. אין להשוות ל-443.5 מיליון של הקבוצה ב-2024-25; הנתון של ה-AG באותה שנה היה 408.3 מיליון. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "net_result": {
+     "v": 22.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fcb26"
+     ],
+     "note": {
+      "en": "Group profit after tax. Read in search extracts of the club's page. Accounts to 30 June 2026.",
+      "he": "רווח הקבוצה אחרי מס. נקרא בתקצירי חיפוש של עמוד המועדון. חשבונות עד 30 ביוני 2026."
+     }
+    }
+   }
+  },
+  "dortmund": {
+   "2024-25": {
+    "revenue": {
+     "v": 526.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Group revenue without player sales. Accounts to 30 June 2025.",
+      "he": "הכנסות הקבוצה בלי מכירת שחקנים. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "matchday": {
+     "v": 55.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Match operations: tickets. Accounts to 30 June 2025.",
+      "he": "הפעלת משחקים: כרטיסים. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "broadcast": {
+     "v": 227.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Television, with the Champions League and the Club World Cup. Accounts to 30 June 2025.",
+      "he": "טלוויזיה, כולל ליגת האלופות ומונדיאל המועדונים. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "commercial": {
+     "v": 193.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Our sum: advertising and merchandising. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: פרסום ומרצ'נדייז. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "other": {
+     "v": 50.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Conference, catering, booking fees, loans of players and other income. Accounts to 30 June 2025.",
+      "he": "כנסים, קייטרינג, עמלות הזמנה, השאלות שחקנים והכנסות אחרות. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "transfer_income": {
+     "v": 37.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Net profit on player sales, after book value and selling costs. Accounts to 30 June 2025.",
+      "he": "רווח נקי ממכירת שחקנים, אחרי הערך בספרים ועלויות המכירה. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "wages": {
+     "v": 268.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "All staff costs of the group. Accounts to 30 June 2025.",
+      "he": "כל הוצאות השכר של הקבוצה. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "amortisation": {
+     "v": 92.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Write-off of intangible assets, which are mainly player registrations. Accounts to 30 June 2025.",
+      "he": "הפחתת נכסים לא מוחשיים, שהם בעיקר כרטיסי שחקנים. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 563.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Our sum: materials, staff, depreciation and other operating costs. Before interest and tax. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: חומרים, שכר, פחת והוצאות תפעול אחרות. לפני ריבית ומס. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": 6.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Group result after tax. Accounts to 30 June 2025.",
+      "he": "תוצאת הקבוצה אחרי מס. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 26.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bvb25",
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Our sum: 34.2m of loans and 12.9m of leases less 20.6m of cash. Money owed for transfers is not included. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: הלוואות 34.2 מיליון וחכירות 12.9 מיליון, פחות מזומן 20.6 מיליון. חובות על העברות לא כלולים. חשבונות עד 30 ביוני 2025."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 460.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Group revenue without player sales. Accounts to 30 June 2026.",
+      "he": "הכנסות הקבוצה בלי מכירת שחקנים. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "matchday": {
+     "v": 50.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Match operations: tickets. Accounts to 30 June 2026.",
+      "he": "הפעלת משחקים: כרטיסים. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "broadcast": {
+     "v": 168.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Television, with the Champions League and the Club World Cup. Accounts to 30 June 2026.",
+      "he": "טלוויזיה, כולל ליגת האלופות ומונדיאל המועדונים. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "commercial": {
+     "v": 196.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Our sum: advertising and merchandising. Accounts to 30 June 2026.",
+      "he": "סכום שלנו: פרסום ומרצ'נדייז. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "other": {
+     "v": 45.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Conference, catering, booking fees, loans of players and other income. Accounts to 30 June 2026.",
+      "he": "כנסים, קייטרינג, עמלות הזמנה, השאלות שחקנים והכנסות אחרות. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "transfer_income": {
+     "v": 59.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Net profit on player sales, after book value and selling costs. Accounts to 30 June 2026.",
+      "he": "רווח נקי ממכירת שחקנים, אחרי הערך בספרים ועלויות המכירה. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "wages": {
+     "v": 259.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "All staff costs of the group. Accounts to 30 June 2026.",
+      "he": "כל הוצאות השכר של הקבוצה. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "amortisation": {
+     "v": 98.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Write-off of intangible assets, which are mainly player registrations. Accounts to 30 June 2026.",
+      "he": "הפחתת נכסים לא מוחשיים, שהם בעיקר כרטיסי שחקנים. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "costs": {
+     "v": 547.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Our sum: materials, staff, depreciation and other operating costs. Before interest and tax. Accounts to 30 June 2026.",
+      "he": "סכום שלנו: חומרים, שכר, פחת והוצאות תפעול אחרות. לפני ריבית ומס. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "net_result": {
+     "v": -21.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Group result after tax. Accounts to 30 June 2026.",
+      "he": "תוצאת הקבוצה אחרי מס. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "net_debt": {
+     "v": 36.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bvb26"
+     ],
+     "note": {
+      "en": "Our sum: 28.5m of loans and 11.2m of leases less 3.7m of cash. Money owed for transfers is not included. Accounts to 30 June 2026.",
+      "he": "סכום שלנו: הלוואות 28.5 מיליון וחכירות 11.2 מיליון, פחות מזומן 3.7 מיליון. חובות על העברות לא כלולים. חשבונות עד 30 ביוני 2026."
+     }
+    }
+   }
+  },
+  "gladbach": {
+   "2024-25": {
+    "wages": {
+     "v": 98.5,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Calendar year 2024.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. שנת הלוח 2024."
+     }
+    },
+    "costs": {
+     "v": 172.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Calendar year 2024.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. שנת הלוח 2024."
+     }
+    },
+    "net_result": {
+     "v": -2.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Calendar year 2024.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. שנת הלוח 2024."
+     }
+    },
+    "revenue": {
+     "v": 185,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-bmg-dpa25"
+     ],
+     "note": {
+      "en": "Almost 185m, the club's figure read through dpa. The report does not say if player sales are included; most likely they are, because it links the change in income to them. Calendar year 2024.",
+      "he": "כמעט 185 מיליון, הנתון של המועדון דרך dpa. הדיווח לא אומר אם מכירת שחקנים כלולה; כנראה שכן, כי הוא קושר אליה את השינוי בהכנסות. שנת הלוח 2024."
+     },
+     "flag": "fl_total"
+    },
+    "transfer_income": {
+     "v": 18,
+     "kind": "press",
+     "date": "2024-12-31",
+     "src": [
+      "f-bmg-dpa25"
+     ],
+     "note": {
+      "en": "Income from the sale of Manu Koné to Roma, as reported by dpa. It may be before the player's remaining book value. Calendar year 2024.",
+      "he": "הכנסה ממכירת מאנו קונה לרומא, לפי dpa. ייתכן שזה לפני ניכוי הערך שנותר לשחקן בספרים. שנת הלוח 2024."
+     }
+    }
+   },
+   "2025-26": {
+    "wages": {
+     "v": 94.6,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Calendar year 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. שנת הלוח 2025."
+     }
+    },
+    "costs": {
+     "v": 175.7,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Calendar year 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. שנת הלוח 2025."
+     }
+    },
+    "net_result": {
+     "v": -4.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Calendar year 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. שנת הלוח 2025."
+     }
+    },
+    "revenue": {
+     "v": 189.3,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-bmg-sky26"
+     ],
+     "note": {
+      "en": "The club's figure, read at Sky. The report does not say if player sales are included; most likely they are, as in the year before. Calendar year 2025.",
+      "he": "הנתון של המועדון, נקרא ב-Sky. הדיווח לא אומר אם מכירת שחקנים כלולה; כנראה שכן, כמו בשנה הקודמת. שנת הלוח 2025."
+     },
+     "flag": "fl_total"
+    }
+   }
+  },
+  "frankfurt": {
+   "2024-25": {
+    "wages": {
+     "v": 177.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Accounts to 30 June 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": -8.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "revenue": {
+     "v": 270.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 389.1m total less 118.6m from transfers. Accounts to 30 June 2025.",
+      "he": "הכנסות בלי מכירת שחקנים. חיסור שלנו: 389.1 מיליון בסך הכול פחות 118.6 מיליון מהעברות. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "matchday": {
+     "v": 57.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "Matchday income. Accounts to 30 June 2025.",
+      "he": "הכנסות מימי משחק. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "broadcast": {
+     "v": 107.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "Media rights. Accounts to 30 June 2025.",
+      "he": "זכויות שידור. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "commercial": {
+     "v": 99.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "Our sum: sponsorship 75.8m and merchandising 23.5m. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: חסויות 75.8 מיליון ומרצ'נדייז 23.5 מיליון. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "other": {
+     "v": 5.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "Other income. Accounts to 30 June 2025.",
+      "he": "הכנסות אחרות. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "transfer_income": {
+     "v": 118.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "Income from player sales as the club states it. It may be before the players' remaining book value. Accounts to 30 June 2025.",
+      "he": "הכנסות ממכירת שחקנים כפי שהמועדון מציג. ייתכן שזה לפני ניכוי הערך שנותר לשחקנים בספרים. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 397.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sge25"
+     ],
+     "note": {
+      "en": "All costs, with materials, interest and tax. Accounts to 30 June 2025.",
+      "he": "כל ההוצאות, כולל חומרים, ריבית ומס. חשבונות עד 30 ביוני 2025."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 303.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sge-sky26"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 429.1m total less 125.6m from transfers. The club's figures, read at Sky. Accounts to 30 June 2026.",
+      "he": "הכנסות בלי מכירת שחקנים. חיסור שלנו: 429.1 מיליון בסך הכול פחות 125.6 מיליון מהעברות. נתוני המועדון, נקראו ב-Sky. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "broadcast": {
+     "v": 128.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sge-sky26"
+     ],
+     "note": {
+      "en": "Media rights. The club's figures, read at Sky. Accounts to 30 June 2026.",
+      "he": "זכויות שידור. נתוני המועדון, נקראו ב-Sky. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "transfer_income": {
+     "v": 125.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sge-sky26"
+     ],
+     "note": {
+      "en": "Income from player sales as the club states it. It may be before the players' remaining book value. The club's figures, read at Sky. Accounts to 30 June 2026.",
+      "he": "הכנסות ממכירת שחקנים כפי שהמועדון מציג. ייתכן שזה לפני ניכוי הערך שנותר לשחקנים בספרים. נתוני המועדון, נקראו ב-Sky. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "wages": {
+     "v": 166.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sge-sky26"
+     ],
+     "note": {
+      "en": "Staff costs. The club's figures, read at Sky. Accounts to 30 June 2026.",
+      "he": "הוצאות שכר. נתוני המועדון, נקראו ב-Sky. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "costs": {
+     "v": 436.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sge-sky26"
+     ],
+     "note": {
+      "en": "All costs. The club's figures, read at Sky. Accounts to 30 June 2026.",
+      "he": "כל ההוצאות. נתוני המועדון, נקראו ב-Sky. חשבונות עד 30 ביוני 2026."
+     }
+    },
+    "net_result": {
+     "v": -7.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-sge-sky26"
+     ],
+     "note": {
+      "en": "About 7m of loss. Our subtraction: 429.1m of income less 436.2m of costs. The club's figures, read at Sky. Accounts to 30 June 2026.",
+      "he": "הפסד של כ-7 מיליון. חיסור שלנו: הכנסות של 429.1 מיליון פחות הוצאות של 436.2 מיליון. נתוני המועדון, נקראו ב-Sky. חשבונות עד 30 ביוני 2026."
+     }
+    }
+   }
+  },
+  "elversberg": {
+   "2024-25": {
+    "revenue": {
+     "v": 28.2,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24-2"
+     ],
+     "note": {
+      "en": "Includes income from player sales, and is after the cost of goods (\"Rohergebnis\" in the DFL table). No figure without player sales was found. The club was in the 2. Bundesliga. Calendar year 2024.",
+      "he": "כולל הכנסות ממכירת שחקנים, ואחרי עלות הסחורה (\"Rohergebnis\" בטבלת ה-DFL). לא נמצא סכום בלי מכירת שחקנים. המועדון שיחק בליגה השנייה. שנת הלוח 2024."
+     },
+     "flag": "fl_total"
+    },
+    "wages": {
+     "v": 12.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24-2"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. The club was in the 2. Bundesliga. Calendar year 2024.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. המועדון שיחק בליגה השנייה. שנת הלוח 2024."
+     }
+    },
+    "costs": {
+     "v": 25.6,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24-2"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. The club was in the 2. Bundesliga. Calendar year 2024.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. המועדון שיחק בליגה השנייה. שנת הלוח 2024."
+     }
+    },
+    "net_result": {
+     "v": 1.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-dfl24-2"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. The club was in the 2. Bundesliga. Calendar year 2024.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. המועדון שיחק בליגה השנייה. שנת הלוח 2024."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 38.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Includes income from player sales, and is after the cost of goods (\"Rohergebnis\" in the DFL table). No figure without player sales was found. The club was in the 2. Bundesliga. Calendar year 2025.",
+      "he": "כולל הכנסות ממכירת שחקנים, ואחרי עלות הסחורה (\"Rohergebnis\" בטבלת ה-DFL). לא נמצא סכום בלי מכירת שחקנים. המועדון שיחק בליגה השנייה. שנת הלוח 2025."
+     },
+     "flag": "fl_total"
+    },
+    "wages": {
+     "v": 14.7,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. The club was in the 2. Bundesliga. Calendar year 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. המועדון שיחק בליגה השנייה. שנת הלוח 2025."
+     }
+    },
+    "costs": {
+     "v": 29.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. The club was in the 2. Bundesliga. Calendar year 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. המועדון שיחק בליגה השנייה. שנת הלוח 2025."
+     }
+    },
+    "net_result": {
+     "v": 5.6,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. The club was in the 2. Bundesliga. Calendar year 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. המועדון שיחק בליגה השנייה. שנת הלוח 2025."
+     }
+    }
+   }
+  },
+  "freiburg": {
+   "2024-25": {
+    "wages": {
+     "v": 83.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "All staff costs, from the DFL table. Accounts to 30 June 2025.",
+      "he": "כל הוצאות השכר, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 142.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Our sum of staff, depreciation and other operating costs in the DFL table. Without cost of goods, interest and tax. Accounts to 30 June 2025.",
+      "he": "סכום שלנו: שכר, פחת והוצאות תפעול אחרות בטבלת ה-DFL. בלי עלות הסחורה, ריבית ומס. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": 11.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dfl25"
+     ],
+     "note": {
+      "en": "Result after tax, from the DFL table. Accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס, מטבלת ה-DFL. חשבונות עד 30 ביוני 2025."
+     }
+    },
+    "revenue": {
+     "v": 162.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-scf25"
+     ],
+     "note": {
+      "en": "The club does not say if player sales are included; most likely they are, because it mentions lower transfer income as a factor and gives no sum. Accounts to 30 June 2025.",
+      "he": "המועדון לא אומר אם מכירת שחקנים כלולה; כנראה שכן, כי הוא מזכיר ירידה בהכנסות מהעברות ולא נותן סכום. חשבונות עד 30 ביוני 2025."
+     },
+     "flag": "fl_total"
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 212.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-scf-ran26"
+     ],
+     "note": {
+      "en": "Total income, most likely with player sales: the report names high transfer surpluses but gives no sum. The club's figure, read at ran. Accounts to 30 June 2026.",
+      "he": "סך ההכנסות, כנראה כולל מכירת שחקנים: הדיווח מזכיר עודפים גבוהים מהעברות אבל לא נותן סכום. הנתון של המועדון, נקרא ב-ran. חשבונות עד 30 ביוני 2026."
+     },
+     "flag": "fl_total"
+    },
+    "net_result": {
+     "v": 30.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-scf-ran26"
+     ],
+     "note": {
+      "en": "Profit for the year. The club's figure, read at ran. Accounts to 30 June 2026.",
+      "he": "הרווח השנתי. הנתון של המועדון, נקרא ב-ran. חשבונות עד 30 ביוני 2026."
+     }
+    }
+   }
+  }
+ },
+ "league": {}
+}

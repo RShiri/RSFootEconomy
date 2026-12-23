@@ -1,0 +1,1314 @@
+{
+ "sources": {
+  "f-dncg-2425-clubs": {
+   "title": "Individual club accounts, 2024/2025 season",
+   "publisher": "DNCG / LFP",
+   "url": "https://www.lfp.fr/assets/INDIVIDUAL_CLUBS_ACCOUNTS_2024_2025_8d1809bbad.pdf",
+   "date": "2026-04-08",
+   "kind": "official"
+  },
+  "f-psg-2425": {
+   "title": "Le Paris Saint-Germain signe une saison record sur le plan économique",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/content/le-paris-saint-germain-signe-une-saison-record-sur-le-plan-economique-et-confirme-son-modele-de-croissance/",
+   "date": "2025-10-28",
+   "kind": "official"
+  },
+  "f-psg-2526": {
+   "title": "Le Paris Saint-Germain confirme la solidité de son modèle économique (2025-2026)",
+   "publisher": "Paris Saint-Germain",
+   "url": "https://www.psg.fr/content/cp-resultats-financiers",
+   "date": "2026-12-14",
+   "kind": "official"
+  },
+  "f-psg-afp": {
+   "title": "802,1 millions d'euros de chiffre d'affaires pour le PSG en 2025-26",
+   "publisher": "AFP / Flashscore",
+   "url": "https://www.flashscore.fr/actualites/802-1-millions-d-euros-de-chiffre-d-affaires-pour-le-psg-en-2025-26/YR3LmHj3/",
+   "date": "2026-12-14",
+   "kind": "press"
+  }
+ },
+ "clubs": {
+  "marseille": {
+   "2024-25": {
+    "revenue": {
+     "v": 188.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 30.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 31.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 71.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 54.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 27.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 153.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 42.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 314.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": -104.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": -40.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 71.9 plus shareholder loans (current accounts) 1.7, less cash 114.2. Money owed for players is not counted. Negative = more cash than debt.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 71.9 ועוד הלוואות בעלים 1.7, פחות מזומן 114.2. חובות על רכישת שחקנים לא נספרו. שלילי = יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "monaco": {
+   "2024-25": {
+    "revenue": {
+     "v": 116.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 4.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 81.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 22.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 8.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 61.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Capital gain on player transfers, before amortisation and agents' fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח הון מהעברות שחקנים, לפני הפחתת שחקנים ועמלות סוכנים."
+     }
+    },
+    "wages": {
+     "v": 109.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 62.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 216.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Payroll, amortisation of transfer fees, agents' fees and other expenses, before interest, exceptional items and tax. Our sum: for this club the DNCG prints amortisation and agents' fees under transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. שכר, הפחתת שחקנים, עמלות סוכנים והוצאות אחרות, לפני ריבית, סעיפים חריגים ומס. חיבור שלנו: אצל מועדון זה ה-DNCG רושם את הפחתת השחקנים והעמלות בסעיף ההעברות."
+     }
+    },
+    "net_result": {
+     "v": 3.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Includes 46.2 million of exceptional income, which the document does not explain.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. כולל 46.2 מיליון של הכנסה חריגה, שהמסמך לא מסביר."
+     }
+    },
+    "net_debt": {
+     "v": 95.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 158.0 plus shareholder loans (current accounts) 1.7, less cash 64.3. Money owed for players is not counted.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 158.0 ועוד הלוואות בעלים 1.7, פחות מזומן 64.3. חובות על רכישת שחקנים לא נספרו."
+     }
+    }
+   }
+  },
+  "nice": {
+   "2024-25": {
+    "revenue": {
+     "v": 93.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 6.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 24.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 47.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 14.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 48.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 89.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 42.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 174.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": -40.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 43.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 6.0 plus shareholder loans (current accounts) 100.1, less cash 62.2. Money owed for players is not counted.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 6.0 ועוד הלוואות בעלים 100.1, פחות מזומן 62.2. חובות על רכישת שחקנים לא נספרו."
+     }
+    }
+   }
+  },
+  "paris-fc": {
+   "2024-25": {
+    "revenue": {
+     "v": 12.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 0.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 3.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 5.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 3.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 2.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 31.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 1.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 47.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": -33.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division).",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": 18.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Our subtraction from the balance sheet: financial debts 2.0 plus shareholder loans (current accounts) 95.0, less cash 78.9. Money owed for players is not counted.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. חישוב שלנו מתוך המאזן: חובות פיננסיים 2.0 ועוד הלוואות בעלים 95.0, פחות מזומן 78.9. חובות על רכישת שחקנים לא נספרו."
+     }
+    }
+   }
+  },
+  "psg": {
+   "2024-25": {
+    "revenue": {
+     "v": 837.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs",
+      "f-psg-2425"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers. The club states the same total, 837 million.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים. המועדון מסר אותו סכום, 837 מיליון."
+     }
+    },
+    "matchday": {
+     "v": 78.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs",
+      "f-psg-2425"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts. The club itself states 175 million of matchday revenue, counted more widely.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים. המועדון עצמו מסר 175 מיליון הכנסות מימי משחק, בהגדרה רחבה יותר."
+     }
+    },
+    "broadcast": {
+     "v": 243.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 386.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs",
+      "f-psg-2425"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income. The club itself states 367 million of commercial revenue, counted differently.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות. המועדון עצמו מסר 367 מיליון הכנסות מסחריות, בהגדרה שונה."
+     }
+    },
+    "other": {
+     "v": 129.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 66.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 535.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 159.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 948.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": -40.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 274.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 26.4 plus shareholder loans (current accounts) 260.1, less cash 12.1. Money owed for players is not counted.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 26.4 ועוד הלוואות בעלים 260.1, פחות מזומן 12.1. חובות על רכישת שחקנים לא נספרו."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 802.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-psg-2526"
+     ],
+     "note": {
+      "en": "Stated by the club for the year ended 30 June 2026. The statement does not mention player sales. 1.9% more than the year before without the one-off CVC money.",
+      "he": "לפי הודעת המועדון לשנה שהסתיימה ב-30 ביוני 2026. ההודעה לא מזכירה מכירות שחקנים. 1.9% יותר מהשנה הקודמת בלי הכסף החד-פעמי מ-CVC."
+     }
+    },
+    "matchday": {
+     "v": 185.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-psg-2526"
+     ],
+     "note": {
+      "en": "Stated by the club for the year ended 30 June 2026. The club's own, wider count: compare with its 175 million for 2024-25, not with the DNCG's gate receipts.",
+      "he": "לפי הודעת המועדון לשנה שהסתיימה ב-30 ביוני 2026. ספירה רחבה של המועדון: יש להשוות ל-175 מיליון שמסר ל-2024-25, ולא להכנסות מכרטיסים של ה-DNCG."
+     }
+    },
+    "commercial": {
+     "v": 372.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-psg-2526"
+     ],
+     "note": {
+      "en": "Stated by the club for the year ended 30 June 2026. The club's own count, 3.7 million more than the year before; not the same as the DNCG's sponsors line.",
+      "he": "לפי הודעת המועדון לשנה שהסתיימה ב-30 ביוני 2026. ספירה של המועדון, 3.7 מיליון יותר מהשנה הקודמת; לא זהה לשורת החסויות של ה-DNCG."
+     }
+    },
+    "net_result": {
+     "v": null,
+     "kind": null,
+     "date": "2026-06-30",
+     "src": [
+      "f-psg-2526",
+      "f-psg-afp"
+     ],
+     "note": {
+      "en": "Stated by the club for the year ended 30 June 2026. The club says the result is better by 19.7 million (21.9%) without the one-off CVC money, but does not give the amount. AFP reports that it is still a loss.",
+      "he": "לפי הודעת המועדון לשנה שהסתיימה ב-30 ביוני 2026. המועדון מסר שהתוצאה השתפרה ב-19.7 מיליון (21.9%) בלי הכסף החד-פעמי מ-CVC, אבל לא מסר את הסכום. לפי AFP זה עדיין הפסד."
+     },
+     "status": "undisclosed"
+    }
+   }
+  },
+  "rennes": {
+   "2024-25": {
+    "revenue": {
+     "v": 93.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 9.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 21.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 18.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 43.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 118.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Capital gain on player transfers, before amortisation and agents' fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח הון מהעברות שחקנים, לפני הפחתת שחקנים ועמלות סוכנים."
+     }
+    },
+    "wages": {
+     "v": 116.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 61.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 229.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Payroll, amortisation of transfer fees, agents' fees and other expenses, before interest, exceptional items and tax. Our sum: for this club the DNCG prints amortisation and agents' fees under transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. שכר, הפחתת שחקנים, עמלות סוכנים והוצאות אחרות, לפני ריבית, סעיפים חריגים ומס. חיבור שלנו: אצל מועדון זה ה-DNCG רושם את הפחתת השחקנים והעמלות בסעיף ההעברות."
+     }
+    },
+    "net_result": {
+     "v": -27.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 152.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 4.2 plus shareholder loans (current accounts) 164.6, less cash 16.4. Money owed for players is not counted.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 4.2 ועוד הלוואות בעלים 164.6, פחות מזומן 16.4. חובות על רכישת שחקנים לא נספרו."
+     }
+    }
+   }
+  },
+  "strasbourg": {
+   "2024-25": {
+    "revenue": {
+     "v": 38.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 5.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 13.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 16.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 3.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 35.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 66.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 27.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 142.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": -78.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": -75.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 0.2 plus shareholder loans (current accounts) 2.2, less cash 77.8. Money owed for players is not counted. Negative = more cash than debt.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 0.2 ועוד הלוואות בעלים 2.2, פחות מזומן 77.8. חובות על רכישת שחקנים לא נספרו. שלילי = יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "toulouse": {
+   "2024-25": {
+    "revenue": {
+     "v": 36.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 8.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 12.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 8.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 6.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 34.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 32.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 10.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 67.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": 2.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 2.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Our subtraction from the balance sheet: financial debts 2.4 plus shareholder loans (current accounts) 5.0, less cash 4.7. Money owed for players is not counted.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. חישוב שלנו מתוך המאזן: חובות פיננסיים 2.4 ועוד הלוואות בעלים 5.0, פחות מזומן 4.7. חובות על רכישת שחקנים לא נספרו."
+     }
+    }
+   }
+  },
+  "troyes": {
+   "2024-25": {
+    "revenue": {
+     "v": 11.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Without player transfers.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. ללא העברות שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 0.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Gate receipts.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 4.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Broadcasting rights.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 3.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Sponsors and advertising only; merchandising is in other income.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. חסויות ופרסום בלבד; מכירת מוצרים נכללת בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 2.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Other income, merchandising included.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. הכנסות אחרות, כולל מכירת מוצרים."
+     }
+    },
+    "transfer_income": {
+     "v": 20.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Profit from player transfers, as the DNCG prints it. Amortisation and agents' fees are counted in costs.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. רווח מהעברות שחקנים, כפי שמופיע אצל ה-DNCG. הפחתת שחקנים ועמלות סוכנים נכללות בהוצאות."
+     }
+    },
+    "wages": {
+     "v": 22.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Total payroll of the club, not only the players.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. סך השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 7.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Amortisation of transfer fees.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. הפחתת דמי העברה של שחקנים."
+     }
+    },
+    "costs": {
+     "v": 43.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). All expenses, with amortisation of transfer fees and agents' fees, before interest, exceptional items and tax.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. כל ההוצאות, כולל הפחתת שחקנים ועמלות סוכנים, לפני ריבית, סעיפים חריגים ומס."
+     }
+    },
+    "net_result": {
+     "v": -11.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division).",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": -7.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-dncg-2425-clubs"
+     ],
+     "note": {
+      "en": "DNCG club accounts, year ended 30 June 2025. Ligue 2 season (second division). Our subtraction from the balance sheet: financial debts 0.2 plus shareholder loans (current accounts) 0.0, less cash 7.7. Money owed for players is not counted. Negative = more cash than debt.",
+      "he": "דוחות המועדונים של ה-DNCG, שנה שהסתיימה ב-30 ביוני 2025. עונה בליגה השנייה. חישוב שלנו מתוך המאזן: חובות פיננסיים 0.2 ועוד הלוואות בעלים 0.0, פחות מזומן 7.7. חובות על רכישת שחקנים לא נספרו. שלילי = יותר מזומן מחוב."
+     }
+    }
+   }
+  }
+ },
+ "league": {}
+}

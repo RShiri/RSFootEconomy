@@ -1,0 +1,579 @@
+[
+ {
+  "window": "2026-summer",
+  "player": "Ismael Saibari",
+  "v": 50,
+  "date": "2026-07-01",
+  "kind": "press",
+  "hi": 55,
+  "to": "bayern",
+  "src": [
+   {
+    "title": "Bayern Munich sign Morocco star Saibari in reported €50M transfer",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/news/3561144/bayern-munich-sign-morocco-star-saibari-in-reported-%E2%82%AC-50-m-transfer",
+    "date": "2026-07-01"
+   },
+   {
+    "title": "Bundesliga: alle Neuzugänge & Abgänge im Sommer 2026",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.de/news/fu-ball-bundesliga-bundesliga-alle-neuzugange-abgange-im-sommer-2026/SCidvab2/",
+    "date": "2026-09-01"
+   },
+   {
+    "title": "PSV verkoopt Saibari voor recordbedrag aan Bayern München",
+    "publisher": "NOS",
+    "url": "https://nos.nl/l/2618695",
+    "date": "2026-06-15"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €50m. Sources differ: €50m to €55m.",
+   "he": "לפי דיווחים: 50 מיליון אירו. המקורות חלוקים: 50 עד 55 מיליון אירו."
+  },
+  "other": "PSV Eindhoven"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Equi Fernández",
+  "v": 25,
+  "date": "2025-09-01",
+  "kind": "press",
+  "max": 30,
+  "to": "leverkusen",
+  "src": [
+   {
+    "title": "Leverkusen complete the transfer of Equi Fernández",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/official-leverkusen-complete-the-transfer-equi-fernandez",
+    "date": null
+   },
+   {
+    "title": "Bayer Leverkusen set to sign Argentine midfielder",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/bayer-leverkusen-set-sign-argentine-midfielder",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €25m. Up to €30m with bonuses. Kicker and Sky put the whole package just under €30m.",
+   "he": "לפי דיווחים: 25 מיליון אירו. עד 30 מיליון עם בונוסים. קיקר וסקיי העריכו את העסקה כולה במעט פחות מ-30 מיליון אירו."
+  },
+  "other": "Al-Qadsiah FC"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Karim Coulibaly",
+  "v": 20,
+  "date": "2026-08-31",
+  "kind": "press",
+  "max": 25,
+  "from": "bremen",
+  "src": [
+   {
+    "title": "Official: Werder Bremen complete lucrative Karim Coulibaly sale",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2026/karim-coulibaly-sale-official/",
+    "date": "2026-08-31"
+   },
+   {
+    "title": "Bundesliga: alle Neuzugänge & Abgänge im Sommer 2026",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.de/news/fu-ball-bundesliga-bundesliga-alle-neuzugange-abgange-im-sommer-2026/SCidvab2/",
+    "date": "2026-09-01"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €20m. Up to €25m with bonuses.",
+   "he": "לפי דיווחים: 20 מיליון אירו. עד 25 מיליון עם בונוסים."
+  },
+  "other": "RC Strasbourg Alsace"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Yuito Suzuki",
+  "v": 10,
+  "date": "2025-09-01",
+  "kind": "press",
+  "lo": 7,
+  "to": "freiburg",
+  "src": [
+   {
+    "title": "Sommer 2025: Die Transfer-Übersicht zur Bundesliga",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.de/news/sommer-2025-die-transfer-ubersicht-zur-bundesliga-wer-kommt-wer-geht/hzP78OKc/",
+    "date": "2025-09-01"
+   },
+   {
+    "title": "Freiburg confirm Suzuki signing",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/freiburg-confirm-suzuki-signing",
+    "date": "2025-05-28"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €10m. Sources differ: €7m to €10m. Kicker reported €7m to €8m when the move was announced.",
+   "he": "לפי דיווחים: 10 מיליון אירו. המקורות חלוקים: 7 עד 10 מיליון אירו. קיקר דיווח על 7 עד 8 מיליון אירו כשהמעבר הוכרז."
+  },
+  "other": "Bröndby IF"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Phillip Tietz",
+  "v": 4,
+  "date": "2026-02-03",
+  "kind": "press",
+  "from": "augsburg",
+  "to": "mainz",
+  "src": [
+   {
+    "title": "Bundesliga: Winter-Transfers am Deadline Day in der Übersicht",
+    "publisher": "t-online",
+    "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101111582/bundesliga-winter-transfers-am-deadline-day-in-der-uebersicht.html",
+    "date": "2026-02-03"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4m. One source.",
+   "he": "לפי דיווחים: 4 מיליון אירו. מקור אחד."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Sander Tangvik",
+  "v": 2.6,
+  "date": "2026-02-03",
+  "kind": "press",
+  "to": "hamburg",
+  "src": [
+   {
+    "title": "Bundesliga: Winter-Transfers am Deadline Day in der Übersicht",
+    "publisher": "t-online",
+    "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101111582/bundesliga-winter-transfers-am-deadline-day-in-der-uebersicht.html",
+    "date": "2026-02-03"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2.6m. One source.",
+   "he": "לפי דיווחים: 2.6 מיליון אירו. מקור אחד."
+  },
+  "other": "Rosenborg BK"
+ },
+ {
+  "window": "2026-winter",
+  "player": "David Mokwa",
+  "v": 1.5,
+  "date": "2026-02-03",
+  "kind": "press",
+  "from": "hoffenheim",
+  "to": "elversberg",
+  "src": [
+   {
+    "title": "Bundesliga: Winter-Transfers am Deadline Day in der Übersicht",
+    "publisher": "t-online",
+    "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101111582/bundesliga-winter-transfers-am-deadline-day-in-der-uebersicht.html",
+    "date": "2026-02-03"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1.5m. One source.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו. מקור אחד."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Ludovic Ajorque",
+  "v": 2,
+  "date": "2025-07-01",
+  "kind": "press",
+  "max": 3,
+  "from": "mainz",
+  "src": [
+   {
+    "title": "Confirmed: Mainz finalize lucrative sale of Ajorque",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/confirmed-mainz-finalize-lucrative-sale-ajorque",
+    "date": null
+   },
+   {
+    "title": "Sommer 2025: Die Transfer-Übersicht zur Bundesliga",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.de/news/sommer-2025-die-transfer-ubersicht-zur-bundesliga-wer-kommt-wer-geht/hzP78OKc/",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2m. Up to €3m with bonuses. The price of the permanent move after an earlier loan.",
+   "he": "לפי דיווחים: 2 מיליון אירו. עד 3 מיליון עם בונוסים. מחיר הרכישה לאחר השאלה קודמת."
+  },
+  "other": "Stade Brestois 29"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Ludovit Reis",
+  "v": 6,
+  "date": "2025-09-01",
+  "kind": "press",
+  "hi": 8,
+  "from": "hamburg",
+  "src": [
+   {
+    "title": "Sommer 2025: Die Transfer-Übersicht zur Bundesliga",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.de/news/sommer-2025-die-transfer-ubersicht-zur-bundesliga-wer-kommt-wer-geht/hzP78OKc/",
+    "date": "2025-09-01"
+   },
+   {
+    "title": "Ludovit Reis vor Wechsel: HSV sichert sich Top-Konditionen",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/ludovit-reis_24555/reis-vor-wechsel-hsv-sichert-sich-top-konditionen-379697/",
+    "date": "2025-06-18"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €6m. Sources differ: €6m to €8m. Bild reported about €7m, up to €8m with bonuses.",
+   "he": "לפי דיווחים: 6 מיליון אירו. המקורות חלוקים: 6 עד 8 מיליון אירו. בילד דיווח על כ-7 מיליון אירו, ועד 8 מיליון עם בונוסים."
+  },
+  "other": "Club Brugge KV"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Noël Aséko Nkili",
+  "v": 2.5,
+  "date": "2026-03-18",
+  "kind": "press",
+  "to": "bayern",
+  "src": [
+   {
+    "title": "Bayern Munich and the Noel Aseko buy-back option",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/lists/bayern-munich-buy-back-option-noel-aseko-hannover/bltba6c462f7d1b2c55",
+    "date": "2026-03-18"
+   },
+   {
+    "title": "Noel Aseko: Leih-Rückkehr zum FC Bayern fix",
+    "publisher": "90min",
+    "url": "https://www.90min.de/noel-aseko-leihruckkehr-fc-bayern-fix",
+    "date": "2026-03-18"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2.5m. Bayern's buy-back price. Hannover first paid Bayern €1m to use its own option.",
+   "he": "לפי דיווחים: 2.5 מיליון אירו. מחיר הרכישה חזרה של באיירן. הנובר שילמה לפני כן לבאיירן מיליון אירו על מימוש האופציה שלה."
+  },
+  "other": "Hannover 96"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Yan Couto",
+  "v": 2,
+  "date": "2026-08-06",
+  "kind": "press",
+  "loan": true,
+  "from": "dortmund",
+  "src": [
+   {
+    "title": "Official: Borussia Dortmund loan Yan Couto to Como",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2026/yan-couto-como-official/",
+    "date": "2026-08-06"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €2m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 2 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "other": "Como 1907"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Bilal El Khannouss",
+  "v": 3.5,
+  "date": "2025-10-08",
+  "kind": "press",
+  "loan": true,
+  "to": "stuttgart",
+  "src": [
+   {
+    "title": "Bleibt El Khannouss Stuttgart erhalten? Klare Tendenz erkennbar",
+    "publisher": "90min",
+    "url": "https://www.90min.de/bleibt-el-khannouss-stuttgart-erhalten-klare-tendenz-erkennbar",
+    "date": "2025-10-08"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €3.5m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 3.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "other": "Leicester City"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Samuel Essende",
+  "v": 4.75,
+  "date": "2026-02-16",
+  "kind": "press",
+  "from": "augsburg",
+  "src": [
+   {
+    "title": "Augsburg's Essende destined for BSC Young Boys switch",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/augsburg-essende-destined-for-bsc-young-boys-switch",
+    "date": "2026-02-16"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4.75m. With bonuses included; the fixed part is not known. One source.",
+   "he": "לפי דיווחים: 4.75 מיליון אירו. כולל בונוסים; החלק הקבוע לא ידוע. מקור אחד."
+  },
+  "other": "BSC Young Boys"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Warmed Omari",
+  "v": 2.2,
+  "date": "2026-02-03",
+  "kind": "press",
+  "to": "hamburg",
+  "src": [
+   {
+    "title": "HSV bindet Leihspieler Warmed Omari langfristig",
+    "publisher": "90min",
+    "url": "https://www.90min.de/hsv-bindet-leihspieler-warmed-omari-langfristig",
+    "date": "2026-02-03"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2.2m. The price of the permanent move after an earlier loan. One source.",
+   "he": "לפי דיווחים: 2.2 מיליון אירו. מחיר הרכישה לאחר השאלה קודמת. מקור אחד."
+  },
+  "other": "Stade Rennais FC"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Philip Otele",
+  "v": 1,
+  "date": "2026-02-02",
+  "kind": "press",
+  "loan": true,
+  "to": "hamburg",
+  "src": [
+   {
+    "title": "Offiziell: HSV verpflichtet neuen Flügelflitzer",
+    "publisher": "90min",
+    "url": "https://www.90min.de/offiziell-hsv-verpflichtet-neuen-flugelflitzer-satter-preis-im-gesprach",
+    "date": "2026-02-02"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "other": "FC Basel 1893"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Arthur Chaves",
+  "v": 1,
+  "date": "2026-09-01",
+  "kind": "press",
+  "loan": true,
+  "from": "hoffenheim",
+  "src": [
+   {
+    "title": "Veja quanto o Botafogo pagará ao Hoffenheim pelo zagueiro Arthur Chaves",
+    "publisher": "Diário do Rio",
+    "url": "https://diariodorio.com/esporte/botafogo/2026/09/01/veja-quanto-o-botafogo-pagara-ao-hoffenheim-pelo-zagueiro-arthur-chaves.html",
+    "date": "2026-09-01"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "other": "Botafogo de Futebol e Regatas"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Tim Drexler",
+  "v": 2,
+  "date": "2026-01-31",
+  "kind": "press",
+  "from": "hoffenheim",
+  "src": [
+   {
+    "title": "Hoffenheim's Tim Drexler on the cusp of Salzburg transfer",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/hoffenheim-tim-drexler-the-cusp-salzburg-transfer",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2m. With bonuses included; the fixed part is not known. One source.",
+   "he": "לפי דיווחים: 2 מיליון אירו. כולל בונוסים; החלק הקבוע לא ידוע. מקור אחד."
+  },
+  "other": "Red Bull Salzburg"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Uchenna Ogundu",
+  "v": 4.5,
+  "date": "2026-02-02",
+  "kind": "press",
+  "to": "augsburg",
+  "src": [
+   {
+    "title": "Augsburg complete signing of Nigerian forward",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/augsburg-complete-signing-nigerian-forward",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €4.5m. One source.",
+   "he": "לפי דיווחים: 4.5 מיליון אירו. מקור אחד."
+  },
+  "other": "Alanyaspor"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Yannick Eduardo",
+  "v": 2,
+  "date": "2026-02-02",
+  "kind": "press",
+  "to": "hoffenheim",
+  "src": [
+   {
+    "title": "Dordrecht verkoopt Yannick Eduardo voor twee miljoen",
+    "publisher": "VoetbalPrimeur",
+    "url": "https://www.voetbalprimeur.nl/nieuws/1738075/dordrecht-verkoopt-yannick-eduardo-voor-twee-miljoen.html",
+    "date": "2026-02-02"
+   },
+   {
+    "title": "Official: Hoffenheim complete signing of Leipzig youngster",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/official-hoffenheim-complete-signing-leipzig-youngster",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €2m.",
+   "he": "לפי דיווחים: 2 מיליון אירו."
+  },
+  "other": "FC Dordrecht"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Cole Campbell",
+  "v": 1.5,
+  "date": "2026-01-04",
+  "kind": "press",
+  "loan": true,
+  "from": "dortmund",
+  "to": "hoffenheim",
+  "src": [
+   {
+    "title": "Nächster BVB-Profi verlässt den Verein",
+    "publisher": "Sport1",
+    "url": "https://www.sport1.de/news/transfermarkt/2026/01/bvb-talent-wechselt-nach-hoffenheim",
+    "date": "2026-01-04"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Otto Ruoppi",
+  "v": 1.3,
+  "date": "2026-02-01",
+  "kind": "press",
+  "to": "mainz",
+  "src": [
+   {
+    "title": "KuPSille miljoonapotti: Otto Ruoppi siirtymässä Saksaan",
+    "publisher": "Yle",
+    "url": "https://yle.fi/a/74-20207706",
+    "date": "2026-02-01"
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €1.3m. One source.",
+   "he": "לפי דיווחים: 1.3 מיליון אירו. מקור אחד."
+  },
+  "other": "Kuopion Palloseura"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Elye Wahi",
+  "v": 1.5,
+  "date": "2026-08-24",
+  "kind": "press",
+  "loan": true,
+  "from": "frankfurt",
+  "src": [
+   {
+    "title": "Nice re-sign Ivorian forward Wahi on loan",
+    "publisher": "SuperSport (AFP)",
+    "url": "https://supersport.com/football/news/530797e6-96a6-4c2c-bd2f-40b8e4774bba/nice-re-sign-ivorian-forward-wahi-on-loan",
+    "date": "2026-08-24"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m. A later purchase price is not included. This is the second loan to Nice, August 2026. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. זו ההשאלה השנייה לניס, אוגוסט 2026. מקור אחד."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Suleman Sani",
+  "v": 5,
+  "date": "2026-09-09",
+  "kind": "press",
+  "max": 8,
+  "from": "leipzig",
+  "src": [
+   {
+    "title": "Breakdown of Sani Suleman's ₦12.7bn move from Leipzig to Al-Qadsiah",
+    "publisher": "Afrik-Foot",
+    "url": "https://www.afrik-foot.com/en-ng/breakdown-sani-suleman-leipzig-al-qadsiah",
+    "date": "2026-09-09"
+   },
+   {
+    "title": "Leipzig confirm winger's move to Saudi Arabia",
+    "publisher": "Bulinews",
+    "url": "https://bulinews.com/leipzig-confirm-winger-move-saudi-arabia",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported fee: €5m. Up to €8m with bonuses.",
+   "he": "לפי דיווחים: 5 מיליון אירו. עד 8 מיליון עם בונוסים."
+  },
+  "other": "Al-Qadsiah FC"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Elye Wahi",
+  "v": 1.5,
+  "date": "2026-01-01",
+  "kind": "press",
+  "loan": true,
+  "from": "frankfurt",
+  "src": [
+   {
+    "title": "Elye Wahi wechselt von Eintracht Frankfurt zu OGC Nizza",
+    "publisher": "Sky Sport",
+    "url": "https://sport.sky.de/fussball/artikel/elye-wahi-wechselt-von-eintracht-frankfurt-zu-ogc-nizza/13489451/33896",
+    "date": "2026-01-01"
+   }
+  ],
+  "note": {
+   "en": "Reported loan fee: €1.5m. A later purchase price is not included. One source.",
+   "he": "דמי השאלה לפי דיווחים: 1.5 מיליון אירו. מחיר רכישה בהמשך לא כלול. מקור אחד."
+  },
+  "other": "OGC Nice"
+ }
+]

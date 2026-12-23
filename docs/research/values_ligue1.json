@@ -1,0 +1,130 @@
+{
+ "sales": 10600,
+ "test": {
+  "big five leagues, value 1m+": {
+   "ours": {
+    "n": 576,
+    "median_error": 0.318,
+    "within_30": 0.481,
+    "bias": -0.013,
+    "rmse_log": 0.6
+   },
+   "raw valuation": {
+    "n": 576,
+    "median_error": 0.3,
+    "within_30": 0.498,
+    "bias": 0.0,
+    "rmse_log": 0.668
+   },
+   "range_holds": 0.832,
+   "range_width_times": 4.37
+  },
+  "Ligue 1 sellers": {
+   "ours": {
+    "n": 115,
+    "median_error": 0.373,
+    "within_30": 0.4,
+    "bias": -0.008,
+    "rmse_log": 0.581
+   },
+   "raw valuation": {
+    "n": 115,
+    "median_error": 0.389,
+    "within_30": 0.417,
+    "bias": 0.067,
+    "rmse_log": 0.716
+   },
+   "range_holds": 0.861,
+   "range_width_times": 4.65
+  },
+  "value 40m+": {
+   "ours": {
+    "n": 36,
+    "median_error": 0.161,
+    "within_30": 0.75,
+    "bias": -0.023,
+    "rmse_log": 0.429
+   },
+   "raw valuation": {
+    "n": 36,
+    "median_error": 0.201,
+    "within_30": 0.75,
+    "bias": -0.102,
+    "rmse_log": 0.438
+   },
+   "range_holds": 0.917,
+   "range_width_times": 3.38
+  }
+ },
+ "sources": {
+  "reference": {
+   "n": 355,
+   "error_log": 0.51
+  },
+  "ci": {
+   "n": 9,
+   "median_gap": 0.187,
+   "error_log": 0.3
+  },
+  "fb": {
+   "n": 3,
+   "not_used": true
+  }
+ },
+ "players": {
+  "squad": 447,
+  "valued": 331,
+  "elsewhere": 24,
+  "two_or_more_sources": 8,
+  "namesakes_dropped": 0,
+  "no_value_500min": [
+   "Louis Mafouta",
+   "Josh Maja",
+   "Cristian Casseres",
+   "Antoine Mille",
+   "Aboubakar Nagida",
+   "Mamadou Kone",
+   "Mouhamed Diop",
+   "Lucas Calodat",
+   "Flavio Nazinho",
+   "Anis Ouzenadji",
+   "Kaito Mizuta",
+   "Lucas Maronnier",
+   "Sion Oppong",
+   "Renaud Ripart",
+   "Diogo Sousa",
+   "Jacobo Ortega",
+   "Vincent Sasso",
+   "Christ Tape",
+   "Michael Cuisance",
+   "Ismail Diallo",
+   "Antoine Rabillard",
+   "Jean Vercruysse",
+   "Dame Gueye",
+   "Jeremy Le Douaron",
+   "Lucas Bretelle",
+   "Lucas Buades",
+   "Mamadou Diop",
+   "Joseph Kalulu",
+   "Rayan Bamba",
+   "Mousa Al Tamari",
+   "Christ Makosso",
+   "Hillel Konate",
+   "Adrien Monfray",
+   "Merwan Ifnaoui",
+   "Nicolas Kocik",
+   "Djibril Ouziad",
+   "Samuel Yohou",
+   "Pape Diop",
+   "Yacine Titraoui",
+   "Elias Jelert",
+   "Maxima Goffi",
+   "Harold Voyer",
+   "Alexandre Lauray",
+   "Abner Vinicius",
+   "Xavier Mandza",
+   "Paul Nardi",
+   "Noa Boisse"
+  ]
+ }
+}

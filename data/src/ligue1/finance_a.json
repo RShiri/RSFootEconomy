@@ -1,0 +1,1339 @@
+{
+ "sources": {
+  "f-lfp-dncg25": {
+   "title": "DNCG: Individual club accounts, 2024/2025 season",
+   "publisher": "LFP / DNCG",
+   "url": "https://www.lfp.fr/assets/INDIVIDUAL_CLUBS_ACCOUNTS_2024_2025_8d1809bbad.pdf",
+   "date": "2025-06-30",
+   "kind": "official"
+  },
+  "f-lyo-ar26": {
+   "title": "Annual results for the 2025/2026 fiscal year",
+   "publisher": "Olympique Lyonnais Groupe",
+   "url": "https://www.webdisclosure.com/press-release/annual-results-for-the-20252026-fiscal-year-I9ib6Fab4Zt",
+   "date": "2026-10-21",
+   "kind": "official"
+  },
+  "f-len-dm26": {
+   "title": "RC Lens : 96 M€ de plus-values, le Racing reste bénéficiaire",
+   "publisher": "Daily Mercato",
+   "url": "https://www.dailymercato.com/news/mercato-rc-lens-comptes-plus-values-96-millions-benefice",
+   "date": "2026-12-16",
+   "kind": "press"
+  },
+  "f-lem-l126": {
+   "title": "Promoted pair Troyes and Le Mans prepare for the Ligue 1 challenge",
+   "publisher": "Ligue 1",
+   "url": "https://ligue1.com/en/articles/l1_article_5560-",
+   "date": "2026-07-24",
+   "kind": "press"
+  },
+  "f-lor-mf26": {
+   "title": "FC Lorient : Trois dossiers prioritaires pour le mercato",
+   "publisher": "Morning Foot",
+   "url": "https://morning-foot.com/?p=11106",
+   "date": "2026-09-17",
+   "kind": "press"
+  }
+ },
+ "clubs": {
+  "angers": {
+   "2024-25": {
+    "revenue": {
+     "v": 20.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 4.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 9.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights.",
+      "he": "דוחות ה-DNCG: זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 4.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 3.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 12.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים."
+     }
+    },
+    "wages": {
+     "v": 27.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 1.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 42.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות."
+     }
+    },
+    "net_result": {
+     "v": -5.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 3.9,
+     "lo": 3.9,
+     "hi": 3.9,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "auxerre": {
+   "2024-25": {
+    "revenue": {
+     "v": 39.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 3.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 9.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights.",
+      "he": "דוחות ה-DNCG: זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 20.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 6.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 4.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים."
+     }
+    },
+    "wages": {
+     "v": 38.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 3.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 60.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות."
+     }
+    },
+    "net_result": {
+     "v": -16.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": -12.4,
+     "lo": -12.4,
+     "hi": -12.4,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "brest": {
+   "2024-25": {
+    "revenue": {
+     "v": 94.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 11.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 61.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights.",
+      "he": "דוחות ה-DNCG: זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 14.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 7.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 0.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים."
+     }
+    },
+    "wages": {
+     "v": 44.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 8.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 89.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות."
+     }
+    },
+    "net_result": {
+     "v": 6.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": -1.7,
+     "lo": -1.7,
+     "hi": -1.7,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "le-havre": {
+   "2024-25": {
+    "revenue": {
+     "v": 32.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 4.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 10.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights.",
+      "he": "דוחות ה-DNCG: זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 7.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 9.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 10.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים."
+     }
+    },
+    "wages": {
+     "v": 30.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 1.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 52.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות."
+     }
+    },
+    "net_result": {
+     "v": -9.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 22.3,
+     "lo": 22.3,
+     "hi": 22.3,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "le-mans": {
+   "2026-27": {
+    "budget_income": {
+     "v": 25.0,
+     "kind": "press",
+     "date": "2026-07-24",
+     "src": [
+      "f-lem-l126"
+     ],
+     "note": {
+      "en": "Expected budget, about 25m, from the league's website. Not stated by the club. A budget is a plan, not income received.",
+      "he": "תקציב צפוי, כ-25 מיליון, לפי אתר הליגה. המועדון לא פרסם מספר. תקציב הוא תוכנית, לא הכנסה בפועל."
+     }
+    }
+   }
+  },
+  "lens": {
+   "2024-25": {
+    "revenue": {
+     "v": 68.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 16.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 15.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights.",
+      "he": "דוחות ה-DNCG: זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 21.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 14.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 61.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים."
+     }
+    },
+    "wages": {
+     "v": 59.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 18.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 125.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות."
+     }
+    },
+    "net_result": {
+     "v": 4.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס."
+     }
+    },
+    "net_debt": {
+     "v": 26.7,
+     "lo": 26.7,
+     "hi": 26.7,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 71.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-len-dm26"
+     ],
+     "note": {
+      "en": "Consolidated accounts filed by the club, as reported by the press. Without player sales. On this basis 2024-25 was 65.5m; the DNCG figure (68.8m) covers more income.",
+      "he": "דוחות מאוחדים שהגיש המועדון, כפי שדווחו בעיתונות. בלי מכירת שחקנים. לפי אותו בסיס, 2024-25 הייתה 65.5 מיליון; הנתון של ה-DNCG (68.8 מיליון) רחב יותר."
+     }
+    },
+    "transfer_income": {
+     "v": 96.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-len-dm26"
+     ],
+     "note": {
+      "en": "Consolidated accounts filed by the club, as reported by the press. Gain on assets sold, mainly players.",
+      "he": "דוחות מאוחדים שהגיש המועדון, כפי שדווחו בעיתונות. רווח ממכירת נכסים, בעיקר שחקנים."
+     }
+    },
+    "wages": {
+     "v": 73.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-len-dm26"
+     ],
+     "note": {
+      "en": "Consolidated accounts filed by the club, as reported by the press. Staff costs of the whole club. On this basis 2024-25 was 64.9m.",
+      "he": "דוחות מאוחדים שהגיש המועדון, כפי שדווחו בעיתונות. עלות השכר של כל המועדון. לפי אותו בסיס, 2024-25 הייתה 64.9 מיליון."
+     }
+    },
+    "net_result": {
+     "v": 4.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-len-dm26"
+     ],
+     "note": {
+      "en": "Consolidated accounts filed by the club, as reported by the press. On this basis 2024-25 was 4.0m.",
+      "he": "דוחות מאוחדים שהגיש המועדון, כפי שדווחו בעיתונות. לפי אותו בסיס, 2024-25 הייתה 4.0 מיליון."
+     }
+    }
+   }
+  },
+  "lille": {
+   "2024-25": {
+    "revenue": {
+     "v": 191.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים."
+     }
+    },
+    "matchday": {
+     "v": 28.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 101.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights.",
+      "he": "דוחות ה-DNCG: זכויות שידור."
+     }
+    },
+    "commercial": {
+     "v": 24.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות."
+     }
+    },
+    "other": {
+     "v": 37.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 72.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים."
+     }
+    },
+    "wages": {
+     "v": 89.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 25.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 173.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות."
+     }
+    },
+    "net_result": {
+     "v": 81.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax. Tax and staff profit share took 19.4m.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס. מס וחלוקת רווחים לעובדים לקחו 19.4 מיליון."
+     }
+    },
+    "net_debt": {
+     "v": -81.0,
+     "lo": -81.0,
+     "hi": -81.0,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב."
+     }
+    }
+   }
+  },
+  "lorient": {
+   "2024-25": {
+    "revenue": {
+     "v": 17.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Accounts published by the DNCG, the French league's financial regulator. Without player sales. The club played in Ligue 2.",
+      "he": "הדוחות שפרסם ה-DNCG, גוף הבקרה הפיננסית של הליגה הצרפתית. בלי מכירת שחקנים. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "matchday": {
+     "v": 2.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: gate receipts. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: הכנסות מכרטיסים. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "broadcast": {
+     "v": 7.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: broadcasting rights. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: זכויות שידור. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "commercial": {
+     "v": 4.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: sponsors and advertising only. Shop sales are under other income. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: חסויות ופרסום בלבד. מכירות החנות נכללות בהכנסות אחרות. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "other": {
+     "v": 2.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: other income, without player sales. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: הכנסות אחרות, בלי מכירת שחקנים. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "transfer_income": {
+     "v": 40.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: profit (loss) from transfers. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: הרווח (או ההפסד) מהעברות שחקנים. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "wages": {
+     "v": 26.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: total payroll of the club, not only the players. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: כלל עלות השכר במועדון, לא רק השחקנים. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "amortisation": {
+     "v": 15.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: amortisation of transfer fees. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: הפחתת דמי ההעברה של השחקנים. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "costs": {
+     "v": 56.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: all operating costs outside transfers, with amortisation. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: כל הוצאות הפעילות מחוץ להעברות, כולל הפחתות. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "net_result": {
+     "v": 1.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "DNCG accounts: net result after tax. The club played in Ligue 2.",
+      "he": "דוחות ה-DNCG: התוצאה הנקייה אחרי מס. המועדון שיחק בליגה השנייה."
+     }
+    },
+    "net_debt": {
+     "v": 4.8,
+     "lo": 4.8,
+     "hi": 4.8,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Our calculation from the DNCG balance sheet: financial debts minus cash. Shareholder loans and transfer debts are not included. Below zero means more cash than debt. The club played in Ligue 2.",
+      "he": "חישוב שלנו מהמאזן שפרסם ה-DNCG: חובות פיננסיים פחות מזומנים. בלי הלוואות בעלים ובלי חובות על העברות. מספר שלילי: יש יותר מזומן מחוב. המועדון שיחק בליגה השנייה."
+     }
+    }
+   },
+   "2026-27": {
+    "budget_income": {
+     "v": 60.0,
+     "kind": "press",
+     "date": "2026-09-17",
+     "src": [
+      "f-lor-mf26"
+     ],
+     "note": {
+      "en": "Budget reported by the press, not stated by the club. It may count player sales.",
+      "he": "תקציב לפי העיתונות, לא לפי הודעת המועדון. ייתכן שהוא כולל מכירת שחקנים."
+     }
+    }
+   }
+  },
+  "lyon": {
+   "2024-25": {
+    "revenue": {
+     "v": 162.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26",
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Without player sales. The group's own total (222.3m; 273.7m in 2024-25) includes them. The DNCG gives 159.0m for the club company alone.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. בלי מכירת שחקנים. הסכום הכולל של הקבוצה (222.3 מיליון; 273.7 ב-2024-25) כולל אותן. ה-DNCG מציג 159.0 מיליון לחברת המועדון לבדה."
+     }
+    },
+    "matchday": {
+     "v": 42.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Ticketing.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. כרטיסים."
+     }
+    },
+    "broadcast": {
+     "v": 45.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Media and marketing rights.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. זכויות שידור ושיווק."
+     }
+    },
+    "commercial": {
+     "v": 30.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Partnerships and advertising only.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. חסויות ופרסום בלבד."
+     }
+    },
+    "other": {
+     "v": 43.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Sum of two printed lines: brand-related income and events.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. סכום של שתי שורות בדוח: הכנסות מהמותג ואירועים."
+     }
+    },
+    "transfer_income": {
+     "v": 71.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26",
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Gains on sales of player registrations. The DNCG gives 82.2m for the club company alone.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. רווח ממכירת שחקנים. ה-DNCG מציג 82.2 מיליון לחברת המועדון לבדה."
+     }
+    },
+    "wages": {
+     "v": 177.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26",
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Personnel costs of the whole group. The DNCG gives 155.1m for the club company alone.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. עלות השכר של כל הקבוצה. ה-DNCG מציג 155.1 מיליון לחברת המועדון לבדה."
+     }
+    },
+    "amortisation": {
+     "v": 70.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26",
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Amortisation of player contracts. The DNCG gives 65.6m for the club company alone.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. הפחתת חוזי השחקנים. ה-DNCG מציג 65.6 מיליון לחברת המועדון לבדה."
+     }
+    },
+    "net_result": {
+     "v": -201.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26",
+      "f-lfp-dncg25"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Before minority interests. The DNCG gives -208.6m for the club company alone.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. לפני חלק המיעוט. ה-DNCG מציג הפסד של 208.6 מיליון לחברת המועדון לבדה."
+     }
+    },
+    "net_debt": {
+     "v": 576.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. The group's own definition: it includes transfer money owed and due.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. לפי הגדרת הקבוצה: כולל חובות וזכויות על העברות."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 143.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Without player sales. The group's own total (222.3m; 273.7m in 2024-25) includes them. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. בלי מכירת שחקנים. הסכום הכולל של הקבוצה (222.3 מיליון; 273.7 ב-2024-25) כולל אותן. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "matchday": {
+     "v": 45.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Ticketing. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. כרטיסים. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "broadcast": {
+     "v": 38.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Media and marketing rights. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. זכויות שידור ושיווק. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "commercial": {
+     "v": 28.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Partnerships and advertising only. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. חסויות ופרסום בלבד. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "other": {
+     "v": 31.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Sum of two printed lines: brand-related income and events. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. סכום של שתי שורות בדוח: הכנסות מהמותג ואירועים. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "transfer_income": {
+     "v": 50.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Gains on sales of player registrations. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. רווח ממכירת שחקנים. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "wages": {
+     "v": 114.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Personnel costs of the whole group. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. עלות השכר של כל הקבוצה. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "amortisation": {
+     "v": 47.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Amortisation of player contracts. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. הפחתת חוזי השחקנים. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "net_result": {
+     "v": -87.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. Before minority interests. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. לפני חלק המיעוט. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    },
+    "net_debt": {
+     "v": 442.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-lyo-ar26"
+     ],
+     "note": {
+      "en": "Consolidated accounts of the listed group that owns the club. The group's own definition: it includes transfer money owed and due. The audit was still being completed at publication.",
+      "he": "דוחות מאוחדים של הקבוצה הבורסאית שמחזיקה במועדון. לפי הגדרת הקבוצה: כולל חובות וזכויות על העברות. הביקורת עוד לא הושלמה בעת הפרסום."
+     }
+    }
+   }
+  }
+ },
+ "league": {}
+}

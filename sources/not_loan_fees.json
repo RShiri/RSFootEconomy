@@ -1,0 +1,1480 @@
+[
+{
+"season": "2020-21",
+"player": "Alexis Saelemaekers",
+"clubs": [
+"milan"
+],
+"is": "option"
+},
+{
+"season": "2020-21",
+"player": "Álvaro Morata",
+"clubs": [
+"atletico"
+],
+"is": "option"
+},
+{
+"season": "2021-22",
+"player": "Fikayo Tomori",
+"clubs": [
+"chelsea",
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2021-22",
+"player": "Matteo Politano",
+"clubs": [
+"napoli"
+],
+"is": "bought"
+},
+{
+"season": "2021-22",
+"player": "Miralem Pjanić",
+"clubs": [
+"barcelona"
+],
+"is": "option"
+},
+{
+"season": "2021-22",
+"player": "Sandro Tonali",
+"clubs": [
+"milan"
+],
+"is": "option"
+},
+{
+"season": "2021-22",
+"player": "Weston McKennie",
+"clubs": [
+"schalke",
+"juventus"
+],
+"is": "bought"
+},
+{
+"season": "2021-22",
+"player": "Álvaro Morata",
+"clubs": [
+"atletico",
+"juventus"
+],
+"is": "option"
+},
+{
+"season": "2022-23",
+"player": "Alessandro Florenzi",
+"clubs": [
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Andrea Colpani",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Davide Bettella",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Federico Chiesa",
+"clubs": [
+"juventus"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Jens Petter Hauge",
+"clubs": [
+"frankfurt",
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Junior Messias",
+"clubs": [
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Kristjan Asllani",
+"clubs": [
+"inter"
+],
+"is": "option"
+},
+{
+"season": "2022-23",
+"player": "Leonardo Mancuso",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Léo Duarte",
+"clubs": [
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Mattia Valoti",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2022-23",
+"player": "Michele Di Gregorio",
+"clubs": [
+"monza"
+],
+"is": "option"
+},
+{
+"season": "2022-23",
+"player": "Pedro Pereira",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Alessio Cragno",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Andrea Petagna",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Arkadiusz Milik",
+"clubs": [
+"marseille",
+"juventus"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Brandon Soppy",
+"clubs": [
+"atalanta",
+"torino"
+],
+"is": "option"
+},
+{
+"season": "2023-24",
+"player": "Carlos Augusto",
+"clubs": [
+"inter",
+"monza"
+],
+"is": "option"
+},
+{
+"season": "2023-24",
+"player": "Filippo Ranocchia",
+"clubs": [
+"juventus"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Francesco Acerbi",
+"clubs": [
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Gianluca Caprari",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Gonzalo Escalante",
+"clubs": [
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Luca Pellegrini",
+"clubs": [
+"juventus",
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2023-24",
+"player": "Manuel Locatelli",
+"clubs": [
+"juventus"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Marko Arnautović",
+"clubs": [
+"inter"
+],
+"is": "option"
+},
+{
+"season": "2023-24",
+"player": "Matteo Cancellieri",
+"clubs": [
+"lazio",
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Matteo Pessina",
+"clubs": [
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Moise Kean",
+"clubs": [
+"everton",
+"juventus"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Nicolò Rovella",
+"clubs": [
+"juventus",
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2023-24",
+"player": "Pablo Marí",
+"clubs": [
+"arsenal",
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2023-24",
+"player": "Remo Freuler",
+"clubs": [
+"forest",
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2023-24",
+"player": "Roberto Piccoli",
+"clubs": [
+"atalanta"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Abdelhamid Sabiri",
+"clubs": [
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Adam Masina",
+"clubs": [
+"torino",
+"udinese"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Alessandro Zanoli",
+"clubs": [
+"napoli",
+"genoa"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Amar Dedić",
+"clubs": [
+"marseille"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Angeliño",
+"clubs": [
+"leipzig",
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Antonín Barák",
+"clubs": [
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Arijon Ibrahimović",
+"clubs": [
+"bayern",
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Arthur Atta",
+"clubs": [
+"udinese"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Ben Lhassine Kone",
+"clubs": [
+"torino",
+"como"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Borna Sosa",
+"clubs": [
+"torino"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Boulaye Dia",
+"clubs": [
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Carlos Augusto",
+"clubs": [
+"inter",
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Charles De Ketelaere",
+"clubs": [
+"atalanta",
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Christos Papadopoulos",
+"clubs": [
+"genoa"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Daniel Maldini",
+"clubs": [
+"milan",
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Danilo Cataldi",
+"clubs": [
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Davide Frattesi",
+"clubs": [
+"inter"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Duván Zapata",
+"clubs": [
+"atalanta",
+"torino"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Ebrima Colley",
+"clubs": [
+"atalanta"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "El Bilal Touré",
+"clubs": [
+"stuttgart",
+"atalanta"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Eljif Elmas",
+"clubs": [
+"leipzig",
+"torino"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Emil Bohinen",
+"clubs": [
+"genoa"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Filipe Bordon",
+"clubs": [
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Florinel Coman",
+"clubs": [
+"cagliari"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Francesco Cassata",
+"clubs": [
+"genoa"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Gabriel Strefezza",
+"clubs": [
+"como"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Gennaro Tutino",
+"clubs": [
+"parma"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Gianluca Gaetano",
+"clubs": [
+"cagliari"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Gino Infantino",
+"clubs": [
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Giorgio Altare",
+"clubs": [
+"venezia"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Giorgos Kyriakopoulos",
+"clubs": [
+"monza"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Giuseppe Di Serio",
+"clubs": [
+"atalanta"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Hans Nicolussi Caviglia",
+"clubs": [
+"juventus",
+"venezia"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Isaak Touré",
+"clubs": [
+"lorient",
+"udinese"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Jens Odgaard",
+"clubs": [
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Johannes Schenk",
+"clubs": [
+"bayern"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Josip Brekalo",
+"clubs": [
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "João Félix",
+"clubs": [
+"milan"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Koni De Winter",
+"clubs": [
+"genoa"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Lazar Samardžić",
+"clubs": [
+"atalanta",
+"udinese"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Lorenzo Lucca",
+"clubs": [
+"udinese"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Lucas Gourna-Douath",
+"clubs": [
+"roma"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Luis Binks",
+"clubs": [
+"coventry",
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Luís Maximiano",
+"clubs": [
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Malik Tillman",
+"clubs": [
+"bayern"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Manu Koné",
+"clubs": [
+"gladbach",
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Marash Kumbulla",
+"clubs": [
+"espanyol",
+"roma"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Marko Arnautović",
+"clubs": [
+"bologna",
+"inter"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Matthias Braunöder",
+"clubs": [
+"como"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Mattéo Guendouzi",
+"clubs": [
+"marseille",
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Michael Kayode",
+"clubs": [
+"brentford",
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Morten Thorsby",
+"clubs": [
+"union-berlin",
+"genoa"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Ola Solbakken",
+"clubs": [
+"roma"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Philip Billing",
+"clubs": [
+"bournemouth",
+"napoli"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Pierluigi Gollini",
+"clubs": [
+"genoa"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Pietro Pellegri",
+"clubs": [
+"torino"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Rade Krunić",
+"clubs": [
+"milan"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Raúl Moro",
+"clubs": [
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Remo Freuler",
+"clubs": [
+"forest",
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Saba Sazonov",
+"clubs": [
+"torino"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Stanko Jurić",
+"clubs": [
+"parma"
+],
+"is": "bought"
+},
+{
+"season": "2024-25",
+"player": "Stefano Turati",
+"clubs": [
+"sassuolo",
+"monza"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Tommaso Pobega",
+"clubs": [
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Vitinha",
+"clubs": [
+"marseille",
+"genoa"
+],
+"is": "option"
+},
+{
+"season": "2024-25",
+"player": "Álex Jiménez",
+"clubs": [
+"milan"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Alessandro Di Pardo",
+"clubs": [
+"cagliari"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Eivind Helland",
+"clubs": [
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Elia Caprile",
+"clubs": [
+"napoli",
+"cagliari"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Emil Holm",
+"clubs": [
+"bologna",
+"juventus"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Enzo Le Fée",
+"clubs": [
+"sunderland",
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Fisayo Dele-Bashiru",
+"clubs": [
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Gianluca Gaetano",
+"clubs": [
+"napoli",
+"cagliari"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Gianmarco Cangiano",
+"clubs": [
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Giovanni Fabbian",
+"clubs": [
+"bologna",
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Ishé Samuels-Smith",
+"clubs": [
+"chelsea",
+"strasbourg"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Juan Musso",
+"clubs": [
+"atletico",
+"atalanta"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Kacper Urbański",
+"clubs": [
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Lazar Samardžić",
+"clubs": [
+"udinese",
+"atalanta"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Luca Pellegrini",
+"clubs": [
+"juventus",
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Luis Sinisterra",
+"clubs": [
+"bournemouth"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Michel Adopo",
+"clubs": [
+"atalanta",
+"cagliari"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Michel Aebischer",
+"clubs": [
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Mohamed Farès",
+"clubs": [
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Nicola Zalewski",
+"clubs": [
+"roma",
+"inter"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Nicolò Casale",
+"clubs": [
+"lazio",
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Nicolò Rovella",
+"clubs": [
+"juventus",
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Odilon Kossounou",
+"clubs": [
+"leverkusen",
+"atalanta"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Roberto Piccoli",
+"clubs": [
+"atalanta",
+"cagliari"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Rodrigo De Paul",
+"clubs": [
+"atletico"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Romano Floriani Mussolini",
+"clubs": [
+"lazio"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Samuel Dahl",
+"clubs": [
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Samuel Gigot",
+"clubs": [
+"marseille",
+"lazio"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Sebastiano Esposito",
+"clubs": [
+"inter",
+"cagliari"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Simon Sohm",
+"clubs": [
+"fiorentina",
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2025-26",
+"player": "Tammy Abraham",
+"clubs": [
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2025-26",
+"player": "Victor Osimhen",
+"clubs": [
+"napoli"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Albert Grønbæk",
+"clubs": [
+"hamburg",
+"rennes"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Alessandro Zanoli",
+"clubs": [
+"napoli",
+"udinese"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Alieu Njie",
+"clubs": [
+"torino",
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Alisson Santos",
+"clubs": [
+"napoli"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Amir Richardson",
+"clubs": [
+"le-havre",
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Anass Salah-Eddine",
+"clubs": [
+"roma"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Artem Dovbyk",
+"clubs": [
+"roma",
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Bartol Franjić",
+"clubs": [
+"venezia"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Ben Godfrey",
+"clubs": [
+"atalanta"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Benja Domínguez",
+"clubs": [
+"bologna",
+"sassuolo"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Daniele Ghilardi",
+"clubs": [
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Donyell Malen",
+"clubs": [
+"aston-villa",
+"roma"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Ebenezer Akinsanmiro",
+"clubs": [
+"inter",
+"monza"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Franco Mastantuono",
+"clubs": [
+"real-madrid",
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Fábio Vieira",
+"clubs": [
+"hamburg",
+"arsenal"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Gaetano Oristanio",
+"clubs": [
+"venezia",
+"torino"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Giovanni Bonfanti",
+"clubs": [
+"atalanta"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Giovanni Simeone",
+"clubs": [
+"napoli",
+"torino"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Hans Nicolussi Caviglia",
+"clubs": [
+"venezia",
+"parma"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Honest Ahanor",
+"clubs": [
+"crystal-palace",
+"chelsea",
+"atalanta"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Jan Ziółkowski",
+"clubs": [
+"roma",
+"monza"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Lazar Jovanović",
+"clubs": [
+"stuttgart",
+"udinese"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Lorenzo Colombo",
+"clubs": [
+"milan",
+"genoa"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Lorenzo Lucchesi",
+"clubs": [
+"fiorentina",
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Marco Brescianini",
+"clubs": [
+"atalanta",
+"fiorentina"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Mattia Compagnon",
+"clubs": [
+"venezia"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Michel Aebischer",
+"clubs": [
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Patrick Cutrone",
+"clubs": [
+"como",
+"monza"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Rahim Alhassane",
+"clubs": [
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Rasmus Højlund",
+"clubs": [
+"man-united",
+"napoli"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Roberto Piccoli",
+"clubs": [
+"fiorentina",
+"bologna"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Robinho Júnior",
+"clubs": [
+"genoa"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Simon Sohm",
+"clubs": [
+"fiorentina",
+"venezia"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Thomas Kristensen",
+"clubs": [
+"udinese",
+"atalanta"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Tommaso Baldanzi",
+"clubs": [
+"roma",
+"genoa"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Tommaso Pobega",
+"clubs": [
+"milan",
+"bologna"
+],
+"is": "bought"
+},
+{
+"season": "2026-27",
+"player": "Vanja Milinković-Savić",
+"clubs": [
+"torino",
+"napoli"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Álex Jiménez",
+"clubs": [
+"bournemouth",
+"fiorentina"
+],
+"is": "option"
+},
+{
+"season": "2026-27",
+"player": "Łukasz Poręba",
+"clubs": [
+"hamburg",
+"elversberg"
+],
+"is": "bought"
+}
+]

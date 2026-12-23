@@ -1,0 +1,2366 @@
+{
+ "sources": {
+  "f-lec-cf25": {
+   "title": "Lecce, bilancio 2025 da record: utile da 20 milioni spinto dalle plusvalenze",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze/",
+   "date": "2026-01-23",
+   "kind": "press"
+  },
+  "f-mil-cf25": {
+   "title": "Milan, terzo utile consecutivo: il bilancio 2025 tra fatturato e costi",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/11/05/milan-bilancio-2025-ricavi-costi-utile/",
+   "date": "2025-11-05",
+   "kind": "press"
+  },
+  "f-mil-club26": {
+   "title": "AC Milan: solidità e investimenti per accelerare la crescita",
+   "publisher": "AC Milan",
+   "url": "https://www.acmilan.com/it/news/articoli/club/2026-09-28/ac-milan-solidita-e-investimenti-per-accelerare-la-crescita",
+   "date": "2026-09-28",
+   "kind": "official"
+  },
+  "f-mil-cf26": {
+   "title": "Milan, bilancio 2026: ricavi, costi, debiti e risultato netto",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/10/16/milan-bilancio-2026-ricavi-costi-debiti-risultato-netto/",
+   "date": "2026-10-16",
+   "kind": "press"
+  },
+  "f-mon-cf24": {
+   "title": "Monza, ricavi +25% e il rosso cala a 48 milioni nel bilancio 2024",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/04/17/monza-bilancio-2024-calcio-fatturato-ricavi-rosso-perdite/",
+   "date": "2025-04-17",
+   "kind": "press"
+  },
+  "f-mon-cf25": {
+   "title": "La Serie B pesa sui conti del Monza: l'ultimo bilancio dell'era Fininvest in rosso di 33 milioni",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/07/23/monza-bilancio-2025-ricavi-costi-risultato-netto/",
+   "date": "2026-07-23",
+   "kind": "press"
+  },
+  "f-mon-tmw26": {
+   "title": "Monza, bilancio in rosso di 21,9 milioni di euro ripianato",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/monza-cambiano-tempi-bilancio-rosso-21-9-euro-ripianato-2300184",
+   "date": "2026-12-04",
+   "kind": "press"
+  },
+  "f-nap-cf25": {
+   "title": "Napoli, i conti del bilancio 2025 tra fatturato, costi e debiti: tutte le cifre",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/12/02/napoli-bilancio-2025-fatturato-costi-debiti/",
+   "date": "2025-12-02",
+   "kind": "press"
+  },
+  "f-nap-tmw26": {
+   "title": "Napoli, bilancio record: 384,3 milioni di fatturato",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/napoli-bilancio-record-384-3-fatturato-95-prima-positivo-2-2294423",
+   "date": "2026-11-16",
+   "kind": "press"
+  },
+  "f-nap-tmw26w": {
+   "title": "Napoli, era Conte: aumentati i costi, monte ingaggi cresciuto del 21,3%",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/napoli-era-conte-aumentati-costi-monte-ingaggi-cresciuto-21-3-2294469",
+   "date": "2026-11-16",
+   "kind": "press"
+  },
+  "f-par-acc24": {
+   "title": "Parma Calcio 1913: fascicolo di bilancio al 31 dicembre 2024",
+   "publisher": "Parma Calcio 1913",
+   "url": "https://parmacalcio1913.com/wp-content/uploads/2025/04/PC-1913-Fascicolo-BILANCIO-31.12.24_2025-04-16-_-INTERNET.pdf",
+   "date": "2025-04-16",
+   "kind": "official"
+  },
+  "f-par-acc25": {
+   "title": "Parma Calcio 1913: fascicolo di bilancio al 31 dicembre 2025",
+   "publisher": "Parma Calcio 1913",
+   "url": "https://www.parmacalcio1913.com/wp-content/uploads/2026/04/PARMA-CALCIO-1913-Fascicolo-di-Bilancio-31.12.25_2026-03-31_INTERNET_2026-04-23.pdf",
+   "date": "2026-04-23",
+   "kind": "official"
+  },
+  "f-par-cf25": {
+   "title": "Il Parma sfiora il pareggio nel bilancio 2025 spinto dalle plusvalenze",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/04/19/parma-bilancio-2025-fatturato-costi-plusvalenze-bonny/",
+   "date": "2026-04-19",
+   "kind": "press"
+  },
+  "f-rom-acc25": {
+   "title": "AS Roma: bilancio di esercizio e consolidato al 30 giugno 2025",
+   "publisher": "AS Roma",
+   "url": "https://media.asroma.com/prod/files/file/gm-af5a5d7a-4129-48ec-ba0f-e27c9e2c327c-bilancio-di-esercizio-e-consolidato-al-30-giugno-2025.pdf",
+   "date": "2025-06-30",
+   "kind": "official"
+  },
+  "f-rom-cf25": {
+   "title": "Roma, bilancio 2025 in rosso di 54 milioni: le cifre tra ricavi, costi e debiti",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/02/02/roma-bilancio-2025-ricavi-costi-debiti-risultato-netto/",
+   "date": "2026-02-02",
+   "kind": "press"
+  },
+  "f-rom-qf26": {
+   "title": "Roma, bilancio in rosso di 93,4 milioni: quanto hanno speso i Friedkin",
+   "publisher": "QuiFinanza",
+   "url": "https://quifinanza.it/sport-economy/roma-bilancio-2026-spesa-friedkin/1027123/",
+   "date": "2026-12-07",
+   "kind": "press"
+  },
+  "f-sas-acc25": {
+   "title": "U.S. Sassuolo Calcio: fascicolo di bilancio al 31 dicembre 2025",
+   "publisher": "U.S. Sassuolo Calcio",
+   "url": "https://www.sassuolocalcio.it/wp-content/uploads/files/bilancio/Fascicolo-di-bilancio-31-dicembre-2025_U.S.-Sassuolo-Calcio_.pdf",
+   "date": "2025-12-31",
+   "kind": "official"
+  },
+  "f-sas-cf24": {
+   "title": "Sassuolo, nel 2024 bilancio in rosso di 22 milioni nonostante Mapei e plusvalenze",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/04/18/sassuolo-bilancio-2024-fatturato-plusvalenze-mapei/",
+   "date": "2025-04-18",
+   "kind": "press"
+  },
+  "f-tor-cf25": {
+   "title": "Il Torino torna in perdita: bilancio 2025 in rosso di 13 milioni di euro",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/04/17/torino-bilancio-2025-fatturato-costi-risultato-netto/",
+   "date": "2026-04-17",
+   "kind": "press"
+  },
+  "f-udi-cf25": {
+   "title": "Udinese, il bilancio torna in utile dopo sei anni: il fatturato sfiora il record storico",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/11/16/udinese-bilancio-2025-fatturato-costi-debiti/",
+   "date": "2025-11-16",
+   "kind": "press"
+  },
+  "f-udi-tmw26": {
+   "title": "Udinese, chiude il bilancio della stagione 2025/2026 con un utile di 1,5 milioni",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/udinese-chiude-bilancio-stagione-2025-2026-utile-1-5-euro-2299691",
+   "date": "2026-12-02",
+   "kind": "press"
+  },
+  "f-ven-cf25": {
+   "title": "Venezia, bilancio in rosso di 36 milioni nell'anno della retrocessione",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/11/22/venezia-bilancio-2025-fatturato-costi-debiti/",
+   "date": "2025-11-22",
+   "kind": "press"
+  },
+  "f-ven-tmw26": {
+   "title": "Venezia, la proprietà rilancia: altri 104 milioni per club, stadio e mercato",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/venezia-proprieta-rilancia-104-club-stadio-mercato-2294153",
+   "date": "2026-11-15",
+   "kind": "press"
+  }
+ },
+ "clubs": {
+  "lecce": {
+   "2024-25": {
+    "revenue": {
+     "v": 55.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. The accounts print total income of €107.9m; we took off €52.5m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. בדוחות רשומות הכנסות כוללות של 107.9 מיליון אירו; הורדנו 52.5 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 7.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 33.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 8.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 6.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 52.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 42.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 12.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Players' registrations only.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 83.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": 20.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 3.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-lec-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Net financial debt at the balance date.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. חוב פיננסי נטו ביום המאזן."
+     }
+    }
+   }
+  },
+  "milan": {
+   "2024-25": {
+    "revenue": {
+     "v": 438.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. The accounts print total income of €494.5m; we took off €55.9m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. בדוחות רשומות הכנסות כוללות של 494.5 מיליון אירו; הורדנו 55.9 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 69.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 154.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 152.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 62.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 55.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 188.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 96.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Players' registrations only.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 478.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": 3.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 92.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-mil-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Net financial debt at the balance date.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. חוב פיננסי נטו ביום המאזן."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 378.0,
+     "kind": "estimate",
+     "date": "2026-06-30",
+     "src": [
+      "f-mil-club26",
+      "f-mil-cf26"
+     ],
+     "lo": 377.6,
+     "hi": 378.6,
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by AC Milan. The club states total income of €464.6m. Calcio e Finanza puts profit on player sales at over €86m; we took it off, so the figure is approximate.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-AC Milan. המועדון הצהיר על הכנסות כוללות של 464.6 מיליון אירו. לפי Calcio e Finanza הרווח ממכירת שחקנים עלה על 86 מיליון; הורדנו אותו, ולכן המספר מקורב."
+     }
+    },
+    "net_debt": {
+     "v": 145.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-mil-club26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by AC Milan. Net financial position stated by the club.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-AC Milan. מצב פיננסי נטו לפי הודעת המועדון."
+     }
+    },
+    "transfer_income": {
+     "v": 86.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-mil-cf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by Calcio e Finanza. The article says 'over €86m'.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-Calcio e Finanza. בכתבה נכתב ״יותר מ-86 מיליון״."
+     }
+    },
+    "net_result": {
+     "v": -23.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-mil-cf26",
+      "f-mil-club26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by Calcio e Finanza. The club itself says a loss of about €24m.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-Calcio e Finanza. המועדון עצמו מסר על הפסד של כ-24 מיליון."
+     }
+    }
+   }
+  },
+  "monza": {
+   "2024-25": {
+    "revenue": {
+     "v": 63.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "lo": 63.1,
+     "hi": 64.5,
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. Total income was €85.7m, less €22.6m profit on player sales. The same article also gives €21.2m for that profit.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. ההכנסות הכוללות היו 85.7 מיליון אירו, פחות 22.6 מיליון רווח ממכירת שחקנים. באותה כתבה מופיע גם 21.2 מיליון לרווח הזה."
+     }
+    },
+    "matchday": {
+     "v": 5.7,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳."
+     }
+    },
+    "broadcast": {
+     "v": 31.3,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳."
+     }
+    },
+    "commercial": {
+     "v": 17.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24",
+      "f-mon-cf25"
+     ],
+     "lo": 15.5,
+     "hi": 17.1,
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. A later article gives €15.5m for 2024.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. כתבה מאוחרת יותר נותנת 15.5 מיליון ל-2024."
+     }
+    },
+    "other": {
+     "v": 9.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 22.6,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "lo": 21.2,
+     "hi": 22.6,
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. The breakdown says €22.6m, the text €21.2m.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. בפירוט כתוב 22.6 מיליון, בטקסט 21.2 מיליון."
+     }
+    },
+    "wages": {
+     "v": 78.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24",
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 27.2,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. Players' registrations only.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 139.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -47.9,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳."
+     }
+    },
+    "net_debt": {
+     "v": 13.2,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-mon-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The club closed its books in December then. Serie A all year. Net financial debt, factoring included.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. המועדון סגר אז את השנה בדצמבר. כל השנה בסרייה א׳. חוב פיננסי נטו, כולל מימון כנגד חובות של לקוחות."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 49.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. The accounts print total income of €72.5m; we took off €23.5m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. בדוחות רשומות הכנסות כוללות של 72.5 מיליון אירו; הורדנו 23.5 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 2.5,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳."
+     }
+    },
+    "broadcast": {
+     "v": 14.3,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. The text of the article says €14.4m.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. בטקסט הכתבה כתוב 14.4 מיליון."
+     }
+    },
+    "commercial": {
+     "v": 9.3,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳."
+     }
+    },
+    "other": {
+     "v": 22.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. Includes €12.5m relegation (parachute) money, loan fees and other player income.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. כולל 12.5 מיליון כספי ירידת ליגה (״מצנח״), דמי השאלה והכנסות אחרות משחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 23.5,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 53.2,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 17.3,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. Players' registrations only.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 104.3,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -33.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-mon-cf25",
+      "f-mon-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. First half in Serie A, second half in Serie B. The club then moved its year end to June: the six months January-June 2026 closed with a further loss of €21.9m.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. אחר כך המועדון העביר את סוף השנה ליוני: ששת החודשים ינואר-יוני 2026 נסגרו בהפסד נוסף של 21.9 מיליון."
+     }
+    }
+   }
+  },
+  "napoli": {
+   "2024-25": {
+    "revenue": {
+     "v": 188.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. The accounts print total income of €290.8m; we took off €102.5m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. בדוחות רשומות הכנסות כוללות של 290.8 מיליון אירו; הורדנו 102.5 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 24.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 78.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. No European football that season.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. בלי משחקים באירופה באותה עונה."
+     }
+    },
+    "commercial": {
+     "v": 68.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 18.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 102.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 142.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 111.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Players' registrations only.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 315.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -21.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": -137.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-nap-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Below zero: the club had €137m net cash.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. מתחת לאפס: למועדון היה מזומן נטו של 137 מיליון."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 282.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-nap-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. Total income was €384.3m; we took off €102m from player sales, a rounded figure.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. ההכנסות הכוללות היו 384.3 מיליון אירו; הורדנו 102 מיליון ממכירת שחקנים, מספר מעוגל."
+     }
+    },
+    "transfer_income": {
+     "v": 102.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-nap-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. The article says 'player sales'. It gives the same €102m for the year before, which matches the profit in those accounts.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. בכתבה כתוב ״מכירות שחקנים״. לשנה הקודמת היא נותנת אותם 102 מיליון, וזה תואם לרווח בדוחות של אותה שנה."
+     }
+    },
+    "wages": {
+     "v": 172.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-nap-tmw26w"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 132.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-nap-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. Total amortisation. The article does not split out the players; it gives €115m for the year before.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. סך ההפחתות. הכתבה לא מפרידה את חלקם של השחקנים; לשנה הקודמת היא נותנת 115 מיליון."
+     }
+    },
+    "costs": {
+     "v": 373.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-nap-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": 2.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-nap-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb."
+     }
+    }
+   }
+  },
+  "parma": {
+   "2024-25": {
+    "revenue": {
+     "v": 40.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A. The accounts print total income of €41.5m; we took off €1.5m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. בדוחות רשומות הכנסות כוללות של 41.5 מיליון אירו; הורדנו 1.5 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 4.5,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    },
+    "broadcast": {
+     "v": 16.6,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    },
+    "commercial": {
+     "v": 9.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    },
+    "other": {
+     "v": 9.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 1.5,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 49.2,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "costs": {
+     "v": 105.9,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "amortisation": {
+     "v": 22.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A. Players' registrations only.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "net_result": {
+     "v": -63.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 56.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. The accounts print total income of €125.4m; we took off €69.4m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. בדוחות רשומות הכנסות כוללות של 125.4 מיליון אירו; הורדנו 69.4 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 6.5,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳."
+     }
+    },
+    "broadcast": {
+     "v": 30.7,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳."
+     }
+    },
+    "commercial": {
+     "v": 11.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳."
+     }
+    },
+    "other": {
+     "v": 7.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 69.4,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 60.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 21.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. Players' registrations only.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 125.7,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -1.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-par-acc25",
+      "f-par-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. Serie A all year. Calcio e Finanza gives a loss of €1.4m; the club's income statement shows €1.77m.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. כל השנה בסרייה א׳. ב-Calcio e Finanza כתוב הפסד של 1.4 מיליון; בדוח של המועדון כתוב 1.77 מיליון."
+     }
+    }
+   }
+  },
+  "roma": {
+   "2024-25": {
+    "revenue": {
+     "v": 240.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. The accounts print total income of €270.2m; we took off €29.9m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. בדוחות רשומות הכנסות כוללות של 270.2 מיליון אירו; הורדנו 29.9 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 44.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו."
+     }
+    },
+    "broadcast": {
+     "v": 90.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו."
+     }
+    },
+    "commercial": {
+     "v": 71.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו."
+     }
+    },
+    "other": {
+     "v": 33.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 29.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 152.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 45.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25",
+      "f-rom-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. Players' registrations only. Calcio e Finanza prints €38.1m, which is the figure of the year before.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. הפחתת כרטיסי שחקנים בלבד. ב-Calcio e Finanza כתוב 38.1 מיליון, וזה המספר של השנה הקודמת."
+     }
+    },
+    "costs": {
+     "v": 305.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -53.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו."
+     }
+    },
+    "net_debt": {
+     "v": 382.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-rom-acc25",
+      "f-rom-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, read in the club's own document. The group's adjusted net debt, which includes €234.8m of loans from the owners. Calcio e Finanza gives €138.7m.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, מתוך המסמך של המועדון עצמו. החוב נטו המתואם של הקבוצה, ובו 234.8 מיליון הלוואות מהבעלים. ב-Calcio e Finanza כתוב 138.7 מיליון."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 268.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza. The accounts print total income of €282.2m; we took off €13.4m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza. בדוחות רשומות הכנסות כוללות של 282.2 מיליון אירו; הורדנו 13.4 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 45.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza."
+     }
+    },
+    "broadcast": {
+     "v": 93.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza."
+     }
+    },
+    "commercial": {
+     "v": 70.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza."
+     }
+    },
+    "other": {
+     "v": 59.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza. What is left of the total after the other lines and profit on player sales. The article explains only part of it.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza. מה שנשאר מהסכום הכולל אחרי שאר השורות והרווח ממכירת שחקנים. הכתבה מסבירה רק חלק ממנו."
+     }
+    },
+    "transfer_income": {
+     "v": 13.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 188.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 53.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza. Players' registrations only.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 356.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -93.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-rom-qf26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by QuiFinanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-QuiFinanza."
+     }
+    }
+   }
+  },
+  "sassuolo": {
+   "2024-25": {
+    "revenue": {
+     "v": 69.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. The accounts print total income of €102.1m; we took off €32.7m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. בדוחות רשומות הכנסות כוללות של 102.1 מיליון אירו; הורדנו 32.7 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 3.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳."
+     }
+    },
+    "broadcast": {
+     "v": 17.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳."
+     }
+    },
+    "commercial": {
+     "v": 26.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Mapei, the owner, pays a large part of this.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. חלק גדול מזה משלמת Mapei, הבעלים."
+     }
+    },
+    "other": {
+     "v": 21.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Includes league grants, loan fees and other player income.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. כולל מענקי ליגה, דמי השאלה והכנסות אחרות משחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 32.7,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 63.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 29.5,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-cf24"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Players' registrations only.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 125.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -22.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳."
+     }
+    },
+    "net_debt": {
+     "v": 85.9,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, read in the club's own document. First half in Serie A, second half in Serie B. Includes money owed to the owner, Mapei.",
+      "he": "דוחות לשנה הקלנדרית 2024, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה א׳, החצי השני בסרייה ב׳. כולל חוב לבעלים, Mapei."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 68.3,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. The accounts print total income of €70.7m; we took off €2.4m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. בדוחות רשומות הכנסות כוללות של 70.7 מיליון אירו; הורדנו 2.4 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 2.6,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    },
+    "broadcast": {
+     "v": 16.2,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    },
+    "commercial": {
+     "v": 26.7,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Mapei, the owner, pays a large part of this.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. חלק גדול מזה משלמת Mapei, הבעלים."
+     }
+    },
+    "other": {
+     "v": 22.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Includes relegation (parachute) money, loan fees and other player income.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. כולל כספי ירידת ליגה (״מצנח״), דמי השאלה והכנסות אחרות משחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 2.4,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 59.1,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 25.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Players' registrations only.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 118.6,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -38.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳."
+     }
+    },
+    "net_debt": {
+     "v": 56.7,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-sas-acc25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, read in the club's own document. First half in Serie B, second half in Serie A. Includes money owed to the owner, Mapei.",
+      "he": "דוחות לשנה הקלנדרית 2025, מתוך המסמך של המועדון עצמו. החצי הראשון בסרייה ב׳, החצי השני בסרייה א׳. כולל חוב לבעלים, Mapei."
+     }
+    }
+   }
+  },
+  "torino": {
+   "2024-25": {
+    "revenue": {
+     "v": 76.1,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. The accounts print total income of €134.5m; we took off €58.4m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. בדוחות רשומות הכנסות כוללות של 134.5 מיליון אירו; הורדנו 58.4 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 5.9,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 48.5,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 16.6,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 5.0,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 58.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 58.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 32.9,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. All amortisation and write-downs: the source does not split out the players.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. כל ההפחתות והמחיקות: המקור לא מפריד את חלקם של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 114.8,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": 10.4,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 34.6,
+     "kind": "official",
+     "date": "2024-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2024, as quoted by Calcio e Finanza. Net financial debt at the balance date.",
+      "he": "דוחות לשנה הקלנדרית 2024, כפי שצוטטו ב-Calcio e Finanza. חוב פיננסי נטו ביום המאזן."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 79.5,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. The accounts print total income of €122.5m; we took off €43.0m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. בדוחות רשומות הכנסות כוללות של 122.5 מיליון אירו; הורדנו 43.0 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 6.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 41.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 17.1,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 13.4,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 43.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 68.9,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 39.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. All amortisation and write-downs: the source does not split out the players.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. כל ההפחתות והמחיקות: המקור לא מפריד את חלקם של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 135.0,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -13.1,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 37.8,
+     "kind": "official",
+     "date": "2025-12-31",
+     "src": [
+      "f-tor-cf25"
+     ],
+     "note": {
+      "en": "Accounts for calendar year 2025, as quoted by Calcio e Finanza. Net financial debt at the balance date.",
+      "he": "דוחות לשנה הקלנדרית 2025, כפי שצוטטו ב-Calcio e Finanza. חוב פיננסי נטו ביום המאזן."
+     }
+    }
+   }
+  },
+  "udinese": {
+   "2024-25": {
+    "revenue": {
+     "v": 69.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. The accounts print total income of €141.7m; we took off €72.3m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. בדוחות רשומות הכנסות כוללות של 141.7 מיליון אירו; הורדנו 72.3 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 9.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 36.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 10.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 12.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 72.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 42.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 36.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Players' registrations only.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. הפחתת כרטיסי שחקנים בלבד."
+     }
+    },
+    "costs": {
+     "v": 130.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": 2.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 58.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-udi-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Net financial debt at the balance date.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. חוב פיננסי נטו ביום המאזן."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 78.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-udi-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. The club leaves out all player trading, loans too. On the same basis 2024-25 was €66.5m.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. המועדון השמיט כל הכנסה ממסחר בשחקנים, גם השאלות. באותה שיטה 2024-25 הייתה 66.5 מיליון."
+     }
+    },
+    "matchday": {
+     "v": 10.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-udi-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. The club says 'over €10.2m', hospitality included.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. המועדון כתב ״יותר מ-10.2 מיליון״, כולל אירוח."
+     }
+    },
+    "commercial": {
+     "v": 11.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-udi-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. The club says 'over €11m'.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. המועדון כתב ״יותר מ-11 מיליון״."
+     }
+    },
+    "wages": {
+     "v": 36.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-udi-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. Registered football staff only (€38.4m the year before), so not comparable with the 2024-25 total staff cost.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. רק הסגל המקצועי הרשום (38.4 מיליון בשנה הקודמת), ולכן לא בר השוואה לעלות כל העובדים ב-2024-25."
+     }
+    },
+    "costs": {
+     "v": 123.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-udi-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": 1.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-udi-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb."
+     }
+    }
+   }
+  },
+  "venezia": {
+   "2024-25": {
+    "revenue": {
+     "v": 43.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation. The accounts print total income of €51.8m; we took off €8.6m profit on player sales. Loan fees and other player income stay in.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה. בדוחות רשומות הכנסות כוללות של 51.8 מיליון אירו; הורדנו 8.6 מיליון רווח ממכירת שחקנים. דמי השאלה והכנסות אחרות משחקנים נשארו בפנים."
+     }
+    },
+    "matchday": {
+     "v": 5.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה."
+     }
+    },
+    "broadcast": {
+     "v": 27.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה."
+     }
+    },
+    "commercial": {
+     "v": 6.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה."
+     }
+    },
+    "other": {
+     "v": 4.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation. Other income plus loan fees and other player income, without profit on player sales.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה. הכנסות אחרות, ובהן דמי השאלה והכנסות אחרות משחקנים, בלי רווח ממכירת שחקנים."
+     }
+    },
+    "transfer_income": {
+     "v": 8.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation. Profit on player sales (plusvalenze).",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה. רווח ממכירת שחקנים (plusvalenze)."
+     }
+    },
+    "wages": {
+     "v": 48.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation. Total staff cost, not only the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה. עלות כל העובדים, לא רק השחקנים."
+     }
+    },
+    "amortisation": {
+     "v": 13.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation. All amortisation and write-downs: the source does not split out the players.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה. כל ההפחתות והמחיקות: המקור לא מפריד את חלקם של השחקנים."
+     }
+    },
+    "costs": {
+     "v": 86.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation. Production costs, before interest and tax.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה. עלויות התפעול, לפני ריבית ומס."
+     }
+    },
+    "net_result": {
+     "v": -36.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ven-cf25"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2025, as quoted by Calcio e Finanza. Serie A season, ended in relegation.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2025, כפי שצוטטו ב-Calcio e Finanza. עונה בסרייה א׳ שהסתיימה בירידה."
+     }
+    }
+   },
+   "2025-26": {
+    "net_result": {
+     "v": -48.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ven-tmw26"
+     ],
+     "note": {
+      "en": "Accounts for the year ended 30 June 2026, as quoted by TuttoMercatoWeb / Il Gazzettino. Serie B season, ended in promotion. From the minutes of the shareholders' meeting.",
+      "he": "דוחות לשנה שהסתיימה ב-30 ביוני 2026, כפי שצוטטו ב-TuttoMercatoWeb / Il Gazzettino. עונה בסרייה ב׳ שהסתיימה בעלייה. מתוך פרוטוקול אסיפת בעלי המניות."
+     }
+    }
+   }
+  }
+ },
+ "league": {}
+}

@@ -8,19 +8,19 @@
 "pct": 50,
 "basis": "fee",
 "get": {
-"v": 16.5,
+"v": 17.0,
 "lo": 8.0,
 "hi": 34.0,
 "kind": "estimate",
-"date": "2026-12-21",
+"date": "2026-12-20",
 "src": [
 "v-own",
 "c-egjacobo",
 "c-fjjacobo"
 ],
 "note": {
-"en": "50% of the fee, if sold today at our value (€33m, range 16-68). The chance that he is sold is not included.",
-"he": "50% מסכום המכירה, אם יימכר היום לפי השווי שלנו (33 מ׳ אירו, טווח 16-68). הסיכוי שיימכר לא נכלל."
+"en": "50% of the fee, if sold today at our value (€34m, range 16-68). The chance that he is sold is not included.",
+"he": "50% מסכום המכירה, אם יימכר היום לפי השווי שלנו (34 מ׳ אירו, טווח 16-68). הסיכוי שיימכר לא נכלל."
 }
 },
 "why": null
@@ -32,9 +32,9 @@
 "pct": 30,
 "basis": "fee",
 "get": {
-"v": 8.7,
+"v": 11.1,
 "lo": 4.2,
-"hi": 17.1,
+"hi": 18.3,
 "kind": "estimate",
 "date": "2026-12-21",
 "src": [
@@ -44,8 +44,8 @@
 "c-ftrm"
 ],
 "note": {
-"en": "30% of the fee, if sold today at our value (€29m, range 14-57). The chance that he is sold is not included.",
-"he": "30% מסכום המכירה, אם יימכר היום לפי השווי שלנו (29 מ׳ אירו, טווח 14-57). הסיכוי שיימכר לא נכלל."
+"en": "30% of the fee, if sold today at our value (€37m, range 14-61). The chance that he is sold is not included.",
+"he": "30% מסכום המכירה, אם יימכר היום לפי השווי שלנו (37 מ׳ אירו, טווח 14-61). הסיכוי שיימכר לא נכלל."
 }
 },
 "why": null
@@ -97,6 +97,29 @@
 "why": null
 },
 {
+"player": "Manuel Angel",
+"pid": null,
+"club": "Fulham",
+"pct": 50,
+"basis": "fee",
+"get": {
+"v": 2.8,
+"lo": 0.65,
+"hi": 7.5,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own",
+"c-ftrm"
+],
+"note": {
+"en": "50% of the fee, if sold today at our value (€5.5m, range 1.3-15). The chance that he is sold is not included.",
+"he": "50% מסכום המכירה, אם יימכר היום לפי השווי שלנו (5.5 מ׳ אירו, טווח 1.3-15). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+},
+{
 "player": "Antonio Blanco",
 "pid": "845998",
 "club": "alaves",
@@ -120,38 +143,15 @@
 "why": null
 },
 {
-"player": "Manuel Angel",
-"pid": null,
-"club": "Fulham",
-"pct": 50,
-"basis": "fee",
-"get": {
-"v": 2.3,
-"lo": 0.7,
-"hi": 6.0,
-"kind": "estimate",
-"date": "2026-12-21",
-"src": [
-"v-own",
-"c-ftrm"
-],
-"note": {
-"en": "50% of the fee, if sold today at our value (€4.6m, range 1.4-12). The chance that he is sold is not included.",
-"he": "50% מסכום המכירה, אם יימכר היום לפי השווי שלנו (4.6 מ׳ אירו, טווח 1.4-12). הסיכוי שיימכר לא נכלל."
-}
-},
-"why": null
-},
-{
 "player": "Cesar Palacios",
 "pid": null,
 "club": "Fulham",
 "pct": 30,
 "basis": "fee",
 "get": {
-"v": 2.0,
-"lo": 0.78,
-"hi": 8.5,
+"v": 2.7,
+"lo": 0.81,
+"hi": 10.5,
 "kind": "estimate",
 "date": "2026-12-21",
 "src": [
@@ -160,8 +160,8 @@
 "c-ftrm"
 ],
 "note": {
-"en": "30% of the fee, if sold today at our value (€6.8m, range 2.6-17). The chance that he is sold is not included.",
-"he": "30% מסכום המכירה, אם יימכר היום לפי השווי שלנו (6.8 מ׳ אירו, טווח 2.6-17). הסיכוי שיימכר לא נכלל."
+"en": "30% of the fee, if sold today at our value (€8.9m, range 2.7-21). The chance that he is sold is not included.",
+"he": "30% מסכום המכירה, אם יימכר היום לפי השווי שלנו (8.9 מ׳ אירו, טווח 2.7-21). הסיכוי שיימכר לא נכלל."
 }
 },
 "why": null
@@ -190,6 +190,15 @@
 "club": "Strasbourg",
 "pct": 50,
 "basis": "fee",
+"get": null,
+"why": "no_value"
+},
+{
+"player": "Valde",
+"pid": null,
+"club": "Fiorentina",
+"pct": 50,
+"basis": "unknown",
 "get": null,
 "why": "no_value"
 }
@@ -786,7 +795,7 @@
 "lo": 0.8,
 "hi": 11.4,
 "kind": "estimate",
-"date": "2026-12-21",
+"date": "2026-12-20",
 "src": [
 "v-own",
 "c-egdiao"
@@ -833,7 +842,7 @@
 "lo": 0.0,
 "hi": 8.5,
 "kind": "estimate",
-"date": "2026-12-21",
+"date": "2026-12-20",
 "src": [
 "v-own",
 "c-egdiao"
@@ -1008,9 +1017,9 @@
 "pct": 12.5,
 "basis": "fee",
 "get": {
-"v": 1.2,
-"lo": 0.44,
-"hi": 2.9,
+"v": 1.5,
+"lo": 0.45,
+"hi": 3.2,
 "kind": "estimate",
 "date": "2026-12-21",
 "src": [
@@ -1018,8 +1027,8 @@
 "w-573a913b"
 ],
 "note": {
-"en": "12.5% of the fee, if sold today at our value (€10m, range 3.5-23). The chance that he is sold is not included.",
-"he": "12.5% מסכום המכירה, אם יימכר היום לפי השווי שלנו (10 מ׳ אירו, טווח 3.5-23). הסיכוי שיימכר לא נכלל."
+"en": "12.5% of the fee, if sold today at our value (€12m, range 3.6-26). The chance that he is sold is not included.",
+"he": "12.5% מסכום המכירה, אם יימכר היום לפי השווי שלנו (12 מ׳ אירו, טווח 3.6-26). הסיכוי שיימכר לא נכלל."
 }
 },
 "why": null
@@ -1064,38 +1073,15 @@
 ],
 "sevilla": [
 {
-"player": "Oso",
-"pid": null,
-"club": "Strasbourg",
-"pct": 10,
-"basis": "fee",
-"get": {
-"v": 0.92,
-"lo": 0.33,
-"hi": 2.1,
-"kind": "estimate",
-"date": "2026-12-21",
-"src": [
-"v-own",
-"w-af7f8497"
-],
-"note": {
-"en": "10% of the fee, if sold today at our value (€9.2m, range 3.3-21). The chance that he is sold is not included.",
-"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (9.2 מ׳ אירו, טווח 3.3-21). הסיכוי שיימכר לא נכלל."
-}
-},
-"why": null
-},
-{
 "player": "Juanlu Sánchez",
 "pid": null,
 "club": "Bournemouth",
 "pct": 10,
 "basis": "fee",
 "get": {
-"v": 0.86,
+"v": 1.1,
 "lo": 0.32,
-"hi": 2.0,
+"hi": 2.3,
 "kind": "estimate",
 "date": "2026-12-21",
 "src": [
@@ -1104,8 +1090,31 @@
 "w-008342ef"
 ],
 "note": {
-"en": "10% of the fee, if sold today at our value (€8.6m, range 3.2-20). The chance that he is sold is not included.",
-"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (8.6 מ׳ אירו, טווח 3.2-20). הסיכוי שיימכר לא נכלל."
+"en": "10% of the fee, if sold today at our value (€11m, range 3.2-23). The chance that he is sold is not included.",
+"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (11 מ׳ אירו, טווח 3.2-23). הסיכוי שיימכר לא נכלל."
+}
+},
+"why": null
+},
+{
+"player": "Oso",
+"pid": null,
+"club": "Strasbourg",
+"pct": 10,
+"basis": "fee",
+"get": {
+"v": 0.9,
+"lo": 0.32,
+"hi": 2.3,
+"kind": "estimate",
+"date": "2026-12-13",
+"src": [
+"v-own",
+"w-af7f8497"
+],
+"note": {
+"en": "10% of the fee, if sold today at our value (€9m, range 3.2-23). The chance that he is sold is not included.",
+"he": "10% מסכום המכירה, אם יימכר היום לפי השווי שלנו (9 מ׳ אירו, טווח 3.2-23). הסיכוי שיימכר לא נכלל."
 }
 },
 "why": null

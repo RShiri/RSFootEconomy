@@ -39,9 +39,26 @@ def careers():
 
 def touch(A, B): return any(a and b and (a == b or set(a.split()) <= set(b.split()) or set(b.split()) <= set(a.split())) for a in A for b in B)
 
+def chains():
+    """name -> groups of clubs joined by his own deals on this site, all leagues: Bodø > Rennes, Rennes > Southampton, Southampton > Hamburg is one man"""
+    G = collections.defaultdict(list)
+    def put(n, *c):
+        c = {key(x) for x in c if x} - {""}
+        if len(c) < 2: return
+        L = G[P.TK(n)]; hit = [g for g in L if g & c]; new = set().union(c, *hit); G[P.TK(n)] = [g for g in L if g not in hit] + [new]
+    for k, l in LEAGUES.items():
+        nm = {c["id"]: c["rs"] for c in l["clubs"]}; f, g = (ROOT / f"data/src/{k}/{x}.json" for x in ("transfers", "history"))
+        if f.exists():
+            for t in json.loads(f.read_text(encoding="utf-8"))["transfers"]: put(t["player"], t["from"]["name"], t["to"]["name"])
+        if g.exists():
+            for c, ys in json.loads(g.read_text(encoding="utf-8"))["clubs"].items():
+                for h in ys.values():
+                    for d in h["deals"]: put(d["p"], nm.get(c), d["o"])
+    return G
+
 class Find:
     def __init__(self):
-        self.D = pool(); self.K = careers(); self.by, self.word = collections.defaultdict(set), collections.defaultdict(set)
+        self.G = chains(); self.D = pool(); self.K = careers(); self.by, self.word = collections.defaultdict(set), collections.defaultdict(set)
         for i, r in self.D.items():
             for n in r["n"]:
                 self.by[n].add(i)
@@ -49,6 +66,8 @@ class Find:
                     if len(w) > 3: self.word[w].add(i)
     def __call__(self, name, clubs):
         n = P.TK(name); C = {key(c) for c in clubs if c}
+        for g in self.G.get(n, ()):
+            if g & C: C = C | g
         same = lambda i: touch(self.D[i]["c"], C)
         e = self.by.get(n, set()); h = [i for i in e if same(i)]
         if len(h) == 1: return h[0], "name+club"

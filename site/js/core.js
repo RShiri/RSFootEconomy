@@ -162,9 +162,12 @@ X.route = function (x) { var s = function (o) { o = o || {}; return o.id && C[o.
 /* ---- finance ---- */
 /* figures on another basis than the rest (docs/research/finance.md); the mark is written next to the figure wherever it is shown */
 var FLAG = { "athletic 2025-26 wages": "fl_squad", "sevilla 2025-26 wages": "fl_squad", "barcelona 2024-25 wages": "fl_sport", "atletico 2025-26 revenue": "fl_base", "athletic 2025-26 revenue": "fl_total", "osasuna 2026-27 budget_income": "fl_prop" };
-X.flag = function (id, s, m) { var k = FLAG[id + " " + s + " " + m]; return k ? '<b class="flag">' + esc(t(k)) + "</b>" : ""; };
+X.flag = function (id, s, m) { var k = FLAG[id + " " + s + " " + m] || (((D.finance[id] || {})[s] || {})[m] || {}).flag; return k ? '<b class="flag">' + esc(t(k)) + "</b>" : ""; };
 /* latest season with the figure; same: skip seasons on another basis */
 X.latest = function (id, m, same) { var y = D.finance[id] || {}, k = Object.keys(y).sort().reverse(); for (var i = 0; i < k.length; i++) if (X.has(y[k[i]][m]) && !(same && FLAG[id + " " + k[i] + " " + m])) return { f: y[k[i]][m], s: k[i] }; return null; };
+
+/* income to compare clubs by: the latest season without player sales in it, or the latest at all (then marked) */
+X.income = function (id) { var y = D.finance[id] || {}, k = Object.keys(y).sort().reverse().filter(function (s) { return X.has(y[s].revenue) && !y[s].revenue.flag; }); return k.length ? { f: y[k[0]].revenue, s: k[0] } : X.latest(id, "revenue"); };
 
 /* ---- table: sortable, unknown always last, cards on a phone ----
    cols: {k, label, cell(row) html, val(row) sort value, n: number column, full: whole width on a phone card, desc: first click sorts high to low} */

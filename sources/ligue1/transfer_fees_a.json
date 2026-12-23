@@ -1,0 +1,1597 @@
+[
+ {
+  "window": "2025-summer",
+  "player": "Ilya Zabarnyi",
+  "v": 63.0,
+  "max": 66.0,
+  "date": "2025-08-12",
+  "to": "psg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Illia Zabarnyi: PSG complete £54.5m deal for Bournemouth defender",
+    "publisher": "Sky Sports",
+    "url": "https://skysports.com/football/news/11095/13410117/illia-zabarnyi-transfer-news-psg-complete-54-5m-deal-for-bournemouth-defender",
+    "date": "2025-08-12"
+   },
+   {
+    "title": "PSG sign Illia Zabarnyi from Bournemouth for reported €66M",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/fra_fed/news/3324002",
+    "date": "2025-08-12"
+   }
+  ],
+  "note": {
+   "en": "Reported: €63m plus €3m in add-ons (Sky Sports). Other reports give a total of €66m to €67m.",
+   "he": "לפי דיווחים: 63 מיליון אירו ועוד 3 מיליון אירו בונוסים (Sky Sports). דיווחים אחרים נוקבים בסך כולל של 66 עד 67 מיליון אירו."
+  },
+  "other": "AFC Bournemouth"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mason Greenwood",
+  "v": 39.0,
+  "date": "2026-07-15",
+  "from": "marseille",
+  "kind": "official",
+  "src": [
+   {
+    "title": "Marseille explain Mason Greenwood transfer to Fenerbahçe in official statement",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en-us/lists/marseille-explain-mason-greenwood-transfer-fenerbahce-official-statement/bltd63b11ab3824c942",
+    "date": "2026-07-15"
+   }
+  ],
+  "note": {
+   "en": "Stated by Fenerbahçe: €39m in three equal yearly instalments.",
+   "he": "לפי הודעת פנרבחצ'ה: 39 מיליון אירו, בשלושה תשלומים שנתיים שווים."
+  },
+  "other": "Fenerbahce"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Wilfried Singo",
+  "v": 30.77,
+  "date": "2025-08-28",
+  "from": "monaco",
+  "kind": "official",
+  "src": [
+   {
+    "title": "Galatasaray'dan KAP! Transferin maliyeti açıklandı",
+    "publisher": "Fanatik",
+    "url": "https://www.fanatik.com.tr/son-dakika/galatasaraydan-kap-transferin-maliyeti-aciklandi-2592650",
+    "date": "2025-08-28"
+   },
+   {
+    "title": "Galatasaray, Wilfried Singo transferini resmen açıkladı",
+    "publisher": "Borsa Gündem",
+    "url": "https://www.borsagundem.com.tr/galatasaray-wilfried-singo-transferini-resmen-acikladi",
+    "date": "2025-08-28"
+   }
+  ],
+  "note": {
+   "en": "Stated by Galatasaray to the stock exchange: €30,769,230.77 net, plus 10% of the profit on a next sale for Monaco. The press also reports up to €5m in bonuses.",
+   "he": "לפי הודעת גלטסראיי לבורסה: 30,769,230.77 אירו נטו, ועוד 10% מהרווח במכירה הבאה למונאקו. בעיתונות דווח גם על בונוסים של עד 5 מיליון אירו."
+  },
+  "other": "Galatasaray"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Andy Diouf",
+  "v": 20.0,
+  "lo": 20.0,
+  "hi": 25.0,
+  "max": 25.0,
+  "date": "2025-08-22",
+  "from": "lens",
+  "kind": "press",
+  "type": "transfer",
+  "src": [
+   {
+    "title": "Inter Milan rekrut Andy Diouf",
+    "publisher": "Antara, quoting Sky Italia",
+    "url": "https://megapolitan.antaranews.com/berita/425425/inter-milan-rekrut-andy-diouf",
+    "date": "2025-08-22"
+   },
+   {
+    "title": "L'Inter Milan tombe d'accord avec Lens pour Andy Diouf",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/a7168373630032384395-linter-milan-tombe-daccord-avec-lens-pour-andy-diouf",
+    "date": null
+   },
+   {
+    "title": "Lens : Diouf rejoint l'Inter (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/lens/diouf-rejoint-l-inter-officiel-foot-439386.htm",
+    "date": "2025-08-22"
+   }
+  ],
+  "note": {
+   "en": "Reports differ: €20m plus €5m in bonuses (Sky Italia), or €25m without bonuses (Foot Mercato, Maxifoot).",
+   "he": "הדיווחים חלוקים: 20 מיליון אירו ועוד 5 מיליון אירו בונוסים (Sky Italia), או 25 מיליון אירו בלי בונוסים (Foot Mercato, Maxifoot)."
+  },
+  "other": "Inter Milan"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Patrick Zabi",
+  "v": 25.0,
+  "date": "2026-02-05",
+  "to": "paris-fc",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Gueu Patrick Zabi quitte Reims pour le Paris FC contre 25 millions d'euros",
+    "publisher": "Connection Ivoirienne",
+    "url": "https://connectionivoirienne.net/2026/02/04/mercato-achete-a-100-000-euros-gueu-patrick-zabi-quitte-reims-pour-le-paris-fc-contre-25-millions-deuros/",
+    "date": "2026-02-04"
+   },
+   {
+    "title": "Le Paris FC lâche 25 ME pour Zabi la magie",
+    "publisher": "Foot01",
+    "url": "https://www.foot01.com/parisfc/le-paris-fc-lache-25-me-pour-zabi-la-magie",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €25m, bonuses included according to one report. Agreed in February 2026 for the summer. The clubs gave no figure.",
+   "he": "לפי דיווחים: 25 מיליון אירו, כולל בונוסים לפי אחד הדיווחים. סוכם בפברואר 2026 לקראת הקיץ. המועדונים לא מסרו סכום."
+  },
+  "other": "Stade Reims"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Karim Coulibaly",
+  "v": 20.0,
+  "date": "2026-08-21",
+  "to": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Werder Bremen complete lucrative Karim Coulibaly sale",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2026/karim-coulibaly-sale-official/",
+    "date": "2026-08-21"
+   },
+   {
+    "title": "Le jeune défenseur Karim Coulibaly (Werder) rejoint Strasbourg pour 20 millions d'euros",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.fr/actualites/football-bundesliga-le-jeune-defenseur-karim-coulibaly-werder-rejoint-strasbourg-pour-20-millions-d-euros/nB76s7q4/",
+    "date": "2026-08-21"
+   }
+  ],
+  "note": {
+   "en": "Reported: €20m fixed, and 10% of a next sale for Werder Bremen.",
+   "he": "לפי דיווחים: 20 מיליון אירו קבועים, ו-10% ממכירה הבאה לוורדר ברמן."
+  },
+  "other": "SV Werder Bremen"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Sidiki Cherif",
+  "v": 18.0,
+  "max": 21.0,
+  "date": "2026-02-01",
+  "from": "angers",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Coventry : Cherif pour 24,5 M€ (off.)",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/coventry/cherif-pour-24-5-m-euro-off-foot-462093.htm",
+    "date": "2026-08-19"
+   },
+   {
+    "title": "Sidiki Chérif part à Fenerbahçe pour 25 millions d'euros : la folle trajectoire de la pépite d'Angers SCO",
+    "publisher": "Ouest-France, quoted by Wikipedia",
+    "url": "https://www.ouest-france.fr/sport/football/angers-sco/ligue-1-sidiki-cherif-part-a-fernerbahce-pour-25-millions-deuros-la-folle-trajectoire-de-la-pepite-dangers-sco-7adfe5a8-ff84-11f0-be0e-292cccbfadc3",
+    "date": "2026-02-01"
+   }
+  ],
+  "note": {
+   "en": "Price of the purchase obligation after the loan of February 2026: €18m. Up to €3m in bonuses was also reported. The €4m loan fee is counted separately.",
+   "he": "מחיר חובת הרכישה אחרי ההשאלה מפברואר 2026: 18 מיליון אירו. דווח גם על בונוסים של עד 3 מיליון אירו. דמי ההשאלה, 4 מיליון אירו, נספרים בנפרד."
+  },
+  "other": "Fenerbahce"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Sidiki Cherif",
+  "v": 4.0,
+  "date": "2026-02-01",
+  "from": "angers",
+  "kind": "press",
+  "loan": true,
+  "src": [
+   {
+    "title": "Sidiki Chérif part à Fenerbahçe pour 25 millions d'euros : la folle trajectoire de la pépite d'Angers SCO",
+    "publisher": "Ouest-France, quoted by Wikipedia",
+    "url": "https://www.ouest-france.fr/sport/football/angers-sco/ligue-1-sidiki-cherif-part-a-fernerbahce-pour-25-millions-deuros-la-folle-trajectoire-de-la-pepite-dangers-sco-7adfe5a8-ff84-11f0-be0e-292cccbfadc3",
+    "date": "2026-02-01"
+   },
+   {
+    "title": "Sidiki Cherif, resmen Fenerbahçe'de",
+    "publisher": "NTV",
+    "url": "https://www.ntv.com.tr/sporskor/sidiki-cherif-resmen-fenerbahcede-1710035",
+    "date": "2026-02-01"
+   }
+  ],
+  "note": {
+   "en": "Loan fee. Reported: €4m. The later purchase price (€18m) is not included.",
+   "he": "דמי השאלה. לפי דיווחים: 4 מיליון אירו. מחיר הרכישה בהמשך (18 מיליון אירו) לא כלול."
+  },
+  "other": "Fenerbahce"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Lucas Høgsberg",
+  "v": 15.0,
+  "date": "2025-08-09",
+  "to": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Accord à 15 ME, Strasbourg craque encore",
+    "publisher": "Foot01",
+    "url": "https://www.foot01.com/strasbourg/accord-a-15-me-strasbourg-craque-encore-458177",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €15m, plus bonuses and a share of a next sale.",
+   "he": "לפי דיווחים: 15 מיליון אירו, ועוד בונוסים ואחוז ממכירה הבאה."
+  },
+  "other": "FC Nordsjælland"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Timothy Weah",
+  "v": 14.4,
+  "max": 18.5,
+  "date": "2026-06-08",
+  "to": "marseille",
+  "kind": "official",
+  "src": [
+   {
+    "title": "Juventus reveal how much they gained from selling Tim Weah to Marseille",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/juventus_reveal_how_much_they_gained_from_selling_tim_weah_to_marseille/s1_16484_42552820",
+    "date": "2025-08-07"
+   },
+   {
+    "title": "USMNT winger Weah joins Marseille from Juventus on initial loan",
+    "publisher": "AFP / theScore",
+    "url": "https://www.thescore.com/fran/news/3321310/usmnt-winger-weah-joins-marseille-from-juventus-on-initial-loan",
+    "date": "2025-08-07"
+   }
+  ],
+  "note": {
+   "en": "Purchase obligation after the 2025-26 loan. Juventus published the terms in August 2025: €14.4m, up to €4.1m in bonuses, and a €1m loan fee that is not included here.",
+   "he": "חובת רכישה אחרי ההשאלה של 2025-26. יובנטוס פרסמה את התנאים באוגוסט 2025: 14.4 מיליון אירו, בונוסים של עד 4.1 מיליון אירו, ודמי השאלה של מיליון אירו שאינם כלולים כאן."
+  },
+  "other": "Juventus FC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Breel Embolo",
+  "v": 13.0,
+  "max": 15.0,
+  "date": "2025-09-01",
+  "from": "monaco",
+  "to": "rennes",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Rennes : Retournement de situation pour Embolo",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/?p=996401",
+    "date": null
+   },
+   {
+    "title": "Monaco : Embolo vendu à Rennes (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/monaco/embolo-vendu-a-rennes-officiel-foot-440188.htm",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Reported: €13m, or €15m with bonuses.",
+   "he": "לפי דיווחים: 13 מיליון אירו, או 15 מיליון אירו כולל בונוסים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Lilian Brassier",
+  "v": 12.0,
+  "date": "2025-01-31",
+  "from": "brest",
+  "to": "rennes",
+  "kind": "press",
+  "src": [
+   {
+    "title": "OM, Rennes, Brest : les modalités du deal Brassier enfin révélées",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/1889977-om-rennes-brest-les-modalites-du-deal-brassier-enfin-revelees/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: Rennes paid Brest €12m, the price of the purchase option, in January 2025. Brest was also freed of about €2.5m owed to Rennes from a sell-on clause.",
+   "he": "לפי דיווחים: רן שילמה לברסט 12 מיליון אירו, מחיר אופציית הרכישה, בינואר 2025. ברסט גם שוחררה מחוב של כ-2.5 מיליון אירו לרן בגין אחוזים ממכירה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Hamza Igamane",
+  "v": 12.0,
+  "date": "2025-08-29",
+  "to": "lille",
+  "kind": "press",
+  "orig": "£10.4m",
+  "src": [
+   {
+    "title": "Hamza Igamane leaves Rangers: Lille sign striker in £10.4m deal",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11788/13419295/hamza-igamane-leaves-rangers-lille-sign-striker-in-10-4m-deal-after-injury-controversy-at-st-mirren",
+    "date": "2025-08-29"
+   },
+   {
+    "title": "Hamza Igamane set for Rangers exit as Lille meet forward's release clause",
+    "publisher": "STV",
+    "url": "https://news.stv.tv/sport/hamza-igamane-set-for-rangers-exit-as-lille-meet-forwards-release-clause",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: £10.4m (Sky Sports), the €12m release clause (STV). Converted at the ECB rate of 2025-08-29 (€1 = £0.8668).",
+   "he": "לפי דיווחים: 10.4 מיליון ליש\"ט (Sky Sports), סעיף השחרור של 12 מיליון אירו (STV). הומר לפי שער הבנק המרכזי האירופי מ-2025-08-29 (1 אירו = 0.8668 ליש\"ט)."
+  },
+  "other": "Rangers FC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Saïmon Bouabré",
+  "v": 10.0,
+  "max": 12.0,
+  "date": "2025-08-02",
+  "from": "monaco",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Il recale l'OM pour l'Arabie Saoudite",
+    "publisher": "Foot01",
+    "url": "https://www.foot01.com/equipe/marseille/il-recale-l-om-pour-l-arabie-saoudite-457746",
+    "date": null
+   },
+   {
+    "title": "Monaco : Bouabré à Neom pour 12 M€ (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/monaco/bouabre-a-neom-pour-12-m-euro-officiel-foot-438194.htm",
+    "date": "2025-08-02"
+   }
+  ],
+  "note": {
+   "en": "Reported: €10m plus €2m in bonuses.",
+   "he": "לפי דיווחים: 10 מיליון אירו ועוד 2 מיליון אירו בונוסים."
+  },
+  "other": "NEOM SC"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Diogo Sousa",
+  "v": 11.0,
+  "lo": 10.0,
+  "hi": 11.0,
+  "max": 15.0,
+  "date": "2026-06-24",
+  "to": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Diogo Sousa a caminho do Estrasburgo em negócio que pode render 15 M€ ao V. Guimarães",
+    "publisher": "Record",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/diogo-sousa-a-caminho-do-estrasburgo-em-negocio-que-pode-render-15-m-ao-v-guimaraes",
+    "date": null
+   },
+   {
+    "title": "Strasbourg : Sousa s'engage jusqu'en 2031 (officiel)",
+    "publisher": "Orange Sports",
+    "url": "https://sports.orange.fr/football/mercato/article/strasbourg-sousa-s-engage-jusqu-en-2031-officiel-exclu-CNT000002q9W1b.html",
+    "date": "2026-06-24"
+   }
+  ],
+  "note": {
+   "en": "Reported: €11m, up to €15m with targets (Record). French reports say about €10m without bonuses.",
+   "he": "לפי דיווחים: 11 מיליון אירו, ועד 15 מיליון אירו עם יעדים (Record). בצרפת דווח על כ-10 מיליון אירו בלי בונוסים."
+  },
+  "other": "Vitória Guimarães SC"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Sebastian Szymański",
+  "v": 9.0,
+  "lo": 9.0,
+  "hi": 11.0,
+  "max": 11.0,
+  "date": "2026-01-22",
+  "to": "rennes",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Massive revenue for Fenerbahçe: Szymański's new team",
+    "publisher": "Fanatik",
+    "url": "https://www.fanatik.com.tr/en/started-like-a-king-ending-in-exile-here-is-szymanskis-new-team-massive-revenue-for-fenerbahce-2608853",
+    "date": null
+   },
+   {
+    "title": "Rennes adds Poland midfielder Szymanski in bid for European qualification",
+    "publisher": "AP / San Mateo Daily Journal",
+    "url": "https://www.smdailyjournal.com/sports/rennes-adds-poland-midfielder-szymanski-in-bid-for-european-qualification/article_39576c1d-e757-50f4-8ef3-19e7eb976ce9.html",
+    "date": "2026-01-22"
+   }
+  ],
+  "note": {
+   "en": "Reported: about €9m fixed plus €1m to €2m in bonuses. Other reports say €11m in all.",
+   "he": "לפי דיווחים: כ-9 מיליון אירו קבועים ועוד 1 עד 2 מיליון אירו בונוסים. דיווחים אחרים: 11 מיליון אירו בסך הכול."
+  },
+  "other": "Fenerbahce"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Jacques Ekomié",
+  "v": 8.16,
+  "max": 8.63,
+  "date": "2026-08-27",
+  "from": "angers",
+  "kind": "press",
+  "orig": "£7m",
+  "src": [
+   {
+    "title": "Why Wrexham spent $12 million on two new wingbacks after winless start",
+    "publisher": "Sports Illustrated / LiveScore",
+    "url": "https://www.livescore.com/en/news/football/more/why-wrexham-spent-12-million-on-two-new-wingbacks-after-winless-start-si/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: £7m fixed, up to £7.4m with add-ons. Converted at the ECB rate of 2026-08-27 (€1 = £0.8574).",
+   "he": "לפי דיווחים: 7 מיליון ליש\"ט קבועים, ועד 7.4 מיליון עם בונוסים. הומר לפי שער הבנק המרכזי האירופי מ-2026-08-27 (1 אירו = 0.8574 ליש\"ט)."
+  },
+  "other": "Wrexham AFC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Samson Baidoo",
+  "v": 8.0,
+  "date": "2025-07-17",
+  "to": "lens",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Mercato Lens : un défenseur du Mondial des clubs en approche pour 8 M€",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/1918766-mercato-lens-un-defenseur-du-mondial-des-clubs-en-approche-pour-8-me/",
+    "date": null
+   },
+   {
+    "title": "One To Watch: Samson Baidoo",
+    "publisher": "Ligue 1",
+    "url": "https://ligue1.com/en/articles/l1_article_3571-",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €8m, bonuses included (L'Équipe).",
+   "he": "לפי דיווחים: 8 מיליון אירו, כולל בונוסים (L'Équipe)."
+  },
+  "other": "Red Bull Salzburg"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Kassoum Ouattara",
+  "v": 8.0,
+  "max": 10.0,
+  "date": "2026-07-02",
+  "from": "monaco",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Beşiktaş Kassoum Ouattara Transferini Bitirdi!",
+    "publisher": "Politikam",
+    "url": "https://www.politikam.com/besiktas-monacodan-kassoum-ouattara-transferini-bitirdi-2026",
+    "date": "2026-07-01"
+   }
+  ],
+  "note": {
+   "en": "Reported: €8m plus €2m in performance bonuses (Foot Mercato, quoted in Turkey). The club gave no figure.",
+   "he": "לפי דיווחים: 8 מיליון אירו ועוד 2 מיליון אירו בונוסים לפי ביצועים (Foot Mercato, כפי שצוטט בטורקיה). המועדון לא מסר סכום."
+  },
+  "other": "Beşiktaş JK"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Yacine Titraoui",
+  "v": 8.0,
+  "date": "2026-08-03",
+  "to": "lens",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Lens : Titraoui s'engage jusqu'en 2031",
+    "publisher": "Orange Sports",
+    "url": "https://sports.orange.fr/football/mercato/article/lens-titraoui-s-engage-jusqu-en-2031-exclu-CNT000002qVfOR.html",
+    "date": "2026-08-03"
+   },
+   {
+    "title": "One To Watch: Yacine Titraoui",
+    "publisher": "Ligue 1",
+    "url": "https://ligue1.com/en/articles/l1_article_5608-",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: about €8m (L'Équipe), and 20% of a next sale for Charleroi.",
+   "he": "לפי דיווחים: כ-8 מיליון אירו (L'Équipe), ו-20% ממכירה הבאה לשארלרואה."
+  },
+  "other": "Royal Charleroi SC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Zakaria Aboukhlal",
+  "v": 8.0,
+  "max": 10.0,
+  "date": "2025-07-29",
+  "from": "toulouse",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Torino, è fatta per Aboukhlal: le cifre",
+    "publisher": "Fantacalcio",
+    "url": "https://www.fantacalcio.it/calciomercato/26_07_2025/torino-e-fatta-per-aboukhlal-le-cifre-480136",
+    "date": "2025-07-26"
+   },
+   {
+    "title": "Chi è Zakaria Aboukhlal, il colpo del Torino",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/chi-e-zakaria-aboukhlal-il-colpo-del-torino-eta-ruolo-carriera-e-da-dove-arriva/blt5870d84013012372",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €8m plus about €2m in bonuses.",
+   "he": "לפי דיווחים: 8 מיליון אירו ועוד כ-2 מיליון אירו בונוסים."
+  },
+  "other": "Torino FC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Adrien Rabiot",
+  "v": 10.0,
+  "date": "2025-09-01",
+  "from": "marseille",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Done deal: Rabiot ready for AC Milan move worth €10m including bonus",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/done_deal_rabiot_ready_for_ac_milan_move_worth_10m_including_bonus/s1_17344_42667768",
+    "date": null
+   },
+   {
+    "title": "Adrien Rabiot agrees AC Milan move",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en/lists/adrien-rabiot-agrees-ac-milan-move-reunion-with-massimiliano-allegri-sealed-after-midfielder-s-marseille-banishment/blt68ef238b74ca24ea",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €10m, bonuses included. The fixed part was not reported reliably.",
+   "he": "לפי דיווחים: 10 מיליון אירו, כולל בונוסים. אין דיווח מהימן על החלק הקבוע."
+  },
+  "other": "AC Milan"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Gessime Yassine",
+  "v": 7.0,
+  "date": "2026-01-17",
+  "to": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Strasbourg : Yassine pour 7 M€ (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/strasbourg/yassine-pour-7-m-euro-officiel-foot-448370.htm",
+    "date": "2026-01-17"
+   }
+  ],
+  "note": {
+   "en": "Reported: €7m.",
+   "he": "לפי דיווחים: 7 מיליון אירו."
+  },
+  "other": "USL Dunkerque"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Samuel Amo-Ameyaw",
+  "v": 7.0,
+  "max": 10.0,
+  "date": "2025-07-01",
+  "to": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Southampton agree exit of top talent, obligation included",
+    "publisher": "Inside Futbol",
+    "url": "https://insidefutbol.com/2025/02/02/southampton-agree-exit-of-top-talent-obligation-included/672998/",
+    "date": "2025-02-02"
+   },
+   {
+    "title": "Deadline day: Amo-Ameyaw departs",
+    "publisher": "Yahoo Sports",
+    "url": "https://uk.sports.yahoo.com/news/deadline-day-amo-ameyaw-departs-193000710.html",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Purchase obligation after a loan from February 2025. Reported: €7m, up to €10m in all.",
+   "he": "חובת רכישה אחרי השאלה מפברואר 2025. לפי דיווחים: 7 מיליון אירו, ועד 10 מיליון אירו בסך הכול."
+  },
+  "other": "Southampton FC"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Félix Lemaréchal",
+  "v": 6.5,
+  "max": 8.0,
+  "date": "2026-01-24",
+  "from": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Officiel : Félix Lemaréchal quitte Strasbourg",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/rumeurs-transferts/officiel-felix-lemarechal-quitte-strasbourg/",
+    "date": null
+   },
+   {
+    "title": "Club Brugge haalt Félix Lemaréchal weer naar België",
+    "publisher": "Sporza",
+    "url": "https://sporza.be/nl/2026/01/22/club-brugge-haalt-voormalige-cercle-blikvanger-felix-lemarechal-weer-naar-belgie~1769095377056/",
+    "date": "2026-01-22"
+   }
+  ],
+  "note": {
+   "en": "Reported: €6.5m plus €1.5m in bonuses.",
+   "he": "לפי דיווחים: 6.5 מיליון אירו ועוד 1.5 מיליון אירו בונוסים."
+  },
+  "other": "Club Brugge KV"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Yehvann Diouf",
+  "v": 6.5,
+  "max": 7.0,
+  "date": "2025-07-03",
+  "to": "nice",
+  "kind": "press",
+  "src": [
+   {
+    "title": "OGC Nice mercato : les Aiglons officialisent leur nouveau gardien",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/ogc-nice-mercato-les-aiglons-officialisent-leur-nouveau-gardien-et-c-est-un-portier-bien-connu-en-ligue-1",
+    "date": null
+   },
+   {
+    "title": "Mercato Nice : la priorité de Lens arrive chez les Aiglons contre 7 M€",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/1915492-mercato-nice-la-priorite-de-lens-arrive-chez-les-aiglons-contre-7-me/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €6.5m plus €0.5m in bonuses.",
+   "he": "לפי דיווחים: 6.5 מיליון אירו ועוד חצי מיליון אירו בונוסים."
+  },
+  "other": "Stade Reims"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Charles Vanhoutte",
+  "v": 6.0,
+  "date": null,
+  "to": "nice",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Feyenoord confirm signing of Belgian midfielder Charles Vanhoutte",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.com/news/feyenoord-confirm-signing-of-belgian-midfielder-charles-vanhoutte/8Cnwy4H5/",
+    "date": "2026-06-19"
+   }
+  ],
+  "note": {
+   "en": "Reported in 2026, looking back: Nice paid €6m to Union Saint-Gilloise. One source.",
+   "he": "לפי דיווח מ-2026, במבט לאחור: ניס שילמה 6 מיליון אירו לאוניון סן-ז'ילואז. מקור אחד."
+  },
+  "other": "Union Saint-Gilloise"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Michał Skóraś",
+  "v": 7.5,
+  "max": 8.0,
+  "date": "2026-07-14",
+  "to": "lens",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Michał Skóraś piłkarzem RC Lens. Jaka kwota transferu?",
+    "publisher": "TVP Info",
+    "url": "https://www.tvp.info/94339360/michal-skoras-pilkarzem-rc-lens-przeszedl-z-gent-jaka-kwota-transferu",
+    "date": null
+   },
+   {
+    "title": "Skóras à Lens pour 7,5 M€ : le pari polonais qui divise",
+    "publisher": "info.fr",
+    "url": "https://info.fr/skoras-lens-transfert-75m-ailier-polonais-gantoise/",
+    "date": "2026-07-14"
+   }
+  ],
+  "note": {
+   "en": "Reported: €7.5m, about €8m with bonuses.",
+   "he": "לפי דיווחים: 7.5 מיליון אירו, וכ-8 מיליון אירו כולל בונוסים."
+  },
+  "other": "KAA Gent"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Charles Vanhoutte",
+  "v": 6.0,
+  "date": "2026-06-19",
+  "from": "nice",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Feyenoord confirm signing of Belgian midfielder Charles Vanhoutte",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.com/news/feyenoord-confirm-signing-of-belgian-midfielder-charles-vanhoutte/8Cnwy4H5/",
+    "date": "2026-06-19"
+   },
+   {
+    "title": "Charles Vanhoutte blaast carrière nieuw leven in bij Feyenoord",
+    "publisher": "Sporza",
+    "url": "https://sporza.be/nl/2026/06/15/een-eerste-belgische-aanwinst-van-devy-rigaux-charles-vanhoutte-blaast-carriere-nieuw-leven-in-bij-feyenoord~1781539176416/",
+    "date": "2026-06-15"
+   }
+  ],
+  "note": {
+   "en": "Reported: up to €6m (Flashscore), just under €6m (Sporza).",
+   "he": "לפי דיווחים: עד 6 מיליון אירו (Flashscore), קצת פחות מ-6 מיליון אירו (Sporza)."
+  },
+  "other": "Feyenoord Rotterdam"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Noah Edjouma",
+  "v": 6.5,
+  "lo": 5.0,
+  "hi": 6.5,
+  "date": "2026-02-02",
+  "from": "toulouse",
+  "to": "lille",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Lille : Edjouma a officiellement signé",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/lille/edjouma-a-officiellement-signe-foot-449549.htm",
+    "date": "2026-02-02"
+   },
+   {
+    "title": "Noah Edjouma: French right winger linked with summer move to Lille",
+    "publisher": "Africa Soccer",
+    "url": "https://africasoccer.com/noah-edjouma-french-right-winger-linked-with-summer-move-to-lille/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported on signing: €6.5m (Maxifoot). Another report gives €5m.",
+   "he": "לפי דיווח עם החתימה: 6.5 מיליון אירו (Maxifoot). דיווח אחר: 5 מיליון אירו."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Danny Namaso",
+  "v": 5.0,
+  "date": "2026-07-02",
+  "to": "auxerre",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Mercato Auxerre : une signature à 5 M€ conditionnée au maintien de l'AJA en Ligue 1",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/2068583-mercato-auxerre-une-signature-a-5-me-conditionnee-au-maintien-de-laja-en-ligue-1/",
+    "date": null
+   },
+   {
+    "title": "Danny Namaso signs a permanent deal with Auxerre",
+    "publisher": "Daily Sports",
+    "url": "https://dailysports.net/news/danny-namaso-signs-a-permanent-deal-with-auxerre/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Price of the purchase clause after the 2025-26 loan: €5m, reported.",
+   "he": "מחיר סעיף הרכישה אחרי ההשאלה של 2025-26: 5 מיליון אירו, לפי דיווחים."
+  },
+  "other": "FC Porto"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Ugo Raghouber",
+  "v": 5.0,
+  "date": "2026-07-28",
+  "from": "lille",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Burnley's five-million-euro move for Ugo Raghouber",
+    "publisher": "El-Balad",
+    "url": "https://www.el-balad.com/17036417",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €5m, plus a share of a next sale. Burnley announced an undisclosed fee.",
+   "he": "לפי דיווחים: 5 מיליון אירו, ועוד אחוז ממכירה הבאה. ברנלי הודיעה על סכום שלא נחשף."
+  },
+  "other": "Burnley FC"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Bryan Reynolds",
+  "v": 4.0,
+  "lo": 4.0,
+  "hi": 4.5,
+  "date": "2026-07-09",
+  "to": "rennes",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Rennes : Reynolds arrive pour 4 M€",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/rennes/reynolds-arrive-pour-4-m-euro-foot-459062.htm",
+    "date": null
+   },
+   {
+    "title": "Westerlo hapt toe en incasseert 4,5 miljoen",
+    "publisher": "Voetbalkrant",
+    "url": "https://www.voetbalkrant.com/nieuws/2026-07-01/westerlo-hapt-toe-en-incasseert-45-miljoen",
+    "date": "2026-07-01"
+   }
+  ],
+  "note": {
+   "en": "Reported: about €4m (L'Équipe, Ouest-France). Belgian reports say €4.5m.",
+   "he": "לפי דיווחים: כ-4 מיליון אירו (L'Équipe, Ouest-France). בבלגיה דווח על 4.5 מיליון אירו."
+  },
+  "other": "KVC Westerlo"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Berke Özer",
+  "v": 4.5,
+  "max": 5.0,
+  "date": "2025-08-14",
+  "to": "lille",
+  "kind": "official",
+  "src": [
+   {
+    "title": "Berke Özer Lille'de! Resmi açıklama: İşte Eyüpspor'a ödenecek bonservis",
+    "publisher": "Fanatik",
+    "url": "https://www.fanatik.com.tr/eyupspor/berke-ozerin-yeni-takimi-belli-oldu-4-yillik-anlasma-iste-eyupspora-odenecek-bonservis-2591015",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Stated by Eyüpspor: €4.5m guaranteed plus a €0.5m bonus.",
+   "he": "לפי הודעת אייפספור: 4.5 מיליון אירו מובטחים ועוד בונוס של חצי מיליון אירו."
+  },
+  "other": "Eyüpspor"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Gaëtan Laborde",
+  "v": 4.0,
+  "lo": 4.0,
+  "hi": 5.0,
+  "date": "2025-07-21",
+  "from": "nice",
+  "kind": "press",
+  "src": [
+   {
+    "title": "L'OGC Nice se sépare de son plus gros salaire",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/?p=983547",
+    "date": null
+   },
+   {
+    "title": "Nice : Laborde bientôt à Al-Diraiyah ?",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/nice/laborde-bientot-a-al-diraiyah-foot-437030.htm",
+    "date": "2025-07-11"
+   }
+  ],
+  "note": {
+   "en": "Reported before signing: between €4m and €5m (Nice-Matin). The low end is counted.",
+   "he": "לפי דיווחים לפני החתימה: בין 4 ל-5 מיליון אירו (Nice-Matin). נספר הקצה הנמוך."
+  },
+  "other": "Al-Diriyah FC"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Shavy Babicka",
+  "v": 4.0,
+  "date": "2025-08-02",
+  "from": "toulouse",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Gabonese winger Shavy Babicka signs with Red Star Belgrade in €4m move from Toulouse",
+    "publisher": "Africa Soccer",
+    "url": "https://africasoccer.com/gabonese-winger-shavy-babicka-signs-with-red-star-belgrade-in-e4m-move-from-toulouse/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €4m without bonuses.",
+   "he": "לפי דיווחים: 4 מיליון אירו בלי בונוסים."
+  },
+  "other": "Red Star Belgrade"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Casper Tengstedt",
+  "v": 4.0,
+  "date": "2026-08-31",
+  "to": "toulouse",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Feyenoord ontvangt minimaal vier miljoen euro voor Tengstedt",
+    "publisher": "FR12",
+    "url": "https://www.fr12.nl/transfernieuws/feyenoord-ontvangt-minimaal-vier-miljoen-euro-voor-tengstedt",
+    "date": null
+   },
+   {
+    "title": "Oficial: deixou o Benfica há um ano e voltou a mudar de clube",
+    "publisher": "A Bola",
+    "url": "https://www.abola.pt/noticias/mercado-oficial-deixou-o-benfica-ha-um-ano-e-voltou-a-mudar-de-clube-2026083117264443984",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported: €4m fixed, plus bonuses (Voetbal International).",
+   "he": "לפי דיווחים: 4 מיליון אירו קבועים, ועוד בונוסים (Voetbal International)."
+  },
+  "other": "Feyenoord Rotterdam"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Orlando Gill",
+  "v": 4.0,
+  "date": "2026-08-26",
+  "to": "lille",
+  "kind": "official",
+  "src": [
+   {
+    "title": "Cuánto dinero le deja a San Lorenzo la venta de Orlando Gill al Lille",
+    "publisher": "El Economista (Argentina)",
+    "url": "https://eleconomista.com.ar/deportes/san-lorenzo-dinero-venta-orlando-gill-lille-n97732",
+    "date": "2026-08-27"
+   }
+  ],
+  "note": {
+   "en": "Stated by San Lorenzo: €4m to the club, for its 50% of the economic rights. No figure was found for the other half.",
+   "he": "לפי הודעת סן לורנסו: 4 מיליון אירו למועדון, תמורת 50% מהזכויות הכלכליות שבידיו. לא נמצא סכום לגבי המחצית השנייה."
+  },
+  "other": "CA San Lorenzo de Almagro"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Michaël Cuisance",
+  "v": 5.0,
+  "date": "2026-06-26",
+  "to": "lens",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Hertha-Hammer: Cuisance für 5 Millionen in die Champions League",
+    "publisher": "Berliner Kurier",
+    "url": "https://www.berliner-kurier.de/hertha/hertha-hammer-cuisance-fuer-5-millionen-in-die-champions-league-li.10135268",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €5m (Sky).",
+   "he": "לפי דיווחים: 5 מיליון אירו (Sky)."
+  },
+  "other": "Hertha BSC"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Hamzat Ojediran",
+  "v": 3.0,
+  "date": "2026-01-08",
+  "from": "lens",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Nigerian midfielder set to join MLS club Colorado Rapids",
+    "publisher": "Complete Sports",
+    "url": "https://www.completesports.com/nigerian-midfielder-set-to-join-mls-club-colorado-rapids",
+    "date": null
+   },
+   {
+    "title": "Hamzat Ojediran, Colorado Rapids",
+    "publisher": "Burgundy Wave",
+    "url": "https://burgundywave.com/2025/12/21/hamzat-ojediran-colorado-rapids/",
+    "date": "2025-12-21"
+   }
+  ],
+  "note": {
+   "en": "Reported: just under €3m.",
+   "he": "לפי דיווחים: קצת פחות מ-3 מיליון אירו."
+  },
+  "other": "Colorado Rapids"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Srđan Kuzmić",
+  "v": 3.0,
+  "date": "2026-08-31",
+  "to": "lorient",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Lorient : Kuzmic jusqu'en 2030 (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/lorient/kuzmic-jusqu-en-2030-officiel-foot-462989.htm",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Reported: an estimated €3m.",
+   "he": "לפי דיווחים: הערכה של 3 מיליון אירו."
+  },
+  "other": "Viborg FF"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Yoann Cathline",
+  "v": 2.8,
+  "date": "2025-04-15",
+  "from": "lorient",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Ajax en PSV laten oog vallen op smaakmaker van FC Utrecht",
+    "publisher": "FCUpdate",
+    "url": "https://www.fcupdate.nl/voetbalnieuws/2025/06/ajax-en-psv-transfernieuws-ajax-en-psv-laten-oog-vallen-op-smaakmaker-van-fc-utrecht",
+    "date": null
+   },
+   {
+    "title": "Transfersommen Cathline en Rodriguez (FC Utrecht) bekend",
+    "publisher": "Voetbalprimeur",
+    "url": "https://www.voetbalprimeur.nl/nieuws/1292653/transfersommen-cathline-en-rodriguez-fc-utrecht-bekend.html",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Price of the purchase option after the 2024-25 loan: €2.8m, reported.",
+   "he": "מחיר אופציית הרכישה אחרי ההשאלה של 2024-25: 2.8 מיליון אירו, לפי דיווחים."
+  },
+  "other": "FC Utrecht"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Kojo Peprah Oppong",
+  "v": 2.69,
+  "max": 4.48,
+  "date": "2025-07-25",
+  "to": "nice",
+  "kind": "press",
+  "orig": "SEK 30m",
+  "src": [
+   {
+    "title": "Giffarna försökte förhandla till sig Oppong-kompensation",
+    "publisher": "Fotbolldirekt",
+    "url": "https://fotbolldirekt.se/?p=304659",
+    "date": "2025-08-13"
+   }
+  ],
+  "note": {
+   "en": "Reported: SEK 30m, plus up to SEK 20m in bonuses. Converted at the ECB rate of 2025-07-25 (€1 = SEK 11.1665).",
+   "he": "לפי דיווחים: 30 מיליון קרונות שוודיות, ועוד עד 20 מיליון בבונוסים. הומר לפי שער הבנק המרכזי האירופי מ-2025-07-25 (1 אירו = 11.1665 קרונות)."
+  },
+  "other": "IFK Norrköping"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Santiago Hidalgo",
+  "v": 2.62,
+  "date": "2025-07-31",
+  "to": "toulouse",
+  "kind": "press",
+  "orig": "$3m",
+  "src": [
+   {
+    "title": "Independiente vendió a una de sus joyas al fútbol europeo",
+    "publisher": "Cadena 3",
+    "url": "https://www.cadena3.com/noticia/deportes/independiente-vendio-a-una-de-sus-joyas-al-futbol-europeo_447668",
+    "date": null
+   },
+   {
+    "title": "Santiago Hidalgo fue presentado en Toulouse",
+    "publisher": "El Economista (Argentina)",
+    "url": "https://eleconomista.com.ar/deportes/santiago-hidalgo-fue-presentado-toulouse-como-quedo-ranking-ventas-mas-caras-historia-independiente-n87186",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: about $3m for 70% of the rights. Toulouse may buy another 15% for $1m. Converted at the ECB rate of 2025-07-31 (€1 = $1.1446).",
+   "he": "לפי דיווחים: כ-3 מיליון דולר תמורת 70% מהזכויות. טולוז רשאית לקנות עוד 15% במיליון דולר. הומר לפי שער הבנק המרכזי האירופי מ-2025-07-31 (1 אירו = 1.1446 דולר)."
+  },
+  "other": "CA Independiente"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Christ Tapé",
+  "v": 2.5,
+  "date": "2026-07-09",
+  "to": "toulouse",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Christ Tape: Toulouse sign Ivory Coast left-back from AC Horsens in 2.5m deal",
+    "publisher": "Africa Soccer",
+    "url": "https://africasoccer.com/?p=560635",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: about €2.5m.",
+   "he": "לפי דיווחים: כ-2.5 מיליון אירו."
+  },
+  "other": "AC Horsens"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mateo Del Blanco",
+  "v": 2.4,
+  "lo": 2.4,
+  "hi": 2.63,
+  "date": "2026-07-08",
+  "to": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Strasbourg : c'est fait pour Del Blanco (off.)",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/strasbourg/c-est-fait-pour-del-blanco-off-foot-459653.htm",
+    "date": "2026-07-08"
+   },
+   {
+    "title": "Mateo Del Blanco, Unión, Racing de Estrasburgo: transferencia en millones de dólares",
+    "publisher": "El Litoral",
+    "url": "https://www.ellitoral.com/actualidad-tatengue/mateo-blanco-union-racing-estrasburgo-transferencia-millones-dolares_0_RJHI2Y3vi2.html",
+    "date": "2026-07-05"
+   }
+  ],
+  "note": {
+   "en": "Reported: €2.4m, the release clause (L'Équipe). An Argentine report gives $3m, about €2.6m at the ECB rate of 2026-07-08 (€1 = $1.1404).",
+   "he": "לפי דיווחים: 2.4 מיליון אירו, סעיף השחרור (L'Équipe). בארגנטינה דווח על 3 מיליון דולר, כ-2.6 מיליון אירו לפי שער הבנק המרכזי האירופי מ-2026-07-08 (1 אירו = 1.1404 דולר)."
+  },
+  "other": "CA Unión (Santa Fe)"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mark McKenzie",
+  "v": 2.16,
+  "date": "2026-08-18",
+  "from": "toulouse",
+  "kind": "press",
+  "orig": "$2.5m",
+  "src": [
+   {
+    "title": "Mark McKenzie, Philadelphia Union, Toulouse: transfer fee",
+    "publisher": "The Philadelphia Inquirer",
+    "url": "https://inquirer.com/soccer/mark-mckenzie-philadelphia-union-toulouse-transfer-fee-20260818.html",
+    "date": "2026-08-18"
+   },
+   {
+    "title": "Philadelphia brings back USMNT D Mark McKenzie",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/philadelphia_brings_back_usmnt_d_mark_mckenzie/s1_17064_44368456",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: about $2.5m. Agreed in August 2026, the player moves in January 2027. Converted at the ECB rate of 2026-08-18 (€1 = $1.1576).",
+   "he": "לפי דיווחים: כ-2.5 מיליון דולר. סוכם באוגוסט 2026, והמעבר עצמו בינואר 2027. הומר לפי שער הבנק המרכזי האירופי מ-2026-08-18 (1 אירו = 1.1576 דולר)."
+  },
+  "other": "Philadelphia Union"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Arnaud Nordin",
+  "v": 2.0,
+  "date": "2026-09-02",
+  "to": "rennes",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Rennes : Nordin va rester",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/rennes/nordin-va-rester-foot-456290.htm",
+    "date": "2026-05-20"
+   }
+  ],
+  "note": {
+   "en": "Price of the purchase option after the loan from February 2026: €2m, reported in May 2026 (L'Équipe, Maxifoot).",
+   "he": "מחיר אופציית הרכישה אחרי ההשאלה מפברואר 2026: 2 מיליון אירו, לפי דיווחים ממאי 2026 (L'Équipe, Maxifoot)."
+  },
+  "other": "1.FSV Mainz 05"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Jacen Russell-Rowe",
+  "v": 2.11,
+  "date": "2026-02-02",
+  "to": "toulouse",
+  "kind": "press",
+  "orig": "$2.5m",
+  "src": [
+   {
+    "title": "Crew acquire Jamal Thiare, transfer Jacen Russell-Rowe",
+    "publisher": "Field Level Media / Deadspin",
+    "url": "https://deadspin.com/crew-acquire-jamal-thiare-transfer-jacen-russell-rowe/",
+    "date": "2026-02-02"
+   },
+   {
+    "title": "Jacen Russell-Rowe to Toulouse",
+    "publisher": "True North Foot",
+    "url": "https://truenorthfoot.ca/article?id=368",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: about $2.5m plus add-ons and a share of a next sale. Converted at the ECB rate of 2026-02-02 (€1 = $1.184).",
+   "he": "לפי דיווחים: כ-2.5 מיליון דולר, ועוד בונוסים ואחוז ממכירה הבאה. הומר לפי שער הבנק המרכזי האירופי מ-2026-02-02 (1 אירו = 1.184 דולר)."
+  },
+  "other": "Columbus Crew"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Karamoko Dembélé",
+  "v": 2.0,
+  "date": null,
+  "from": "brest",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Mercato Brest : une vente à 2 M€ bouclée",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/mercato-brest-une-vente-a-2-meur-bouclee",
+    "date": "2024-08-13"
+   }
+  ],
+  "note": {
+   "en": "Reported in August 2024 for the whole deal (loan, then purchase): close to €2m, bonuses included (L'Équipe). The final split is not known.",
+   "he": "לפי דיווח מאוגוסט 2024 על העסקה כולה (השאלה ואחריה רכישה): קרוב ל-2 מיליון אירו, כולל בונוסים (L'Équipe). החלוקה הסופית לא ידועה."
+  },
+  "other": "Queens Park Rangers"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Warmed Omari",
+  "v": 2.2,
+  "date": "2026-02-03",
+  "from": "rennes",
+  "kind": "press",
+  "src": [
+   {
+    "title": "HSV bindet Leihspieler Warmed Omari langfristig",
+    "publisher": "90min",
+    "url": "https://www.90min.de/hsv-bindet-leihspieler-warmed-omari-langfristig",
+    "date": "2026-02-03"
+   }
+  ],
+  "note": {
+   "en": "Purchase option used early, after the loan from August 2025. Reported: €2.2m (Le Télégramme).",
+   "he": "אופציית רכישה שמומשה מוקדם, אחרי ההשאלה מאוגוסט 2025. לפי דיווחים: 2.2 מיליון אירו (Le Télégramme)."
+  },
+  "other": "Hamburger SV"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Giovani Versini",
+  "v": 2.0,
+  "date": "2026-09-02",
+  "to": "brest",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Le Stade Brestois boucle une recrue offensive",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/?p=1089977",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: an estimated €2m.",
+   "he": "לפי דיווחים: הערכה של 2 מיליון אירו."
+  },
+  "other": "Pau FC"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Jordan James",
+  "v": 1.99,
+  "date": "2026-08-19",
+  "from": "rennes",
+  "kind": "press",
+  "orig": "£1.7m",
+  "loan": true,
+  "src": [
+   {
+    "title": "Jordan James speaks for first time on decision to sign for Wolves",
+    "publisher": "Fan Banter, quoting Sky Sports",
+    "url": "https://fanbanter.co.uk/jordan-james-speaks-for-first-time-on-decision-to-sign-for-wolves/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Loan fee. Reported: £1.7m (Sky Sports). The later purchase price is not included. Converted at the ECB rate of 2026-08-19 (€1 = £0.85608).",
+   "he": "דמי השאלה. לפי דיווחים: 1.7 מיליון ליש\"ט (Sky Sports). מחיר הרכישה בהמשך לא כלול. הומר לפי שער הבנק המרכזי האירופי מ-2026-08-19 (1 אירו = 0.85608 ליש\"ט)."
+  },
+  "other": "Wolverhampton Wanderers"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mamadou Diop",
+  "v": 2.0,
+  "date": "2026-07-06",
+  "to": "auxerre",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Auxerre : Mamadou Diop est Auxerrois (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/auxerre/mamadou-diop-est-auxerrois-officiel-foot-459483.htm",
+    "date": "2026-07-06"
+   }
+  ],
+  "note": {
+   "en": "Reported: around €2m.",
+   "he": "לפי דיווחים: בסביבות 2 מיליון אירו."
+  },
+  "other": "Grenoble Foot 38"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Thilo Kehrer",
+  "v": 2.0,
+  "date": "2026-09-02",
+  "from": "monaco",
+  "kind": "press",
+  "loan": true,
+  "src": [
+   {
+    "title": "Financiële details rondom Kehrer-deal bekend",
+    "publisher": "Voetbalprimeur",
+    "url": "https://www.voetbalprimeur.nl/nieuws/2130218/financiele-details-rondom-kehrer-deal-bekend.html",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Loan fee. Reported: €2m (Foot Mercato). Ajax also pays the full salary. There is no purchase option.",
+   "he": "דמי השאלה. לפי דיווחים: 2 מיליון אירו (Foot Mercato). אייאקס משלמת גם את כל השכר. אין אופציית רכישה."
+  },
+  "other": "Ajax Amsterdam"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Benjamin Brantlind",
+  "v": 1.81,
+  "lo": 1.0,
+  "hi": 1.81,
+  "date": "2026-07-04",
+  "to": "strasbourg",
+  "kind": "press",
+  "orig": "SEK 20m",
+  "src": [
+   {
+    "title": "Nya uppgifter om Brantlind-affär: 20 miljoner",
+    "publisher": "Fotbolldirekt",
+    "url": "https://fotbolldirekt.se/silly-season/nya-uppgifter-om-brantlind-affar-20-miljoner/",
+    "date": "2026-06-20"
+   }
+  ],
+  "note": {
+   "en": "Reported: just over SEK 20m (Sportbladet). L'Équipe gave about SEK 11m, near €1m. Converted at the ECB rate of 2026-07-03 (€1 = SEK 11.0315).",
+   "he": "לפי דיווחים: קצת יותר מ-20 מיליון קרונות שוודיות (Sportbladet). ב-L'Équipe דווח על כ-11 מיליון, קרוב למיליון אירו. הומר לפי שער הבנק המרכזי האירופי מ-2026-07-03 (1 אירו = 11.0315 קרונות)."
+  },
+  "other": "IFK Göteborg"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Gauthier Hein",
+  "v": 3.0,
+  "lo": 3.0,
+  "hi": 5.0,
+  "date": "2026-08-04",
+  "to": "nice",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Metz : Hein file à Nice (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/metz/hein-file-a-nice-officiel-foot-461238.htm",
+    "date": "2026-08-04"
+   },
+   {
+    "title": "Metz : Hein vers Nice pour 5 M€",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/metz/hein-vers-nice-pour-5-m-euro-foot-461137.htm",
+    "date": "2026-08-02"
+   }
+  ],
+  "note": {
+   "en": "Reported on signing: about €3m (Maxifoot). Two days earlier Nice-Matin gave €5m.",
+   "he": "לפי דיווח עם החתימה: כ-3 מיליון אירו (Maxifoot). יומיים קודם דווח ב-Nice-Matin על 5 מיליון אירו."
+  },
+  "other": "FC Metz"
+ },
+ {
+  "window": "2026-winter",
+  "player": "Julien Le Cardinal",
+  "v": 1.5,
+  "max": 1.8,
+  "date": "2026-02-02",
+  "from": "brest",
+  "kind": "press",
+  "src": [
+   {
+    "title": "L'ASSE va s'offrir un défenseur de Ligue 1",
+    "publisher": "Les Transferts",
+    "url": "https://www.les-transferts.com/rumeurs-transferts/lasse-va-soffrir-un-defenseur-de-ligue-1/",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "Reported: €1.5m plus €0.3m in bonuses.",
+   "he": "לפי דיווחים: 1.5 מיליון אירו ועוד 0.3 מיליון אירו בונוסים."
+  },
+  "other": "AS Saint-Étienne"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Thibault De Smet",
+  "v": 1.5,
+  "date": null,
+  "to": "paris-fc",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Les 10 transferts records de l'histoire du mercato du Paris FC",
+    "publisher": "Top Mercato",
+    "url": "https://www.topmercato.com/1954479-paris-fc-transfert-record-achat-joueur-recrues-cher-mercato/",
+    "date": "2025-12-15"
+   }
+  ],
+  "note": {
+   "en": "Purchase obligation after a loan from January 2025. Reported: €1.5m. One source.",
+   "he": "חובת רכישה אחרי השאלה מינואר 2025. לפי דיווח: 1.5 מיליון אירו. מקור אחד."
+  },
+  "other": "Stade Reims"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Pape Diong",
+  "v": 2.0,
+  "lo": 1.5,
+  "hi": 2.5,
+  "date": "2026-08-27",
+  "from": "strasbourg",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Mercato : Pape Daouda Diong quitte Strasbourg pour Westerlo",
+    "publisher": "Senego",
+    "url": "https://senego.com/mercato-pape-daouda-diong-quitte-strasbourg-pour-westerlo_1997443.html",
+    "date": "2026-08-27"
+   },
+   {
+    "title": "Senegalese midfielder Pape Daouda Diong joins the Belgian Pro League",
+    "publisher": "Daily Sports",
+    "url": "https://dailysports.net/news/senegalese-midfielder-pape-daouda-diong-joins-the-belgian-pro-league/",
+    "date": null
+   },
+   {
+    "title": "Tableaux transfert Strasbourg mercato été 2026",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/transfert-strasbourg.php",
+    "date": null
+   }
+  ],
+  "note": {
+   "en": "The clubs gave no figure. Reports differ: an estimated €2m (Senego), €2.5m (Daily Sports), €1.5m (Maxifoot's table).",
+   "he": "המועדונים לא מסרו סכום. הדיווחים חלוקים: הערכה של 2 מיליון אירו (Senego), 2.5 מיליון אירו (Daily Sports), 1.5 מיליון אירו (הטבלה של Maxifoot)."
+  },
+  "other": "KVC Westerlo"
+ },
+ {
+  "window": "2025-summer",
+  "player": "Arsène Kouassi",
+  "v": 1.2,
+  "date": "2025-07-24",
+  "to": "lorient",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Burkina Faso defender Arsène Kouassi joins Lorient in four-year deal",
+    "publisher": "Africa Soccer",
+    "url": "https://africasoccer.com/burkina-faso-defender-arsene-kouassi-joins-lorient-in-four-year-deal/",
+    "date": "2025-07-21"
+   }
+  ],
+  "note": {
+   "en": "Reported: €1.2m (journalist Sébastien Denis).",
+   "he": "לפי דיווח: 1.2 מיליון אירו (העיתונאי Sébastien Denis)."
+  },
+  "other": "AC Ajaccio"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Elisha Owusu",
+  "v": 1.0,
+  "date": "2026-08-19",
+  "from": "auxerre",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Elisha Owusu completes move to Turkish side Erzurumspor",
+    "publisher": "Africa Top Sports",
+    "url": "https://en.africatopsports.com/elisha-owusu-completes-move-to-turkish-side-erzurumspor/",
+    "date": "2026-08-19"
+   }
+  ],
+  "note": {
+   "en": "Reported: €1m.",
+   "he": "לפי דיווחים: מיליון אירו."
+  },
+  "other": "Erzurumspor FK"
+ },
+ {
+  "window": "2026-summer",
+  "player": "Gabin Bernardeau",
+  "v": 1.0,
+  "date": "2026-07-08",
+  "from": "nice",
+  "to": "lorient",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Mercato : Gabin Bernardeau quitte Nice pour Lorient",
+    "publisher": "info.fr",
+    "url": "https://info.fr/mercato-gabin-bernardeau-nice-lorient/",
+    "date": "2026-07-09"
+   }
+  ],
+  "note": {
+   "en": "Reported: about €1m. Nice keeps 12.5% of a next sale.",
+   "he": "לפי דיווחים: כמיליון אירו. לניס יישארו 12.5% ממכירה הבאה."
+  }
+ }
+]

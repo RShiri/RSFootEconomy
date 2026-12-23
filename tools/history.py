@@ -108,11 +108,12 @@ def hand(A):
             if q is None: q = next((d for d in h["deals"] if d["in"] == x["in"] and difflib.SequenceMatcher(None, fold(d["p"]), fold(x["player"])).ratio() > .72 and (P.ckey(d["o"] or "") == P.ckey(x["other"] or "") or fold(d["p"]).split()[-1] == fold(x["player"]).split()[-1])), None)      # Mykhaylo / Mykhailo
             if q is None: q = {"p": x["player"], "in": x["in"], "o": x["other"], "oid": P.club(x["other"])["id"], "ty": "loan" if x.get("loan") else "transfer"}; h["deals"].append(q); n["added"] += 1; print("added", c, y, x["player"])
             else: n["filled"] += 1
-            if x.get("loan"): q["ty"] = "loan"
+            if x.get("loan") is not None: q["ty"] = "loan" if x["loan"] else "transfer"
             q.update(v=x["v"], note=x.get("note"), ref=ref, own=1)
             if x.get("lo") is not None or x.get("hi") is not None: q.update(lo=x.get("lo") if x.get("lo") is not None else x["v"], hi=x.get("hi") if x.get("hi") is not None else x["v"])
     print("hand-read fees:", dict(n), "| club-seasons without an article:", {k: len(v) for k, v in W.items()})
 
+from loan_check import fix as not_loan
 def main():
     sys.stdout.reconfigure(encoding="utf-8"); A = {}
     for y in SEASONS:
@@ -172,6 +173,14 @@ def main():
             z = late.get(f"{int(y[:4]) + 1}-{int(y[:4]) + 2 - 2000}", [])
             twice = [d for d in r["deals"] if d["v"] and any(q[1] == d["in"] and abs(q[2] - d["v"]) <= .15 * d["v"] and P.same_player(q[0], d["p"]) for q in z)]
             for d in twice: r["deals"].remove(d); print("counted a season later:", c, y, d["p"], d["v"])
+    for ys in A.values():
+        for y, r in ys.items():
+            for d in list(r["deals"]):
+                z = d["ty"] == "loan" and d["v"] and not d.get("own") and not_loan(y, d["p"])
+                if not z: continue
+                twin = next((x for x in r["deals"] if x is not d and x["ty"] == "transfer" and x["in"] == d["in"] and P.same_player(x["p"], d["p"])), None)
+                if z == "bought" and not twin: d["ty"] = "transfer"
+                else: d["v"] = None; d.pop("lo", None); d.pop("hi", None); d["note"] = None
     for ys in A.values():                                                               # a fee whose only sources are pages we do not show figures from is unknown
         for r in ys.values():
             for d in r["deals"]:

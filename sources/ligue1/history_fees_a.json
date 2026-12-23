@@ -1,0 +1,2937 @@
+[
+ {
+  "club": "psg",
+  "season": "2023-24",
+  "in": true,
+  "player": "Gonçalo Ramos",
+  "other": "SL Benfica",
+  "v": 65,
+  "lo": null,
+  "hi": 80,
+  "note": {
+   "en": "A loan with a purchase option, used in November 2023: €65m, according to Benfica's filing to the Portuguese market regulator. Up to €80m with bonuses.",
+   "he": "השאלה עם אופציית רכישה שהופעלה בנובמבר 2023: 65 מיליון אירו, לפי הודעת בנפיקה לרשות ניירות הערך בפורטוגל. עד 80 מיליון עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Paris Saint-Germain aciona opção de compra sobre Gonçalo Ramos e paga 65 milhões de euros ao Benfica",
+    "publisher": "ECO",
+    "url": "https://eco.sapo.pt/2023/11/22/paris-saint-germain-aciona-opcao-de-compra-sobre-goncalo-ramos-e-paga-65-milhoes-de-euros-ao-benfica/",
+    "date": "2023-11-22"
+   }
+  ]
+ },
+ {
+  "club": "psg",
+  "season": "2024-25",
+  "in": false,
+  "player": "Xavi Simons",
+  "other": "RB Leipzig",
+  "v": 50,
+  "lo": null,
+  "hi": 80,
+  "note": {
+   "en": "About €50m plus add-ons, according to ESPN. Reported total with add-ons: up to €80m.",
+   "he": "כ-50 מיליון אירו ועוד בונוסים, לפי ESPN. הסכום הכולל שדווח עם הבונוסים: עד 80 מיליון."
+  },
+  "src": [
+   {
+    "title": "Xavi Simons joins RB Leipzig in permanent €50m deal from PSG",
+    "publisher": "ESPN",
+    "url": "https://www.espn.com/soccer/story/_/id/43621760/xavi-simons-join-rb-leipzig-permanent-deal-psg-source",
+    "date": "2025-01-30"
+   },
+   {
+    "title": "Official | Xavi Simons joins Leipzig from PSG in €80m deal",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/official-xavi-simons-joins-leipzig-133900769.html",
+    "date": "2025-01-30"
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jonathan David",
+  "other": "KAA Gent",
+  "v": 30,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €30m.",
+   "he": "דווח: 30 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Report: Lille close to signing Canadian star David from Gent for €30M",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/news/1997522",
+    "date": "2020-08-06"
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jérémy Doku",
+  "other": "RSC Anderlecht",
+  "v": 26.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€26.5m plus bonuses, according to L'Avenir.",
+   "he": "26.5 מיליון אירו ועוד בונוסים, לפי L'Avenir."
+  },
+  "src": [
+   {
+    "title": "Doku, le beau coup... financier",
+    "publisher": "L'Avenir",
+    "url": "https://www.lavenir.net/sports/football/d1a/2020/10/05/doku-le-beau-coup-financier-SJEI6WK7ZJEDTFM3KL3PUDWKMQ/",
+    "date": "2020-10-05"
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2021-22",
+  "in": true,
+  "player": "Gerson",
+  "other": "CR Flamengo",
+  "v": 20,
+  "lo": 20,
+  "hi": 25,
+  "note": {
+   "en": "Reported: €20m. Football Italia: €25m plus bonuses.",
+   "he": "דווח: 20 מיליון אירו. לפי Football Italia: 25 מיליון ועוד בונוסים."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Roma get 1.3m from Gerson sale",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/?p=583780",
+    "date": "2021-06-05"
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2021-22",
+  "in": false,
+  "player": "Boubakary Soumaré",
+  "other": "Leicester City",
+  "v": 23,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: £17m (€23m, according to the agency AFP).",
+   "he": "דווח: £17m (23 מיליון אירו, לפי סוכנות AFP)."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Leicester sign Soumare from Lille for reported £17M fee",
+    "publisher": "theScore",
+    "url": "https://www.thescore.com/news/2185805",
+    "date": "2021-07-02"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2021-22",
+  "in": true,
+  "player": "Myron Boadu",
+  "other": "AZ Alkmaar",
+  "v": 17,
+  "lo": 17,
+  "hi": 20,
+  "note": {
+   "en": "€17m in five payments, according to a source close to the deal. NOS: €20m.",
+   "he": "17 מיליון אירו בחמישה תשלומים, לפי מקור קרוב לעסקה. לפי NOS: 20 מיליון."
+  },
+  "src": [
+   {
+    "title": "Dutch striker Boadu joins Monaco",
+    "publisher": "World Soccer Talk",
+    "url": "https://worldsoccertalk.com/news/dutch-striker-boadu-joins-monaco-20210804-CMS-341240.html",
+    "date": "2021-08-04"
+   },
+   {
+    "title": "Boadu volgt AZ-maatje Stengs naar Frankrijk en tekent bij AS Monaco",
+    "publisher": "NOS",
+    "url": "https://nos.nl/artikel/2392466-boadu-volgt-az-maatje-stengs-naar-frankrijk-en-tekent-bij-as-monaco",
+    "date": "2021-08-04"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2020-21",
+  "in": true,
+  "player": "Krépin Diatta",
+  "other": "Club Brugge KV",
+  "v": 16,
+  "lo": 15,
+  "hi": 16,
+  "note": {
+   "en": "Reported: €16m. Another report: €15m.",
+   "he": "דווח: 16 מיליון אירו. דיווח אחר: 15 מיליון."
+  },
+  "src": [
+   {
+    "title": "Officiel : Krépin Diatta débarque à l'AS Monaco pour 16 millions d'euros",
+    "publisher": "Dakaractu",
+    "url": "https://www.dakaractu.com/Officiel-Krepin-Diatta-debarque-a-l-As-Monaco-pour-16-millions-d-euros_a198988.html",
+    "date": "2021-01-21"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2020-2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2020-2021.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2023-24",
+  "in": true,
+  "player": "Azor Matusiwa",
+  "other": "Stade Reims",
+  "v": 15.5,
+  "lo": null,
+  "hi": 20,
+  "note": {
+   "en": "Reported: €15.5m, up to €20m with bonuses.",
+   "he": "דווח: 15.5 מיליון אירו, עד 20 מיליון עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2022-23",
+  "in": true,
+  "player": "Loïs Openda",
+  "other": "Club Brugge KV",
+  "v": 10,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €10m.",
+   "he": "דווח: 10 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2022-23",
+  "in": false,
+  "player": "Gerson",
+  "other": "CR Flamengo",
+  "v": 20,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €20m, the price Marseille paid in 2021, according to Goal.",
+   "he": "כ-20 מיליון אירו, המחיר שמארסיי שילמה ב-2021, לפי Goal."
+  },
+  "src": [
+   {
+    "title": "Mercato : Gerson quitte l'OM et retourne à Flamengo",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/fr/news/mercato-gerson-quitte-l-om-et-retourne-a-flamengo/blt7a9daf2273262cdd",
+    "date": "2023-01-03"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2022-2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2022-2023.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2020-21",
+  "in": true,
+  "player": "Axel Disasi",
+  "other": "Stade Reims",
+  "v": 13,
+  "lo": null,
+  "hi": 15,
+  "note": {
+   "en": "€13m plus €2m in bonuses, according to Daily Mercato. L'Équipe: €14m plus bonuses.",
+   "he": "13 מיליון אירו ועוד 2 מיליון בונוסים, לפי Daily Mercato. לפי L'Équipe: 14 מיליון ועוד בונוסים."
+  },
+  "src": [
+   {
+    "title": "Officiel : l'AS Monaco s'offre Axel Disasi",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-l-as-monaco-s-offre-axel-disasi",
+    "date": "2020-08-07"
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2022-23",
+  "in": true,
+  "player": "Mattia Viti",
+  "other": "FC Empoli",
+  "v": 13,
+  "lo": null,
+  "hi": 15,
+  "note": {
+   "en": "€13m plus bonuses, according to Football Italia. Sky Italia: €15m with bonuses.",
+   "he": "13 מיליון אירו ועוד בונוסים, לפי Football Italia. לפי סקיי איטליה: 15 מיליון עם הבונוסים."
+  },
+  "src": [
+   {
+    "title": "Official: Sassuolo sign Viti from OGC Nice",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/official-sassuolo-sign-viti-from-ogc-nice",
+    "date": "2023-07-12"
+   },
+   {
+    "title": "Sky: Viti lascia l'Empoli, è fatta: operazione da 15 milioni",
+    "publisher": "SOS Fanta",
+    "url": "https://www.sosfanta.com/news/breaking-sky-viti-lascia-lempoli-e-fatta-operazione-da-15-milioni/",
+    "date": "2022-07-31"
+   }
+  ]
+ },
+ {
+  "club": "strasbourg",
+  "season": "2023-24",
+  "in": true,
+  "player": "Emmanuel Emegha",
+  "other": "SK Sturm Graz",
+  "v": 13,
+  "lo": 12,
+  "hi": 13,
+  "note": {
+   "en": "Reported: €12m to €13m.",
+   "he": "דווח: 12 עד 13 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Officiel : Strasbourg recrute un prometteur buteur à 13 M€",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-strasbourg-recrute-un-prometteur-buteur-a-13-meur",
+    "date": "2023-07-22"
+   },
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2024-25",
+  "in": false,
+  "player": "Arthur Theate",
+  "other": "Eintracht Frankfurt",
+  "v": 13,
+  "lo": null,
+  "hi": 19,
+  "note": {
+   "en": "A loan that became permanent in February 2025. €13m plus €6m in bonuses, according to Florian Plettenberg. Maxifoot: €16m.",
+   "he": "השאלה שהפכה לקבועה בפברואר 2025. 13 מיליון אירו ועוד 6 מיליון בונוסים, לפי פלוריאן פלטנברג. לפי Maxifoot: 16 מיליון."
+  },
+  "src": [
+   {
+    "title": "Eintracht Frankfurt to sign Arthur Theate on permanent basis from Rennes",
+    "publisher": "Get Football News Germany",
+    "url": "https://www.getfootballnewsgermany.com/2025/eintracht-frankfurt-to-sign-arthur-theate-on-permanent-basis-from-rennes/",
+    "date": "2025-02-02"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2024-2025",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2024-2025.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brest",
+  "season": "2020-21",
+  "in": false,
+  "player": "Ibrahima Diallo",
+  "other": "Southampton FC",
+  "v": 15,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported in France: €15m. Reported in England: £12m to £12.7m.",
+   "he": "דווח בצרפת: 15 מיליון אירו. דווח באנגליה: £12m עד £12.7m."
+  },
+  "src": [
+   {
+    "title": "Officiel : Brest vend Diallo à Southampton 15 M€",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-brest-vend-diallo-a-southampton-15-m",
+    "date": "2020-10-04"
+   },
+   {
+    "title": "Ibrahima Diallo: Southampton complete signing of France U21 international",
+    "publisher": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/11700/12087775/ibrahima-diallo-southampton-agree-12m-deal-for-stade-brestois-midfielder",
+    "date": "2020-10-04"
+   }
+  ]
+ },
+ {
+  "club": "brest",
+  "season": "2021-22",
+  "in": false,
+  "player": "Romain Perraud",
+  "other": "Southampton FC",
+  "v": 12,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €12m.",
+   "he": "דווח: 12 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2021-22",
+  "in": false,
+  "player": "Luiz Araújo",
+  "other": "Atlanta United FC",
+  "v": 10.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €10.5m. ESPN: $9.4m plus $1.75m in add-ons.",
+   "he": "דווח: 10.5 מיליון אירו. לפי ESPN: 9.4 מיליון דולר ועוד 1.75 מיליון בונוסים."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Atlanta announce signing of Luiz Araujo from Lille",
+    "publisher": "ESPN",
+    "url": "https://www.espn.com/soccer/soccer-transfers/story/4447000/atlanta-announce-signing-of-luiz-araujo-from-lille",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2022-23",
+  "in": true,
+  "player": "Youssouf Ndayishimiye",
+  "other": "Basaksehir FK",
+  "v": 10,
+  "lo": null,
+  "hi": 12.5,
+  "note": {
+   "en": "€10m plus €2.5m in bonuses, according to Foot Mercato. Maxifoot: €11m. Turkish press: up to €16m.",
+   "he": "10 מיליון אירו ועוד 2.5 מיליון בונוסים, לפי Foot Mercato. לפי Maxifoot: 11 מיליון. בעיתונות הטורקית: עד 16 מיליון."
+  },
+  "src": [
+   {
+    "title": "Officiel : Nice annonce une recrue à 10 M€",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-nice-confirme-une-recrue-a-10-millions-deuros",
+    "date": "2023-01-25"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2022-2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2022-2023.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "angers",
+  "season": "2021-22",
+  "in": false,
+  "player": "Rayan Aït-Nouri",
+  "other": "Wolverhampton Wanderers",
+  "v": 11.6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The permanent deal after a loan. Reported: €11.6m. Sports Mole: £9.5m.",
+   "he": "העסקה הקבועה אחרי השאלה. דווח: 11.6 מיליון אירו. לפי Sports Mole: £9.5m."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Rayan Ait-Nouri joins Wolverhampton Wanderers on permanent deal from Angers",
+    "publisher": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/wolves/transfer-talk/news/rayan-ait-nouri-joins-wolves-on-permanent-deal-from-angers_454680.html",
+    "date": "2021-07-09"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2021-22",
+  "in": true,
+  "player": "Vanderson",
+  "other": "Grêmio Foot-Ball Porto Alegrense",
+  "v": 11,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €11m.",
+   "he": "דווח: 11 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2021-2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2021-2022.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2022-23",
+  "in": false,
+  "player": "Mario Lemina",
+  "other": "Wolverhampton Wanderers",
+  "v": 10,
+  "lo": 10,
+  "hi": 11,
+  "note": {
+   "en": "Reported: €10m. Another report: about €11m (£9.7m).",
+   "he": "דווח: 10 מיליון אירו. דיווח אחר: כ-11 מיליון (£9.7m)."
+  },
+  "src": [
+   {
+    "title": "Officiel : Nice vend Lemina à Wolverhampton",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-nice-vend-lemina-a-wolverhampton",
+    "date": "2023-01-13"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2022-2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2022-2023.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2023-24",
+  "in": true,
+  "player": "Alidu Seidu",
+  "other": "Clermont Foot 63",
+  "v": 11,
+  "lo": null,
+  "hi": 13,
+  "note": {
+   "en": "€11m plus €2m in bonuses.",
+   "he": "11 מיליון אירו ועוד 2 מיליון בונוסים."
+  },
+  "src": [
+   {
+    "title": "Officiel : le Stade Rennais annonce l'arrivée d'Alidu Seidu",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/officiel-le-stade-rennais-annonce-l-arrivee-d-alidu-seidu",
+    "date": "2024-01-29"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2022-23",
+  "in": false,
+  "player": "Armand Laurienté",
+  "other": "US Sassuolo",
+  "v": 11.1,
+  "lo": 10,
+  "hi": 13.1,
+  "note": {
+   "en": "€11.1m plus €2m in bonuses, according to Ouest-France. Maxifoot: €10m.",
+   "he": "11.1 מיליון אירו ועוד 2 מיליון בונוסים, לפי Ouest-France. לפי Maxifoot: 10 מיליון."
+  },
+  "src": [
+   {
+    "title": "Mercato Lorient : Laurienté vendu à Sassuolo (officiel)",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/mercato-lorient-lauriente-vendu-a-sassuolo-officiel",
+    "date": "2022-08-31"
+   },
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "strasbourg",
+  "season": "2020-21",
+  "in": true,
+  "player": "Habib Diallo",
+  "other": "FC Metz",
+  "v": 10,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€10m plus bonuses, according to L'Équipe.",
+   "he": "10 מיליון אירו ועוד בונוסים, לפי L'Équipe."
+  },
+  "src": [
+   {
+    "title": "Officiel : Strasbourg s'offre Habib Diallo",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-strasbourg-s-offre-habib-diallo",
+    "date": "2020-10-05"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2023-24",
+  "in": true,
+  "player": "Wilfried Singo",
+  "other": "Torino FC",
+  "v": 10,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €10m.",
+   "he": "דווח: 10 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   },
+   {
+    "title": "Torino, Singo porta dieci milioni di plusvalenza e ora può tornare Lazaro",
+    "publisher": "TuttoMercatoWeb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/torino-singo-porta-dieci-milioni-di-plusvalenza-e-ora-puo-tornare-lazaro-1864895",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2020-21",
+  "in": true,
+  "player": "Adrian Grbić",
+  "other": "Clermont Foot 63",
+  "v": 9,
+  "lo": null,
+  "hi": 10,
+  "note": {
+   "en": "€9m plus €1m in bonuses.",
+   "he": "9 מיליון אירו ועוד מיליון בונוסים."
+  },
+  "src": [
+   {
+    "title": "Mercato Lorient : Grbic officialisé, Brest humilié !",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/football-rss328833/mercato-lorient.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2024-25",
+  "in": false,
+  "player": "Pierre-Emerick Aubameyang",
+  "other": "Al-Qadsiah FC",
+  "v": 9,
+  "lo": 9,
+  "hi": 10,
+  "note": {
+   "en": "Reported: €9m to €10m. The journalist Mathieu Grégoire later said Marseille got no fee: the Saudi club paid bonuses Marseille owed the player, worth nearly €10m.",
+   "he": "דווח: 9 עד 10 מיליון אירו. העיתונאי מתייה גרגואר אמר אחר כך שמארסיי לא קיבלה דמי העברה: המועדון הסעודי שילם מענקים שמארסיי חייבה לשחקן, בשווי של כמעט 10 מיליון."
+  },
+  "src": [
+   {
+    "title": "Arabie Saoudite : Aubameyang, un transfert rare pour un joueur de 35 ans",
+    "publisher": "Orange Sports",
+    "url": "https://sports.orange.fr/football/autres/article/arabie-saoudite-aubameyang-un-transfert-rare-pour-un-joueur-de-35-ans-exclu-CNT000002ewaLi.html",
+    "date": null
+   },
+   {
+    "title": "Tous les transferts officiels : été 2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2024.php",
+    "date": null
+   },
+   {
+    "title": "OM : Longoria a réussi un coup de génie avec l'Arabie Saoudite",
+    "publisher": "Foot01",
+    "url": "https://www.foot01.com/marseille/om-longoria-a-reussi-un-coup-de-genie-avec-l-arabie-saoudite-457247",
+    "date": "2025-07-19"
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2020-21",
+  "in": true,
+  "player": "Seko Fofana",
+  "other": "Udinese Calcio",
+  "v": 10,
+  "lo": 10,
+  "hi": 15,
+  "note": {
+   "en": "About €10m, according to AFP. Football Italia: €15m.",
+   "he": "כ-10 מיליון אירו, לפי AFP. לפי Football Italia: 15 מיליון."
+  },
+  "src": [
+   {
+    "title": "Lens splash out on Ivorian midfielder Seko Fofana",
+    "publisher": "World Soccer Talk / AFP",
+    "url": "https://worldsoccertalk.com/afp/lens-splash-out-on-ivorian-midfielder-seko-fofana-20200818-CMS-308397.html",
+    "date": "2020-08-18"
+   },
+   {
+    "title": "Official: Udinese sell Fofana to Lens",
+    "publisher": "Football Italia",
+    "url": "https://football-italia.net/?p=537941",
+    "date": "2020-08-18"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2020-21",
+  "in": true,
+  "player": "Caio Henrique",
+  "other": "Atlético de Madrid",
+  "v": 8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €8m.",
+   "he": "דווח: 8 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Titular da seleção olímpica, Caio Henrique troca Atlético de Madri pelo Monaco",
+    "publisher": "Bem Paraná",
+    "url": "https://www.bemparana.com.br/esportes/parana-clube/titular-da-selecao-olimpica-caio-henrique-troca-atletico-de-madri-pelo-monaco-126/",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": true,
+  "player": "Robson Bambu",
+  "other": "Club Athletico Paranaense",
+  "v": 8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported in Brazil and confirmed by L'Équipe: €8m.",
+   "he": "דווח בברזיל ואושר ב-L'Équipe: ‏8 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Mercato : Robson Bambu (Paranaense) vers Nice",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/fr/news/mercato-robson-bambu-paranaense-vers-nice/c7ppgfqolwy11ihxhf2hajhl9",
+    "date": "2020-05-27"
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2020-21",
+  "in": true,
+  "player": "Sven Botman",
+  "other": "Ajax Amsterdam U21",
+  "v": 8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €8m.",
+   "he": "דווח: 8 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Botman, de man van acht miljoen, in Lille: 'Ook voor mij niet normaal'",
+    "publisher": "NOS",
+    "url": "https://nos.nl/artikel/2345118-botman-de-man-van-acht-miljoen-in-lille-ook-voor-mij-niet-normaal",
+    "date": "2020-08-23"
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2020-21",
+  "in": true,
+  "player": "Terem Moffi",
+  "other": "KV Kortrijk",
+  "v": 8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €8m.",
+   "he": "דווח: 8 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2023-24",
+  "in": false,
+  "player": "Moritz Jenz",
+  "other": "VfL Wolfsburg",
+  "v": 7,
+  "lo": 7,
+  "hi": 10,
+  "note": {
+   "en": "Reported: €7m. Sky Germany: €7m to €10m.",
+   "he": "דווח: 7 מיליון אירו. לפי סקיי גרמניה: 7 עד 10 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   },
+   {
+    "title": "Moritz Jenz wechselt zum VfL Wolfsburg",
+    "publisher": "90min",
+    "url": "https://www.90min.de/posts/moritz-jenz-wechsel-vfl-wolfsburg",
+    "date": "2023-06-16"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2023-24",
+  "in": true,
+  "player": "Philipp Köhn",
+  "other": "Red Bull Salzburg",
+  "v": 10,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €10m.",
+   "he": "דווח: 10 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2024-25",
+  "in": true,
+  "player": "Mousa Al-Tamari",
+  "other": "Montpellier HSC",
+  "v": 8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €8m.",
+   "he": "דווח: 8 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2024-2025",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2024-2025.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2024/2025 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2024-2025/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2023-24",
+  "in": false,
+  "player": "Ruslan Malinovskyi",
+  "other": "Genoa CFC",
+  "v": 7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "A loan with a purchase option of €10m. Genoa bought early, in January 2024, for €7m.",
+   "he": "השאלה עם אופציית רכישה של 10 מיליון אירו. גנואה רכשה מוקדם, בינואר 2024, ב-7 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "angers",
+  "season": "2020-21",
+  "in": true,
+  "player": "Paul Bernardoni",
+  "other": "FC Girondins Bordeaux",
+  "v": 7.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€7.5m plus 20% of a future sale.",
+   "he": "7.5 מיליון אירו ועוד 20% ממכירה עתידית."
+  },
+  "src": [
+   {
+    "title": "Mercato Angers : Bernardoni rejoint le SCO (officiel)",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/football-rss327317/mercato-angers.php",
+    "date": "2020-06-08"
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": true,
+  "player": "Jordan Lotomba",
+  "other": "BSC Young Boys",
+  "v": 6.5,
+  "lo": 6,
+  "hi": 7,
+  "note": {
+   "en": "Reported: €6m to €7m.",
+   "he": "דווח: 6 עד 7 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Nice d'accord avec les Young Boys pour Lotomba",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/nice-d-accord-avec-les-young-boys-pour-lotomba",
+    "date": "2020-07-14"
+   }
+  ]
+ },
+ {
+  "club": "psg",
+  "season": "2021-22",
+  "in": true,
+  "player": "Nuno Mendes",
+  "other": "Sporting CP",
+  "v": 7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee: €7m, in a report on Sporting's filing to the Portuguese market regulator. The purchase in 2022 for €38m is not included.",
+   "he": "דמי השאלה: 7 מיליון אירו, בידיעה על הודעת ספורטינג לרשות ניירות הערך בפורטוגל. הרכישה ב-2022 ב-38 מיליון לא נכללת."
+  },
+  "src": [
+   {
+    "title": "Paris Saint-Germain adquire Nuno Mendes em definitivo",
+    "publisher": "ECO",
+    "url": "https://eco.sapo.pt/2022/05/31/paris-saint-germain-adquire-nuno-mendes-em-definitivo/",
+    "date": "2022-05-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "troyes",
+  "season": "2022-23",
+  "in": true,
+  "player": "Sávio",
+  "other": "Clube Atlético Mineiro",
+  "v": 6.5,
+  "lo": null,
+  "hi": 12.5,
+  "note": {
+   "en": "€6.5m for 87.5% of the rights, plus up to €6m in bonuses.",
+   "he": "6.5 מיליון אירו עבור 87.5% מהזכויות, ועוד עד 6 מיליון בונוסים."
+  },
+  "src": [
+   {
+    "title": "Atlético-MG anuncia venda do atacante Sávio ao Grupo City",
+    "publisher": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/?p=3217344",
+    "date": "2022-06-30"
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": false,
+  "player": "Ignatius Ganago",
+  "other": "RC Lens",
+  "v": 6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €6m.",
+   "he": "דווח: 6 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2022-23",
+  "in": true,
+  "player": "Adam Buksa",
+  "other": "New England Revolution",
+  "v": 6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €6m. The Boston Globe: $10m.",
+   "he": "דווח: 6 מיליון אירו. לפי הבוסטון גלוב: 10 מיליון דולר."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   },
+   {
+    "title": "Revolution agree to $10m transfer that sends Adam Buksa to French team",
+    "publisher": "Boston.com",
+    "url": "https://www.boston.com/sports/new-england-revolution/2022/06/07/revolution-adam-buksa-transfer/",
+    "date": "2022-06-07"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2023-24",
+  "in": false,
+  "player": "Jean Lucas",
+  "other": "Santos FC",
+  "v": 6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€6m. Santos did not pay the last part, and FIFA punished the club in 2026.",
+   "he": "6 מיליון אירו. סנטוס לא שילמה את התשלום האחרון, ופיפ\"א הענישה את המועדון ב-2026."
+  },
+  "src": [
+   {
+    "title": "Dívida por Jean Lucas resulta em punição da Fifa para clube brasileiro",
+    "publisher": "A Tarde",
+    "url": "https://atarde.com.br/esportes/divida-por-jean-lucas-resulta-em-punicao-da-fifa-para-clube-brasileiro-1393816",
+    "date": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2022-23",
+  "in": false,
+  "player": "Flavius Daniliuc",
+  "other": "US Salernitana 1919",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   },
+   {
+    "title": "Mercato Nice : Daniliuc va être transféré à la Salernitana",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/mercato-nice-daniliuc-va-etre-transfere-a-la-salernitana",
+    "date": "2022-08-28"
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2024-25",
+  "in": false,
+  "player": "David Da Costa",
+  "other": "Portland Timbers",
+  "v": 5.74,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5.74m. In the United States: about $6m, according to Tom Bogert.",
+   "he": "דווח: 5.74 מיליון אירו. בארצות הברית: כ-6 מיליון דולר, לפי טום בוגרט."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2024/2025 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2024-2025/tableau",
+    "date": null
+   },
+   {
+    "title": "Portland Timbers trade star Evander to FC Cincinnati for $12 million, with David Da Costa set to replace him",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/en-us/lists/portland-timbers-trade-star-evander-to-fc-cincinnati-for-usd12-million-with-rc-lens-midfielder-david-da-costa-set-to-replace-him/blt7723df1d9cb1f4db",
+    "date": "2025-02-12"
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2022-23",
+  "in": true,
+  "player": "Joel Mvuka",
+  "other": "FK Bodø/Glimt",
+  "v": 5.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5.5m.",
+   "he": "דווח: 5.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2020-21",
+  "in": true,
+  "player": "Orestis Karnezis",
+  "other": "SSC Napoli",
+  "v": 4,
+  "lo": 4,
+  "hi": 5,
+  "note": {
+   "en": "Reported: €4m. Foot Mercato: €5m.",
+   "he": "דווח: 4 מיליון אירו. לפי Foot Mercato: 5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brest",
+  "season": "2020-21",
+  "in": true,
+  "player": "Franck Honorat",
+  "other": "AS Saint-Étienne",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "brest",
+  "season": "2020-21",
+  "in": true,
+  "player": "Steve Mounié",
+  "other": "Huddersfield Town",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Officiel - Steve Mounié signe à Brest pour 5 millions d'euros",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/fr/news/officiel---steve-mounie-signe-a-brest-pour-5-millions-deuros/11peiws0j7vlx16fs9ajsu20jw",
+    "date": "2020-09-09"
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2021-22",
+  "in": true,
+  "player": "Gaël Kakuta",
+  "other": "Amiens SC",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The player was on loan at Lens before. This is the permanent deal.",
+   "he": "השחקן שיחק קודם בלאנס בהשאלה. זו העסקה הקבועה."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2021-22",
+  "in": true,
+  "player": "Metinho",
+  "other": "Fluminense Football Club",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€5m plus bonuses, reported in February 2021, before the deal was closed.",
+   "he": "5 מיליון אירו ועוד בונוסים, לפי דיווח מפברואר 2021, לפני סגירת העסקה."
+  },
+  "src": [
+   {
+    "title": "Fluminense negocia duas joias da base tricolor Metinho e Kayky para o Grupo City",
+    "publisher": "Super Rádio Tupi",
+    "url": "https://www.tupi.fm/esportes/fluminense/fluminense-negocia-duas-joias-da-base-tricolor-metinho-e-kayky-para-o-grupo-city/",
+    "date": "2021-02-09"
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2022-23",
+  "in": true,
+  "player": "Salis Abdul Samed",
+  "other": "Clermont Foot 63",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   },
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2023-24",
+  "in": true,
+  "player": "Amine Harit",
+  "other": "FC Schalke 04",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "A loan with an obligation to buy for €5m.",
+   "he": "השאלה עם חובת רכישה ב-5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   },
+   {
+    "title": "Die Wahrheit hinter dem Harit-Deal",
+    "publisher": "Sport1",
+    "url": "https://www.sport1.de/news/transfermarkt/2022/09/wird-schalke-04-harit-endlich-los-das-steckt-hinter-der-kaufpflicht-fur-marseille",
+    "date": "2022-09-02"
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2023-24",
+  "in": false,
+  "player": "Kasper Dolberg",
+  "other": "RSC Anderlecht",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2023-24",
+  "in": true,
+  "player": "Mohamed Bamba",
+  "other": "Wolfsberger AC",
+  "v": 3.5,
+  "lo": 3.5,
+  "hi": 5,
+  "note": {
+   "en": "Reported: €3.5m. Foot Mercato: €5m.",
+   "he": "דווח: 3.5 מיליון אירו. לפי Foot Mercato: 5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "psg",
+  "season": "2024-25",
+  "in": false,
+  "player": "Cher Ndour",
+  "other": "ACF Fiorentina",
+  "v": 5,
+  "lo": null,
+  "hi": 10,
+  "note": {
+   "en": "€5m, and PSG keeps 50% of a future sale. French reports: €10m with bonuses.",
+   "he": "5 מיליון אירו, ופריז סן ז'רמן שומרת 50% ממכירה עתידית. דיווחים בצרפת: 10 מיליון עם בונוסים."
+  },
+  "src": [
+   {
+    "title": "Ndour alla Fiorentina, ufficiale l'acquisto dal PSG: cifre e formula del trasferimento",
+    "publisher": "Goal",
+    "url": "https://www.goal.com/it/liste/ndour-fiorentina-ufficiale-cifre-formula-contratto-ingaggio-psg-chi-e-ruolo/blt04b04e49f9e6429b",
+    "date": "2025-02-03"
+   },
+   {
+    "title": "Tous les transferts officiels : hiver 2024-2025",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2024-2025.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "strasbourg",
+  "season": "2023-24",
+  "in": true,
+  "player": "Miloš Luković",
+  "other": "FK IMT Belgrad",
+  "v": 4.7,
+  "lo": null,
+  "hi": 5.2,
+  "note": {
+   "en": "€4.7m plus €0.5m in bonuses, according to L'Équipe.",
+   "he": "4.7 מיליון אירו ועוד חצי מיליון בונוסים, לפי L'Équipe."
+  },
+  "src": [
+   {
+    "title": "Mercato Strasbourg : Miloš Luković va signer !",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/mercato-strasbourg-un-crack-serbe-en-approche",
+    "date": "2024-01-11"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2020-21",
+  "in": false,
+  "player": "Kévin N'Doram",
+  "other": "FC Metz",
+  "v": 4.5,
+  "lo": 4,
+  "hi": 4.5,
+  "note": {
+   "en": "The permanent deal after a loan. About €4.5m, according to Nice-Matin. Maxifoot: €4m.",
+   "he": "העסקה הקבועה אחרי השאלה. כ-4.5 מיליון אירו, לפי Nice-Matin. לפי Maxifoot: 4 מיליון."
+  },
+  "src": [
+   {
+    "title": "Mercato : Kevin N'Doram transféré au FC Metz",
+    "publisher": "Monaco Tribune",
+    "url": "https://www.monaco-tribune.com/2020/06/football-kevin-ndoram-transfere-au-fc-metz/",
+    "date": "2020-06-05"
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2021-22",
+  "in": false,
+  "player": "Henry Onyekuru",
+  "other": "Olympiacos Piraeus",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2021-22",
+  "in": true,
+  "player": "Luan Peres",
+  "other": "Santos FC",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4.5m.",
+   "he": "דווח: 4.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2021-22",
+  "in": true,
+  "player": "Patrick Berg",
+  "other": "FK Bodø/Glimt",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4.5m.",
+   "he": "דווח: 4.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2021-2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2021-2022.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "toulouse",
+  "season": "2022-23",
+  "in": true,
+  "player": "Veljko Birmančević",
+  "other": "Malmö FF",
+  "v": 4.1,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4.1m. In Sweden: about 45m kronor.",
+   "he": "דווח: 4.1 מיליון אירו. בשוודיה: כ-45 מיליון כתר."
+  },
+  "src": [
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   },
+   {
+    "title": "Veljko Birmancevic blev värvningsrekord under nya ägarna i Toulouse",
+    "publisher": "Fotbolldirekt",
+    "url": "https://fotbolldirekt.se/?p=33535",
+    "date": "2022-09-10"
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": false,
+  "player": "Christophe Hérelle",
+  "other": "Stade Brestois 29",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "דווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "psg",
+  "season": "2020-21",
+  "in": true,
+  "player": "Danilo Pereira",
+  "other": "FC Porto",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee: €4m.",
+   "he": "דמי השאלה: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Oficial: FC Porto empresta Danilo ao PSG",
+    "publisher": "Rádio Renascença",
+    "url": "https://rr.pt/2020/10/05/porto/oficial-fc-porto-empresta-danilo-ao-psg/noticia/209722/",
+    "date": "2020-10-05"
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": true,
+  "player": "Hassane Kamara",
+  "other": "Stade Reims",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "דווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2020-21",
+  "in": true,
+  "player": "Nayef Aguerd",
+  "other": "Dijon FCO",
+  "v": 5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €5m.",
+   "he": "דווח: 5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2021-22",
+  "in": true,
+  "player": "Ibrahima Koné",
+  "other": "Sarpsborg 08 FF",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "דווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2021-2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2021-2022.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2021-22",
+  "in": false,
+  "player": "Thiago Maia",
+  "other": "CR Flamengo",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "The permanent deal after a loan.",
+   "he": "העסקה הקבועה אחרי השאלה."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2021-2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2021-2022.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "angers",
+  "season": "2022-23",
+  "in": false,
+  "player": "Enzo Ebosse",
+  "other": "Udinese Calcio",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "דווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   },
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jean Onana",
+  "other": "FC Girondins Bordeaux",
+  "v": 4,
+  "lo": 4,
+  "hi": 5,
+  "note": {
+   "en": "Reported: €4m. Maxifoot: €5m.",
+   "he": "דווח: 4 מיליון אירו. לפי Maxifoot: 5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   },
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2022-23",
+  "in": false,
+  "player": "Patrick Berg",
+  "other": "FK Bodø/Glimt",
+  "v": 4.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4.5m.",
+   "he": "דווח: 4.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": false,
+  "player": "Adrien Tameze",
+  "other": "Hellas Verona",
+  "v": 3,
+  "lo": 3,
+  "hi": 3.5,
+  "note": {
+   "en": "Reported: €3m. Foot Mercato: €3.5m.",
+   "he": "דווח: 3 מיליון אירו. לפי Foot Mercato: 3.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2023-24",
+  "in": true,
+  "player": "Andrej Ilić",
+  "other": "Vålerenga Fotball Elite",
+  "v": 3.75,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.75m.",
+   "he": "דווח: 3.75 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2020-21",
+  "in": true,
+  "player": "Facundo Medina",
+  "other": "CA Talleres",
+  "v": 3.5,
+  "lo": 3.5,
+  "hi": 6,
+  "note": {
+   "en": "Reported: €3.5m. Maxifoot: €6m.",
+   "he": "דווח: 3.5 מיליון אירו. לפי Maxifoot: 6 מיליון."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   },
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2020-21",
+  "in": false,
+  "player": "Jean-Victor Makengo",
+  "other": "Udinese Calcio",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.5m.",
+   "he": "דווח: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2021-22",
+  "in": true,
+  "player": "Mama Baldé",
+  "other": "Dijon FCO",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.5m.",
+   "he": "דווח: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2021-22",
+  "in": false,
+  "player": "Wilson Isidor",
+  "other": "Lokomotiv Moscow",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.5m.",
+   "he": "דווח: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2021-2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2021-2022.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2022-23",
+  "in": true,
+  "player": "Jackson Porozo",
+  "other": "Boavista FC",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.5m.",
+   "he": "דווח: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "strasbourg",
+  "season": "2023-24",
+  "in": false,
+  "player": "Gerzino Nyamsi",
+  "other": "Lokomotiv Moscow",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3.5m.",
+   "he": "דווח: 3.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "psg",
+  "season": "2023-24",
+  "in": false,
+  "player": "Hugo Ekitike",
+  "other": "Eintracht Frankfurt",
+  "v": 3.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee, as reported: €3.5m. The later purchase is not included.",
+   "he": "דמי השאלה, לפי הדיווח: 3.5 מיליון אירו. הרכישה שאחריה לא נכללת."
+  },
+  "src": [
+   {
+    "title": "Kaufoption gezogen: Ekitiké bleibt bei Eintracht Frankfurt!",
+    "publisher": "LigaInsider",
+    "url": "https://www.ligainsider.de/hugo-ekitike_27395/kaufoption-gezogen-ekitike-bleibt-bei-eintracht-frankfurt-356698/",
+    "date": "2024-04-26"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "lens",
+  "season": "2023-24",
+  "in": true,
+  "player": "Ruben Aguilar",
+  "other": "AS Monaco",
+  "v": 4,
+  "lo": 3.5,
+  "hi": 4,
+  "note": {
+   "en": "Reported: €4m. Foot Mercato: €3.5m.",
+   "he": "דווח: 4 מיליון אירו. לפי Foot Mercato: 3.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2021-22",
+  "in": true,
+  "player": "Renaud Ripart",
+  "other": "Nîmes Olympique",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2020-21",
+  "in": false,
+  "player": "Adrien Hunou",
+  "other": "Minnesota United FC",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2020-21",
+  "in": false,
+  "player": "Armand Laurienté",
+  "other": "FC Lorient",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "דווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2020-21",
+  "in": false,
+  "player": "Júnior Alonso",
+  "other": "Clube Atlético Mineiro",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2020-21",
+  "in": false,
+  "player": "Kamil Glik",
+  "other": "Benevento Calcio",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2020-21",
+  "in": false,
+  "player": "Souleyman Doumbia",
+  "other": "Angers SCO",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2020/2021 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2020-2021/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2021-22",
+  "in": false,
+  "player": "Darío Benedetto",
+  "other": "CA Boca Juniors",
+  "v": 4,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €4m.",
+   "he": "דווח: 4 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2021-2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2021-2022.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2021-22",
+  "in": true,
+  "player": "Konrad de la Fuente",
+  "other": "FC Barcelona B",
+  "v": 3.5,
+  "lo": 3,
+  "hi": 3.5,
+  "note": {
+   "en": "Reported: €3.5m. Foot Mercato: €3m.",
+   "he": "דווח: 3.5 מיליון אירו. לפי Foot Mercato: 3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2022-23",
+  "in": true,
+  "player": "Iké Ugbo",
+  "other": "KRC Genk",
+  "v": 4,
+  "lo": 3,
+  "hi": 4,
+  "note": {
+   "en": "Reported: €4m. 90min: €3m.",
+   "he": "דווח: 4 מיליון אירו. לפי 90min: ‏3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   },
+   {
+    "title": "Le tableau complet des transferts de l'été 2022-23 en Ligue 1",
+    "publisher": "90min",
+    "url": "https://www.90min.com/fr/posts/le-tableau-complet-des-transferts-de-l-ete-2022-23-en-ligue-1",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2023-24",
+  "in": false,
+  "player": "Loum Tchaouna",
+  "other": "US Salernitana 1919",
+  "v": 0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "No fee, but Rennes kept a share of a future sale, according to Sky Italia ten days before the deal.",
+   "he": "ללא דמי העברה, אבל רן שמרה אחוז ממכירה עתידית, לפי סקיי איטליה, עשרה ימים לפני העסקה."
+  },
+  "src": [
+   {
+    "title": "Sky: \"Salernitana, trattativa in chiusura per Cabral. Pronto anche un secondo acquisto\"",
+    "publisher": "SOS Fanta",
+    "url": "https://www.sosfanta.com/news/sky-salernitana-trattativa-in-chiusura-per-cabral-pronto-anche-un-secondo-acquisto/",
+    "date": "2023-08-21"
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2023-24",
+  "in": true,
+  "player": "Tiago Morais",
+  "other": "Boavista FC",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "auxerre",
+  "season": "2024-25",
+  "in": false,
+  "player": "Gauthier Hein",
+  "other": "FC Metz",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2024/2025 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2024-2025/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "toulouse",
+  "season": "2024-25",
+  "in": true,
+  "player": "Mark McKenzie",
+  "other": "KRC Genk",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2024.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2024/2025 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2024-2025/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2021-22",
+  "in": true,
+  "player": "Abdu Conté",
+  "other": "Moreirense FC",
+  "v": 2.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.7m.",
+   "he": "דווח: 2.7 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2022-23",
+  "in": true,
+  "player": "Yoann Cathline",
+  "other": "EA Guingamp",
+  "v": 2.7,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.7m.",
+   "he": "דווח: 2.7 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "troyes",
+  "season": "2022-23",
+  "in": true,
+  "player": "Alexis Tibidi",
+  "other": "VfB Stuttgart",
+  "v": 2.6,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.6m.",
+   "he": "דווח: 2.6 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2020-21",
+  "in": true,
+  "player": "Anthony Musaba",
+  "other": "NEC Nijmegen",
+  "v": 2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €2m, according to the Dutch press.",
+   "he": "כ-2 מיליון אירו, לפי העיתונות ההולנדית."
+  },
+  "src": [
+   {
+    "title": "Officiel : l'AS Monaco s'offre Anthony Musaba",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-l-as-monaco-s-offre-anthony-musaba",
+    "date": "2020-06-26"
+   }
+  ]
+ },
+ {
+  "club": "rennes",
+  "season": "2020-21",
+  "in": true,
+  "player": "Dalbert",
+  "other": "Inter Milan",
+  "v": 2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee: €2m, according to La Gazzetta dello Sport.",
+   "he": "דמי השאלה: 2 מיליון אירו, לפי La Gazzetta dello Sport."
+  },
+  "src": [
+   {
+    "title": "Rennes : Dalbert, ça se confirme !",
+    "publisher": "Maxifoot",
+    "url": "https://m.maxifoot.fr/rennes/dalbert-ca-se-confirme-foot-333658.htm",
+    "date": "2020-10-01"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "lorient",
+  "season": "2020-21",
+  "in": true,
+  "player": "Stéphane Diarra",
+  "other": "Le Mans FC",
+  "v": 3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €3m.",
+   "he": "דווח: 3 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2020",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2020.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "monaco",
+  "season": "2021-22",
+  "in": false,
+  "player": "Giulian Biancone",
+  "other": "ESTAC Troyes",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.5m.",
+   "he": "דווח: 2.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lorient",
+  "season": "2021-22",
+  "in": true,
+  "player": "Igor Silva",
+  "other": "NK Osijek",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "A little more than €2.5m, according to Ouest-France.",
+   "he": "קצת יותר מ-2.5 מיליון אירו, לפי Ouest-France."
+  },
+  "src": [
+   {
+    "title": "Lorient : un latéral brésilien rejoint les Merlus",
+    "publisher": "TopMercato",
+    "url": "https://www.topmercato.com/282499-lorient-un-lateral-bresilien-rejoint-les-merlus/",
+    "date": "2021-07-23"
+   }
+  ]
+ },
+ {
+  "club": "marseille",
+  "season": "2021-22",
+  "in": false,
+  "player": "Maxime Lopez",
+  "other": "US Sassuolo",
+  "v": 2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2m.",
+   "he": "דווח: 2 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "psg",
+  "season": "2022-23",
+  "in": false,
+  "player": "Julian Draxler",
+  "other": "SL Benfica",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee: €2.5m, according to UOL Esporte.",
+   "he": "דמי השאלה: 2.5 מיליון אירו, לפי UOL Esporte."
+  },
+  "src": [
+   {
+    "title": "Mercato PSG : Draxler à Benfica, les détails de l'opération",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/mercato-psg-draxler-a-benfica-les-details-de-loperation",
+    "date": "2022-08-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "psg",
+  "season": "2022-23",
+  "in": false,
+  "player": "Leandro Paredes",
+  "other": "Juventus FC",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee: €2.5m, due if Juventus did not buy the player, according to the club's statement. Juventus did not buy.",
+   "he": "דמי השאלה: 2.5 מיליון אירו, לתשלום אם יובנטוס לא תרכוש את השחקן, לפי הודעת המועדון. יובנטוס לא רכשה."
+  },
+  "src": [
+   {
+    "title": "Leandro Paredes è della Juventus",
+    "publisher": "LaPresse",
+    "url": "https://www.lapresse.it/calcio/2022/08/31/leandro-paredes-e-della-juventus/",
+    "date": "2022-08-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "toulouse",
+  "season": "2022-23",
+  "in": true,
+  "player": "Saïd Hamulic",
+  "other": "Stal Mielec",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.5m.",
+   "he": "דווח: 2.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2022-2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2022-2023.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "nice",
+  "season": "2022-23",
+  "in": true,
+  "player": "Terem Moffi",
+  "other": "FC Lorient",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Loan fee: €2.5m, according to Foot Mercato. The obligation to buy for €22.5m is not included.",
+   "he": "דמי השאלה: 2.5 מיליון אירו, לפי Foot Mercato. חובת הרכישה ב-22.5 מיליון לא נכללת."
+  },
+  "src": [
+   {
+    "title": "Officiel : Nice s'offre Terem Moffi",
+    "publisher": "Daily Mercato",
+    "url": "https://www.dailymercato.com/news/officiel-nice-soffre-terem-moffi",
+    "date": "2023-01-31"
+   }
+  ],
+  "loan": true
+ },
+ {
+  "club": "toulouse",
+  "season": "2022-23",
+  "in": true,
+  "player": "Thijs Dallinga",
+  "other": "Excelsior Rotterdam",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.5m.",
+   "he": "דווח: 2.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2022",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2022.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lille",
+  "season": "2023-24",
+  "in": true,
+  "player": "Rafael Fernandes",
+  "other": "FC Arouca",
+  "v": 2,
+  "lo": 2,
+  "hi": 2.5,
+  "note": {
+   "en": "Reported: €2m. Foot Mercato: €2.5m.",
+   "he": "דווח: 2 מיליון אירו. לפי Foot Mercato: 2.5 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2023-2024",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2023-2024.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2023/2024 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2023-2024/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "toulouse",
+  "season": "2023-24",
+  "in": false,
+  "player": "Rafael Ratão",
+  "other": "Esporte Clube Bahia",
+  "v": 2.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €2.5m.",
+   "he": "דווח: 2.5 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2023",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2023.php",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2021-22",
+  "in": true,
+  "player": "Przemysław Frankowski",
+  "other": "Chicago Fire FC",
+  "v": 2.3,
+  "lo": 2.3,
+  "hi": 3,
+  "note": {
+   "en": "Reported: €2.3m. Foot Mercato: €3m.",
+   "he": "דווח: 2.3 מיליון אירו. לפי Foot Mercato: 3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : été 2021",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-ete-2021.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2021/2022 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2021-2022/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "lens",
+  "season": "2022-23",
+  "in": true,
+  "player": "Julien Le Cardinal",
+  "other": "Paris FC",
+  "v": 0.23,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported: €0.23m.",
+   "he": "דווח: 0.23 מיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Ligue 1 2022/2023 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2022-2023/tableau",
+    "date": null
+   }
+  ]
+ },
+ {
+  "club": "le-havre",
+  "season": "2024-25",
+  "in": false,
+  "player": "Steve Ngoura",
+  "other": "Cercle Brugge",
+  "v": 3,
+  "lo": 2.3,
+  "hi": 3,
+  "note": {
+   "en": "Reported: €3m. Foot Mercato: €2.3m.",
+   "he": "דווח: 3 מיליון אירו. לפי Foot Mercato: 2.3 מיליון."
+  },
+  "src": [
+   {
+    "title": "Tous les transferts officiels : hiver 2024-2025",
+    "publisher": "Maxifoot",
+    "url": "https://www.maxifoot.fr/mercato/index-hiver-2024-2025.php",
+    "date": null
+   },
+   {
+    "title": "Ligue 1 2024/2025 : tableau des transferts",
+    "publisher": "Foot Mercato",
+    "url": "https://www.footmercato.net/france/ligue-1/2024-2025/tableau",
+    "date": null
+   }
+  ]
+ }
+]

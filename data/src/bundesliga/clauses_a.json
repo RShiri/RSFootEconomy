@@ -1,0 +1,5048 @@
+{
+ "updated": "2026-12-23",
+ "sources": {
+  "c-ba-li-koln": {
+   "title": "1. FC Köln: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/1-fc-koeln/15/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-augsburg": {
+   "title": "FC Augsburg: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/fc-augsburg/21/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-leverkusen": {
+   "title": "Bayer Leverkusen: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/bayer-04-leverkusen/4/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-bayern": {
+   "title": "FC Bayern München: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/fc-bayern-muenchen/1/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-dortmund": {
+   "title": "Borussia Dortmund: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/borussia-dortmund/14/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-gladbach": {
+   "title": "Borussia Mönchengladbach: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/borussia-moenchengladbach/5/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-frankfurt": {
+   "title": "Eintracht Frankfurt: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/eintracht-frankfurt/3/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-elversberg": {
+   "title": "SV Elversberg: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/sv-07-elversberg/1331/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-li-freiburg": {
+   "title": "SC Freiburg: squad 2026/27 with contract years",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/sc-freiburg/18/kader/",
+   "date": "2026-12-23",
+   "kind": "press"
+  },
+  "c-ba-bl-ginter": {
+   "title": "Matthias Ginter extends Freiburg contract",
+   "publisher": "Bundesliga",
+   "url": "https://bundesliga.com/en/bundesliga/news/matthias-ginter-extends-freiburg-contract-39446",
+   "date": "2026-10",
+   "kind": "official"
+  },
+  "c-ba-scf-eggestein": {
+   "title": "Maximilian Eggestein signs contract extension",
+   "publisher": "SC Freiburg",
+   "url": "https://www.scfreiburg.com/en/latest/first-team/news/2026-27/maximilian-eggestein-signs-contract-extension/",
+   "date": "2026-09-10",
+   "kind": "official"
+  },
+  "c-ba-gf-kubler": {
+   "title": "Freiburg extend contract of Lukas Kübler",
+   "publisher": "Get German Football News",
+   "url": "https://www.getfootballnewsgermany.com/2026/lukas-kubler-contract-extend/",
+   "date": "2026-10-17",
+   "kind": "press"
+  },
+  "c-ba-scf-suzuki": {
+   "title": "Yuito Suzuki signs for SC Freiburg",
+   "publisher": "SC Freiburg",
+   "url": "https://www.scfreiburg.com/en/latest/news/first-team/2024-25/yuito-suzuki-signs-for-sc-freiburg/",
+   "date": "2025-05",
+   "kind": "official"
+  },
+  "c-ba-fc-pusey": {
+   "title": "Jahmai Simpson-Pusey joins permanently",
+   "publisher": "1. FC Köln",
+   "url": "https://fc.de/en/news/all-news/jahmai-simpson-pusey-joins-permanently",
+   "date": "2026-06-12",
+   "kind": "official"
+  },
+  "c-ba-sge-koch": {
+   "title": "Robin Koch extends contract",
+   "publisher": "Eintracht Frankfurt",
+   "url": "https://en.eintracht.de/news/vertragsverlaengerung-robin-koch-169158",
+   "date": "2025-06-10",
+   "kind": "official"
+  },
+  "c-ba-b04-moreira": {
+   "title": "Afonso Moreira",
+   "publisher": "Bayer 04 Leverkusen",
+   "url": "https://www.bayer04.de/en-us/player/werkself/bayer-04-leverkusen/afonso-moreira",
+   "date": "2026",
+   "kind": "official"
+  },
+  "c-ba-bvb-nmecha": {
+   "title": "Borussia Dortmund extend contract with Nmecha until 2030",
+   "publisher": "Borussia Dortmund",
+   "url": "https://www.bvb.de/de/en/news/news-overview/news.html/2026/3/11/Borussia-Dortmund-extend-contract-with-Nmecha-until-2030.html",
+   "date": "2026-03-11",
+   "kind": "official"
+  },
+  "c-ba-fcb-brown": {
+   "title": "FC Bayern sign Nathaniel Brown from Eintracht Frankfurt",
+   "publisher": "FC Bayern Munich",
+   "url": "https://fcbayern.com/en/news/2026/07/fc-bayern-sign-nathaniel-brown-from-eintracht-frankfurt",
+   "date": "2026-07",
+   "kind": "official"
+  },
+  "c-ba-wp-bayern2024-25": {
+   "title": "2024–25 FC Bayern Munich season",
+   "publisher": "Wikipedia (CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388964705",
+   "date": "2026-12-01",
+   "kind": "press"
+  },
+  "c-ba-wp-gladbach2026-27": {
+   "title": "2026–27 Borussia Mönchengladbach season",
+   "publisher": "Wikipedia (CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1391187444",
+   "date": "2026-12-12",
+   "kind": "press"
+  },
+  "c-ba-90-upa": {
+   "title": "Upamecano: the release clause could hurt Bayern",
+   "publisher": "90min",
+   "url": "https://www.90min.de/schlusselspieler-in-gala-form-wird-diese-vertragsklausel-den-bayern-jetzt-zum-verhangnis",
+   "date": "2026-11-07",
+   "kind": "press"
+  },
+  "c-ba-sn-mus": {
+   "title": "Musiala and Upamecano have release clauses in Bayern contracts",
+   "publisher": "SoccerNews",
+   "url": "https://www.soccernews.com/jamal-musiala-and-dayot-upamecano-have-release-clauses-in-bayern-contracts/408691/",
+   "date": "2026-11-21",
+   "kind": "press"
+  },
+  "c-ba-ec-fcb": {
+   "title": "Release clauses at FC Bayern revealed",
+   "publisher": "echo24",
+   "url": "https://www.echo24.de/sport/fussball/ausstiegsklauseln-beim-fc-bayern-enthuellt-verliert-der-klub-seine-stars-zr-94014745.html",
+   "date": "2025-11-01",
+   "kind": "press"
+  },
+  "c-ba-90-kane": {
+   "title": "Kane: details of the new contract",
+   "publisher": "90min",
+   "url": "https://www.90min.de/tottenham-ausstiegsklausel-gehalt-spannende-vertragsdetails-bei-kane",
+   "date": "2026-11-05",
+   "kind": "press"
+  },
+  "c-ba-90-nmecha": {
+   "title": "New details on the release clause of Nmecha",
+   "publisher": "90min",
+   "url": "https://www.90min.de/enthullt-neue-details-zur-ausstiegsklausel-von-bvb-star-nmecha",
+   "date": "2026-10-14",
+   "kind": "press"
+  },
+  "c-ba-bu-nmecha": {
+   "title": "Key details revealed on Nmecha release clause",
+   "publisher": "Bulinews",
+   "url": "https://bulinews.com/key-details-revealed-release-clause-for-newcastle-and-man-united-linked-nmecha",
+   "date": "2026-12",
+   "kind": "press"
+  },
+  "c-ba-sky-schlott": {
+   "title": "Schlotterbeck: release clause for Real Madrid and Liverpool has expired",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/a/13564120",
+   "date": "2026-07-16",
+   "kind": "press"
+  },
+  "c-ba-sky-guir": {
+   "title": "Guirassy clause runs out",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/bvb-zukunft-offen-guirassy-klausel-laeuft-ab/13561030/34943",
+   "date": "2026-07-06",
+   "kind": "press"
+  },
+  "c-ba-goal-guir": {
+   "title": "Guirassy has a special clause at Dortmund",
+   "publisher": "GOAL",
+   "url": "https://www.goal.com/de/listen/erst-ab-80-millionen-euro-serhou-guirassy-verfuegt-beim-bvb-offenbar-ueber-eine-spezielle-klausel/blt2c4db7cddaa8e3a9",
+   "date": "2025-10-22",
+   "kind": "press"
+  },
+  "c-ba-sky-maza": {
+   "title": "No release clause: Leverkusen tie Maza down until 2031",
+   "publisher": "Sky Sport",
+   "url": "https://sport.sky.de/fussball/artikel/keine-ausstiegsklausel-leverkusen-bindet-maza-langfristig-bis-2031/13618383/35311",
+   "date": "2026-11-30",
+   "kind": "press"
+  },
+  "c-ba-90-mala": {
+   "title": "Details of the El Mala extension",
+   "publisher": "90min",
+   "url": "https://www.90min.de/familie-von-koln-star-kassiert-mit-brisante-details-zur-el-mala-verlangerung",
+   "date": "2026-08-22",
+   "kind": "press"
+  },
+  "c-ba-lt-uzun": {
+   "title": "The uncertain future of Can Uzun",
+   "publisher": "leinetal24",
+   "url": "https://www.leinetal24.de/sport/fussball/die-ungewisse-zukunft-von-eintracht-unterschiedsspieler-can-uzun-zr-94419120.html",
+   "date": "2026-07-29",
+   "kind": "press"
+  },
+  "c-ba-ec-mats": {
+   "title": "Matsima: no transfer after all",
+   "publisher": "echo24",
+   "url": "https://www.echo24.de/sport/fussball/fc-augsburg-doch-kein-transfer-wie-geht-es-fuer-chrislain-matsima-weiter-transfers-zukunft-verletzt-zr-94343012.html",
+   "date": "2026-06-09",
+   "kind": "press"
+  },
+  "c-ba-li-nicolas": {
+   "title": "Gladbach goalkeeper Nicolas and the release clause",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/moritz-nicolas_6295/gladbach-keeper-nicolas-und-die-ausstiegsklausel-414268/",
+   "date": "2026-06-16",
+   "kind": "press"
+  },
+  "c-ba-bu-pinck": {
+   "title": "Elversberg skipper Pinckert: release clause active in summer",
+   "publisher": "Bulinews",
+   "url": "https://bulinews.com/elversberg-skipper-pinckert-release-clause-active-summer",
+   "date": "2026",
+   "kind": "press"
+  },
+  "c-ba-gf-kratt": {
+   "title": "Bayern retain €7.5m buyback clause for Krattenmacher",
+   "publisher": "Get German Football News",
+   "url": "https://www.getfootballnewsgermany.com/2026/krattenmacher-bayern-buyback/",
+   "date": "2026-10-04",
+   "kind": "press"
+  },
+  "c-ba-90-camp": {
+   "title": "Buy-back option: the price to bring Campbell back to Dortmund",
+   "publisher": "90min",
+   "url": "https://www.90min.de/ruckkaufoption-gesichert-fur-diese-summe-kann-campbell-zum-bvb-zuruck",
+   "date": "2026-07-22",
+   "kind": "press"
+  },
+  "c-ba-li-mokwa": {
+   "title": "Mokwa close to Elversberg move",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/david-mokwa_35765/mokwa-vor-wechsel-nach-elversberg-406222/",
+   "date": "2025-12-30",
+   "kind": "press"
+  },
+  "c-ba-goal-adam": {
+   "title": "Former Baller League player moves up",
+   "publisher": "GOAL",
+   "url": "https://www.goal.com/de/listen/vor-einem-jahr-noch-landesliga-naechste-saison-bundesliga-ehemaliger-baller-league-spieler-wechselt-zu-einem-zweitliga-topklub/blt3f1ae4acbe3657d4",
+   "date": "2026",
+   "kind": "press"
+  },
+  "c-ba-sn-pusey": {
+   "title": "Manchester City has no plans to buy back Simpson-Pusey next summer",
+   "publisher": "SoccerNews",
+   "url": "https://www.soccernews.com/manchester-city-jahmai-simpson-pusey-cologne-buyback/409971/",
+   "date": "2026-12-12",
+   "kind": "press"
+  },
+  "c-ba-bu-quansah": {
+   "title": "Liverpool buy-back clause for Quansah to drop in 2027",
+   "publisher": "Bulinews",
+   "url": "https://bulinews.com/liverpool-buy-back-clause-for-leverkusen-jarell-quansah-drop-2027",
+   "date": "2026-12",
+   "kind": "press"
+  },
+  "c-ba-ts-quansah": {
+   "title": "Leverkusen sign Quansah; Liverpool reportedly have €60M buyback option",
+   "publisher": "theScore",
+   "url": "https://www.thescore.com/news/3307101/leverkusen-sign-quansah-liverpool-reportedly-have-%E2%82%AC-60-m-buyback-option",
+   "date": "2025-07-02",
+   "kind": "press"
+  },
+  "c-ba-goal-wanner": {
+   "title": "Eberl on Paul Wanner leaving FC Bayern",
+   "publisher": "GOAL",
+   "url": "https://www.goal.com/de/listen/er-ist-nicht-komplett-weg-max-eberl-laesst-bei-paul-wanners-abgang-vom-fc-bayern-aufhorchen/blt61b04aba9a5a72dd",
+   "date": "2025-08-22",
+   "kind": "press"
+  },
+  "c-ba-bu-kusi": {
+   "title": "Bayern include buy-back clause in Kusi-Asare Fulham deal",
+   "publisher": "Bulinews",
+   "url": "https://bulinews.com/bayern-include-buy-back-clause-jonah-kusi-asare-fulham-deal",
+   "date": "2026",
+   "kind": "press"
+  },
+  "c-ba-li-matan": {
+   "title": "Frankfurt hold a clause on Matanovic",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/igor-matanovic_25780/sc-freiburg-frankfurt-hat-zukunftsklausel-fuer-matanovic-380826/",
+   "date": "2025-07-10",
+   "kind": "press"
+  },
+  "c-ba-90-back": {
+   "title": "Fritz on the transfer business of Werder",
+   "publisher": "90min",
+   "url": "https://www.90min.de/werder-boss-fritz-gibt-einblicke-ins-grunweisse-transfer-business",
+   "date": "2026-05-27",
+   "kind": "press"
+  },
+  "c-ba-tf-gadou": {
+   "title": "Gadou, Salzburg to Dortmund: reports",
+   "publisher": "TransferFeed",
+   "url": "https://www.transferfeed.com/transfers/kouakou-joane-gadou-salzburg-borussia-dortmund/34875649",
+   "date": "2026",
+   "kind": "press"
+  },
+  "c-ba-tf-moreira": {
+   "title": "Afonso Moreira, Lyon to Leverkusen: reports",
+   "publisher": "TransferFeed",
+   "url": "https://www.transferfeed.com/transfers/afonso-moreira-olympique-lyonnais-bayer-04-leverkusen/41799091",
+   "date": "2026-06",
+   "kind": "press"
+  },
+  "c-ba-li-segh": {
+   "title": "Ben Seghir close to Leverkusen",
+   "publisher": "LigaInsider",
+   "url": "https://ligainsider.de/eliesse-ben-seghir_35709/einigung-erzielt-ben-seghir-im-anflug-auf-leverkusen-401147/",
+   "date": "2025-08-28",
+   "kind": "press"
+  },
+  "c-ba-tf-hinc": {
+   "title": "Hincapié, Leverkusen to Arsenal: reports",
+   "publisher": "TransferFeed",
+   "url": "https://www.transferfeed.com/transfers/piero-hincapie-bayer-04-leverkusen-arsenal/4184853",
+   "date": "2026",
+   "kind": "press"
+  },
+  "c-ba-li-adey": {
+   "title": "Dortmund release Adeyemi for talks",
+   "publisher": "LigaInsider",
+   "url": "https://www.ligainsider.de/karim-adeyemi_23718/bvb-stellt-adeyemi-fuer-gespraeche-frei-auch-waetjen-fehlt-414972/",
+   "date": "2026-07-12",
+   "kind": "press"
+  },
+  "c-ba-90-mouk": {
+   "title": "Dortmund hold clauses on Moukoko and Wätjen",
+   "publisher": "90min",
+   "url": "https://www.90min.de/bvb-besitzt-spannende-klauseln-bei-moukoko-und-watjen",
+   "date": "2025-07-02",
+   "kind": "press"
+  },
+  "c-ba-90-sge": {
+   "title": "Double transfer money for Eintracht",
+   "publisher": "90min",
+   "url": "https://www.90min.de/doppelte-transfer-kohle-fur-die-eintracht-dank-kaufpflicht",
+   "date": "2026-09-26",
+   "kind": "press"
+  },
+  "c-ba-lt-pepi": {
+   "title": "Pepi move to Fulham collapses",
+   "publisher": "leinetal24",
+   "url": "https://www.leinetal24.de/sport/fussball/fc-augsburg-ricardo-pepi-wechsel-fc-fulham-geplatzt-millionen-nachzahlung-futsch-kein-pepi-wechsel-nach-fulham-zr-94232864.html",
+   "date": "2026-03-24",
+   "kind": "press"
+  },
+  "c-ba-to-reyna": {
+   "title": "Reyna leaves Germany",
+   "publisher": "t-online",
+   "url": "https://www.t-online.de/sport/fussball/bundesliga/id_101374080/borussia-moenchengladbach-giovanni-reyna-verlaesst-deutschland.html",
+   "date": "2026-08-04",
+   "kind": "press"
+  }
+ },
+ "players": [
+  {
+   "pid": null,
+   "player": "Ron-Robert Zieler",
+   "club": "koln",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marvin Schwabe",
+   "club": "koln",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luka Lochoshvili",
+   "club": "koln",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jahmai Simpson-Pusey",
+   "club": "koln",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-06-12",
+    "src": [
+     "c-ba-fc-pusey"
+    ],
+    "note": {
+     "en": "The club gave the year only; 30 June is the usual end of a season.",
+     "he": "המועדון ציין רק את השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Manchester City",
+     "holder_id": null,
+     "fee": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-12-12",
+      "src": [
+       "c-ba-sn-pusey"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "The price was not published. City do not plan to use it in summer 2027, by the press.",
+      "he": "הסכום לא פורסם. לפי התקשורת סיטי לא מתכננת להפעיל אותה בקיץ 2027."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Joel Schmied",
+   "club": "koln",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Gideon Mensah",
+   "club": "koln",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alessio Castro-Montes",
+   "club": "koln",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sebastian Sebulonsen",
+   "club": "koln",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tom Krauss",
+   "club": "koln",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ellyes Skhiri",
+   "club": "koln",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Paul Okon-Engstler",
+   "club": "koln",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Isak Johannesson",
+   "club": "koln",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luca Waldschmidt",
+   "club": "koln",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Said El Mala",
+   "club": "koln",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln",
+     "c-ba-90-mala"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause in the new contract, by the press.",
+    "he": "אין סעיף שחרור בחוזה החדש, לפי התקשורת."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Reigan Heskey",
+   "club": "koln",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Linton Maina",
+   "club": "koln",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jan Thielmann",
+   "club": "koln",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marius Bulter",
+   "club": "koln",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ragnar Ache",
+   "club": "koln",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Imad Rondic",
+   "club": "koln",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Malek El Mala",
+   "club": "koln",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-koln"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Finn Dahmen",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jeffrey Gouweleeuw",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Calvin Brackelmann",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Chrislain Matsima",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg",
+     "c-ba-ec-mats"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "Extended in November 2025 without a release clause, by the press.",
+    "he": "החוזה הוארך בנובמבר 2025 בלי סעיף שחרור, לפי התקשורת."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Noahkai Banks",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hennes Behrens",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marius Wolf",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Seol Young-Woo",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Han-Noah Massengo",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tim Schnitzer",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Robin Fellhauer",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Loris Husic",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alexis Claude-Maurice",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fabian Rieder",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mert Komur",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Anton Kade",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Michael Gregoritsch",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Rodrigo Ribeiro",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Uchenna Ogundu",
+   "club": "augsburg",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-augsburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mark Flekken",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Robert Andrich",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Edmond Tapsoba",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tim Oermann",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Loic Bade",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Facundo Medina",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jarell Quansah",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Liverpool",
+     "holder_id": null,
+     "fee": {
+      "v": 65,
+      "kind": "press",
+      "date": "2026-12",
+      "src": [
+       "c-ba-bu-quansah",
+       "c-ba-ts-quansah"
+      ],
+      "lo": 60,
+      "hi": 65
+     },
+     "from": "2027",
+     "until": null,
+     "note": {
+      "en": "€65m in summer 2027 (€80m a year earlier), by Sport Bild. Reports from July 2025 said €60m.",
+      "he": "65 מיליון אירו בקיץ 2027 (80 מיליון שנה קודם), לפי Sport Bild. דיווחים מיולי 2025 נקבו ב-60 מיליון."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Miguel Gutierrez",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lucas Vazquez",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Guela Doue",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Aleix Garcia",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Equi Fernandez",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Martin Terrier",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Malik Tillman",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ibrahim Maza",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen",
+     "c-ba-sky-maza"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause, by Sky Germany.",
+    "he": "אין סעיף שחרור, לפי Sky גרמניה."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Montrell Culbreath",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nathan Tella",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Afonso Moreira",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026",
+    "src": [
+     "c-ba-b04-moreira"
+    ],
+    "note": {
+     "en": "Stated by the club.",
+     "he": "לפי הודעת המועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Lyon",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2026-06",
+      "src": [
+       "c-ba-tf-moreira"
+      ]
+     },
+     "basis": "profit",
+     "note": {
+      "en": "A share of the profit, by the announcement of Lyon and by Bild, read in a collection of reports.",
+      "he": "חלק מהרווח, לפי הודעת ליון ולפי Bild, נקרא באתר שמרכז דיווחים."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Jonas Hofmann",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Moussa Diaby",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Patrik Schick",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Victor Boniface",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Christian Kofane",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Manuel Neuer",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sven Ulreich",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jonas Urbig",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jonathan Tah",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Dayot Upamecano",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": {
+    "v": 65,
+    "kind": "press",
+    "date": "2026-11-21",
+    "src": [
+     "c-ba-90-upa",
+     "c-ba-sn-mus"
+    ],
+    "note": {
+     "en": "About €65m, by Sky Germany and other media.",
+     "he": "כ-65 מיליון אירו, לפי Sky גרמניה וכלי תקשורת נוספים."
+    }
+   },
+   "release_notes": {
+    "en": "Active from summer 2027.",
+    "he": "תקף מקיץ 2027."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hiroki Ito",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2024-06-13",
+    "src": [
+     "c-ba-wp-bayern2024-25"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites FC Bayern Munich.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את FC Bayern Munich."
+    },
+    "cited_url": "https://fcbayern.com/en/news/2024/06/new-arrival-from-vfb-stuttgart-fc-bayern-sign-hiroki-ito"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kim Min-Jae",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": {
+    "v": 70,
+    "kind": "press",
+    "date": "2025-11-01",
+    "src": [
+     "c-ba-ec-fcb"
+    ],
+    "note": {
+     "en": "The price reported by Sport Bild for summer 2026 (€100m before that).",
+     "he": "הסכום שדווח ב-Sport Bild לקיץ 2026 (לפני כן 100 מיליון אירו)."
+    }
+   },
+   "release_notes": {
+    "en": "We found nothing on the price after summer 2026.",
+    "he": "לא מצאנו דיווח על הסכום אחרי קיץ 2026."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alphonso Davies",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nathaniel Brown",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "official",
+    "date": "2026-07",
+    "src": [
+     "c-ba-fcb-brown"
+    ],
+    "note": {
+     "en": "Stated by the club.",
+     "he": "לפי הודעת המועדון."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Konrad Laimer",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Josip Stanisic",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-06-27",
+    "src": [
+     "c-ba-wp-bayern2024-25"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites FC Bayern Munich.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את FC Bayern Munich."
+    },
+    "cited_url": "https://fcbayern.com/en/news/2024/06/back-home-josip-stani%C5%A1i%C4%87-extends-bayern-contract-until-2029"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Sacha Boey",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Joshua Kimmich",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Aleksandar Pavlovic",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-06-16",
+    "src": [
+     "c-ba-wp-bayern2024-25"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites FC Bayern Munich.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את FC Bayern Munich."
+    },
+    "cited_url": "https://fcbayern.com/en/news/2024/06/fc-bayern-extend-contract-with-aleksandar-pavlovi%C4%87-until-2029"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tom Bischof",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2025-01-21",
+    "src": [
+     "c-ba-wp-bayern2024-25"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites FC Bayern Munich.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את FC Bayern Munich."
+    },
+    "cited_url": "https://fcbayern.com/en/news/2025/01/fc-bayern-sign-tom-bischof"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Bara Sapoko Ndiaye",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Serge Gnabry",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jamal Musiala",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": {
+    "v": 175,
+    "kind": "press",
+    "date": "2025-11-01",
+    "src": [
+     "c-ba-ec-fcb",
+     "c-ba-sn-mus"
+    ],
+    "note": {
+     "en": "€175m by Sport Bild in November 2025, falling in steps to about €100m by summer 2029. The price for summer 2027 was not given.",
+     "he": "175 מיליון אירו לפי Sport Bild בנובמבר 2025, ויורד בהדרגה לכ-100 מיליון עד קיץ 2029. הסכום לקיץ 2027 לא פורסם."
+    }
+   },
+   "release_notes": {
+    "en": "Sky Germany: it can be used from summer 2027.",
+    "he": "לפי Sky גרמניה אפשר להפעיל אותו מקיץ 2027."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ismael Saibari",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luis Diaz",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Michael Olise",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "official",
+    "date": "2024-07-07",
+    "src": [
+     "c-ba-wp-bayern2024-25"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites FC Bayern Munich.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את FC Bayern Munich."
+    },
+    "cited_url": "https://fcbayern.com/en/news/2024/07/michael-olise-introducing-bayern-new-signing"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lennart Karl",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tim Binder",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Harry Kane",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern",
+     "c-ba-90-kane"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause in the new contract, by Sky Germany. Tottenham can match an offer from another club, by the Daily Telegraph.",
+    "he": "אין סעיף שחרור בחוזה החדש, לפי Sky גרמניה. לטוטנהאם יש זכות להשוות הצעה של מועדון אחר, לפי Daily Telegraph."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Noah Codjo-Evora",
+   "club": "bayern",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-bayern"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Gregor Kobel",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Alexander Meyer",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Waldemar Anton",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ramy Bensebaini",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nico Schlotterbeck",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund",
+     "c-ba-sky-schlott"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "The clause (€50–60m, for three clubs only) expired on 15 July 2026, by Sky Germany. We found nothing on 2027.",
+    "he": "הסעיף (50–60 מיליון אירו, לשלושה מועדונים בלבד) פג ב-15 ביולי 2026, לפי Sky גרמניה. לא מצאנו דיווח על 2027."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Joane Gadou",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Red Bull Salzburg",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2026",
+      "src": [
+       "c-ba-tf-gadou"
+      ]
+     },
+     "basis": "fee",
+     "note": {
+      "en": "Reported by Florian Plettenberg (Sky Germany), read in a collection of reports.",
+      "he": "דיווח של פלוריאן פלטנברג (Sky גרמניה), נקרא באתר שמרכז דיווחים."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Filippo Mane",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jan-Luca Riedl",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Daniel Svensson",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kaua Prates",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Julian Ryerson",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Joey Veerman",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Marcel Sabitzer",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Felix Nmecha",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2026-03-11",
+    "src": [
+     "c-ba-bvb-nmecha"
+    ],
+    "note": {
+     "en": "Stated by the club.",
+     "he": "לפי הודעת המועדון."
+    }
+   },
+   "release": {
+    "v": 80,
+    "kind": "press",
+    "date": "2026-12",
+    "src": [
+     "c-ba-90-nmecha",
+     "c-ba-bu-nmecha"
+    ],
+    "note": {
+     "en": "€80m in summer 2027, by Sport Bild.",
+     "he": "80 מיליון אירו בקיץ 2027, לפי Sport Bild."
+    }
+   },
+   "release_notes": {
+    "en": "Must be used by the end of June 2027. In summer 2028 it is €70m.",
+    "he": "צריך להפעיל עד סוף יוני 2027. בקיץ 2028 הסכום הוא 70 מיליון אירו."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jobe Bellingham",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maximilian Beier",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Giannis Konstantelias",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Carney Chukwuemeka",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Samuele Inacio",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Konstantinos Karetsas",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Serhou Guirassy",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund",
+     "c-ba-sky-guir",
+     "c-ba-goal-guir"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "The summer 2026 clause (just under €40m, for seven top clubs) ran until 15 July 2026, by Sky Germany. Bild reported a lower price for summer 2027, without a figure.",
+    "he": "הסעיף לקיץ 2026 (מעט פחות מ-40 מיליון אירו, לשבעה מועדוני צמרת) היה תקף עד 15 ביולי 2026, לפי Sky גרמניה. Bild דיווח על סכום נמוך יותר בקיץ 2027, בלי מספר."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fabio Silva",
+   "club": "dortmund",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-dortmund"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Daniel Batz",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Moritz Nicolas",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach",
+     "c-ba-li-nicolas"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "The summer 2026 clause (about €12m by Bild, €10–15m by kicker) expired in June 2026. We found nothing on 2027.",
+    "he": "הסעיף לקיץ 2026 (כ-12 מיליון אירו לפי Bild, 10–15 מיליון לפי kicker) פג ביוני 2026. לא מצאנו דיווח על 2027."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kevin Diks",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lion Schweers",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fabio Chiarodia",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "official",
+    "date": "2026-06-12",
+    "src": [
+     "c-ba-wp-gladbach2026-27"
+    ],
+    "note": {
+     "en": "Read in Wikipedia, which cites Borussia Mönchengladbach.",
+     "he": "נקרא בוויקיפדיה, שמצטטת את Borussia Mönchengladbach."
+    },
+    "cited_url": "https://www.borussia.com/news/fabio-chiarodia-contract-extension-2028"
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ko Itakura",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jan Leszczynski",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lukas Ullrich",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "David Herold",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Joe Scally",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Yukhym Konoplia",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Philipp Sander",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Zento Uno",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Florian Neuhaus",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jens Castrop",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mathieu Nguefack",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kevin Stoger",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Hugo Bolin",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fritz Fleck",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Wael Mohya",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Robin Hack",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Franck Honorat",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tim Kleindienst",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Shuto Machino",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Isac Lidberg",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Iaia Danfa",
+   "club": "gladbach",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-gladbach"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Kaua Santos",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Robin Koch",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "official",
+    "date": "2025-06-10",
+    "src": [
+     "c-ba-sge-koch"
+    ],
+    "note": {
+     "en": "The club gave the year only; 30 June is the usual end of a season.",
+     "he": "המועדון ציין רק את השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nnamdi Collins",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lilian Brassier",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jeremiaha Maluze",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Otavio",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Keita Kosugi",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Timothy Chandler",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Elias Baum",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Raphael Onyedika",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Fares Chaibi",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Noel Aseko",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Oscar Hojlund",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mario Gotze",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Can Uzun",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt",
+     "c-ba-lt-uzun"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": {
+    "en": "No release clause, by the press.",
+    "he": "אין סעיף שחרור, לפי התקשורת."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Love Arrhov",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Niko Ilicevic",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ritsu Doan",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ansgar Knauff",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Ayoube Amaimouni-Echghouyab",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jonathan Burkardt",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Younes Ebnoutalib",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Malik Pimpong",
+   "club": "frankfurt",
+   "contract_until": {
+    "v": "2031-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-frankfurt"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nicolas Kristof",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maximilian Rohr",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luca Sirch",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Florian Le Joncour",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lukas Pinckert",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": {
+    "v": 2,
+    "kind": "press",
+    "date": "2026",
+    "src": [
+     "c-ba-bu-pinck"
+    ],
+    "note": {
+     "en": "About €2m. The article carries no date.",
+     "he": "כ-2 מיליון אירו. על הכתבה אין תאריך."
+    }
+   },
+   "release_notes": {
+    "en": "Active only after the 2025-26 season. We found nothing on whether it still holds.",
+    "he": "תקף רק אחרי עונת 2025-26. לא מצאנו אם הוא עדיין בתוקף."
+   },
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lasse Gunther",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Nicholas Mickelson",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jan Gyamerah",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Amara Conde",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Felix Keidel",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lukasz Poreba",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Frederik Schmahl",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maurice Krattenmacher",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": {
+    "v": 9,
+    "kind": "press",
+    "date": "2026-10-04",
+    "src": [
+     "c-ba-gf-kratt"
+    ],
+    "note": {
+     "en": "For any club, by Sport Bild.",
+     "he": "לכל מועדון, לפי Sport Bild."
+    }
+   },
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Bayern Munich",
+     "holder_id": "bayern",
+     "fee": {
+      "v": 7.5,
+      "kind": "press",
+      "date": "2026-10-04",
+      "src": [
+       "c-ba-gf-kratt"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "By Sport Bild. The article gives no time limit.",
+      "he": "לפי Sport Bild. בכתבה אין מגבלת זמן."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Cole Campbell",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Borussia Dortmund",
+     "holder_id": "dortmund",
+     "fee": {
+      "v": 12,
+      "kind": "press",
+      "date": "2026-07-22",
+      "src": [
+       "c-ba-90-camp"
+      ]
+     },
+     "from": "2027",
+     "until": "2028",
+     "note": {
+      "en": "About €12m, in the summers of 2027 and 2028, by Sport Bild.",
+      "he": "כ-12 מיליון אירו, בקיץ 2027 ובקיץ 2028, לפי Sport Bild."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Tom Zimmerschied",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lukas Petkov",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2027-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Raif Adam",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Hamburger SV",
+     "holder_id": "hamburg",
+     "fee": {
+      "v": 2,
+      "kind": "press",
+      "date": "2026",
+      "src": [
+       "c-ba-goal-adam"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "A little over €2m, by Bild.",
+      "he": "קצת יותר מ-2 מיליון אירו, לפי Bild."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Luca Schnellbacher",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "David Mokwa",
+   "club": "elversberg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-elversberg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Hoffenheim",
+     "holder_id": "hoffenheim",
+     "fee": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2025-12-30",
+      "src": [
+       "c-ba-li-mokwa"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "Reported by Sky just before the move, without a price.",
+      "he": "דווח ב-Sky רגע לפני המעבר, בלי סכום."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jordy Makengo",
+   "club": "freiburg",
+   "contract_until": {
+    "v": "2028-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Niklas Beste",
+   "club": "freiburg",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Igor Matanovic",
+   "club": "freiburg",
+   "contract_until": {
+    "v": "2029-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Eintracht Frankfurt",
+     "holder_id": "frankfurt",
+     "pct": {
+      "v": 15,
+      "kind": "press",
+      "date": "2025-07-10",
+      "src": [
+       "c-ba-li-matan"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Up to 15%, by Bild. Frankfurt can also match an offer from another club. The source does not say if it is a share of the fee or of the profit.",
+      "he": "עד 15%, לפי Bild. לפרנקפורט יש גם זכות להשוות הצעה של מועדון אחר. המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Yuito Suzuki",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2025-05",
+    "src": [
+     "c-ba-scf-suzuki"
+    ],
+    "note": {
+     "en": "The club said the contract details stay undisclosed.",
+     "he": "המועדון הודיע שפרטי החוזה לא יפורסמו."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Derry Scherhant",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Maximilian Eggestein",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-09-10",
+    "src": [
+     "c-ba-scf-eggestein"
+    ],
+    "note": {
+     "en": "Extended in autumn 2026. The club did not publish the length.",
+     "he": "החוזה הוארך בסתיו 2026. המועדון לא פרסם את אורכו."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Vincenzo Grifo",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Yannik Engelhardt",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Matthias Ginter",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-10",
+    "src": [
+     "c-ba-bl-ginter"
+    ],
+    "note": {
+     "en": "Extended in autumn 2026. The club did not publish the length.",
+     "he": "החוזה הוארך בסתיו 2026. המועדון לא פרסם את אורכו."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Lukas Kubler",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-10-17",
+    "src": [
+     "c-ba-gf-kubler"
+    ],
+    "note": {
+     "en": "Extended in autumn 2026. The club did not publish the length.",
+     "he": "החוזה הוארך בסתיו 2026. המועדון לא פרסם את אורכו."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Philipp Treu",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Philipp Lienhart",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Mio Backhaus",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Werder Bremen",
+     "holder_id": "bremen",
+     "pct": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-05-27",
+      "src": [
+       "c-ba-90-back"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported by Bild without a percentage.",
+      "he": "דווח ב-Bild בלי אחוז."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Lucas Holer",
+   "club": "freiburg",
+   "contract_until": {
+    "v": null,
+    "status": "undisclosed",
+    "kind": null,
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-freiburg"
+    ],
+    "note": {
+     "en": "No end date found in a source we may use. Freiburg usually does not publish the length.",
+     "he": "לא נמצא תאריך סיום במקור שמותר לנו להשתמש בו. פרייבורג בדרך כלל לא מפרסמת את אורך החוזה."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Paul Wanner",
+   "club": "PSV Eindhoven",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Bayern Munich",
+     "holder_id": "bayern",
+     "fee": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2025-08-22",
+      "src": [
+       "c-ba-goal-wanner"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "Confirmed by Bayern sporting director Max Eberl, without a price.",
+      "he": "אושר על ידי המנהל הספורטיבי של באיירן, מקס אברל, בלי סכום."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Jonah Kusi-Asare",
+   "club": "Fulham",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [
+    {
+     "holder": "Bayern Munich",
+     "holder_id": "bayern",
+     "fee": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026",
+      "src": [
+       "c-ba-bu-kusi"
+      ]
+     },
+     "from": null,
+     "until": null,
+     "note": {
+      "en": "Reported by Bild just before the move, without a price.",
+      "he": "דווח ב-Bild רגע לפני המעבר, בלי סכום."
+     }
+    }
+   ],
+   "sellon": []
+  },
+  {
+   "pid": null,
+   "player": "Eliesse Ben Seghir",
+   "club": "leverkusen",
+   "contract_until": {
+    "v": "2030-06-30",
+    "kind": "press",
+    "date": "2026-12-23",
+    "src": [
+     "c-ba-li-leverkusen"
+    ],
+    "note": {
+     "en": "The page gives only the year; 30 June is the usual end of a season.",
+     "he": "בדף מופיעה רק השנה; 30 ביוני הוא סוף העונה המקובל."
+    }
+   },
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Monaco",
+     "holder_id": null,
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2025-08-28",
+      "src": [
+       "c-ba-li-segh"
+      ],
+      "lo": 10,
+      "hi": 15
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "10 to 15%, by kicker; we show the lower figure. The source does not say if it is a share of the fee or of the profit.",
+      "he": "בין 10 ל-15 אחוז, לפי kicker; מוצג המספר הנמוך. המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Piero Hincapié",
+   "club": "Arsenal",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Bayer Leverkusen",
+     "holder_id": "leverkusen",
+     "pct": {
+      "v": 10,
+      "kind": "press",
+      "date": "2026",
+      "src": [
+       "c-ba-tf-hinc"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported by Fabrizio Romano, read in a collection of reports. The source does not say if it is a share of the fee or of the profit.",
+      "he": "דיווח של פבריציו רומאנו, נקרא באתר שמרכז דיווחים. המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Karim Adeyemi",
+   "club": "Barcelona",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Borussia Dortmund",
+     "holder_id": "dortmund",
+     "pct": {
+      "v": 35,
+      "kind": "press",
+      "date": "2026-07-12",
+      "src": [
+       "c-ba-li-adey"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "The source does not say if it is a share of the fee or of the profit.",
+      "he": "המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Youssoufa Moukoko",
+   "club": "FC Copenhagen",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Borussia Dortmund",
+     "holder_id": "dortmund",
+     "pct": {
+      "v": 12,
+      "kind": "press",
+      "date": "2025-07-02",
+      "src": [
+       "c-ba-90-mouk"
+      ]
+     },
+     "basis": "fee",
+     "note": {
+      "en": "About 12% of a future fee, by Sport Bild.",
+      "he": "כ-12% מסכום מכירה עתידי, לפי Sport Bild."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Hugo Larsson",
+   "club": "Fulham",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Eintracht Frankfurt",
+     "holder_id": "frankfurt",
+     "pct": {
+      "v": 15,
+      "kind": "press",
+      "date": "2026-09-26",
+      "src": [
+       "c-ba-90-sge"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported by Bild. The source does not say if it is a share of the fee or of the profit.",
+      "he": "דווח ב-Bild. המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Jean-Mattéo Bahoya",
+   "club": "Leeds United",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Eintracht Frankfurt",
+     "holder_id": "frankfurt",
+     "pct": {
+      "v": 15,
+      "kind": "press",
+      "date": "2026-09-26",
+      "src": [
+       "c-ba-90-sge"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported by Bild. On loan with an obligation to buy after ten matches. The source does not say if it is a share of the fee or of the profit.",
+      "he": "דווח ב-Bild. מושאל עם חובת רכישה אחרי עשרה משחקים. המקור לא אומר אם זה חלק מהסכום או מהרווח."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Ricardo Pepi",
+   "club": "PSV Eindhoven",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Augsburg",
+     "holder_id": "augsburg",
+     "pct": {
+      "v": 20,
+      "kind": "press",
+      "date": "2026-03-24",
+      "src": [
+       "c-ba-lt-pepi"
+      ]
+     },
+     "basis": "profit",
+     "note": {
+      "en": "A share of the amount above the 2023 fee.",
+      "he": "חלק מהסכום שמעל מחיר המכירה ב-2023."
+     }
+    }
+   ]
+  },
+  {
+   "pid": null,
+   "player": "Giovanni Reyna",
+   "club": "Strasbourg",
+   "contract_until": null,
+   "release": null,
+   "release_notes": null,
+   "buyback": [],
+   "sellon": [
+    {
+     "holder": "Borussia Mönchengladbach",
+     "holder_id": "gladbach",
+     "pct": {
+      "v": null,
+      "status": "undisclosed",
+      "kind": null,
+      "date": "2026-08-04",
+      "src": [
+       "c-ba-to-reyna"
+      ]
+     },
+     "basis": "unknown",
+     "note": {
+      "en": "Reported without a percentage.",
+      "he": "דווח בלי אחוז."
+     }
+    }
+   ]
+  }
+ ]
+}

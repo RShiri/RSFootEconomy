@@ -1,0 +1,2314 @@
+{
+ "sources": {
+  "f-ata-cf25": {
+   "title": "L'Atalanta chiude il bilancio 2025 in positivo",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/11/20/atalanta-bilancio-2025-ricavi-costi-utile/",
+   "date": "2025-11-20",
+   "kind": "press"
+  },
+  "f-ata-sole26": {
+   "title": "Atalanta's business model continues to generate a profit",
+   "publisher": "Il Sole 24 Ore",
+   "url": "https://en.ilsole24ore.com/art/atalantas-business-model-continues-to-generate-a-profit-of-265-million-in-the-202526-season-and-record-revenue-of-325-million-AJ6yYoFC",
+   "date": "2026-11-13",
+   "kind": "press"
+  },
+  "f-sa-cf-debt": {
+   "title": "Viaggio nei bilanci della Serie A 24/25",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/02/07/analisi-bilanci-serie-a-2024-2025-fatturato-debiti-costi-football-affairs/",
+   "date": "2026-02-07",
+   "kind": "press"
+  },
+  "f-bol-cf25": {
+   "title": "Bologna, la Champions spinge i conti: bilancio 2025 in utile",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/10/28/bilancio-bologna-2025-utile-ricavi-costi/",
+   "date": "2025-10-28",
+   "kind": "press"
+  },
+  "f-bol-tmw25": {
+   "title": "Bologna, approvato il bilancio: utile da 14 milioni",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/bologna-approvato-il-bilancio-utile-da-14-milioni-grazie-alla-champions-league-2162066",
+   "date": "2025-10-28",
+   "kind": "press"
+  },
+  "f-bol-tmw26": {
+   "title": "Bologna, approvato il bilancio al 30 giugno 2026 (club statement)",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/bologna-approvato-bilancio-30-giugno-2026-utile-17-2-euro-2286111",
+   "date": "2026-10-22",
+   "kind": "press"
+  },
+  "f-cag-cf25": {
+   "title": "Il Cagliari chiude il bilancio 2025 in perdita per 7 milioni",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti/",
+   "date": "2026-01-16",
+   "kind": "press"
+  },
+  "f-com-cf25": {
+   "title": "Como, bilancio in rosso per 105 milioni",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/12/10/como-bilancio-2025-ricavi-costi-perdite/",
+   "date": "2025-12-10",
+   "kind": "press"
+  },
+  "f-com-qf26": {
+   "title": "Como, bilancio in rosso di 174 milioni",
+   "publisher": "QuiFinanza",
+   "url": "https://quifinanza.it/sport-economy/como-bilancio-2026-spese/1027211/",
+   "date": "2026-12-08",
+   "kind": "press"
+  },
+  "f-com-tmw26": {
+   "title": "Como, sprofondo rosso: 174 milioni",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/como-sprofondo-rosso-174-bilancio-pagato-2301724",
+   "date": "2026-12-09",
+   "kind": "press"
+  },
+  "f-fio-cf25": {
+   "title": "Fiorentina, le plusvalenze non bastano: bilancio 2025 in rosso di 23 milioni",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/11/03/fiorentina-bilancio-2025-fatturato-perdita-debiti/",
+   "date": "2025-11-03",
+   "kind": "press"
+  },
+  "f-fio-tmw26a": {
+   "title": "Fiorentina, stipendi a 131 milioni",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://tuttomercatoweb.com/serie-a/fiorentina-stipendi-131-milioni-crescita-36-prima-95-fatturato-2304323",
+   "date": "2026-12-16",
+   "kind": "press"
+  },
+  "f-fio-tmw26b": {
+   "title": "Fiorentina, 17 milioni incassati e girati ai Della Valle",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-17-incassati-girati-valle-prevede-accordo-commisso-2294226",
+   "date": "2026-11-15",
+   "kind": "press"
+  },
+  "f-gen-cf25": {
+   "title": "Genoa, ricavi a 120 milioni e rosso di 33,5 milioni nel bilancio 2025",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/12/11/genoa-bilancio-2025-ricavi-costi-perdite/",
+   "date": "2025-12-11",
+   "kind": "press"
+  },
+  "f-gen-cf25b": {
+   "title": "Genoa, cala il rosso a bilancio: -33 milioni al 30 giugno 2025",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/10/28/bilancio-genoa-2025-perdita/",
+   "date": "2025-10-28",
+   "kind": "press"
+  },
+  "f-int-acc25": {
+   "title": "Consolidated accounts of FC Internazionale Milano, 30 June 2025",
+   "publisher": "Inter",
+   "url": "https://www.inter.it/media/downloads/2026/2026_04_13_10_54_53CONSOLIDATO%20INTER%20FASCICOLO%20COMPLETO%2030.06.2025.pdf",
+   "date": "2025-06-30",
+   "kind": "official"
+  },
+  "f-int-cf25": {
+   "title": "Inter, i conti del bilancio 2025",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/10/15/inter-bilancio-2025-conti-fatturato-costi-debiti-patrimonio-netto/",
+   "date": "2025-10-15",
+   "kind": "press"
+  },
+  "f-int-club26": {
+   "title": "L'Assemblea dei Soci approva i risultati finanziari 2025/26",
+   "publisher": "Inter",
+   "url": "https://www.inter.it/it/notizie/comunicato-assemblea-soci-inter-12-ottobre-2026",
+   "date": "2026-10-12",
+   "kind": "official"
+  },
+  "f-int-cf26": {
+   "title": "I conti del bilancio 2026 dell'Inter",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/10/12/inter-bilancio-2026-ricavi-costi-risultato-netto/",
+   "date": "2026-10-12",
+   "kind": "press"
+  },
+  "f-int-tmw26a": {
+   "title": "Inter, i numeri del bilancio 2026",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/inter-numeri-bilancio-fatturato-picchiata-50-milioni-utile-2282577",
+   "date": "2026-10-12",
+   "kind": "press"
+  },
+  "f-int-tmw26b": {
+   "title": "Inter, costi di produzione e stipendi",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/inter-costi-produzione-stipendi-giu-14-milioni-spese-mercato-2282585",
+   "date": "2026-10-12",
+   "kind": "press"
+  },
+  "f-juv-club25": {
+   "title": "Approval of the consolidated financial statements as at 30 June 2025",
+   "publisher": "Juventus",
+   "url": "https://www.juventus.com/images/image/private/fl_attachment/dev/kqa9o6wnrkfguvdlmma3.pdf",
+   "date": "2025-09-26",
+   "kind": "official"
+  },
+  "f-juv-cf25": {
+   "title": "Juventus, i conti del bilancio 2025",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/10/16/juventus-bilancio-2025-fatturato-perdita-debiti/",
+   "date": "2025-10-16",
+   "kind": "press"
+  },
+  "f-juv-cf26": {
+   "title": "La Juventus chiude il bilancio 2026 con ricavi a 474 milioni e rosso di 66 milioni",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
+   "date": "2026-09-29",
+   "kind": "press"
+  },
+  "f-juv-money26": {
+   "title": "Bilancio Juventus 2026",
+   "publisher": "Money.it",
+   "url": "https://www.money.it/bilancio-juventus-2026-fatturato-e-patrimonio",
+   "date": "2026-09-30",
+   "kind": "press"
+  },
+  "f-juv-tmw26r": {
+   "title": "Juventus, i ricavi del bilancio",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/juventus-ricavi-bilancio-prime-tv-sponsorizzazioni-allianz-66-7-2290358",
+   "date": "2026-11-03",
+   "kind": "press"
+  },
+  "f-juv-tmw26c": {
+   "title": "Juventus, i costi del bilancio: stipendi a 209,8 milioni",
+   "publisher": "TuttoMercatoWeb",
+   "url": "https://www.tuttomercatoweb.com/serie-a/juventus-costi-bilancio-stipendi-209-8-milioni-150-5-2290361",
+   "date": "2026-11-03",
+   "kind": "press"
+  },
+  "f-laz-cf25": {
+   "title": "Lazio, bilancio 2025 in rosso di 17 milioni",
+   "publisher": "Calcio e Finanza",
+   "url": "https://www.calcioefinanza.it/2025/09/23/lazio-bilancio-2025-fatturato-rosso-lotito/",
+   "date": "2025-09-23",
+   "kind": "press"
+  },
+  "f-laz-soldi26": {
+   "title": "Conti Lazio, esercizio 2025/2026",
+   "publisher": "SoldiOnline",
+   "url": "https://www.soldionline.it/notizie/azioni-italia/conti-lazio-esercizio-2025-2026",
+   "date": "2026-09-22",
+   "kind": "press"
+  },
+  "f-laz-money26": {
+   "title": "Bilancio SS Lazio 2026",
+   "publisher": "Money.it",
+   "url": "https://www.money.it/bilancio-ss-lazio-2026-fatturato-e-patrimonio-della-squadra-di-lotito",
+   "date": "2026-10-02",
+   "kind": "press"
+  },
+  "f-laz-quartr26": {
+   "title": "S.S. Lazio H2 2026 earnings summary",
+   "publisher": "Quartr",
+   "url": "https://quartr.com/events/s-s-lazio-s-p-a-ssl-h2-2026_FkD4CLO3",
+   "date": "2026-09-21",
+   "kind": "press"
+  },
+  "f-laz-forbes26": {
+   "title": "Azioni Lazio a Piazza Affari",
+   "publisher": "Forbes Italia",
+   "url": "https://forbes.it/2026/12/14/azioni-lazio-piazza-affari-derby-roma-partita-lotito",
+   "date": "2026-12-14",
+   "kind": "press"
+  }
+ },
+ "clubs": {
+  "atalanta": {
+   "2024-25": {
+    "revenue": {
+     "v": 199.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 320.8m total less 121.6m of player-related income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 320.8 מיליון פחות 121.6 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "matchday": {
+     "v": 15.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 138.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 37.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 7.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Other income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות אחרות. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "transfer_income": {
+     "v": 100.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Loans and other player income (about 20.7m more) are not included. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "רווח חשבונאי ממכירת שחקנים. השאלות והכנסות אחרות משחקנים (עוד כ-20.7 מיליון) אינן כלולות. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "wages": {
+     "v": 127.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "amortisation": {
+     "v": 68.2,
+     "lo": 68.2,
+     "hi": 71.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25",
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. One table in the same article says 71.2m. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. טבלה אחת באותה כתבה מציגה 71.2 מיליון. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "costs": {
+     "v": 261.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_result": {
+     "v": 37.8,
+     "lo": 37.8,
+     "hi": 37.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25",
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Result after tax. Il Sole 24 Ore rounds to 37.9m. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "התוצאה אחרי מס. Il Sole 24 Ore מעגל ל-37.9 מיליון. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": -36.8,
+     "lo": -36.8,
+     "hi": 11.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-ata-cf25",
+      "f-sa-cf-debt"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Negative = more cash than debt. A later league-wide comparison by the same outlet shows a net debt of 11.1m, probably counted differently. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "חוב פיננסי בניכוי מזומן. שלילי = יותר מזומן מחוב. השוואה מאוחרת של כל הליגה באותו אתר מציגה חוב נטו של 11.1 מיליון, כנראה בשיטת חישוב אחרת. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 208.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Income without player sales. The full total of 325.4m also includes 117m of player-related income. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "הכנסות ללא מכירות שחקנים. הסך המלא, 325.4 מיליון, כולל גם 117 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "matchday": {
+     "v": 16.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "broadcast": {
+     "v": 138.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Our sum: Serie A 62.8m and Champions League 75.9m. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. סכום שלנו: הסרייה א' 62.8 מיליון וליגת האלופות 75.9 מיליון. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "commercial": {
+     "v": 40.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Our sum: sponsorship 35.9m and merchandising over 4.5m. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "הכנסות מחסויות ומסחר. סכום שלנו: חסויות 35.9 מיליון ומוצרים יותר מ-4.5 מיליון. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "transfer_income": {
+     "v": 90.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. The article says \"almost 90m\"; the exact figure was not given. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "רווח חשבונאי ממכירת שחקנים. בכתבה נכתב \"כמעט 90 מיליון\"; הסכום המדויק לא פורסם. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "wages": {
+     "v": 134.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "amortisation": {
+     "v": 80.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "net_result": {
+     "v": 26.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    },
+    "net_debt": {
+     "v": -31.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-ata-sole26"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Negative = more cash than debt. Accounts to 30 June 2026, read through Il Sole 24 Ore.",
+      "he": "חוב פיננסי בניכוי מזומן. שלילי = יותר מזומן מחוב. דוחות עד 30 ביוני 2026, נקראו דרך Il Sole 24 Ore."
+     }
+    }
+   }
+  },
+  "bologna": {
+   "2024-25": {
+    "revenue": {
+     "v": 130.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Income without player sales. The club gave this figure a year later, as the comparison for 2025-26. The full total was over 224m, with player sales. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "הכנסות ללא מכירות שחקנים. המועדון מסר את הנתון שנה לאחר מכן, כהשוואה לעונת 2025-26. הסך המלא היה יותר מ-224 מיליון, כולל מכירות שחקנים. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "matchday": {
+     "v": 16.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Ticket income only. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. הכנסות מכרטיסים בלבד. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "commercial": {
+     "v": 27.0,
+     "lo": 27.0,
+     "hi": 28.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25",
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. The club said \"over 27m\"; the next year's comparison points to 28m. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "הכנסות מחסויות ומסחר. המועדון אמר \"יותר מ-27 מיליון\"; ההשוואה בשנה שאחריה מצביעה על 28 מיליון. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 94.0,
+     "lo": 93.0,
+     "hi": 95.0,
+     "kind": "estimate",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Our calculation: total income of over 224m less 130m of income without player sales. It may include other player income. The club also spoke of 42m of net gains and other income, which appears to be after deductions. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "רווח חשבונאי ממכירת שחקנים. חישוב שלנו: סך הכנסות של יותר מ-224 מיליון פחות 130 מיליון הכנסות ללא מכירות שחקנים. ייתכן שכלולות גם הכנסות אחרות משחקנים. המועדון דיבר גם על 42 מיליון רווחים נטו והכנסות אחרות, כנראה אחרי ניכויים. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "wages": {
+     "v": 84.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "כל עלויות כוח האדם. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "amortisation": {
+     "v": 40.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "costs": {
+     "v": 201.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "net_result": {
+     "v": 14.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "התוצאה אחרי מס. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    },
+    "net_debt": {
+     "v": 18.8,
+     "lo": 10.8,
+     "hi": 18.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-bol-tmw25",
+      "f-bol-cf25",
+      "f-sa-cf-debt"
+     ],
+     "note": {
+      "en": "Financial debt less cash. A later comparison by Calcio e Finanza says 10.8m. Club statement on the accounts to 30 June 2025, read in the press.",
+      "he": "חוב פיננסי בניכוי מזומן. השוואה מאוחרת של Calcio e Finanza מציגה 10.8 מיליון. הודעת המועדון על הדוחות עד 30 ביוני 2025, נקראה בעיתונות."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 127.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Income without player sales. The full total was over 210m, with player sales. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "הכנסות ללא מכירות שחקנים. הסך המלא היה יותר מ-210 מיליון, כולל מכירות שחקנים. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "commercial": {
+     "v": 28.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "הכנסות מחסויות ומסחר. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 82.1,
+     "lo": 81.0,
+     "hi": 84.0,
+     "kind": "estimate",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Our calculation: total income of over 210m less 127.9m of income without player sales. It may include other player income. The club gave no figure, only that gains fell by about 11m. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "רווח חשבונאי ממכירת שחקנים. חישוב שלנו: סך הכנסות של יותר מ-210 מיליון פחות 127.9 מיליון הכנסות ללא מכירות שחקנים. ייתכן שכלולות גם הכנסות אחרות משחקנים. המועדון לא מסר סכום, רק שהרווחים ירדו בכ-11 מיליון. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "wages": {
+     "v": 92.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "All staff costs. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "כל עלויות כוח האדם. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "amortisation": {
+     "v": 45.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs of players. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך של שחקנים. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "costs": {
+     "v": 186.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "net_result": {
+     "v": 17.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Result after tax. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "התוצאה אחרי מס. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    },
+    "net_debt": {
+     "v": 26.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-bol-tmw26"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Club statement on the accounts to 30 June 2026, read in the press.",
+      "he": "חוב פיננסי בניכוי מזומן. הודעת המועדון על הדוחות עד 30 ביוני 2026, נקראה בעיתונות."
+     }
+    }
+   }
+  },
+  "cagliari": {
+   "2024-25": {
+    "revenue": {
+     "v": 60.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 70.8m total less 10.6m of player-related income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 70.8 מיליון פחות 10.6 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "matchday": {
+     "v": 6.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 32.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 17.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 4.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Other income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות אחרות. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "transfer_income": {
+     "v": 6.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "רווח חשבונאי ממכירת שחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "wages": {
+     "v": 39.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "amortisation": {
+     "v": 18.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs and other amortisation: the players' part alone was not given. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך והפחתות אחרות: החלק של השחקנים לבדו לא פורסם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "costs": {
+     "v": 77.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_result": {
+     "v": -7.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 39.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-cag-cf25"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "חוב פיננסי בניכוי מזומן. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "como": {
+   "2024-25": {
+    "revenue": {
+     "v": 48.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 55.4m total less 6.9m of player-related income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 55.4 מיליון פחות 6.9 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "matchday": {
+     "v": 5.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 31.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 5.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 5.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Other income. Our sum: grants 4.7m and other income 0.4m, before rounding. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות אחרות. סכום שלנו: מענקים 4.7 מיליון והכנסות אחרות 0.4 מיליון, לפני עיגול. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "transfer_income": {
+     "v": 5.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "רווח חשבונאי ממכירת שחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "wages": {
+     "v": 85.6,
+     "lo": 83.9,
+     "hi": 85.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25",
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "All staff costs. The text of the same article says 83.9m; QuiFinanza says 85.7m. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "כל עלויות כוח האדם. בגוף אותה כתבה נכתב 83.9 מיליון; ב-QuiFinanza נכתב 85.7 מיליון. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "amortisation": {
+     "v": 31.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs and other amortisation: the players' part alone was not given. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך והפחתות אחרות: החלק של השחקנים לבדו לא פורסם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "costs": {
+     "v": 158.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_result": {
+     "v": -105.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-qf26",
+      "f-com-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": -7.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-com-cf25",
+      "f-sa-cf-debt"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Negative = more cash than debt. The club had no bank debt; money owed to other clubs is not counted. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "חוב פיננסי בניכוי מזומן. שלילי = יותר מזומן מחוב. למועדון לא היה חוב לבנקים; חובות למועדונים אחרים אינם נספרים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 82.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 86.3m total less 4.3m of gains on player sales. Loan income may still be inside. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 86.3 מיליון פחות 4.3 מיליון רווחים ממכירת שחקנים. ייתכן שהכנסות מהשאלות עדיין כלולות. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "matchday": {
+     "v": 10.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "broadcast": {
+     "v": 41.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "commercial": {
+     "v": 11.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "transfer_income": {
+     "v": 4.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "רווח חשבונאי ממכירת שחקנים. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "wages": {
+     "v": 130.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26",
+      "f-com-tmw26"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "amortisation": {
+     "v": 68.5,
+     "lo": 60.0,
+     "hi": 68.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26",
+      "f-com-tmw26"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs and other amortisation: the players' part alone was not given. TuttoMercatoWeb gives 60m of amortisation. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך והפחתות אחרות: החלק של השחקנים לבדו לא פורסם. ב-TuttoMercatoWeb נכתב 60 מיליון הפחתות. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "costs": {
+     "v": 256.2,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-qf26",
+      "f-com-tmw26"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    },
+    "net_result": {
+     "v": -174.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-com-tmw26",
+      "f-com-qf26"
+     ],
+     "note": {
+      "en": "Result after tax. Covered by the owner's payments. Accounts to 30 June 2026, read through QuiFinanza.",
+      "he": "התוצאה אחרי מס. כוסה בתשלומי הבעלים. דוחות עד 30 ביוני 2026, נקראו דרך QuiFinanza."
+     }
+    }
+   }
+  },
+  "fiorentina": {
+   "2024-25": {
+    "revenue": {
+     "v": 134.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 198.6m total less 63.9m of player-related income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 198.6 מיליון פחות 63.9 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "matchday": {
+     "v": 11.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 69.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 45.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 8.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Other income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות אחרות. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "transfer_income": {
+     "v": 56.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "רווח חשבונאי ממכירת שחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "wages": {
+     "v": 94.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "amortisation": {
+     "v": 39.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Players, with write-downs. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. שחקנים, כולל ירידות ערך. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "costs": {
+     "v": 216.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_result": {
+     "v": -23.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": -7.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-fio-cf25"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Negative = more cash than debt. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "חוב פיננסי בניכוי מזומן. שלילי = יותר מזומן מחוב. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 138.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26a",
+      "f-fio-tmw26b"
+     ],
+     "note": {
+      "en": "Income without player sales. The article does not say so, but its list of income has no player sales. It includes 17.1m from a settlement over old TV rights, passed on in full to the former owners. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "הכנסות ללא מכירות שחקנים. הכתבה לא אומרת זאת במפורש, אבל אין מכירות שחקנים ברשימת ההכנסות שלה. כלולים 17.1 מיליון מהסדר על זכויות שידור ישנות, שהועברו במלואם לבעלים הקודמים. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    },
+    "broadcast": {
+     "v": 57.0,
+     "lo": 46.0,
+     "hi": 57.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26a"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Our sum: TV rights 46m and Conference League 11m, listed separately. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. סכום שלנו: זכויות שידור 46 מיליון והקונפרנס ליג 11 מיליון, שמופיעים בנפרד. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    },
+    "commercial": {
+     "v": 41.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26a"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Our sum: sponsorship 30.8m and advertising 10.8m. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "הכנסות מחסויות ומסחר. סכום שלנו: חסויות 30.8 מיליון ופרסום 10.8 מיליון. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    },
+    "other": {
+     "v": 29.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26a",
+      "f-fio-tmw26b"
+     ],
+     "note": {
+      "en": "Other income. Includes 17.1m passed on to the former owners. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "הכנסות אחרות. כולל 17.1 מיליון שהועברו לבעלים הקודמים. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    },
+    "wages": {
+     "v": 131.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26a"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    },
+    "amortisation": {
+     "v": 86.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26a"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. The article calls it both amortisation and transfer spending; it probably includes write-downs. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. הכתבה מכנה זאת גם הפחתות וגם הוצאות העברות; כנראה כלולות ירידות ערך. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    },
+    "net_result": {
+     "v": -136.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-fio-tmw26b",
+      "f-fio-tmw26a"
+     ],
+     "note": {
+      "en": "Result after tax. The figure comes from Calcio e Finanza's reading of the accounts. Accounts to 30 June 2026, read through TuttoMercatoWeb.",
+      "he": "התוצאה אחרי מס. הנתון מבוסס על קריאת הדוחות של Calcio e Finanza. דוחות עד 30 ביוני 2026, נקראו דרך TuttoMercatoWeb."
+     }
+    }
+   }
+  },
+  "frosinone": {
+   "2024-25": {
+    "revenue": {
+     "v": null,
+     "kind": null,
+     "date": "2025-06-30",
+     "src": [],
+     "status": "unknown",
+     "note": {
+      "en": "Serie B season. No published figure was found.",
+      "he": "עונה בסרייה ב'. לא נמצא נתון שפורסם."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": null,
+     "kind": null,
+     "date": "2026-06-30",
+     "src": [],
+     "status": "unknown",
+     "note": {
+      "en": "Serie B season. No published figure was found.",
+      "he": "עונה בסרייה ב'. לא נמצא נתון שפורסם."
+     }
+    }
+   }
+  },
+  "genoa": {
+   "2024-25": {
+    "revenue": {
+     "v": 65.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 120.5m total less 55.4m of player-related income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 120.5 מיליון פחות 55.4 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "matchday": {
+     "v": 8.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "broadcast": {
+     "v": 44.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "commercial": {
+     "v": 6.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "other": {
+     "v": 6.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Other income. Our sum: grants 3.7m and other income 2.6m, before rounding. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הכנסות אחרות. סכום שלנו: מענקים 3.7 מיליון והכנסות אחרות 2.6 מיליון, לפני עיגול. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "transfer_income": {
+     "v": 20.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Loans and other player income (about 34.7m more) are not included. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "רווח חשבונאי ממכירת שחקנים. השאלות והכנסות אחרות משחקנים (עוד כ-34.7 מיליון) אינן כלולות. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "wages": {
+     "v": 62.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "amortisation": {
+     "v": 53.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs and other amortisation: the players' part alone was not given. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך והפחתות אחרות: החלק של השחקנים לבדו לא פורסם. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "costs": {
+     "v": 147.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_result": {
+     "v": -33.3,
+     "lo": -33.3,
+     "hi": -32.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-gen-cf25",
+      "f-gen-cf25b"
+     ],
+     "note": {
+      "en": "Result after tax. The report on the shareholders' meeting said 32.5m. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "התוצאה אחרי מס. בדיווח על אסיפת בעלי המניות נכתב 32.5 מיליון. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    },
+    "net_debt": {
+     "v": 140.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-sa-cf-debt"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Accounts to 30 June 2025, read through Calcio e Finanza.",
+      "he": "חוב פיננסי בניכוי מזומן. דוחות עד 30 ביוני 2025, נקראו דרך Calcio e Finanza."
+     }
+    }
+   }
+  },
+  "inter": {
+   "2024-25": {
+    "revenue": {
+     "v": 545.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 567.0m total less 21.5m of player-related income. From the club's consolidated accounts to 30 June 2025.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 567.0 מיליון פחות 21.5 מיליון הכנסות הקשורות לשחקנים. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "matchday": {
+     "v": 98.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Tickets 67.3m and season tickets 31.5m. From the club's consolidated accounts to 30 June 2025.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. כרטיסים 67.3 מיליון ומינויים 31.5 מיליון. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "broadcast": {
+     "v": 264.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Includes 31.4m from the Club World Cup. From the club's consolidated accounts to 30 June 2025.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. כולל 31.4 מיליון מגביע העולם למועדונים. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "commercial": {
+     "v": 142.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. From the club's consolidated accounts to 30 June 2025.",
+      "he": "הכנסות מחסויות ומסחר. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "other": {
+     "v": 39.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Other income. From the club's consolidated accounts to 30 June 2025.",
+      "he": "הכנסות אחרות. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "transfer_income": {
+     "v": 14.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. From the club's consolidated accounts to 30 June 2025.",
+      "he": "רווח חשבונאי ממכירת שחקנים. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "wages": {
+     "v": 253.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. From the club's consolidated accounts to 30 June 2025.",
+      "he": "כל עלויות כוח האדם. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "amortisation": {
+     "v": 60.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. From the club's consolidated accounts to 30 June 2025.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 482.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. From the club's consolidated accounts to 30 June 2025.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": 35.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-acc25",
+      "f-int-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. From the club's consolidated accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 248.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-int-cf25",
+      "f-sa-cf-debt"
+     ],
+     "note": {
+      "en": "Financial debt less cash. As calculated by Calcio e Finanza. From the club's consolidated accounts to 30 June 2025.",
+      "he": "חוב פיננסי בניכוי מזומן. לפי חישוב של Calcio e Finanza. מהדוחות המאוחדים של המועדון עד 30 ביוני 2025."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 484.6,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-tmw26a",
+      "f-int-club26",
+      "f-int-cf26"
+     ],
+     "note": {
+      "en": "Income without player sales. Our subtraction: 517.7m total less 33.1m of player-related income. The 33.1m was read in a search extract. Accounts to 30 June 2026.",
+      "he": "הכנסות ללא מכירות שחקנים. חיסור שלנו: סך 517.7 מיליון פחות 33.1 מיליון הכנסות הקשורות לשחקנים. ה-33.1 מיליון נקראו בתקציר חיפוש. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "matchday": {
+     "v": 92.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-cf26"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Read in a search extract of Calcio e Finanza's article; the full article is for registered readers. Accounts to 30 June 2026.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. נקרא בתקציר חיפוש של כתבת Calcio e Finanza; הכתבה המלאה פתוחה לרשומים בלבד. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "broadcast": {
+     "v": 168.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-cf26"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Read in a search extract of Calcio e Finanza's article; the full article is for registered readers. Accounts to 30 June 2026.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. נקרא בתקציר חיפוש של כתבת Calcio e Finanza; הכתבה המלאה פתוחה לרשומים בלבד. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "commercial": {
+     "v": 150.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-cf26"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Read in a search extract of Calcio e Finanza's article; the full article is for registered readers. Accounts to 30 June 2026.",
+      "he": "הכנסות מחסויות ומסחר. נקרא בתקציר חיפוש של כתבת Calcio e Finanza; הכתבה המלאה פתוחה לרשומים בלבד. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "transfer_income": {
+     "v": 19.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-cf26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Read in a search extract of Calcio e Finanza's article; the full article is for registered readers. Accounts to 30 June 2026.",
+      "he": "רווח חשבונאי ממכירת שחקנים. נקרא בתקציר חיפוש של כתבת Calcio e Finanza; הכתבה המלאה פתוחה לרשומים בלבד. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "wages": {
+     "v": 239.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-tmw26b",
+      "f-int-cf26"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2026.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "costs": {
+     "v": 462.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-tmw26b"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2026.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2026."
+     }
+    },
+    "net_result": {
+     "v": 22.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-int-club26"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2026.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2026."
+     }
+    }
+   }
+  },
+  "juventus": {
+   "2024-25": {
+    "revenue": {
+     "v": 419.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Income without player sales. The full total of 529.6m also includes 109.7m of player-related income. From the club's statement on the accounts to 30 June 2025.",
+      "he": "הכנסות ללא מכירות שחקנים. הסך המלא, 529.6 מיליון, כולל גם 109.7 מיליון הכנסות הקשורות לשחקנים. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "matchday": {
+     "v": 65.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. From the club's statement on the accounts to 30 June 2025.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "broadcast": {
+     "v": 177.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Includes 27m from the Club World Cup. From the club's statement on the accounts to 30 June 2025.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. כולל 27 מיליון מגביע העולם למועדונים. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "commercial": {
+     "v": 115.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Sponsorship 105.6m and products and licences 10.3m. From the club's statement on the accounts to 30 June 2025.",
+      "he": "הכנסות מחסויות ומסחר. חסויות 105.6 מיליון ומוצרים ורישיונות 10.3 מיליון. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "other": {
+     "v": 61.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Other income. From the club's statement on the accounts to 30 June 2025.",
+      "he": "הכנסות אחרות. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "transfer_income": {
+     "v": 89.7,
+     "lo": 89.7,
+     "hi": 89.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. The club's cash flow table shows gains of 89.9m before small losses. From the club's statement on the accounts to 30 June 2025.",
+      "he": "רווח חשבונאי ממכירת שחקנים. טבלת תזרים המזומנים של המועדון מציגה רווחים של 89.9 מיליון לפני הפסדים קטנים. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "wages": {
+     "v": 244.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Players and coaches 220.3m, other staff 24.4m. From the club's statement on the accounts to 30 June 2025.",
+      "he": "כל עלויות כוח האדם. שחקנים וצוות מקצועי 220.3 מיליון, עובדים אחרים 24.4 מיליון. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "amortisation": {
+     "v": 124.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs of players. From the club's statement on the accounts to 30 June 2025.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך של שחקנים. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "costs": {
+     "v": 559.6,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Our sum: operating costs 405.7m and amortisation and provisions 153.9m. From the club's statement on the accounts to 30 June 2025.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. סכום שלנו: עלויות תפעול 405.7 מיליון והפחתות והפרשות 153.9 מיליון. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "net_result": {
+     "v": -58.1,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. From the club's statement on the accounts to 30 June 2025.",
+      "he": "התוצאה אחרי מס. מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    },
+    "net_debt": {
+     "v": 280.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-juv-club25",
+      "f-juv-cf25"
+     ],
+     "note": {
+      "en": "Financial debt less cash. With leases (IFRS 16). From the club's statement on the accounts to 30 June 2025.",
+      "he": "חוב פיננסי בניכוי מזומן. כולל חכירות (IFRS 16). מהודעת המועדון על הדוחות עד 30 ביוני 2025."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 416.9,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-cf26",
+      "f-juv-money26"
+     ],
+     "note": {
+      "en": "Income without player sales. The full total of 474.7m also includes 57.8m of player-related income. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות ללא מכירות שחקנים. הסך המלא, 474.7 מיליון, כולל גם 57.8 מיליון הכנסות הקשורות לשחקנים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "matchday": {
+     "v": 66.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-tmw26r"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "broadcast": {
+     "v": 145.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-tmw26r"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "commercial": {
+     "v": 126.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-tmw26r"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Sponsorship and advertising only; product sales are under other income, unlike 2024-25. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות מחסויות ומסחר. חסויות ופרסום בלבד; מכירת מוצרים נמצאת בהכנסות אחרות, בשונה מ-2024-25. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "other": {
+     "v": 78.7,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-cf26",
+      "f-juv-tmw26r"
+     ],
+     "note": {
+      "en": "Other income. Our subtraction: what is left of the 416.9m. It includes product sales and a settlement over old TV rights. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות אחרות. חיסור שלנו: מה שנשאר מתוך 416.9 מיליון. כולל מכירת מוצרים והסדר על זכויות שידור ישנות. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 57.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-tmw26r",
+      "f-juv-money26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. All player-related income, with loans; the gains alone were not found, so the true figure is lower. Accounts to 30 June 2026, read through the press.",
+      "he": "רווח חשבונאי ממכירת שחקנים. כל ההכנסות הקשורות לשחקנים, כולל השאלות; הרווחים לבדם לא נמצאו, ולכן הסכום האמיתי נמוך יותר. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "wages": {
+     "v": 209.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-tmw26c"
+     ],
+     "note": {
+      "en": "All staff costs. Players and coaches only; other staff (24.4m the year before) are not included. Accounts to 30 June 2026, read through the press.",
+      "he": "כל עלויות כוח האדם. שחקנים וצוות מקצועי בלבד; עובדים אחרים (24.4 מיליון בשנה הקודמת) אינם כלולים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "amortisation": {
+     "v": 126.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-tmw26c"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. The article says \"over 126m\". Accounts to 30 June 2026, read through the press.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. בכתבה נכתב \"יותר מ-126 מיליון\". דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "costs": {
+     "v": 514.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-cf26",
+      "f-juv-money26"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Our sum: operating costs 363.6m and amortisation and provisions 150.5m. Accounts to 30 June 2026, read through the press.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. סכום שלנו: עלויות תפעול 363.6 מיליון והפחתות והפרשות 150.5 מיליון. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "net_result": {
+     "v": -66.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-cf26",
+      "f-juv-money26"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2026, read through the press.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "net_debt": {
+     "v": 331.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-juv-cf26",
+      "f-juv-money26"
+     ],
+     "note": {
+      "en": "Financial debt less cash. With leases (IFRS 16). Accounts to 30 June 2026, read through the press.",
+      "he": "חוב פיננסי בניכוי מזומן. כולל חכירות (IFRS 16). דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    }
+   }
+  },
+  "lazio": {
+   "2024-25": {
+    "revenue": {
+     "v": 143.5,
+     "lo": 143.5,
+     "hi": 146.0,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-soldi26",
+      "f-laz-quartr26"
+     ],
+     "note": {
+      "en": "Income without player sales. Another summary, which seems to count loan income, says 146.0m. With player sales: 157.5m. Accounts to 30 June 2025, read through the press.",
+      "he": "הכנסות ללא מכירות שחקנים. סיכום אחר, שכנראה סופר גם הכנסות מהשאלות, מציג 146.0 מיליון. עם מכירות שחקנים: 157.5 מיליון. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "matchday": {
+     "v": 22.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2025, read through the press.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "broadcast": {
+     "v": 94.4,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2025, read through the press.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "commercial": {
+     "v": 20.8,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2025, read through the press.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "other": {
+     "v": 4.9,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Other income. Accounts to 30 June 2025, read through the press.",
+      "he": "הכנסות אחרות. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 11.5,
+     "lo": 11.1,
+     "hi": 11.5,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25",
+      "f-laz-money26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Net of losses on sales: 11.1m. Accounts to 30 June 2025, read through the press.",
+      "he": "רווח חשבונאי ממכירת שחקנים. בניכוי הפסדים ממכירות: 11.1 מיליון. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "wages": {
+     "v": 98.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2025, read through the press.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "amortisation": {
+     "v": 38.7,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs and provisions: the players' part alone was not given. Accounts to 30 June 2025, read through the press.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך והפרשות: החלק של השחקנים לבדו לא פורסם. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "costs": {
+     "v": 174.0,
+     "lo": 174.0,
+     "hi": 174.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-money26",
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2025, read through the press.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "net_result": {
+     "v": -17.2,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-soldi26",
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2025, read through the press.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    },
+    "net_debt": {
+     "v": 66.3,
+     "kind": "official",
+     "date": "2025-06-30",
+     "src": [
+      "f-laz-soldi26",
+      "f-laz-cf25"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Accounts to 30 June 2025, read through the press.",
+      "he": "חוב פיננסי בניכוי מזומן. דוחות עד 30 ביוני 2025, נקראו דרך העיתונות."
+     }
+    }
+   },
+   "2025-26": {
+    "revenue": {
+     "v": 131.8,
+     "lo": 131.8,
+     "hi": 134.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-soldi26",
+      "f-laz-quartr26"
+     ],
+     "note": {
+      "en": "Income without player sales. Another summary, which seems to count loan income, says 134.5m. No European football that season. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות ללא מכירות שחקנים. סיכום אחר, שכנראה סופר גם הכנסות מהשאלות, מציג 134.5 מיליון. באותה עונה לא היה כדורגל אירופי. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "matchday": {
+     "v": 18.1,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26"
+     ],
+     "note": {
+      "en": "Stadium income: tickets and season tickets. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות מהאצטדיון: כרטיסים ומינויים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "broadcast": {
+     "v": 88.5,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26"
+     ],
+     "note": {
+      "en": "Television income, with European competitions. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות משידורים, כולל המפעלים האירופיים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "commercial": {
+     "v": 17.8,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26"
+     ],
+     "note": {
+      "en": "Sponsorship and commercial income. Accounts to 30 June 2026, read through the press.",
+      "he": "הכנסות מחסויות ומסחר. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "transfer_income": {
+     "v": 39.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26",
+      "f-laz-quartr26"
+     ],
+     "note": {
+      "en": "Accounting profit on player sales. Accounts to 30 June 2026, read through the press.",
+      "he": "רווח חשבונאי ממכירת שחקנים. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "wages": {
+     "v": 104.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26",
+      "f-laz-forbes26"
+     ],
+     "note": {
+      "en": "All staff costs. Accounts to 30 June 2026, read through the press.",
+      "he": "כל עלויות כוח האדם. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "amortisation": {
+     "v": 46.3,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26"
+     ],
+     "note": {
+      "en": "Yearly write-off of players' transfer fees. Includes write-downs and provisions: the players' part alone was not given. Accounts to 30 June 2026, read through the press.",
+      "he": "הפחתה שנתית של עלות רכישת השחקנים. כולל ירידות ערך והפרשות: החלק של השחקנים לבדו לא פורסם. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "costs": {
+     "v": 187.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-money26",
+      "f-laz-quartr26"
+     ],
+     "note": {
+      "en": "Operating costs with amortisation, before interest and tax. Accounts to 30 June 2026, read through the press.",
+      "he": "עלויות תפעול כולל הפחתות, לפני ריבית ומס. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "net_result": {
+     "v": -10.0,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-soldi26"
+     ],
+     "note": {
+      "en": "Result after tax. Accounts to 30 June 2026, read through the press.",
+      "he": "התוצאה אחרי מס. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    },
+    "net_debt": {
+     "v": 126.4,
+     "kind": "official",
+     "date": "2026-06-30",
+     "src": [
+      "f-laz-soldi26",
+      "f-laz-money26"
+     ],
+     "note": {
+      "en": "Financial debt less cash. Accounts to 30 June 2026, read through the press.",
+      "he": "חוב פיננסי בניכוי מזומן. דוחות עד 30 ביוני 2026, נקראו דרך העיתונות."
+     }
+    }
+   }
+  }
+ },
+ "league": {}
+}

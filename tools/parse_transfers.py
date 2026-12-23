@@ -207,7 +207,7 @@ def season(y, name):
             if a in ("summer", "winter"): part = a; continue
             if re.match(r"spending|income|total", a) or len(set(map(plain, r[:3]))) == 1: continue
             player = plain(r[pi]) or next((t for _, t in links(r[pi])), "")
-            if not player or di is None: continue
+            if not player or di is None or ci is None: continue
             d = day(r[di]) or day(plain(r[di])); m = int(d[5:7]) if d else None
             half = part or ("summer" if m is None or 4 <= m <= 10 else "winter")
             w = f"{y[:4]}-summer" if half == "summer" else f"{int(y[:4]) + 1}-winter"
@@ -264,7 +264,7 @@ def settle(t, manual):
         if manual.get("type"): t["type"] = manual["type"]
         if manual.get("deal_date"): t["date"] = manual["deal_date"]
         f = {"v": manual.get("v"), "lo": manual.get("lo"), "hi": manual.get("hi"), "kind": manual.get("kind", "press") if manual.get("v") is not None else None,
-             "date": manual.get("date") or dt, "src": src}
+             "date": manual.get("date") or dt or (w[:4] + ("-09-01" if "summer" in w else "-02-02")), "src": src}
         if f["v"] is None: f["status"] = manual.get("status", "undisclosed")
         if manual.get("orig"): f["orig"] = manual["orig"]
         if manual.get("note"): f["note"] = manual["note"]
@@ -353,6 +353,22 @@ def tidy():
             if find("2025-summer", t["player"], t["from"], t["to"], True): DEALS.remove(t)
             else: t["type"] = "loan-end"
 
+def made_permanent(man):
+    """a loan bought at its end is often in no list of its own: added when a page read by hand gives the price and we have the loan (this file, or the season before in history.json)"""
+    f = SRC / "history.json"; H = json.loads(f.read_text(encoding="utf-8"))["clubs"] if f.exists() else {}; EN2 = {c["id"]: c["rs"] for c in LG["clubs"]}
+    for m in man:
+        a, b = m.get("from"), m.get("to")
+        if m.get("v") is None or not (a or b) or any(t["window"] == m["window"] and t["type"] != "loan-end" and same_player(t["player"], m["player"]) and (not a or t["from"]["id"] == a) and (not b or t["to"]["id"] == b) for t in DEALS): continue
+        q = [] if m.get("loan") else [(t["from"], t["to"], t["pos"]) for t in DEALS if t["type"] == "loan" and t["window"] < m["window"] and same_player(t["player"], m["player"]) and (t["to"]["id"] == b if b else t["from"]["id"] == a)]
+        for c, inn in ((b, True), (a, False)):
+            if not q and c and not m.get("loan"): q = [((club(d["o"]), club(EN2[c])) if inn else (club(EN2[c]), club(d["o"]))) + (None,) for d in H.get(c, {}).get("2024-25", {}).get("deals", []) if d["ty"] == "loan" and d["in"] == inn and d["o"] and same_player(d["p"], m["player"])]
+        if m.get("other") and q and ckey((q[-1][0] if b else q[-1][1])["name"] or "") != ckey(club(m["other"])["name"]) and not set(fold(m["other"]).split()) & set(fold((q[-1][0] if b else q[-1][1])["name"] or "").split()): q = []      # the loan was at a third club
+        if not q and (a and b or m.get("other")):                               # in none of the lists: both clubs are named on the page itself
+            fr, to = club(EN2[a]) if a else club(m["other"]), club(EN2[b]) if b else club(m["other"])
+            add(m["window"], m["player"], None, fr, to, m.get("type") or ("loan" if m.get("loan") else "transfer"), m.get("date"), []); print("added:", m["window"], m["player"], fr["name"], ">", to["name"]); continue
+        if q: add(m["window"], m["player"], q[-1][2], dict(q[-1][0]), dict(q[-1][1]), "option", m.get("date"), []); print("bought after a loan:", m["window"], m["player"], q[-1][0]["name"], ">", q[-1][1]["name"])
+
+from loan_check import fix as not_loan
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     own_list(f"List of {LG['nation']} football transfers summer 2026", "2026-summer")
@@ -375,10 +391,15 @@ def main():
     for g in sorted(HAND.glob("transfer_fees_*.json")):                      # later searches: only deals the first file does not have
         for m in json.loads(g.read_text(encoding="utf-8")):
             if not any(q["window"] == m["window"] and TK(q["player"]) == TK(m["player"]) for q in man): man.append(m)
+    made_permanent(man)
     for t in DEALS:
-        k = next((i for i, m in enumerate(man) if m["window"] == t["window"] and TK(m["player"]) == TK(t["player"]) and t["type"] != "loan-end" and not (m.get("not_loan") and t["type"] == "loan") and m.get("from", t["from"]["id"]) == t["from"]["id"] and m.get("to", t["to"]["id"]) == t["to"]["id"]), None)
+        k = next((i for i, m in enumerate(man) if m["window"] == t["window"] and (TK(m["player"]) == TK(t["player"]) or (m.get("from") or m.get("to")) and same_player(m["player"], t["player"])) and t["type"] != "loan-end" and not (m.get("not_loan") and t["type"] == "loan") and m.get("from", t["from"]["id"]) == t["from"]["id"] and m.get("to", t["to"]["id"]) == t["to"]["id"]), None)
         if k is not None: used.add(k)
         settle(t, man[k] if k is not None else None)
+        if k is None and t["type"] == "loan" and t["fee"]["v"]:                 # the sum in the table is the option's price, or the deal was a purchase after all
+            y = int(t["window"][:4]) - ("winter" in t["window"]); z = not_loan(f"{y}-{str(y + 1)[2:]}", t["player"])
+            if z == "bought": t["type"] = "option"
+            elif z: t["fee"] = {"v": None, "lo": None, "hi": None, "kind": None, "date": t["fee"]["date"], "src": [], "status": "undisclosed"}; t["fee_max"] = None
     for i, m in enumerate(man):
         if i not in used: print("!! hand-read fee with no deal:", m["window"], m["player"])
     miss = pids(); dis = [(t["window"], t["player"], t.pop("_dis")) for t in DEALS if "_dis" in t]
@@ -386,6 +407,7 @@ def main():
     ids = set(); nocountry = set()
     for t in DEALS:
         t["date"] = t["date"] or t.pop("_d", None); t.pop("_d", None)
+        if t["date"] and t["date"] < (t["window"][:4] + "-03" if "summer" in t["window"] else f"{int(t['window'][:4]) - 1}-10"): t["date"] = None      # the day of the loan, not of the purchase
         base = "-".join([t["window"], fold(t["player"]).replace(" ", "-"), t["to"]["id"] or ("out" if t["to"]["name"] else "none")]); k = base; n = 2
         while k in ids: k = f"{base}-{n}"; n += 1
         ids.add(k); t["id"] = k

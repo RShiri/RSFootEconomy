@@ -7957,6 +7957,74 @@
 "en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
 "he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
 }
+},
+"antony": {
+"v": 37.0,
+"lo": 25.0,
+"hi": 64.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"nuno tavares": {
+"v": 10.0,
+"lo": 5.1,
+"hi": 24.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"scott mctominay": {
+"v": 20.0,
+"lo": 9.3,
+"hi": 41.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"cesare casadei": {
+"v": 17.0,
+"lo": 5.9,
+"hi": 35.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
 }
 }
 }

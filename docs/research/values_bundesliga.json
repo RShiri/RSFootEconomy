@@ -1,0 +1,119 @@
+{
+ "sales": 10600,
+ "test": {
+  "big five leagues, value 1m+": {
+   "ours": {
+    "n": 576,
+    "median_error": 0.318,
+    "within_30": 0.481,
+    "bias": -0.013,
+    "rmse_log": 0.6
+   },
+   "raw valuation": {
+    "n": 576,
+    "median_error": 0.3,
+    "within_30": 0.498,
+    "bias": 0.0,
+    "rmse_log": 0.668
+   },
+   "range_holds": 0.832,
+   "range_width_times": 4.37
+  },
+  "Bundesliga sellers": {
+   "ours": {
+    "n": 113,
+    "median_error": 0.332,
+    "within_30": 0.478,
+    "bias": 0.05,
+    "rmse_log": 0.589
+   },
+   "raw valuation": {
+    "n": 113,
+    "median_error": 0.273,
+    "within_30": 0.54,
+    "bias": 0.2,
+    "rmse_log": 0.653
+   },
+   "range_holds": 0.867,
+   "range_width_times": 4.66
+  },
+  "value 40m+": {
+   "ours": {
+    "n": 36,
+    "median_error": 0.161,
+    "within_30": 0.75,
+    "bias": -0.023,
+    "rmse_log": 0.429
+   },
+   "raw valuation": {
+    "n": 36,
+    "median_error": 0.201,
+    "within_30": 0.75,
+    "bias": -0.102,
+    "rmse_log": 0.438
+   },
+   "range_holds": 0.917,
+   "range_width_times": 3.38
+  }
+ },
+ "sources": {
+  "reference": {
+   "n": 361,
+   "error_log": 0.45
+  },
+  "ci": {
+   "n": 9,
+   "median_gap": 0.413,
+   "error_log": 0.34
+  },
+  "fb": {
+   "n": 0,
+   "not_used": true
+  }
+ },
+ "players": {
+  "squad": 439,
+  "valued": 348,
+  "elsewhere": 13,
+  "two_or_more_sources": 7,
+  "namesakes_dropped": 0,
+  "no_value_500min": [
+   "Stefano Marino",
+   "Steffen Tigges",
+   "Bambase Conte",
+   "Felix Keidel",
+   "Kenan Karaman",
+   "Lee Jae-Sung",
+   "Adil Aouchiche",
+   "Hwang Hee-Chan",
+   "Lasse Gunther",
+   "David Mokwa",
+   "Laurin Curda",
+   "Santiago Castaneda",
+   "Calvin Brackelmann",
+   "Raphael Obermair",
+   "Jano ter Horst",
+   "Maximilian Rohr",
+   "Mertcan Ayhan",
+   "Moussa Sylla",
+   "Soufiane El-Faouzi",
+   "Tom Baack",
+   "Kim Min-Jae",
+   "Loris Karius",
+   "Tjark Scheller",
+   "Hasan Kurucay",
+   "Lukas Pinckert",
+   "Nahuel Noll",
+   "Mattes Hansen",
+   "Lukasz Poreba",
+   "Vitalie Becker",
+   "Luca Sirch",
+   "Nicolas Kristof",
+   "Jan Gyamerah",
+   "Dejan Ljubicic",
+   "Laurin Ulrich",
+   "Patson Daka",
+   "Jeong Woo-Yeong"
+  ]
+ }
+}
