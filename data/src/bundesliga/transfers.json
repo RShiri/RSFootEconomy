@@ -17172,8 +17172,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 12.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -17181,8 +17181,8 @@
      "w-a7a263d8"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives Option to buy for €12,500,000 (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €12,500,000."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -18938,8 +18938,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-30",
     "src": [
@@ -18947,8 +18947,8 @@
      "w-d17e11aa"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives Option to buy for €15,000,000 (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €15,000,000."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -24138,9 +24138,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.5,
-    "lo": 0,
-    "hi": 2.5,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-17",
     "src": [
@@ -24148,8 +24148,8 @@
      "w-51d16521"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Free (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,

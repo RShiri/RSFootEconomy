@@ -255,3 +255,17 @@ button.yr { cursor: pointer; } button.yr[aria-pressed="true"] { background: var(
 .dl li:has(> .ph) { grid-template-columns: 12px 32px minmax(0, 1fr) auto auto; }
 .dl .ph { width: 32px; height: 32px; font-size: 12px; }
 .pics { columns: 3 260px; column-gap: var(--s4); list-style: none; padding: 0; margin: var(--s3) 0; } .pics li { break-inside: avoid; margin: 0 0 6px; overflow-wrap: anywhere; }
+
+/* the opening page: all leagues */
+.nav[data-all] a { white-space: nowrap; }
+.lgname { display: inline-flex; align-items: center; gap: 10px; min-height: var(--tap); font: italic 800 28px/1.05 var(--display); text-transform: uppercase; color: var(--ink); text-decoration: none; } .lgname svg { width: 20px; height: 12px; flex: none; color: var(--deep); } [dir="rtl"] .lgname svg { transform: scaleX(-1); } .lgname:hover { text-decoration: underline; }
+.bars.lgs-b li:not(.hd) { padding: var(--s3) 0; } .lgs-b .bar, .lgs-b .bar i { height: 24px; } .lgs-b .bar b { font-size: var(--t-s); font-weight: 600; }
+.crests { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px; } .crests a { width: 52px; height: 48px; display: grid; place-items: center; position: relative; } .crests .crest { width: 34px; height: 34px; }
+@media (hover: hover) { .crests a:hover { background: var(--signal); } }
+h3.gap { margin-top: var(--s5); }
+.flowt { width: 100%; border-collapse: separate; border-spacing: 2px; min-width: 860px; } .flowt th { text-align: start; font-size: var(--t-s); font-weight: 600; padding: 8px; background: none; color: var(--ink); } .flowt thead th { vertical-align: bottom; } .flowt .corner { font-weight: 400; color: var(--ink-2); }
+.flowt td { height: 52px; padding: 6px 8px; background: color-mix(in srgb, var(--signal) var(--h, 0%), var(--plate)); } .flowt td.sum { background: none; border-top: 1px solid var(--line); } .flowt td.off, .flowt td:empty { background: none; }
+.flowt tbody th { position: sticky; inset-inline-start: 0; background: var(--bg); z-index: 1; }
+.lgl { list-style: none; padding: 0; margin: var(--s3) 0 0; display: flex; flex-wrap: wrap; gap: 0 var(--s4); } .lgl a { min-height: var(--tap); display: flex; align-items: center; font-weight: 600; }
+@media (max-width: 1000px) { .top .wrap:has([data-all]) { flex-wrap: wrap; gap: 0; } .top .wrap:has([data-all]) .lang { margin-inline-start: auto; } .nav[data-all] { order: 3; width: 100%; margin: 0 -8px; flex-wrap: wrap; justify-content: flex-start; padding-bottom: 6px; } }
+@media (max-width: 760px) { .nav[data-all] a { padding: 0 9px; } .lgname { font-size: 24px; } .lgs-b .end { max-width: 158px !important; } .crests a { width: 48px; } .flowt { min-width: 620px; } .flowt tbody th { min-width: 92px; padding: 6px; } .bars .end { max-width: 190px; } }

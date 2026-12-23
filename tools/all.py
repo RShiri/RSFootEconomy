@@ -14,5 +14,5 @@ def main():
     with ThreadPoolExecutor(5) as p:
         print(*p.map(lambda k: run(k, "parse_transfers", "history"), L), sep="\n"); print(run(L[0], "across", "tm_fill"))
         print(*p.map(lambda k: run(k, *(["add_sellon"] if (ROOT / f"sources/{k}/sellon_extra.json").exists() else []), "value_model"), L), sep="\n")
-        print(*p.map(lambda k: run(k, "future_sales", "photos --missing", "build"), L), sep="\n")
+        print(*p.map(lambda k: run(k, "future_sales", "photos --missing", "build"), L), sep="\n"); print(run(L[0], "build_home"))
 if __name__ == "__main__": main()

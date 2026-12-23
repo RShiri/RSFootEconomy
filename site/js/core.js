@@ -49,7 +49,7 @@ X.mark = function (k) { k = MK[k] ? k : "none"; return '<svg class="mk ' + k + '
 X.arrow = '<svg viewBox="0 0 20 12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M0 6h17M12 1l5 5-5 5"/></svg>';
 
 /* ---- figure ----
-   fig(f, {label, fmt: "m"|"date"|"pct"|"x", only: mark without the value, name: also write the kind, sub: html under it, empty: status key when f is null}) */
+   fig(f, {label, fmt: "m"|"date"|"pct"|"x", only: mark without the value, name: also write the kind, sub: html under it, empty: status key when f is null, num: the likely number alone, in a table that names the unit}) */
 var REG = X.REG = [];
 X.has = function (f) { return !!f && f.v != null; };
 function band(f, o) { return (f.kind === "estimate" || o.fmt === "x") && o.fmt !== "date" && f.lo != null && f.hi != null && money(f.lo, f.hi).indexOf("\u2013") > 0 && f.lo >= 0; } // likely value first, then low to high
@@ -69,7 +69,7 @@ X.plain = plain;
 X.fig = function (f, o) {
   o = o || {}; var i = REG.push({ f: f, o: o }) - 1, k = X.has(f) ? f.kind : null, kn = k ? t("k_" + k) : "";
   return '<button type="button" class="fig' + (o.only ? " only" : "") + '" data-f="' + i + '" aria-haspopup="dialog" aria-expanded="false" aria-label="' + esc((o.label ? o.label + ": " : "") + plain(f, o) + (kn ? ", " + kn : "") + ", " + t("show_source")) + '">' +
-    (o.only ? "" : '<span class="v">' + html(f, o) + "</span>") + (k ? X.mark(k) : "") + (o.name && kn ? '<span class="k-name">' + esc(kn) + "</span>" : "") + "</button>" + (o.sub ? '<span class="sub">' + o.sub + "</span>" : "");
+    (o.only ? "" : '<span class="v">' + (o.num && X.has(f) ? ltr(n1(f.v)) : html(f, o)) + "</span>") + (k ? X.mark(k) : "") + (o.name && kn ? '<span class="k-name">' + esc(kn) + "</span>" : "") + "</button>" + (o.sub ? '<span class="sub">' + o.sub + "</span>" : "");
 };
 
 /* ---- the source slip ---- */
@@ -93,7 +93,7 @@ function build(f, o) {
   var note = X.pick(f && f.note); if (note) row("note", bdi(note));
   return '<button type="button" class="x" data-close aria-label="' + esc(t("close")) + '"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path stroke="currentColor" stroke-width="2.500" d="M2 2l12 12M14 2L2 14"/></svg></button>' +
     '<h3 id="slip-t" tabindex="-1">' + bdi(o.label || t("sources")) + '</h3><div class="big">' + html(f, o) + '</div><div class="what">' + X.mark(k || "none") + "<div><b>" + esc(t(k ? "k_" + k : st)) + "</b><br>" + esc(t("kd_" + (k || st))) + "</div></div>" +
-    (rows.length ? "<dl>" + rows.join("") + "</dl>" : "<p></p>") + srcList(X.srcIds(f));
+    (rows.length ? "<dl>" + rows.join("") + "</dl>" : "<p></p>") + (f && f.go ? "<b>" + esc(t("sources")) + '</b><ul><li><a href="' + esc(f.go) + '">' + esc(t("aw_go", { l: f.goName })) + "</a></li></ul>" : srcList(X.srcIds(f)));
 }
 X.openSlip = function (btn) {
   var r = REG[+btn.dataset.f]; if (!r) return; if (opener === btn && !slip.hidden) return X.closeSlip(true); X.closeSlip(); opener = btn; btn.setAttribute("aria-expanded", "true");
@@ -115,10 +115,11 @@ X.cname = function (id, name) { return C[id] ? X.pick(C[id].name) : name || ""; 
 var ini = function (n) { var p = String(n || "").trim().split(/\s+/); return ((p[0] || "?")[0] + (p.length > 1 ? p[p.length - 1][0] : "")).toUpperCase(); };
 X.crestOf = function (u) { u = X.img(u); return u ? '<span class="crest"><img src="' + esc(u) + '" alt="" width="96" height="96" loading="lazy" decoding="async"></span>' : ""; };
 /* a club of another league on this site: its own page, in its own league */
-X.xhref = function (o) { return o && o.xid && (window.FM_LEAGUES || []).some(function (l) { return l.key === o.lg; }) ? (o.lg === "laliga" ? "./" : "?league=" + o.lg) + "#/club/" + o.xid : null; };
+X.xhref = function (o) { return o && o.xid && (window.FM_LEAGUES || []).some(function (l) { return l.key === o.lg; }) ? "?league=" + o.lg + "#/club/" + o.xid : null; };
+X.chref = function (id) { var c = C[id]; return (c && c.lg ? "?league=" + c.lg : "") + "#/club/" + encodeURIComponent(id); }; // the opening page has clubs of every league
 X.crest = function (id) { var c = C[id], u = c && X.img(c.crest); return u ? '<span class="crest"><img src="' + esc(u) + '" alt="" width="96" height="96" loading="lazy" decoding="async"></span>' : ""; };
 X.photo = function (p, name, id) { id = id || (p && p.ph); var w = /^c/.test(id) && D.pics[+id.slice(1)], u = X.img(p && p.photo) || (w ? X.img(w[0]) : X.fotmob && id && X.img("https://images.fotmob.com/image_resources/playerimages/" + id + ".png")); return '<span class="ph" aria-hidden="true">' + esc(ini(name || (p && p.name))) + (u ? '<img' + (w ? ' class="cm"' : "") + ' src="' + esc(u) + '" alt="" width="150" height="150" loading="lazy" decoding="async" referrerpolicy="no-referrer">' : "") + "</span>"; };
-X.clubLink = function (id, name) { return C[id] ? '<a class="who" href="#/club/' + esc(id) + '">' + X.crest(id) + "<span>" + bdi(X.cname(id)) + "</span></a>" : '<span class="who">' + (name ? bdi(name) : '<span class="none">' + esc(t("unknown_club")) + "</span>") + "</span>"; };
+X.clubLink = function (id, name, sub) { return C[id] ? '<a class="who" href="' + esc(X.chref(id)) + '">' + X.crest(id) + "<span>" + bdi(X.cname(id)) + (sub ? '<span class="sub">' + esc(sub) + "</span>" : "") + "</span></a>" : '<span class="who">' + (name ? bdi(name) : '<span class="none">' + esc(t("unknown_club")) + "</span>") + "</span>"; };
 /* one record per person, joined from squads, clauses and transfers */
 var P = X.P = Object.create(null);
 function person(pid, name) { var k = pid ? String(pid) : null; if (k && P[k]) return P[k]; var f = X.fold(name); if (!k) k = "x:" + f; /* tools/build.py already matched names within a club; the same name elsewhere may be someone else */ if (P[k]) return P[k]; return (P[k] = { key: k, name: name, rs: null, cl: null, tr: [] }); }
@@ -128,7 +129,7 @@ D.transfers.forEach(function (x) { var o = person(x.pid, x.player); o.tr.push(x)
 Object.keys(P).forEach(function (k) { var o = P[k]; if (o.rs && o.rs.left && o.cl && o.cl.club === o.rs.club) o.cl = null; }); // the old club's clause and contract ended with the sale
 X.people = Object.keys(P).map(function (k) { return P[k]; });
 X.club = function (o) { return o.rs ? (o.rs.left ? null : o.rs.club) : o.cl ? o.cl.club : null; };
-X.phref = function (k) { return "#/player/" + encodeURIComponent(k); };
+X.phref = function (k, lg) { return (lg ? "?league=" + lg : "") + "#/player/" + encodeURIComponent(k); };
 X.who = function (o, sub, name) { return '<a class="who" href="' + esc(X.phref(o.key)) + '">' + X.photo(o.rs, name || o.name, o.ph) + "<span>" + bdi(name || o.name) + (sub ? '<span class="sub">' + sub + "</span>" : "") + "</span></a>"; };
 X.pos = function (p) { if (!p) return ""; p = String(p); var g = p === "GK" ? "GK" : /^Sub$/i.test(p) ? "sub" : /^D(C|L|R|F|EF)?$/.test(p) ? "D" : /^(FW|ST|CF|LW|RW|SS|F)/.test(p) ? "F" : /^(M|DM|AM|CM|CDM|CAM)/.test(p) ? "M" : /B$|^DF/.test(p) ? "D" : null; return g ? t("p_" + g) : p; };
 
@@ -159,7 +160,7 @@ X.fee = function (x, o) { // fee cell of a transfer; every row can show its sour
   if (!(f.src || []).length) f = Object.assign({}, f, { src: x.src || [] });
   return X.fig(f, { label: l, name: o.name }) + (X.has(x.fee_max) ? '<span class="sub">' + esc(t("upto")) + " " + X.fig(x.fee_max, { label: l + ", " + t("upto") }) + "</span>" : "");
 };
-X.route = function (x) { var s = function (o) { o = o || {}; return o.id && C[o.id] ? '<a href="#/club/' + esc(o.id) + '">' + X.crest(o.id) + bdi(X.cname(o.id)) + "</a>" : X.xhref(o) ? '<a href="' + esc(X.xhref(o)) + '">' + X.crestOf("assets/crests/" + o.xid + ".png") + bdi(o.name) + "</a>" : "<span>" + (o.name ? bdi(o.name) : '<span class="none">' + esc(t("noclub")) + "</span>") + "</span>"; }; return '<span class="route">' + s(x.from) + "<span>" + X.arrow + "</span>" + s(x.to) + "</span>"; };
+X.route = function (x) { var s = function (o) { o = o || {}; return o.id && C[o.id] ? '<a href="' + esc(X.chref(o.id)) + '">' + X.crest(o.id) + bdi(X.cname(o.id)) + "</a>" : X.xhref(o) ? '<a href="' + esc(X.xhref(o)) + '">' + X.crestOf("assets/crests/" + o.xid + ".png") + bdi(o.name) + "</a>" : "<span>" + (o.name ? bdi(o.name) : '<span class="none">' + esc(t("noclub")) + "</span>") + "</span>"; }; return '<span class="route">' + s(x.from) + "<span>" + X.arrow + "</span>" + s(x.to) + "</span>"; };
 
 /* ---- finance ---- */
 /* figures on another basis than the rest (docs/research/finance.md); the mark is written next to the figure wherever it is shown */

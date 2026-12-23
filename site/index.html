@@ -24,7 +24,9 @@
 <div class="slip" id="slip" role="dialog" aria-labelledby="slip-t" hidden></div>
 <script src="data/leagues.js"></script>
 <script>
-(function () { var L = window.FM_LEAGUES || [], q = (/[?&]league=([a-z0-9]+)/.exec(location.search) || [])[1], k = L.some(function (x) { return x.key === q; }) ? q : "laliga"; window.FM_LEAGUE = k; document.write('<script src="data/' + k + '.js"><\/script>'); })();
+(function () { var L = window.FM_LEAGUES || [], q = (/[?&]league=([a-z0-9]+)/.exec(location.search) || [])[1], k = L.some(function (x) { return x.key === q; }) ? q : q || !/^#\/./.test(location.hash) ? "all" : "laliga"; /* no league named: the opening page; an old link such as #/club/girona was La Liga's */
+  if (!q && k === "laliga") try { history.replaceState(null, "", "?league=laliga" + location.hash); } catch (e) {}
+  window.FM_LEAGUE = k; document.write('<script src="data/' + k + '.js"><\/script>'); })();
 </script>
 <script src="js/config.js"></script>
 <script src="js/i18n.js"></script>
@@ -32,6 +34,7 @@
 <script src="js/charts.js"></script>
 <script src="js/club.js"></script>
 <script src="js/pages.js"></script>
+<script src="js/home.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -16416,6 +16416,20 @@
    "date": "2026-01-19",
    "kind": "press"
   },
+  "w-e9c44a66": {
+   "title": "Wikipedia: 2026–27 ACF Fiorentina season",
+   "publisher": "Wikipedia (CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392621755",
+   "date": "2026-12-21",
+   "kind": "press"
+  },
+  "w-f4d24f8d": {
+   "title": "Fiorentina sign Jimenez from Bournemouth",
+   "publisher": "ACF Fiorentina",
+   "url": "https://www.acffiorentina.com/en/news/la-fiorentina-acquista-jimenez-dal-bournemouth-160726",
+   "date": "2026-07-16",
+   "kind": "official"
+  },
   "w-177294b6": {
    "title": "Jimenez lascia il Milan e va al Bounemouth, è ufficiale: la formula e le cifre dell'operazione",
    "publisher": "Goal",
@@ -37196,13 +37210,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-e9c44a66",
+     "w-f4d24f8d"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [

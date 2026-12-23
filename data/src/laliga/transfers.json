@@ -18197,9 +18197,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.5,
-    "lo": 0,
-    "hi": 2.5,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-07",
     "src": [
@@ -18207,8 +18207,8 @@
      "w-c8a9a72b"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives Free (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -18794,9 +18794,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.0,
-    "lo": 0,
-    "hi": 2.0,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-05",
     "src": [
@@ -18804,8 +18804,8 @@
      "w-d713ff7a"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives Free (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -19097,9 +19097,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 1.0,
-    "lo": 0,
-    "hi": 1.0,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-04",
     "src": [
@@ -19107,8 +19107,8 @@
      "w-5edb8016"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives Free (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,

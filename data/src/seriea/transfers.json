@@ -12763,16 +12763,16 @@
    "type": "loan",
    "fee": {
     "v": 0.3,
-    "lo": 0.3,
-    "hi": 4.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-02-02",
     "src": [
      "w-9f40c5b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); it gives no reference. Another page gives Option to buy for €4,000,000 (2025–26 Cagliari Calcio season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Option to buy for €4,000,000."
+     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -13899,13 +13899,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-02-02",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-5b47e408"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -14555,16 +14560,16 @@
    "type": "transfer",
    "fee": {
     "v": 35.0,
-    "lo": 5.0,
-    "hi": 35.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-02-02",
     "src": [
      "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. Another page gives + €5,000,000 variables (2025–26 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן + €5,000,000 variables."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -15254,16 +15259,16 @@
    "type": "loan",
    "fee": {
     "v": 0.3,
-    "lo": 0.3,
-    "hi": 7.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-01-30",
     "src": [
      "w-9f40c5b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); it gives no reference. Another page gives Option to buy for €7,000,000 (2025–26 Cagliari Calcio season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Option to buy for €7,000,000."
+     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -15292,19 +15297,17 @@
    },
    "type": "loan",
    "fee": {
-    "v": 11.0,
+    "v": 1.5,
     "lo": null,
     "hi": null,
-    "kind": "press",
-    "date": "2026-01-30",
+    "kind": "tm",
+    "date": "2026-12-23",
     "src": [
-     "w-ca1249e5",
-     "w-6990f754",
-     "w-52bcd0e9"
+     "w-tm-seriea-2025"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Inter Milan season); the reference it gives is listed.",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
+     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
+     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
     }
    },
    "fee_max": null,
@@ -16723,17 +16726,16 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 14.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-01-27",
     "src": [
-     "w-17d792b9",
-     "w-07ae6407"
+     "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. Another page gives Option to buy for €14,000,000, obligation under certain conditions (2025–26 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Option to buy for €14,000,000, obligation under certain conditions."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -17911,13 +17913,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-01-22",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-5b47e408"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -18159,18 +18166,17 @@
    },
    "type": "loan",
    "fee": {
-    "v": 11.0,
-    "lo": 0,
-    "hi": 11.0,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-01-21",
     "src": [
-     "w-9f40c5b9",
      "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); it gives no reference. Another page gives Free (2025–26 Atalanta BC season); Free (2025–26 Cagliari Calcio season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Free; Free."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -18200,13 +18206,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-01-21",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-5b47e408"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -19647,16 +19658,16 @@
    "type": "transfer",
    "fee": {
     "v": 28.0,
-    "lo": 2.0,
-    "hi": 28.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-01-08",
     "src": [
      "w-07ae6407"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 SS Lazio season); it gives no reference. Another page gives + €2,000,000 add-ons (2025–26 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן + €2,000,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 SS Lazio season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -20592,13 +20603,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-09-14",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-219471bd",
+     "w-fd2f8895"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21279,8 +21296,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -21288,8 +21305,8 @@
      "w-690b068c"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Option to buy for €15,000,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €15,000,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -21544,8 +21561,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 12.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -21553,8 +21570,8 @@
      "w-a7a263d8"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives Option to buy for €12,500,000 (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €12,500,000."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -21782,8 +21799,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 30.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -21791,8 +21808,8 @@
      "w-e6c0500b"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives With option to buy for €30,000,000 (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן With option to buy for €30,000,000."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -21823,13 +21840,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-09-01",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-645240ac",
+     "w-760a4ddb"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -21979,8 +22002,8 @@
    "type": "loan",
    "fee": {
     "v": 2.5,
-    "lo": 2.5,
-    "hi": 22.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -21988,8 +22011,8 @@
      "w-6eb4dbac"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Option to buy for €22,500,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €22,500,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -22325,8 +22348,8 @@
    "type": "loan",
    "fee": {
     "v": 4.0,
-    "lo": 4.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -22334,8 +22357,8 @@
      "w-83a596aa"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives With option to buy for €25,000,000 (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן With option to buy for €25,000,000."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -22412,8 +22435,8 @@
    "type": "loan",
    "fee": {
     "v": 5.0,
-    "lo": 5.0,
-    "hi": 35.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -22421,8 +22444,8 @@
      "w-05cb90d9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Obligation to buy for €35,000,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Obligation to buy for €35,000,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -22841,18 +22864,17 @@
    "type": "loan",
    "fee": {
     "v": 5.0,
-    "lo": 5.0,
-    "hi": 35.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
      "w-86773b17",
-     "w-c363cb74",
-     "w-d9f54212"
+     "w-c363cb74"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. Another page gives Obligation to buy for €35,000,000 under certain conditions (2026–27 Atalanta BC season); Obligation to buy for €30,000,000 under conditions (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Obligation to buy for €35,000,000 under certain conditions; Obligation to buy for €30,000,000 under conditions."
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -23006,8 +23028,8 @@
    "type": "transfer",
    "fee": {
     "v": 6.0,
-    "lo": 0.5,
-    "hi": 6.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -23015,8 +23037,8 @@
      "w-c8a4f663"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives + €500,000 in add-ons (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €500,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -23162,9 +23184,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 0.65,
-    "lo": 0,
-    "hi": 0.65,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -23172,8 +23194,8 @@
      "w-fe4447e4"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. Another page gives Free (2026–27 AC Monza season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -23281,8 +23303,8 @@
    "type": "transfer",
    "fee": {
     "v": 4.5,
-    "lo": 1.0,
-    "hi": 4.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -23290,8 +23312,8 @@
      "w-950ebe4b"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. Another page gives + €1,000,000 in add-ons (2026–27 AC Monza season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -23663,8 +23685,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 9.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -23672,8 +23694,8 @@
      "w-808b2a09"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 SS Lazio season); the reference it gives is listed. Another page gives Option to buy for €9,000,000, becomes obligation to buy if certain conditions are met (2026–27 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €9,000,000, becomes obligation to buy if certain conditions are met."
+     "en": "Read in Wikipedia (2026–27 SS Lazio season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -24254,17 +24276,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": 0.5,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": "tm",
-    "date": "2026-12-23",
+    "kind": "press",
+    "date": "2026-08-31",
     "src": [
-     "w-tm-seriea-2026"
+     "w-e4c37bf0",
+     "w-50820e60"
     ],
     "note": {
-     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
-     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -24475,19 +24498,18 @@
    },
    "type": "free",
    "fee": {
-    "v": 0.65,
-    "lo": 0,
-    "hi": 0.65,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-30",
     "src": [
      "w-86773b17",
-     "w-53e48dc9",
-     "w-219471bd"
+     "w-53e48dc9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. Another page gives Free (2026–27 Atalanta BC season); Free (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free; Free."
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -24521,8 +24543,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-30",
     "src": [
@@ -24530,8 +24552,8 @@
      "w-a24ec704"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives With option to buy for €15,000,000 (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן With option to buy for €15,000,000."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -24671,8 +24693,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-30",
     "src": [
@@ -24680,8 +24702,8 @@
      "w-d17e11aa"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives Option to buy for €15,000,000 (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €15,000,000."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -24712,17 +24734,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": 4.0,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": "tm",
-    "date": "2026-12-23",
+    "kind": "press",
+    "date": "2026-08-30",
     "src": [
-     "w-tm-seriea-2026"
+     "w-e9c44a66",
+     "w-8d037807"
     ],
     "note": {
-     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
-     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -25031,8 +25054,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 5.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-29",
     "src": [
@@ -25041,8 +25064,8 @@
      "w-3bb79be9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Inter Milan season); the reference it gives is listed. Another page gives Loan with conditional obligation to buy for €5.0M (2026–27 Inter Milan season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Loan with conditional obligation to buy for €5.0M."
+     "en": "Read in Wikipedia (2026–27 Inter Milan season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -25532,8 +25555,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 14.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-28",
     "src": [
@@ -25541,8 +25564,8 @@
      "w-155866aa"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Option to buy for €14,000,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €14,000,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -26162,8 +26185,8 @@
    "type": "transfer",
    "fee": {
     "v": 5.0,
-    "lo": 1.0,
-    "hi": 5.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-26",
     "src": [
@@ -26171,8 +26194,8 @@
      "w-29c0740a"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives + €1,000,000 in add-ons (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -26628,8 +26651,8 @@
    "type": "transfer",
    "fee": {
     "v": 2.5,
-    "lo": 1.0,
-    "hi": 2.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-24",
     "src": [
@@ -26637,8 +26660,8 @@
      "w-fa8f254c"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives + €1,000,000 in add-ons (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -26744,8 +26767,8 @@
    "type": "loan",
    "fee": {
     "v": 3.0,
-    "lo": 3.0,
-    "hi": 7.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-22",
     "src": [
@@ -26753,8 +26776,8 @@
      "w-18f841f0"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 SS Lazio season); the reference it gives is listed. Another page gives Option to buy for €7,500,000 (2026–27 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €7,500,000."
+     "en": "Read in Wikipedia (2026–27 SS Lazio season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -26787,8 +26810,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-22",
     "src": [
@@ -26796,8 +26819,8 @@
      "w-c363cb74"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. Another page gives Option to buy for €15,000,000 (2026–27 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €15,000,000."
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -27426,8 +27449,8 @@
    "type": "transfer",
    "fee": {
     "v": 25.0,
-    "lo": 2.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-19",
     "src": [
@@ -27435,8 +27458,8 @@
      "w-5f1a4e03"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives + €2,000,000 add-ons (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 add-ons."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -28202,8 +28225,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 11.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-17",
     "src": [
@@ -28211,8 +28234,8 @@
      "w-2467f107"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives Option to buy for €11,000,000 (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €11,000,000."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -28244,18 +28267,17 @@
    "type": "transfer",
    "fee": {
     "v": 20.1,
-    "lo": 2.0,
-    "hi": 20.1,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-17",
     "src": [
      "w-4d6ef565",
-     "w-4dbed019",
-     "w-d9f54212"
+     "w-4dbed019"
     ],
     "note": {
-     "en": "Read in Wikipedia (List of Italian football transfers summer 2026); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons."
+     "en": "Read in Wikipedia (List of Italian football transfers summer 2026); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -28674,20 +28696,19 @@
    "type": "loan",
    "fee": {
     "v": 5.0,
-    "lo": 5.0,
-    "hi": 10.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-14",
     "src": [
      "w-777e4c43",
      "w-b0c1dd88",
      "w-64c7874a",
-     "w-3de17c2b",
-     "w-0e4c835e"
+     "w-3de17c2b"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Inter Milan season); the reference it gives is listed. Another page gives Loan with option to buy for €10.0M, 50% sell-on clause above €15.0M, plus €3M in additional bonuses (2026–27 Inter Milan season); Option to buy for €10,000,000 (2026–27 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Loan with option to buy for €10.0M, 50% sell-on clause above €15.0M, plus €3M in additional bonuses; Option to buy for €10,000,000."
+     "en": "Read in Wikipedia (2026–27 Inter Milan season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -28941,17 +28962,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": 1.5,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": "tm",
-    "date": "2026-12-23",
+    "kind": "press",
+    "date": "2026-08-13",
     "src": [
-     "w-tm-seriea-2026"
+     "w-d9f54212",
+     "w-6cdb3b5e"
     ],
     "note": {
-     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
-     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -29016,16 +29038,16 @@
    "type": "transfer",
    "fee": {
     "v": 25.0,
-    "lo": 5.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-13",
     "src": [
      "w-e9c44a66"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference. Another page gives + €5,000,000 in add-ons (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן + €5,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -29054,13 +29076,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-08-13",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-d9f54212",
+     "w-9a5bc9af"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29761,13 +29789,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-08-10",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-86773b17",
+     "w-883f5b7e"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -29953,8 +29987,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 8.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-09",
     "src": [
@@ -29962,8 +29996,8 @@
      "w-68f51492"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. Another page gives Option to buy for €8,000,000 (2026–27 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €8,000,000."
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -30071,9 +30105,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.5,
-    "lo": 0,
-    "hi": 2.5,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-07",
     "src": [
@@ -30081,8 +30115,8 @@
      "w-c8a9a72b"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives Free (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -30237,8 +30271,8 @@
    "type": "loan",
    "fee": {
     "v": 1.5,
-    "lo": 1.5,
-    "hi": 10.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-07",
     "src": [
@@ -30246,8 +30280,8 @@
      "w-43fa9d67"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. Another page gives Obligation to buy for €10,000,000 under certain conditions (2026–27 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Obligation to buy for €10,000,000 under certain conditions."
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -30638,9 +30672,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.0,
-    "lo": 0,
-    "hi": 2.0,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-05",
     "src": [
@@ -30648,8 +30682,8 @@
      "w-d713ff7a"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives Free (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -30681,9 +30715,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 1.0,
-    "lo": 0,
-    "hi": 1.0,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-04",
     "src": [
@@ -30691,8 +30725,8 @@
      "w-5edb8016"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives Free (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -30881,8 +30915,8 @@
    "type": "loan",
    "fee": {
     "v": 1.8,
-    "lo": 1.8,
-    "hi": 9.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-03",
     "src": [
@@ -30890,8 +30924,8 @@
      "w-5251866c"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Option to buy for €9,500,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €9,500,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -30996,17 +31030,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": 1.0,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": "tm",
-    "date": "2026-12-23",
+    "kind": "press",
+    "date": "2026-08-02",
     "src": [
-     "w-tm-seriea-2026"
+     "w-e9c44a66",
+     "w-10cf9bf0"
     ],
     "note": {
-     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
-     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -31231,8 +31266,8 @@
    "type": "transfer",
    "fee": {
     "v": 16.5,
-    "lo": 1.5,
-    "hi": 16.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-01",
     "src": [
@@ -31240,8 +31275,8 @@
      "w-f6ad7a16"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives + €1,500,000 add-ons (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,500,000 add-ons."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -31313,13 +31348,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-08-01",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-e4c37bf0",
+     "w-85f22ea3"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -31643,8 +31684,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 4.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-31",
     "src": [
@@ -31652,8 +31693,8 @@
      "w-bd1900a0"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives Option to buy for €4,500,000 (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €4,500,000."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -31757,8 +31798,8 @@
    "type": "transfer",
    "fee": {
     "v": 7.0,
-    "lo": 1.0,
-    "hi": 7.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-31",
     "src": [
@@ -31766,8 +31807,8 @@
      "w-a72268c0"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives + €1,000,000 in add-ons, buy-back option for an undisclosed fee (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,000,000 in add-ons, buy-back option for an undisclosed fee."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -31871,18 +31912,17 @@
    "type": "transfer",
    "fee": {
     "v": 35.0,
-    "lo": 2.0,
-    "hi": 35.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-30",
     "src": [
      "w-d9f54212",
-     "w-7e1b9856",
-     "w-219471bd"
+     "w-7e1b9856"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 Bologna FC 1909 season); + €2,000,000 add-ons (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons; + €2,000,000 add-ons."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -31947,18 +31987,17 @@
    "type": "loan",
    "fee": {
     "v": 0.5,
-    "lo": 0.5,
-    "hi": 5.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-30",
     "src": [
      "w-e9c44a66",
-     "w-dad614e5",
-     "w-97d1f189"
+     "w-dad614e5"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Obligation to buy for €5,500,000 under certain conditions (2026–27 ACF Fiorentina season); Obligation to buy for €5,500,000 under certain conditions (2026–27 Venezia FC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Obligation to buy for €5,500,000 under certain conditions; Obligation to buy for €5,500,000 under certain conditions."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -32218,16 +32257,16 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 19.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-29",
     "src": [
      "w-e9c44a66"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference. Another page gives Option to buy for €19,000,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Option to buy for €19,000,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -32257,8 +32296,8 @@
    "type": "transfer",
    "fee": {
     "v": 10.0,
-    "lo": 2.0,
-    "hi": 10.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-29",
     "src": [
@@ -32266,8 +32305,8 @@
      "w-e4294733"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -32673,8 +32712,8 @@
    "type": "transfer",
    "fee": {
     "v": 2.5,
-    "lo": 1.5,
-    "hi": 2.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-27",
     "src": [
@@ -32682,8 +32721,8 @@
      "w-164b8d13"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. Another page gives + €1,500,000 in add-ons (2026–27 AC Monza season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,500,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -32713,22 +32752,7 @@
    },
    "type": "loan",
    "fee": {
-    "v": 1.5,
-    "lo": 0,
-    "hi": 1.5,
-    "kind": "press",
-    "date": "2026-07-24",
-    "src": [
-     "w-e4c37bf0",
-     "w-c0884ac9"
-    ],
-    "note": {
-     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. Another page gives Free (2026–27 AC Monza season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
-    }
-   },
-   "fee_max": {
-    "v": 1.9,
+    "v": 0,
     "lo": null,
     "hi": null,
     "kind": "press",
@@ -32738,10 +32762,11 @@
      "w-c0884ac9"
     ],
     "note": {
-     "en": "With add-ons: Obligation to buy for €1,500,000 under certain conditions + €400,000 add-ons",
-     "he": "כולל בונוסים"
+     "en": "Read in Wikipedia (2026–27 AC Monza season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
+   "fee_max": null,
    "src": [
     "w-23b33769",
     "w-4d6ef565",
@@ -33580,8 +33605,8 @@
    "type": "option",
    "fee": {
     "v": 3.5,
-    "lo": 0.5,
-    "hi": 3.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-20",
     "src": [
@@ -33589,8 +33614,8 @@
      "w-71fc3a21"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed. Another page gives + €500,000 in add-ons (2026–27 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €500,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Bologna FC 1909 season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -33693,8 +33718,8 @@
    "type": "transfer",
    "fee": {
     "v": 26.0,
-    "lo": 4.0,
-    "hi": 26.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-19",
     "src": [
@@ -33702,8 +33727,8 @@
      "w-23832f6f"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives + €4,000,000 in add-ons (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €4,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -33735,13 +33760,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-07-19",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-e9c44a66",
+     "w-e432eeac"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -34150,9 +34181,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.5,
-    "lo": 0,
-    "hi": 2.5,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-17",
     "src": [
@@ -34160,8 +34191,8 @@
      "w-51d16521"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Free (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -34230,8 +34261,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 10.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-17",
     "src": [
@@ -34239,8 +34270,8 @@
      "w-88722467"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives Option to buy for €10,000,000 (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €10,000,000."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -34352,13 +34383,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-07-16",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-e9c44a66",
+     "w-f4d24f8d"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -34997,16 +35034,16 @@
    "type": "loan",
    "fee": {
     "v": 0.8,
-    "lo": 0.8,
-    "hi": 8.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-13",
     "src": [
      "w-e9c44a66"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference. Another page gives Option to buy for €8,000,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Option to buy for €8,000,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -35238,9 +35275,9 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.0,
-    "lo": 0,
-    "hi": 2.0,
+    "v": 0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-11",
     "src": [
@@ -35248,8 +35285,8 @@
      "w-098f1930"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed. Another page gives Free (2026–27 Venezia FC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
+     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -35356,8 +35393,8 @@
    "type": "transfer",
    "fee": {
     "v": 25.0,
-    "lo": 5.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-11",
     "src": [
@@ -35365,8 +35402,8 @@
      "w-484cf584"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives + €5,000,000 in add-ons (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €5,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -35810,8 +35847,8 @@
    "type": "transfer",
    "fee": {
     "v": 12.0,
-    "lo": 2.0,
-    "hi": 12.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-09",
     "src": [
@@ -35819,8 +35856,8 @@
      "w-079c3d45"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -35885,13 +35922,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-07-09",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-97d1f189",
+     "w-7dfac187"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -35962,8 +36005,8 @@
    "type": "transfer",
    "fee": {
     "v": 7.5,
-    "lo": 2.0,
-    "hi": 7.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-09",
     "src": [
@@ -35971,8 +36014,8 @@
      "w-748df508"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 Venezia FC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -36217,37 +36260,21 @@
    },
    "type": "loan",
    "fee": {
-    "v": 1.5,
-    "lo": 0,
-    "hi": 1.5,
-    "kind": "press",
-    "date": "2026-07-08",
-    "src": [
-     "w-e9c44a66",
-     "w-d3e74d64",
-     "w-e4c37bf0"
-    ],
-    "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives Free (2026–27 ACF Fiorentina season); Free (2026–27 AC Monza season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free; Free."
-    }
-   },
-   "fee_max": {
-    "v": 1.9,
+    "v": 0,
     "lo": null,
     "hi": null,
     "kind": "press",
     "date": "2026-07-08",
     "src": [
      "w-e9c44a66",
-     "w-d3e74d64",
-     "w-e4c37bf0"
+     "w-d3e74d64"
     ],
     "note": {
-     "en": "With add-ons: Obligation to buy for €1,500,000 under certain conditions + €400,000 add-ons",
-     "he": "כולל בונוסים"
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
+   "fee_max": null,
    "src": [
     "w-4ec514c8",
     "w-4d6ef565",
@@ -37056,16 +37083,16 @@
    "type": "loan",
    "fee": {
     "v": 0.5,
-    "lo": 0.5,
-    "hi": 6.7,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-02",
     "src": [
      "w-e9c44a66"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference. Another page gives Obligation to buy for €6,700,000 (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Obligation to buy for €6,700,000."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -37364,8 +37391,8 @@
    "type": "transfer",
    "fee": {
     "v": 15.0,
-    "lo": 2.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-01",
     "src": [
@@ -37374,8 +37401,8 @@
      "w-bfd8263d"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 ACF Fiorentina season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -38136,8 +38163,8 @@
    "type": "transfer",
    "fee": {
     "v": 16.4,
-    "lo": 2.0,
-    "hi": 16.4,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-01",
     "src": [
@@ -38145,8 +38172,8 @@
      "w-ba7ed3d2"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives + €2,000,000 in add-ons (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €2,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -38711,8 +38738,8 @@
    "type": "loan",
    "fee": {
     "v": 0.5,
-    "lo": 0.5,
-    "hi": 5.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-01",
     "src": [
@@ -38720,8 +38747,8 @@
      "w-ccea23a3"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives With obligation to buy for €5,000,000 (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן With obligation to buy for €5,000,000."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -39343,13 +39370,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-06-29",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-86773b17",
+     "w-13a72bc2"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 Atalanta BC season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -39379,8 +39412,8 @@
    "type": "transfer",
    "fee": {
     "v": 7.0,
-    "lo": 3.0,
-    "hi": 7.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-06-29",
     "src": [
@@ -39388,8 +39421,8 @@
      "w-ce408024"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed. Another page gives + €3,000,000 in add-ons (2026–27 Venezia FC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €3,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -39707,13 +39740,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2026-06-19",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-219471bd",
+     "w-8a90464a"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -40494,8 +40533,8 @@
    "type": "transfer",
    "fee": {
     "v": 20.53,
-    "lo": 6.0,
-    "hi": 20.53,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-06-01",
     "src": [
@@ -40503,8 +40542,8 @@
      "w-f8cb9da1"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed. Another page gives + €6,000,000 in add-ons (2026–27 Venezia FC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €6,000,000 in add-ons."
+     "en": "Read in Wikipedia (2026–27 Venezia FC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -40535,8 +40574,8 @@
    "type": "option",
    "fee": {
     "v": 8.0,
-    "lo": 1.0,
-    "hi": 8.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-06-01",
     "src": [
@@ -40544,8 +40583,8 @@
      "w-121086c8"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives + €1,000,000 add-ons, from loan to definitive purchase (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,000,000 add-ons, from loan to definitive purchase."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -41017,13 +41056,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2025-10-02",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-07ae6407"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2025–26 SS Lazio season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -41646,8 +41690,8 @@
    "type": "loan",
    "fee": {
     "v": 4.0,
-    "lo": 4.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-09-01",
     "src": [
@@ -41656,8 +41700,8 @@
      "w-fb794617"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); the reference it gives is listed. Another page gives Option to buy for €25,000,000 (2025–26 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €25,000,000."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -41951,16 +41995,16 @@
    "type": "loan",
    "fee": {
     "v": 0.5,
-    "lo": 0.5,
-    "hi": 5.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-09-01",
     "src": [
      "w-5b47e408"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference. Another page gives Obligation to buy for €5,500,000 under conditions (2025–26 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Obligation to buy for €5,500,000 under conditions."
+     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -42756,17 +42800,16 @@
    "type": "loan",
    "fee": {
     "v": 0.5,
-    "lo": 0.5,
-    "hi": 7.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-09-01",
     "src": [
-     "w-17d792b9",
-     "w-5b47e408"
+     "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. Another page gives Option to buy for €7,000,000 (2025–26 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Option to buy for €7,000,000."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -43451,8 +43494,8 @@
    "type": "loan",
    "fee": {
     "v": 2.5,
-    "lo": 2.5,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-09-01",
     "src": [
@@ -43461,8 +43504,8 @@
      "w-f3b573ec"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Inter Milan season); the reference it gives is listed. Another page gives Loan with option to buy for €15.0M (2025–26 Inter Milan season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Loan with option to buy for €15.0M."
+     "en": "Read in Wikipedia (2025–26 Inter Milan season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -45637,8 +45680,8 @@
    "type": "loan",
    "fee": {
     "v": 1.5,
-    "lo": 1.5,
-    "hi": 12.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-08-25",
     "src": [
@@ -45647,8 +45690,8 @@
      "w-822f03c5"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Inter Milan season); the reference it gives is listed. Another page gives Loan with option to buy for €12.0M and a 20% sell-on clause (2025–26 Inter Milan season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Loan with option to buy for €12.0M and a 20% sell-on clause."
+     "en": "Read in Wikipedia (2025–26 Inter Milan season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -46562,16 +46605,16 @@
    "type": "transfer",
    "fee": {
     "v": 25.0,
-    "lo": 5.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-08-20",
     "src": [
      "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. Another page gives + €5,000,000 add-ons (2025–26 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן + €5,000,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -47974,13 +48017,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2025-08-12",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-9f40c5b9",
+     "w-f0a0d6d5"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -49577,8 +49626,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 12.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-08-03",
     "src": [
@@ -49586,8 +49635,8 @@
      "w-4ef5cbfb"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed. Another page gives Option to buy for €12,000,000 (2025–26 Cagliari Calcio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €12,000,000."
+     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -49661,17 +49710,17 @@
    },
    "type": "loan",
    "fee": {
-    "v": 0.38,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": "tm",
-    "date": "2026-12-23",
+    "kind": "press",
+    "date": "2025-08-03",
     "src": [
-     "w-tm-seriea-2025"
+     "w-5b47e408"
     ],
     "note": {
-     "en": "Transfermarkt's figure, often its own estimate. We found no club statement or press report for it.",
-     "he": "הסכום של Transfermarkt, שהוא לא פעם הערכה שלו. לא מצאנו לו הודעת מועדון או דיווח בתקשורת."
+     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
     }
    },
    "fee_max": null,
@@ -50367,22 +50416,7 @@
    },
    "type": "loan",
    "fee": {
-    "v": 2.0,
-    "lo": 0,
-    "hi": 2.0,
-    "kind": "press",
-    "date": "2025-07-30",
-    "src": [
-     "w-9f40c5b9",
-     "w-7162f58d"
-    ],
-    "note": {
-     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed. Another page gives Free (2025–26 Cagliari Calcio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Free."
-    }
-   },
-   "fee_max": {
-    "v": 2.3,
+    "v": 0,
     "lo": null,
     "hi": null,
     "kind": "press",
@@ -50392,10 +50426,11 @@
      "w-7162f58d"
     ],
     "note": {
-     "en": "With add-ons: Option to buy for €2,000,000 + €300,000 bonus",
-     "he": "כולל בונוסים"
+     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
     }
    },
+   "fee_max": null,
    "src": [
     "w-7162f58d",
     "w-6c17acc4",
@@ -50864,8 +50899,8 @@
    "type": "transfer",
    "fee": {
     "v": 25.0,
-    "lo": 5.0,
-    "hi": 25.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-28",
     "src": [
@@ -50873,8 +50908,8 @@
      "w-03969452"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 AS Roma season); the reference it gives is listed. Another page gives + €5,000,000 add-ons (2025–26 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €5,000,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -51640,8 +51675,8 @@
    "type": "loan",
    "fee": {
     "v": 0.5,
-    "lo": 0.5,
-    "hi": 8.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-24",
     "src": [
@@ -51649,8 +51684,8 @@
      "w-669f8fb8"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed. Another page gives Option to buy for €8,000,000 (2025–26 Cagliari Calcio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €8,000,000."
+     "en": "Read in Wikipedia (2025–26 Cagliari Calcio season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -52397,16 +52432,16 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 7.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-22",
     "src": [
      "w-5b47e408"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference. Another page gives Obligation to buy for €7,000,000 under conditions (2025–26 Bologna FC 1909 season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן Obligation to buy for €7,000,000 under conditions."
+     "en": "Read in Wikipedia (2025–26 Bologna FC 1909 season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -52765,8 +52800,8 @@
    "type": "transfer",
    "fee": {
     "v": 23.5,
-    "lo": 1.5,
-    "hi": 23.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-20",
     "src": [
@@ -52774,8 +52809,8 @@
      "w-801c00f1"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 AS Roma season); the reference it gives is listed. Another page gives + €1,500,000 add-ons (2025–26 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,500,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -54149,13 +54184,18 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
+    "kind": "press",
     "date": "2025-07-14",
-    "src": [],
-    "status": "undisclosed"
+    "src": [
+     "w-07ae6407"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2025–26 SS Lazio season); it gives no reference. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ללא הפניה. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -56185,16 +56225,16 @@
    "type": "transfer",
    "fee": {
     "v": 17.0,
-    "lo": 6.0,
-    "hi": 17.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-04",
     "src": [
      "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. Another page gives + €6,000,000 add-ons (2025–26 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן + €6,000,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,
@@ -56493,18 +56533,17 @@
    "type": "transfer",
    "fee": {
     "v": 15.0,
-    "lo": 3.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-02",
     "src": [
      "w-e8bcfe35",
-     "w-f7231c48",
-     "w-07ae6407"
+     "w-f7231c48"
     ],
     "note": {
-     "en": "Read in Wikipedia (List of English football transfers summer 2025); the reference it gives is listed. Converted at the ECB rate of 2025-08-01 (€1 = £0.8665). Another page gives + €3,000,000 bonus (2025–26 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. הומר לפי השער היציג של הבנק המרכזי האירופי מ-2025-08-01. מקור אחר נותן + €3,000,000 bonus."
+     "en": "Read in Wikipedia (List of English football transfers summer 2025); the reference it gives is listed. Converted at the ECB rate of 2025-08-01 (€1 = £0.8665).",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. הומר לפי השער היציג של הבנק המרכזי האירופי מ-2025-08-01."
     },
     "orig": "£13m"
    },
@@ -56537,19 +56576,18 @@
    "type": "transfer",
    "fee": {
     "v": 20.8,
-    "lo": 4.0,
+    "lo": 17.0,
     "hi": 20.8,
     "kind": "press",
     "date": "2025-07-02",
     "src": [
      "w-e8bcfe35",
      "w-cd512410",
-     "w-17d792b9",
      "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (List of English football transfers summer 2025); the reference it gives is listed. Converted at the ECB rate of 2025-08-01 (€1 = £0.8665). Another page gives €17,000,000 (2025–26 Atalanta BC season); + €4,000,000 add-ons (2025–26 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. הומר לפי השער היציג של הבנק המרכזי האירופי מ-2025-08-01. מקור אחר נותן €17,000,000; + €4,000,000 add-ons."
+     "en": "Read in Wikipedia (List of English football transfers summer 2025); the reference it gives is listed. Converted at the ECB rate of 2025-08-01 (€1 = £0.8665). Another page gives €17,000,000 (2025–26 Atalanta BC season).",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. הומר לפי השער היציג של הבנק המרכזי האירופי מ-2025-08-01. מקור אחר נותן €17,000,000."
     },
     "orig": "£18m"
    },
@@ -57006,16 +57044,16 @@
    "type": "transfer",
    "fee": {
     "v": 17.0,
-    "lo": 3.0,
-    "hi": 17.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-01",
     "src": [
      "w-17d792b9"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference. Another page gives + €3,000,000 add-ons (2025–26 Atalanta BC season).",
-     "he": "נקרא בוויקיפדיה; ללא הפניה. מקור אחר נותן + €3,000,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 Atalanta BC season); it gives no reference.",
+     "he": "נקרא בוויקיפדיה; ללא הפניה."
     }
    },
    "fee_max": null,

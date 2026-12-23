@@ -185,7 +185,8 @@ def own_list(name, w):
 
 def fee_note(t, raw, typ, ref, W, where):
     """remember what one page says about the fee"""
-    p = plain(raw); low = p.lower(); m = money(raw)
+    p = plain(raw); low = p.lower(); m = money(raw); before = re.split(r"[€£$]|\d", low, maxsplit=1)[0]
+    if m and (before.strip().startswith("+") or (typ == "loan" and re.search(r"\b(option|obligation|clause)\b|to buy", before))): return   # the add-ons, or the price of a later purchase: not another figure for this fee
     if m: t["_f"].append({"v": m[0], "max": m[1], "cur": m[2], "orig": m[3], "ref": ref, "wiki": W, "where": where})
     elif re.search(r"free|end of contract|contract expir|contract terminat|mutual|released", low): t["_f"].append({"v": 0, "max": None, "cur": "€", "orig": p, "ref": ref, "wiki": W, "where": where})
 

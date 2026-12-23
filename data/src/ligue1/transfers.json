@@ -10326,6 +10326,13 @@
    "date": "2026-10-07",
    "kind": "press"
   },
+  "w-e9c44a66": {
+   "title": "Wikipedia: 2026–27 ACF Fiorentina season",
+   "publisher": "Wikipedia (CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1392621755",
+   "date": "2026-12-21",
+   "kind": "press"
+  },
   "w-645240ac": {
    "title": "Wikipedia: 2026–27 Genoa CFC season",
    "publisher": "Wikipedia (CC BY-SA 4.0)",
@@ -18182,8 +18189,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 9.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-09-01",
     "src": [
@@ -18191,8 +18198,8 @@
      "w-808b2a09"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 SS Lazio season); the reference it gives is listed. Another page gives Option to buy for €9,000,000, becomes obligation to buy if certain conditions are met (2026–27 SS Lazio season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €9,000,000, becomes obligation to buy if certain conditions are met."
+     "en": "Read in Wikipedia (2026–27 SS Lazio season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -18752,8 +18759,8 @@
    "type": "loan",
    "fee": {
     "v": 1.0,
-    "lo": 1.0,
-    "hi": 15.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-08-30",
     "src": [
@@ -18761,8 +18768,8 @@
      "w-a24ec704"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed. Another page gives With option to buy for €15,000,000 (2026–27 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן With option to buy for €15,000,000."
+     "en": "Read in Wikipedia (2026–27 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -25567,13 +25574,19 @@
    },
    "type": "loan",
    "fee": {
-    "v": null,
+    "v": 0,
     "lo": null,
     "hi": null,
-    "kind": null,
-    "date": "2026-07-18",
-    "src": [],
-    "status": "undisclosed"
+    "kind": "press",
+    "date": "2026-07-19",
+    "src": [
+     "w-e9c44a66",
+     "w-e432eeac"
+    ],
+    "note": {
+     "en": "Read in Wikipedia (2026–27 ACF Fiorentina season); the reference it gives is listed. It says \"Free\".",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. לפי הערך: ללא דמי העברה."
+    }
    },
    "fee_max": null,
    "src": [
@@ -25884,8 +25897,8 @@
    "type": "loan",
    "fee": {
     "v": 2.0,
-    "lo": 2.0,
-    "hi": 10.0,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2026-07-17",
     "src": [
@@ -25893,8 +25906,8 @@
      "w-88722467"
     ],
     "note": {
-     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed. Another page gives Option to buy for €10,000,000 (2026–27 Genoa CFC season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן Option to buy for €10,000,000."
+     "en": "Read in Wikipedia (2026–27 Genoa CFC season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,
@@ -39910,8 +39923,8 @@
    "type": "transfer",
    "fee": {
     "v": 23.5,
-    "lo": 1.5,
-    "hi": 23.5,
+    "lo": null,
+    "hi": null,
     "kind": "press",
     "date": "2025-07-20",
     "src": [
@@ -39919,8 +39932,8 @@
      "w-801c00f1"
     ],
     "note": {
-     "en": "Read in Wikipedia (2025–26 AS Roma season); the reference it gives is listed. Another page gives + €1,500,000 add-ons (2025–26 AS Roma season).",
-     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות. מקור אחר נותן + €1,500,000 add-ons."
+     "en": "Read in Wikipedia (2025–26 AS Roma season); the reference it gives is listed.",
+     "he": "נקרא בוויקיפדיה; ההפניה שהיא נותנת מופיעה במקורות."
     }
    },
    "fee_max": null,

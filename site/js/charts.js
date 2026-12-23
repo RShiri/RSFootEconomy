@@ -3,15 +3,15 @@
 "use strict";
 var X = window.X, esc = X.esc, t = X.t;
 /* bars from a middle line: spent to the left, received to the right, one scale */
-X.butterfly = function (rows) {
-  var mx = Math.max.apply(null, rows.map(function (r) { return Math.max(r.o.v || 0, r.i.v || 0); }).concat(1));
+X.butterfly = function (rows, op) { // op: {max: one scale for two lists, cls, first: heading of the names}; a row may bring its own link and a line under it (more)
+  op = op || {}; var mx = op.max || Math.max.apply(null, rows.map(function (r) { return Math.max(r.o.v || 0, r.i.v || 0); }).concat(1));
   var bar = function (f, c) { return '<div class="bar">' + (X.has(f) ? '<i class="' + c + '" style="width:calc((100% - 56px) * ' + (f.v / mx).toFixed(4) + ')"></i><b>' + X.n(f.v) + "</b>" : "") + "</div>"; };
-  return '<ul class="bars"><li class="hd"><span>' + esc(t("club")) + '</span><div class="two key plotc" dir="ltr"><span><bdi>' + esc(t("spent")) + '</bdi><i class="sw" style="background:var(--out)"></i></span><span><i class="sw" style="background:var(--in)"></i><bdi>' + esc(t("received")) + '</bdi></span></div><span class="end">' + esc(t("net")) + "</span></li>" +
-    rows.map(function (r) { return "<li>" + X.clubLink(r.id) + '<div class="two plotc" dir="ltr">' + bar(r.o, "out") + bar(r.i, "in") + '</div><div class="end">' + X.fig(r.n, { label: X.cname(r.id) + ", " + t("net"), sub: X.disc(r.n) }) + "</div></li>"; }).join("") + "</ul>";
+  return '<ul class="bars ' + (op.cls || "") + '"><li class="hd"><span>' + esc(op.first || t("club")) + '</span><div class="two key plotc" dir="ltr"><span><bdi>' + esc(t("spent")) + '</bdi><i class="sw" style="background:var(--out)"></i></span><span><i class="sw" style="background:var(--in)"></i><bdi>' + esc(t("received")) + '</bdi></span></div><span class="end">' + esc(t("net")) + "</span></li>" +
+    rows.map(function (r) { return "<li>" + (r.link || X.clubLink(r.id, null, r.sub)) + '<div class="two plotc" dir="ltr">' + bar(r.o, "out") + bar(r.i, "in") + '</div><div class="end">' + X.fig(r.n, { label: (r.name || X.cname(r.id)) + ", " + t("net"), sub: X.disc(r.n) }) + "</div>" + (r.more || "") + "</li>"; }).join("") + "</ul>";
 };
-X.bars = function (rows) { // {id, f, label}
+X.bars = function (rows) { // {id, f, label, sub: under the name, end: html under the figure}
   var mx = Math.max.apply(null, rows.map(function (r) { return r.f.v || 0; }));
-  return '<ul class="bars one">' + rows.map(function (r) { return "<li>" + X.clubLink(r.id) + '<div class="bar plotc" dir="ltr">' + (X.has(r.f) ? '<i style="width:' + (r.f.v / mx * 100).toFixed(2) + '%"></i>' : "") + '</div><div class="end">' + X.fig(r.f, { label: X.cname(r.id) + ", " + r.label }) + "</div></li>"; }).join("") + "</ul>";
+  return '<ul class="bars one">' + rows.map(function (r) { return "<li>" + X.clubLink(r.id, null, r.sub) + '<div class="bar plotc" dir="ltr">' + (X.has(r.f) ? '<i style="width:' + (r.f.v / mx * 100).toFixed(2) + '%"></i>' : "") + '</div><div class="end">' + X.fig(r.f, { label: X.cname(r.id) + ", " + r.label, sub: r.end }) + "</div></li>"; }).join("") + "</ul>";
 };
 /* scatter: {pts: [{x, y, name, lines: [text], href, img, tag: draw the name}], xlog, ylog, xt, yt, refs: [{m, label}], label, h} */
 var SC = [];
