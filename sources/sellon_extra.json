@@ -1,0 +1,557 @@
+{
+ "shares": [
+  {
+   "player": "Rubén Sánchez",
+   "club": "Elche",
+   "club_id": "elche",
+   "holder_id": "espanyol",
+   "pct": 25,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-09-01",
+   "note": {
+    "en": "Elche bought 75% of the rights, so Espanyol kept 25%. A Marca report, as quoted by TransferFeed, calls it 25% of the profit.",
+    "he": "אלצ׳ה קנתה 75% מהזכויות, כך שאספניול שמרה 25%. דיווח של Marca, כפי שצוטט ב-TransferFeed, מדבר על 25% מהרווח."
+   },
+   "src": [
+    {
+     "title": "Elche and Espanyol agree on 75% of the rights of Rubén Sánchez",
+     "publisher": "Alicante Plaza",
+     "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/ruben-sanchez-entra-por-una-puerta-por-la-que-puede-salir-david-affengruber-segun-el-medio-en-el-que-trabaja-la-pareja-del-austriaco",
+     "date": "2026-09-01"
+    }
+   ]
+  },
+  {
+   "player": "Kareem Tunde",
+   "club": "West Bromwich Albion",
+   "club_id": null,
+   "holder_id": "levante",
+   "pct": 20,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-08-27",
+   "note": null,
+   "src": [
+    {
+     "title": "Oficial: Kareem Tunde se marcha al West Bromwich Albion",
+     "publisher": "Futbol Fantasy",
+     "url": "https://www.futbolfantasy.com/laliga/noticias/149876-oficial-kareem-tunde-marcha-west-bromwich-albion",
+     "date": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "player": "Kervin Arriaga",
+   "club": "AEK Athens",
+   "club_id": null,
+   "holder_id": "levante",
+   "pct": null,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "press",
+   "date": "2026-08-17",
+   "note": {
+    "en": "Cadena SER: \"a small percentage\" of a future sale, without a number. The article does not name the holder; read as Levante, the seller.",
+    "he": "Cadena SER: \"אחוז קטן\" ממכירה עתידית, בלי מספר. הכתבה לא מציינת מי מחזיק בו; אנחנו מבינים שזו לבאנטה, המוכרת."
+   },
+   "src": [
+    {
+     "title": "El AEK cierra el fichaje de Kervin Arriaga",
+     "publisher": "Futbol Fantasy",
+     "url": "https://www.futbolfantasy.com/laliga/noticias/149090-el-aek-cierra-el-fichaje-de-kervin-arriaga",
+     "date": "2026-08-17"
+    }
+   ]
+  },
+  {
+   "player": "Nobel Mendy",
+   "club": "Hull City",
+   "club_id": null,
+   "holder_id": "rayo",
+   "pct": 12.5,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-08-12",
+   "note": {
+    "en": "Reported by Fabrizio Romano before the official announcement.",
+    "he": "דווח על ידי פבריציו רומאנו לפני ההודעה הרשמית."
+   },
+   "src": [
+    {
+     "title": "Hull agrees €25 million Nobel Mendy transfer",
+     "publisher": "SoccerNews",
+     "url": "https://www.soccernews.com/hull-agrees-e25-million-nobel-mendy-transfer/403199",
+     "date": "2026-08-12"
+    }
+   ]
+  },
+  {
+   "player": "Iker Benito",
+   "club": "Querétaro",
+   "club_id": null,
+   "holder_id": "osasuna",
+   "pct": 50,
+   "lo": 20,
+   "hi": 50,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-08-14",
+   "note": {
+    "en": "Querétaro bought 50% of the rights; the other half is read as kept. They can buy 30% more until 31 August 2027, which would leave 20%.",
+    "he": "קרטארו קנתה 50% מהזכויות; אנחנו מבינים שהחצי השני נשאר. היא יכולה לקנות עוד 30% עד 31 באוגוסט 2027, ואז יישארו 20%."
+   },
+   "src": [
+    {
+     "title": "Osasuna traspasa a Iker Benito al Querétaro por 600.000 dólares (EFE)",
+     "publisher": "Plano Informativo",
+     "url": "https://planoinformativo.com/planodeportivo/341465/osasuna-traspasa-a-iker-benito-al-queretaro-por-600000-dolares",
+     "date": "2026-08-14"
+    },
+    {
+     "title": "Iker Benito: Osasuna to Querétaro",
+     "publisher": "TransferFeed",
+     "url": "https://www.transferfeed.com/transfers/iker-benito-osasuna-queretaro/45636100",
+     "date": null
+    }
+   ]
+  },
+  {
+   "player": "Carlos Vicente",
+   "club": "Birmingham City",
+   "club_id": null,
+   "holder_id": "alaves",
+   "pct": null,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "press",
+   "date": "2026-01-27",
+   "note": {
+    "en": "A share exists; the number was not published.",
+    "he": "יש אחוזים; המספר לא פורסם."
+   },
+   "src": [
+    {
+     "title": "Carlos Vicente abandona el Alavés",
+     "publisher": "Gasteiz Hoy",
+     "url": "https://www.gasteizhoy.com/carlos-vicente-alaves-fichajes-mercado-invierno-2026/",
+     "date": "2026-01-27"
+    }
+   ]
+  },
+  {
+   "player": "Rodrigo Riquelme",
+   "club": "Real Betis",
+   "club_id": "betis",
+   "holder_id": "atletico",
+   "pct": 50,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-11-14",
+   "note": {
+    "en": "Atlético kept half of the rights.",
+    "he": "אתלטיקו שמרה מחצית מהזכויות."
+   },
+   "src": [
+    {
+     "title": "El Atlético guarda el 50 % de los derechos de Riquelme",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/atletico-de-madrid/fichajes-atletico-de-madrid-riquelme-venta-betis-20-millones/",
+     "date": "2026-11-14"
+    },
+    {
+     "title": "El Atlético se frota las manos con Rodrigo Riquelme",
+     "publisher": "fichajes.net",
+     "url": "https://www.fichajes.net/noticias/atletico-frota-manos-rodrigo-riquelme-20261113.html",
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "player": "Gnangoro Bouaré",
+   "club": "Rayo Vallecano",
+   "club_id": "rayo",
+   "holder_id": "betis",
+   "pct": 50,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-08-27",
+   "note": {
+    "en": "Betis kept 50% of the economic rights.",
+    "he": "בטיס שמרה 50% מהזכויות הכלכליות."
+   },
+   "src": [
+    {
+     "title": "Gnangoro Bouaré, fichaje del Rayo Vallecano",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/rayo-vallecano/gnangoro-bouare-rayo-vallecano-fichaje-betis/",
+     "date": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "player": "Ismael Sierra",
+   "club": "Estoril",
+   "club_id": null,
+   "holder_id": "betis",
+   "pct": 45,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-09-29",
+   "note": {
+    "en": "His contract ends on 30 June 2027; if he leaves for free, the share is worth nothing.",
+    "he": "החוזה שלו מסתיים ב-30 ביוני 2027; אם יעזוב בחינם, האחוזים לא שווים דבר."
+   },
+   "src": [
+    {
+     "title": "El Betis ya piensa en su primera venta de enero",
+     "publisher": "fichajes.net",
+     "url": "https://www.fichajes.net/noticias/betis-piensa-primera-venta-enero-20260929.html",
+     "date": "2026-09-29"
+    }
+   ]
+  },
+  {
+   "player": "Mateo Flores",
+   "club": "Arouca",
+   "club_id": null,
+   "holder_id": "betis",
+   "pct": 50,
+   "lo": 40,
+   "hi": 50,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-06-19",
+   "note": {
+    "en": "Weak source for the final deal. A week earlier A Bola wrote that Arouca were negotiating for 50-60% of the rights, which would leave 40-50%.",
+    "he": "המקור לעסקה הסופית חלש. שבוע קודם כתבה A Bola שארוקה מנהלת משא ומתן על 50-60% מהזכויות, כלומר שיישארו 40-50%."
+   },
+   "src": [
+    {
+     "title": "Betis closes the sale of Mateo Flores to Arouca in an operation that retains 50% of future rights",
+     "publisher": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/06/19/betis-closes-the-sale-of-mateo-flores-to-arouca-in-an-operation-that-retains-50-of-future-rights-en/",
+     "date": "2026-06-19"
+    },
+    {
+     "title": "Arouca negoceia aquisição de Mateo Flores",
+     "publisher": "A Bola",
+     "url": "https://www.abola.pt/noticias/mercado-arouca-negoceia-aquisicao-de-mateo-flores-2026061109533009452",
+     "date": "2026-06-11"
+    }
+   ]
+  },
+  {
+   "player": "Fran Pérez",
+   "club": "Rayo Vallecano",
+   "club_id": "rayo",
+   "holder_id": "valencia",
+   "pct": 20,
+   "lo": 20,
+   "hi": 25,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2025-08-15",
+   "note": {
+    "en": "Soccerway: 20%. Diario AS, as quoted by Futbol Fantasy: 25%.",
+    "he": "Soccerway: 20%. Diario AS, כפי שצוטט ב-Futbol Fantasy: 25%."
+   },
+   "src": [
+    {
+     "title": "Fran Pérez, nuevo jugador del Rayo Vallecano",
+     "publisher": "Soccerway",
+     "url": "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-fran-perez-nuevo-jugador-del-rayo-vallecano/x4rjatCl",
+     "date": null
+    },
+    {
+     "title": "Fran Pérez, a una firma del Rayo Vallecano",
+     "publisher": "Futbol Fantasy",
+     "url": "https://www.futbolfantasy.com/laliga/noticias/131650-fran-perez-una-firma-del-rayo-vallecano",
+     "date": "2025-08-14"
+    }
+   ]
+  },
+  {
+   "player": "Yarek Gasiorowski",
+   "club": "PSV",
+   "club_id": null,
+   "holder_id": "valencia",
+   "pct": 15,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2025-07-11",
+   "note": null,
+   "src": [
+    {
+     "title": "Yarek Gasiorowski, traspasado al PSV Eindhoven",
+     "publisher": "Official Press",
+     "url": "https://officialpress.es/yarek-gasiorowski-traspasado-al-psv-eindhoven/amp/",
+     "date": "2025-07-11"
+    },
+    {
+     "title": "Yarek Gasiorowski: Valencia (quoting Marca)",
+     "publisher": "TransferFeed",
+     "url": "https://www.transferfeed.com/es/fichajes/yarek-gasiorowski-valencia/7343907",
+     "date": null
+    }
+   ]
+  },
+  {
+   "player": "Sergiño Dest",
+   "club": "PSV",
+   "club_id": null,
+   "holder_id": "barcelona",
+   "pct": 20,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-06-03",
+   "note": {
+    "en": "About 20%, from Eindhovens Dagblad. In 2024 the same paper said the share is capped at a maximum sum, which was not published.",
+    "he": "בערך 20%, לפי Eindhovens Dagblad. ב-2024 כתב אותו עיתון שיש לחלק הזה תקרה בסכום שלא פורסם."
+   },
+   "src": [
+    {
+     "title": "'Na Veerman en Mauro lijkt nóg een PSV-ster voor vast bedrag te kunnen vertrekken'",
+     "publisher": "VoetbalPrimeur",
+     "url": "https://www.voetbalprimeur.nl/nieuws/2096688/na-veerman-en-mauro-lijkt-nog-een-psv-ster-voor-vast-bedrag-te-kunnen-vertrekken.html",
+     "date": "2026-06-03"
+    },
+    {
+     "title": "PSV neemt geblesseerde Dest definitief over van Barcelona",
+     "publisher": "NOS",
+     "url": "https://nos.nl/artikel/2526628-psv-neemt-geblesseerde-dest-definitief-over-van-barcelona",
+     "date": "2024-06-29"
+    }
+   ]
+  },
+  {
+   "player": "Urko González de Zárate",
+   "club": "Espanyol",
+   "club_id": "espanyol",
+   "holder_id": "real-sociedad",
+   "pct": 20,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "press",
+   "date": "2025-12-25",
+   "note": {
+    "en": "The article says \"a plusvalía of 20% of a future sale\", so it is unclear whether it is of the fee or of the profit.",
+    "he": "בכתבה נכתב \"plusvalía של 20% ממכירה עתידית\", ולכן לא ברור אם מדובר בסכום המכירה או ברווח."
+   },
+   "src": [
+    {
+     "title": "Urko González de Zárate en San Mamés",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/rcd-espanyol/mina-de-oro-recital-exrealista-urko-gonzalez-de-zarate-san-mames-alerta-athletic/",
+     "date": "2025-12-25"
+    }
+   ]
+  },
+  {
+   "player": "Jon Karrikaburu",
+   "club": "Burgos",
+   "club_id": null,
+   "holder_id": "real-sociedad",
+   "pct": null,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "press",
+   "date": "2026-07-27",
+   "note": {
+    "en": "A share exists; the number was not published.",
+    "he": "יש אחוזים; המספר לא פורסם."
+   },
+   "src": [
+    {
+     "title": "Karrikaburu, al Burgos CF: la Real Sociedad se reserva un porcentaje",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/burgos-cf/karrikaburu-burgos-cf-traspaso-real-sociedad-tanteo/",
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "player": "Oso",
+   "club": "Strasbourg",
+   "club_id": null,
+   "holder_id": "sevilla",
+   "pct": 10,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-08-28",
+   "note": null,
+   "src": [
+    {
+     "title": "Oso, del Sevilla al Estrasburgo por 10 millones",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/sevilla-fc/oso-sevilla-estrasburgo-traspaso-10-millones-2026/",
+     "date": "2026-08-28"
+    }
+   ]
+  },
+  {
+   "player": "Juanlu Sánchez",
+   "club": "Bournemouth",
+   "club_id": null,
+   "holder_id": "sevilla",
+   "pct": 10,
+   "lo": null,
+   "hi": null,
+   "basis": "fee",
+   "kind": "press",
+   "date": "2026-10-11",
+   "note": {
+    "en": "10% from fichajes.net; El Gol Digital confirms a share without a number.",
+    "he": "10% לפי fichajes.net; El Gol Digital מאשר שיש אחוזים בלי מספר."
+   },
+   "src": [
+    {
+     "title": "Juanlu damages Sevilla's business",
+     "publisher": "fichajes.net",
+     "url": "https://www.fichajes.net/en/news/juanlu-damages-sevillas-business-20261011.html",
+     "date": "2026-10-11"
+    },
+    {
+     "title": "Juanlu Sánchez, al Bournemouth",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/sevilla-fc/juanlu-sanchez-bournemouth-traspaso-sevilla/",
+     "date": "2026-08-03"
+    }
+   ]
+  },
+  {
+   "player": "Ramón Terrats",
+   "club": "Getafe",
+   "club_id": "getafe",
+   "holder_id": "villarreal",
+   "pct": null,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "press",
+   "date": "2026-07-09",
+   "note": {
+    "en": "Villarreal kept \"a relevant percentage\" of the rights; the number was not published.",
+    "he": "ויאריאל שמרה \"אחוז משמעותי\" מהזכויות; המספר לא פורסם."
+   },
+   "src": [
+    {
+     "title": "Ramón Terrats, centrocampista del Getafe",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/getafe-cf/getafe-cf-ramon-terrats-centrocampistas-fichajes-mercado-2026/",
+     "date": "2026-07-09"
+    }
+   ]
+  },
+  {
+   "player": "Unai Gómez",
+   "club": "Udinese",
+   "club_id": null,
+   "holder_id": "athletic",
+   "pct": null,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "official",
+   "date": "2026-07-08",
+   "note": {
+    "en": "The club confirms a share without a number. TuttoMercatoWeb: it applies only if he is sold for a high sum.",
+    "he": "המועדון מאשר אחוזים בלי מספר. לפי TuttoMercatoWeb הם חלים רק אם יימכר בסכום גבוה."
+   },
+   "src": [
+    {
+     "title": "Unai Gómez moves to Udinese Calcio",
+     "publisher": "Athletic Club",
+     "url": "https://www.athletic-club.eus/en/news/2026/07/08/unai-gomez-moves-to-udinese-calcio/",
+     "date": "2026-07-08"
+    },
+    {
+     "title": "Pozzo: Udinese, Unai Gomez",
+     "publisher": "TuttoMercatoWeb",
+     "url": "https://www.tuttomercatoweb.com/serie-a/pozzo-portati-avanti-udinese-unai-gomez-costato-atta-2252199",
+     "date": null
+    }
+   ]
+  },
+  {
+   "player": "Urko Izeta",
+   "club": "Cádiz",
+   "club_id": null,
+   "holder_id": "athletic",
+   "pct": null,
+   "lo": null,
+   "hi": null,
+   "basis": "unknown",
+   "kind": "official",
+   "date": "2026-07-11",
+   "note": {
+    "en": "The club confirms a share without a number.",
+    "he": "המועדון מאשר אחוזים בלי מספר."
+   },
+   "src": [
+    {
+     "title": "Urko Izeta's moves to Cádiz CF",
+     "publisher": "Athletic Club",
+     "url": "https://www.athletic-club.eus/en/news/2026/07/11/urko-izeta-s-moves-to-cadiz-cf/",
+     "date": "2026-07-11"
+    }
+   ]
+  }
+ ],
+ "paid": [
+  {
+   "player": "Mikayil Faye",
+   "holder_id": "barcelona",
+   "v": 10.3,
+   "src": [
+    {
+     "title": "Mika Faye to join Stade Rennais FC",
+     "publisher": "FC Barcelona",
+     "url": "https://www.fcbarcelona.com/en/news/4095813/mika-faye-to-join-stade-rennais-fc",
+     "date": "2024-08-25"
+    }
+   ]
+  },
+  {
+   "player": "Assane Diao",
+   "holder_id": "betis",
+   "v": 12.0,
+   "src": [
+    {
+     "title": "Real Betis net €12m as attacker departure is confirmed",
+     "publisher": "Football España",
+     "url": "https://www.football-espana.net/2025/01/07/real-betis-e12m-departure-confirmed",
+     "date": "2025-01-07"
+    },
+    {
+     "title": "El Betis pierde 20M con los traspasos de Assane Diao y Jesús Rodríguez",
+     "publisher": "El Gol Digital",
+     "url": "https://www.elgoldigital.com/futbol/real-betis-balompie/el-betis-pierde-e20m-con-los-traspasos-de-assane-diao-y-jesus-rodriguez/",
+     "date": "2025-09-15"
+    }
+   ]
+  }
+ ]
+}

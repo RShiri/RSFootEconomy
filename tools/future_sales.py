@@ -7,8 +7,12 @@ L = lambda n: json.loads((ROOT / "data/src" / (n + ".json")).read_text(encoding=
 def r2(x): return round(x, 1) if x >= 1 else round(x, 2)
 def main():
     sys.stdout.reconfigure(encoding="utf-8"); V, C, T = L("values"), L("clauses"), L("transfers")["transfers"]; R = {p["pid"]: p for p in L("rsoccer")["players"]}; out = {}
+    f = ROOT / "sources/sellon_extra.json"; PAID = {(fold(x["player"]), x["holder_id"]): x["v"] for x in (json.loads(f.read_text(encoding="utf-8"))["paid"] if f.exists() else [])}
+    H = L("history")["clubs"]
     for p in C["players"]:
         n = fold(p["player"]); e = V["values"].get(str(p.get("pid"))) if p["club"] in CLUBS else V["elsewhere"].get(n)
+        if not e:                                                                       # sold this season, so still valued inside his old squad
+            z = [r["pid"] for r in R.values() if fold(r["name"]) == n and r["pid"] in V["values"]]; e = V["values"][z[0]] if len(z) == 1 else None
         for b in p.get("sellon") or []:
             h = b.get("holder_id")
             if h not in CLUBS: continue
@@ -17,7 +21,9 @@ def main():
             elif not e: why = "no_value"
             elif b.get("basis") == "profit":
                 k = [t for t in T if fold(t["player"]) == n and (t["from"].get("id") == h) and (t.get("fee") or {}).get("v")]
-                paid = k[-1]["fee"]["v"] if k else None
+                paid = k[-1]["fee"]["v"] if k else PAID.get((n, h))
+                if paid is None:                                                        # sold in an earlier season
+                    z = [d["v"] for y in sorted(H.get(h, {})) for d in H[h][y]["deals"] if not d["in"] and fold(d["p"]) == n and d["ty"] == "transfer" and d["v"]]; paid = z[-1] if z else None
                 if paid is None: why = "no_paid"
             if not why:
                 lo, hi = q.get("lo") or q["v"], q.get("hi") or q["v"]; g = lambda v, x: max(0, v - (paid or 0)) * x / 100

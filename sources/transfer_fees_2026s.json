@@ -1,0 +1,530 @@
+[
+ {
+  "window": "2026-summer",
+  "player": "Tiziano Perrotta",
+  "v": 3.5,
+  "date": "2026-08-12",
+  "lo": 3.5,
+  "hi": 4,
+  "to": "elche",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Cadena Nueve: Tiziano Perrotta",
+    "publisher": "Cadena Nueve",
+    "url": "https://www.cadenanueve.com/2026/08/12/tiziano-perrota-del-agustin-alvarez-al-futbol-europeo-banfield-lo-vendio-al-elche-en-35-millones-de-euros/",
+    "date": "2026-08-12"
+   },
+   {
+    "title": "Cadena 3: Tiziano Perrotta",
+    "publisher": "Cadena 3",
+    "url": "https://www.cadena3.com/noticia/futbol/banfield-vendio-a-su-figura-al-elche-pero-jugara-a-prestamo-en-el-futbol-argentino_583168",
+    "date": "2026-08-12"
+   },
+   {
+    "title": "La Nueva: Tiziano Perrotta",
+    "publisher": "La Nueva",
+    "url": "https://www.lanueva.com/nota/2026-8-11-12-4-0-banfield-vendio-a-su-figura-al-elche-pero-jugara-a-prestamo-en-el-futbol-argentino",
+    "date": "2026-08-11"
+   }
+  ],
+  "note": {
+   "en": "€3.5m in one Argentine report, close to €4m in others. Banfield keeps a share of a future sale.",
+   "he": "3.5 מיליון לפי דיווח ארגנטינאי אחד, קרוב ל-4 מיליון לפי אחרים. באנפילד שומרת אחוז ממכירה עתידית."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Oscar Naasei",
+  "v": 2,
+  "date": "2026-08-28",
+  "kind": "press",
+  "src": [
+   {
+    "title": "MyJoyOnline: Oscar Naasei",
+    "publisher": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/ghanaian-defender-oscar-naasei-joins-real-madrid-in-e2m-granada-deal/",
+    "date": "2026-08-28"
+   }
+  ],
+  "note": {
+   "en": "Reported by Ghanaian media; the clubs did not state it.",
+   "he": "לפי התקשורת בגאנה; המועדונים לא פרסמו."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Lluc Castell",
+  "v": 2,
+  "date": "2026-07-30",
+  "kind": "press",
+  "src": [
+   {
+    "title": "TransferFeed: Lluc Castell",
+    "publisher": "TransferFeed",
+    "url": "https://www.transferfeed.com/transfers/lluc-castell-espanyol-ii-burnley/42344978",
+    "date": "2026-07-30"
+   }
+  ],
+  "note": {
+   "en": "About €2m according to AS, as quoted by TransferFeed; the AS article itself was not seen.",
+   "he": "כ-2 מיליון לפי AS, כפי שצוטט ב-TransferFeed; הכתבה המקורית לא נבדקה."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Cenk Özkacar",
+  "v": 1.75,
+  "date": "2026-07-18",
+  "kind": "official",
+  "src": [
+   {
+    "title": "KAP (Trabzonspor): Cenk Özkacar",
+    "publisher": "KAP (Trabzonspor)",
+    "url": "https://kap.org.tr/tr/api/BildirimPdf/1634746",
+    "date": "2026-07-18"
+   },
+   {
+    "title": "Fanatik: Cenk Özkacar",
+    "publisher": "Fanatik",
+    "url": "https://www.fanatik.com.tr/trabzonspor/milli-yildiz-trabzonsporda-transfer-kapa-bildirildi-2631165",
+    "date": "2026-07-18"
+   }
+  ],
+  "note": {
+   "en": "Trabzonspor's filing to the Turkish disclosure platform (KAP): €1.75m to Valencia in six instalments.",
+   "he": "דיווח טרבזונספור לבורסה הטורקית (KAP): 1.75 מיליון לוולנסיה בשישה תשלומים."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Stefan Bajcetic",
+  "v": 1.5,
+  "date": "2026-08-30",
+  "lo": 0,
+  "hi": 1.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Stefan Bajcetic",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/150114-el-celta-cierra-el-regreso-de-stefan-bajcetic-que-empezara-en-el-fortuna",
+    "date": "2026-08-30"
+   },
+   {
+    "title": "Football365: Stefan Bajcetic",
+    "publisher": "Football365",
+    "url": "https://www.football365.com/news/liverpool-agree-midfielder-transfer-fabrizio-romano-confirms-personal-terms-almost-sealed",
+    "date": "2026-08-26"
+   },
+   {
+    "title": "All Football: Stefan Bajcetic",
+    "publisher": "All Football",
+    "url": "https://m.allfootballapp.com/news/La-Liga/Bajcetic-returns-to-Celta-with-significant-wage-cut-will-regain-form-in-reserve-team/5197403",
+    "date": "2026-08-31"
+   }
+  ],
+  "note": {
+   "en": "Sources disagree: €1.5m plus add-ons, or no fixed fee, only bonuses and a share of a future sale.",
+   "he": "המקורות חלוקים: 1.5 מיליון ועוד בונוסים, או ללא סכום קבוע, רק בונוסים ואחוז ממכירה עתידית."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Urko Izeta",
+  "v": 1,
+  "date": "2026-07-07",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Analítica Fantasy: Urko Izeta",
+    "publisher": "Analítica Fantasy",
+    "url": "https://www.analiticafantasy.com/noticias/el-athletic-encarrila-la-salida-de-urko-izeta",
+    "date": "2026-07-07"
+   },
+   {
+    "title": "Fichajes.net: Urko Izeta",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/nueva-salida-confirmada-athletic-20260707.html",
+    "date": "2026-07-07"
+   },
+   {
+    "title": "Athletic Club: Urko Izeta",
+    "publisher": "Athletic Club",
+    "url": "https://www.athletic-club.eus/en/news/2026/07/11/urko-izeta-s-moves-to-cadiz-cf/",
+    "date": "2026-07-11"
+   }
+  ],
+  "note": {
+   "en": "About €1m, reported before the signing. Athletic confirmed a fixed sum, add-ons and a share of a future sale, without amounts.",
+   "he": "כמיליון, לפי דיווחים שלפני החתימה. אתלטיק אישרה סכום קבוע, בונוסים ואחוז ממכירה עתידית, בלי סכומים."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mario García",
+  "v": 0.5,
+  "date": "2026-07-10",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Flashscore Polska: Mario García",
+    "publisher": "Flashscore Polska",
+    "url": "https://www.flashscore.pl/wiadomosci/pi-ka-nozna-pko-bp-ekstraklasa-hiszpanski-obronca-mario-garcia-do-aczy-do-widzewa-to-zawodnik-ktory-do-nas-pasuje/A52NV79t/",
+    "date": "2026-07-10"
+   }
+  ],
+  "note": {
+   "en": "Slightly over €0.5m, per reports.",
+   "he": "מעט יותר מחצי מיליון, לפי דיווחים."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Bernard Somuah",
+  "v": 0.5,
+  "date": "2026-03-17",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Sports World Ghana: Bernard Somuah",
+    "publisher": "Sports World Ghana",
+    "url": "https://sportsworldghana.com/revealed-asante-kotoko-received-e500k-from-bernard-somuahs-move-to-celta-vigo/",
+    "date": "2026-03-17"
+   }
+  ],
+  "note": {
+   "en": "One report. Celta took up the purchase option in his loan deal; the purchase was announced in February 2026.",
+   "he": "דיווח אחד. סלטה מימשה את אופציית הרכישה מההשאלה; הרכישה הוכרזה בפברואר 2026."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Sergio Canales",
+  "v": 0,
+  "date": "2026-06-22",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Sergio Canales",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/racing-de-santander/sergio-canales-ofertas-mls-arabia-saudi-triplican-racing/",
+    "date": "2026-05-31"
+   },
+   {
+    "title": "Claro Sports: Sergio Canales",
+    "publisher": "Claro Sports",
+    "url": "https://www.clarosports.com/futbol/laliga/sergio-canales-regresa-a-laliga-el-real-racing-club-anuncia-su-fichaje-tras-su-paso-por-rayados/",
+    "date": "2026-06-22"
+   }
+  ],
+  "note": {
+   "en": "A free agent after leaving Monterrey.",
+   "he": "שחקן חופשי לאחר שעזב את מונטריי."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "José Luis Morales",
+  "v": 0,
+  "date": "2026-10-05",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Faro de Ceuta: José Luis Morales",
+    "publisher": "El Faro de Ceuta",
+    "url": "https://elfarodeceuta.es/real-oviedo-da-sorpresa-fichaje-jose-luis-morales",
+    "date": "2026-10-05"
+   },
+   {
+    "title": "Fichajes.net: José Luis Morales",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/comandante-avista-oviedo-20261005.html",
+    "date": "2026-10-05"
+   }
+  ],
+  "note": {
+   "en": "Signed as a free agent; the Levante contract ended in June.",
+   "he": "חתם כשחקן חופשי; החוזה בלבאנטה הסתיים ביוני."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Pacha Espino",
+  "v": 0,
+  "date": "2026-07-04",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Comuniate: Pacha Espino",
+    "publisher": "Comuniate",
+    "url": "https://www.comuniate.com/noticias/36738/el-pacha-espino-cierra-su-etapa-en-espana-y-ficha-por-racing",
+    "date": "2026-07-04"
+   }
+  ],
+  "note": {
+   "en": "Signed as a free agent after the Rayo contract ended.",
+   "he": "חתם כשחקן חופשי בתום החוזה בראיו."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Diego Pampín",
+  "v": 0,
+  "date": "2026-07-25",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Diego Pampín",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2026/07/25/granada-cf/1266502-diego-pampin-es-el-quinto-fichaje-del-granada-cf.html",
+    "date": "2026-07-25"
+   }
+  ],
+  "note": {
+   "en": "Signed as a free agent after the Levante contract ended.",
+   "he": "חתם כשחקן חופשי בתום החוזה בלבאנטה."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Dani Pérez",
+  "v": 0,
+  "date": "2026-06-02",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Dani Pérez",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/real-valladolid/real-valladolid-cinco-fichajes-coste-cero-2026-2027/",
+    "date": "2026-06-02"
+   }
+  ],
+  "note": {
+   "en": "One of five signings at no cost, per the report.",
+   "he": "אחת מחמש החתמות ללא תשלום, לפי הדיווח."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Víctor Barberá",
+  "v": 0,
+  "date": "2026-06-02",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Víctor Barberá",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/real-valladolid/real-valladolid-cinco-fichajes-coste-cero-2026-2027/",
+    "date": "2026-06-02"
+   }
+  ],
+  "note": {
+   "en": "One of five signings at no cost, per the report.",
+   "he": "אחת מחמש החתמות ללא תשלום, לפי הדיווח."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Diego Bri",
+  "v": 0,
+  "date": "2026-07-06",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Diego Bri",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/cordoba-liga/banda-fichajes-juan-gutierrez-diego-bri-salim-el-jebari/",
+    "date": "2026-07-06"
+   }
+  ],
+  "note": {
+   "en": "Arrived with no transfer fee, per the report.",
+   "he": "הגיע ללא דמי העברה, לפי הדיווח."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Salim El Jebari",
+  "v": 0,
+  "date": "2026-07-06",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Salim El Jebari",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/cordoba-liga/banda-fichajes-juan-gutierrez-diego-bri-salim-el-jebari/",
+    "date": "2026-07-06"
+   }
+  ],
+  "note": {
+   "en": "Arrived with no transfer fee, per the report.",
+   "he": "הגיע ללא דמי העברה, לפי הדיווח."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Hugo Solozábal",
+  "v": 0,
+  "date": "2026-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Fichajes.com: Hugo Solozábal",
+    "publisher": "Fichajes.com",
+    "url": "https://www.fichajes.com/a8097741864420241541-el-andorra-refuerza-su-medular",
+    "date": "2026-07-01"
+   }
+  ],
+  "note": {
+   "en": "No fee; the Getafe contract had ended.",
+   "he": "ללא תשלום; החוזה בחטאפה הסתיים."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Jokin Gabilondo",
+  "v": 0,
+  "date": "2026-07-09",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Foro3D: Jokin Gabilondo",
+    "publisher": "Foro3D",
+    "url": "https://foro3d.com/2026/julio/gabilondo-aterriza-en-zaragoza-con-dos-ascensos-y-hambre-de-juego.html",
+    "date": "2026-07-09"
+   },
+   {
+    "title": "Málaga CF: Jokin Gabilondo",
+    "publisher": "Málaga CF",
+    "url": "https://www.malagacf.com/en/news/gabilondo-acaba-su-ciclo-en-el-malaga",
+    "date": "2026-06-30"
+   }
+  ],
+  "note": {
+   "en": "Málaga announced that the contract would end on 30 June; joined Zaragoza free.",
+   "he": "מלאגה הודיעה שהחוזה מסתיים ב-30 ביוני; הצטרף לסרגוסה ללא תשלום."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Alberto Marí",
+  "v": 0,
+  "date": "2026-08-28",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Fichajes.net: Alberto Marí",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/valencia-echa-delanteros-20260828.html",
+    "date": "2026-08-28"
+   }
+  ],
+  "note": {
+   "en": "Valencia and the player ended the contract, leaving him free to sign elsewhere; the report predates the Honvéd deal.",
+   "he": "ולנסיה והשחקן סיימו את החוזה והוא נותר חופשי לחתום; הדיווח קדם לחתימה בהונבד."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Mikel Vesga",
+  "v": 0,
+  "date": "2026-08-01",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Mikel Vesga",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/almeria/vesga-almeria-dos-temporadas-marbella-pretemporada/",
+    "date": "2026-08-01"
+   },
+   {
+    "title": "Athletic Club: Mikel Vesga",
+    "publisher": "Athletic Club",
+    "url": "https://www.athletic-club.eus/en/news/2026/08/02/mikel-vesga-completes-move-to-ud-almeria/",
+    "date": "2026-08-02"
+   }
+  ],
+  "note": {
+   "en": "With a year left on the contract; Athletic receive nothing, per El Gol Digital.",
+   "he": "עם שנה נוספת בחוזה; אתלטיק לא מקבלת דבר, לפי El Gol Digital."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Francho Serrano",
+  "v": 0,
+  "date": "2026-08-18",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Sport Aragón: Francho Serrano",
+    "publisher": "Sport Aragón",
+    "url": "https://www.sportaragon.com/articulo/real-zaragoza/francho-serrano-marcha-getafe-real-zaragoza-pierde-capitan-uno-emblemas/20260818145606157899.html",
+    "date": "2026-08-18"
+   }
+  ],
+  "note": {
+   "en": "A transfer with no immediate payment to Zaragoza, per the report.",
+   "he": "העברה ללא תשלום מיידי לסרגוסה, לפי הדיווח."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Petar Ratkov",
+  "v": 1,
+  "date": "2026-08-31",
+  "max": 2,
+  "lo": 1,
+  "hi": 2,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Petar Ratkov",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/150145-el-levante-cierra-los-detalles-de-la-cesion-de-petar-ratkov",
+    "date": "2026-08-31"
+   },
+   {
+    "title": "TransferFeed: Petar Ratkov",
+    "publisher": "TransferFeed",
+    "url": "https://www.transferfeed.com/transfers/petar-ratkov-lazio-levante/50094461",
+    "date": "2026-09-04"
+   }
+  ],
+  "note": {
+   "en": "Loan fee: €1m plus a €1m goals bonus, per Lazio's sporting director as quoted by TransferFeed; other reports say €2m.",
+   "he": "דמי השאלה: מיליון ועוד מיליון בונוס שערים, לפי המנהל המקצועי של לאציו כפי שצוטט ב-TransferFeed; דיווחים אחרים: 2 מיליון."
+  }
+ },
+ {
+  "window": "2026-summer",
+  "player": "Youssouf Fofana",
+  "v": 1,
+  "date": "2026-09-22",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Fichajes.net: Youssouf Fofana",
+    "publisher": "Fichajes.net",
+    "url": "https://www.fichajes.net/noticias/sevilla-numeros-fichar-fofana-20260922.html",
+    "date": "2026-09-22"
+   }
+  ],
+  "note": {
+   "en": "Loan fee, from one report; Italian reports on the deal mention only a share of the wages.",
+   "he": "דמי השאלה, לפי דיווח אחד; הדיווחים באיטליה מזכירים רק חלק מהשכר."
+  }
+ }
+]

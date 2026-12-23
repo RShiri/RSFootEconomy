@@ -330,8 +330,11 @@ def main():
         for w, k in (("summer 2026", "2026-summer"), ("winter 2025–26", "2026-winter"), ("summer 2025", "2025-summer")): foreign(f"List of {n} football transfers {w}", k)
     tidy()
     mf = ROOT / "sources" / "transfer_fees.json"; man = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else []; used = set()
+    for g in sorted((ROOT / "sources").glob("transfer_fees_*.json")):                      # later searches: only deals the first file does not have
+        for m in json.loads(g.read_text(encoding="utf-8")):
+            if not any(q["window"] == m["window"] and TK(q["player"]) == TK(m["player"]) for q in man): man.append(m)
     for t in DEALS:
-        k = next((i for i, m in enumerate(man) if m["window"] == t["window"] and TK(m["player"]) == TK(t["player"]) and t["type"] != "loan-end" and m.get("from", t["from"]["id"]) == t["from"]["id"] and m.get("to", t["to"]["id"]) == t["to"]["id"]), None)
+        k = next((i for i, m in enumerate(man) if m["window"] == t["window"] and TK(m["player"]) == TK(t["player"]) and t["type"] != "loan-end" and not (m.get("not_loan") and t["type"] == "loan") and m.get("from", t["from"]["id"]) == t["from"]["id"] and m.get("to", t["to"]["id"]) == t["to"]["id"]), None)
         if k is not None: used.add(k)
         settle(t, man[k] if k is not None else None)
     for i, m in enumerate(man):

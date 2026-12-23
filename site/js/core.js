@@ -118,8 +118,9 @@ function person(pid, name) { var k = pid ? String(pid) : null; if (k && P[k]) re
 D.players.forEach(function (p) { person(p.pid, p.name).rs = p; });
 D.clauses.forEach(function (c) { var o = person(c.pid, c.player); o.cl = c; c.key = o.key; });
 D.transfers.forEach(function (x) { var o = person(x.pid, x.player); o.tr.push(x); x.key = o.key; });
+Object.keys(P).forEach(function (k) { var o = P[k]; if (o.rs && o.rs.left && o.cl && o.cl.club === o.rs.club) o.cl = null; }); // the old club's clause and contract ended with the sale
 X.people = Object.keys(P).map(function (k) { return P[k]; });
-X.club = function (o) { return o.rs ? o.rs.club : o.cl ? o.cl.club : null; };
+X.club = function (o) { return o.rs ? (o.rs.left ? null : o.rs.club) : o.cl ? o.cl.club : null; };
 X.phref = function (k) { return "#/player/" + encodeURIComponent(k); };
 X.who = function (o, sub, name) { return '<a class="who" href="' + esc(X.phref(o.key)) + '">' + X.photo(o.rs, name || o.name) + "<span>" + bdi(name || o.name) + (sub ? '<span class="sub">' + sub + "</span>" : "") + "</span></a>"; };
 X.pos = function (p) { if (!p) return ""; p = String(p); var g = p === "GK" ? "GK" : /^Sub$/i.test(p) ? "sub" : /^D(C|L|R|F|EF)?$/.test(p) ? "D" : /^(FW|ST|CF|LW|RW|SS|F)/.test(p) ? "F" : /^(M|DM|AM|CM|CDM|CAM)/.test(p) ? "M" : /B$|^DF/.test(p) ? "D" : null; return g ? t("p_" + g) : p; };

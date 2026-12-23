@@ -1,0 +1,6817 @@
+{
+ "deportivo": {
+  "2020-21": {
+   "complete": true,
+   "src": [
+    {
+     "title": "Tempada 2020/21 do Deportivo da Coruña",
+     "publisher": "Galipedia (Wikipedia)",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7732100",
+     "date": "2026-10-18"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Borja Granero",
+     "in": true,
+     "other": "Extremadura UD",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Carlos Abad",
+     "in": true,
+     "other": "Tenerife",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Celso Borges",
+     "in": true,
+     "other": "Göztepe SK",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Lucho García",
+     "in": true,
+     "other": "Sevilla",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "José Lara",
+     "in": true,
+     "other": "Sevilla",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Héctor Hernández",
+     "in": true,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Nacho González",
+     "in": true,
+     "other": "Plaza Colonia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rui Costa",
+     "in": true,
+     "other": "Porto",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Miku",
+     "in": true,
+     "other": "Omonia Nicosia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Uche Agbo",
+     "in": true,
+     "other": "Standard de Liège",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Derik Osede",
+     "in": true,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Raí",
+     "in": true,
+     "other": "Zaragoza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Emre Çolak",
+     "in": false,
+     "other": "Fatih Karagümrük SK",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Vassilis Lampropoulos",
+     "in": false,
+     "other": "VfL Bochum",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Dani Giménez",
+     "in": false,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Borja Valle",
+     "in": false,
+     "other": "Dinamo de Bucarest",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "David Simón",
+     "in": false,
+     "other": "FC Cartagena",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Christian Santos",
+     "in": false,
+     "other": "VfL Osnabrück",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Gaku Shibasaki",
+     "in": false,
+     "other": "CD Leganés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "David Sánchez",
+     "in": false,
+     "other": "Hércules",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Ager Aketxe",
+     "in": false,
+     "other": "UD Almería",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Luis Ruiz",
+     "in": false,
+     "other": "CD Lugo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Gerard Valentín",
+     "in": false,
+     "other": "CD Lugo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Fede Cartabia",
+     "in": false,
+     "other": "Shabab Al-Ahli",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Vicente Gómez",
+     "in": false,
+     "other": "Kerala Blasters FC",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Michele Somma",
+     "in": false,
+     "other": "Palermo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Diego Rolan",
+     "in": false,
+     "other": "Pyramids FC",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rui Costa",
+     "in": false,
+     "other": "Santa Clara",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    }
+   ]
+  },
+  "2021-22": {
+   "complete": true,
+   "src": [
+    {
+     "title": "Tempada 2021/22 do Deportivo da Coruña",
+     "publisher": "Galipedia (Wikipedia)",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7775469",
+     "date": "2026-11-10"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Juan Carlos Menudo",
+     "in": true,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Diego Aguirre",
+     "in": true,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Ian Mackay",
+     "in": true,
+     "other": "Sabadell",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Alberto Quiles",
+     "in": true,
+     "other": "Recreativo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rafa de Vicente",
+     "in": true,
+     "other": "UCAM Murcia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Adrián Lapeña",
+     "in": true,
+     "other": "Castellón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Josep Calavera",
+     "in": true,
+     "other": "Atlético de Madrid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "William de Camargo",
+     "in": true,
+     "other": "Leganés",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Trigueros",
+     "in": true,
+     "other": "Mirandés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Juergen Elitim",
+     "in": true,
+     "other": "Watford FC",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Jaime Sánchez",
+     "in": true,
+     "other": "Sabadell",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Alberto Benito",
+     "in": true,
+     "other": "Albacete",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Carlos Doncel",
+     "in": true,
+     "other": "Valladolid B",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Víctor García",
+     "in": true,
+     "other": "Valladolid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mario Soriano",
+     "in": true,
+     "other": "Atlético de Madrid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Álvaro Rey",
+     "in": true,
+     "other": "Bolívar",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Antoñito",
+     "in": true,
+     "other": "FC Cartagena",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mujaid",
+     "in": false,
+     "other": "KRC Genk",
+     "type": "transfer",
+     "v": 1.7,
+     "lo": null,
+     "hi": 2.0,
+     "note": {
+      "en": "A later report says about €1.7m; Galician Wikipedia says about €2m. Announced in May 2021.",
+      "he": "דיווח מאוחר נוקב בכ-1.7 מיליון; ויקיפדיה הגליסית כותבת כ-2 מיליון. הוכרז במאי 2021."
+     },
+     "src": [
+      {
+       "title": "El Rayo, en negociaciones avanzadas por Mujaid Sadick",
+       "publisher": "FútbolFantasy",
+       "url": "https://www.futbolfantasy.com/laliga/noticias/150075-el-rayo-en-negociaciones-avanzadas-por-mujaid-sadick",
+       "date": "2026-08-30"
+      },
+      {
+       "title": "Tempada 2021/22 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7775469",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Nacho González",
+     "in": false,
+     "other": "Apollon Larissa",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Carlos Abad",
+     "in": false,
+     "other": "Atlético Baleares",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Derik Osede",
+     "in": false,
+     "other": "Alcoyano",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Raí",
+     "in": false,
+     "other": "Bahia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Lucho García",
+     "in": false,
+     "other": "Ponferradina",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rayco",
+     "in": false,
+     "other": "Unionistas",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Eneko Bóveda",
+     "in": false,
+     "other": "Olympiakos Nicosia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Adri Castro",
+     "in": false,
+     "other": "Arenteiro",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Borja Galán",
+     "in": false,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Claudio Beauvue",
+     "in": false,
+     "other": "US Boulogne",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Salva Ruiz",
+     "in": false,
+     "other": "Castellón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Diego Rolan",
+     "in": false,
+     "other": "FC Juárez",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Keko Gontán",
+     "in": false,
+     "other": "Sacramento Republic",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Fede Cartabia",
+     "in": false,
+     "other": "Shabab Al-Ahli",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Yago Gandoy",
+     "in": false,
+     "other": "Coruxo",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Uche Agbo",
+     "in": false,
+     "other": "Slovan Bratislava",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Celso Borges",
+     "in": false,
+     "other": "Alajuelense",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Jorge Valín",
+     "in": false,
+     "other": "Cornellà",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Alberto Benito",
+     "in": false,
+     "other": "Cultural Leonesa",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Juan Carlos Menudo",
+     "in": false,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    }
+   ]
+  },
+  "2022-23": {
+   "complete": true,
+   "src": [
+    {
+     "title": "Tempada 2022/23 do Deportivo da Coruña",
+     "publisher": "Galipedia (Wikipedia)",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7800208",
+     "date": "2026-11-23"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Santamaría",
+     "in": true,
+     "other": "Badajoz",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Narro",
+     "in": true,
+     "other": "Valladolid",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Isi",
+     "in": true,
+     "other": "Badajoz",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Edu Sousa",
+     "in": true,
+     "other": "Talavera de la Reina",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Olabe",
+     "in": true,
+     "other": "Alcorcón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Raúl Carnero",
+     "in": true,
+     "other": "Valladolid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mario Soriano",
+     "in": true,
+     "other": "Atlético de Madrid",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Retu",
+     "in": true,
+     "other": "Real Madrid Castilla",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Ibai Gómez",
+     "in": true,
+     "other": "Foolad",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rubén Díez",
+     "in": true,
+     "other": "Tenerife",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Kuki Zalazar",
+     "in": true,
+     "other": "Ponferradina",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Max Svensson",
+     "in": true,
+     "other": "Espanyol",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Martinez",
+     "in": true,
+     "other": "Nîmes Olympique",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Lucas Pérez",
+     "in": true,
+     "other": "Cádiz",
+     "type": "transfer",
+     "v": 0.507,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Deportivo paid about €507,000 of a €1m deal; the player paid the other €493,000 himself.",
+      "he": "דפורטיבו שילמה כ-507 אלף אירו מתוך עסקה של מיליון; את 493 אלף הנותרים שילם השחקן מכיסו."
+     },
+     "src": [
+      {
+       "title": "Lucas Pérez deja la Primera por el fútbol no profesional y pierde 493.000 euros para que el Dépor regrese a la élite",
+       "publisher": "El Debate",
+       "url": "https://www.eldebate.com/deportes/futbol/20230101/lucas-perez-deja-1a-division-futbol-no-profesional-depor-regrese-elite_83447.html",
+       "date": "2023-01-01"
+      },
+      {
+       "title": "Tempada 2022/23 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7800208",
+       "date": "2026-11-23"
+      }
+     ]
+    },
+    {
+     "player": "Lebedenko",
+     "in": true,
+     "other": "Lugo",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Kike Saverio",
+     "in": true,
+     "other": "Osasuna",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pepe Sánchez",
+     "in": true,
+     "other": "Granada",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Arturo",
+     "in": true,
+     "other": "San Sebastián de los Reyes",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Noel",
+     "in": false,
+     "other": "Real Madrid Castilla",
+     "type": "transfer",
+     "v": 0.6,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The amount appears only in Galician Wikipedia's table.",
+      "he": "הסכום מופיע רק בטבלה של ויקיפדיה הגליסית."
+     },
+     "src": [
+      {
+       "title": "Tempada 2022/23 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7800208",
+       "date": "2026-11-23"
+      }
+     ]
+    },
+    {
+     "player": "Miku",
+     "in": false,
+     "other": "Real Murcia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Aguirre",
+     "in": false,
+     "other": "Fuenlabrada",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rafa de Vicente",
+     "in": false,
+     "other": "San Sebastián de los Reyes",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Trigueros",
+     "in": false,
+     "other": "Cultural Leonesa",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Álvaro Rey",
+     "in": false,
+     "other": "Xerez",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Valín",
+     "in": false,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Gandoy",
+     "in": false,
+     "other": "Coruxo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Doncel",
+     "in": false,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Héctor Hernández",
+     "in": false,
+     "other": "Rayo Majadahonda",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Ibai Gómez",
+     "in": false,
+     "other": "Santutxu",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Gorka Santamaría",
+     "in": false,
+     "other": "Badajoz",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Granero",
+     "in": false,
+     "other": "Castellón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Retu",
+     "in": false,
+     "other": "Hércules",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Narro",
+     "in": false,
+     "other": "Atlético Baleares",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    }
+   ]
+  },
+  "2023-24": {
+   "complete": true,
+   "src": [
+    {
+     "title": "Tempada 2023/24 do Deportivo da Coruña",
+     "publisher": "Galipedia (Wikipedia)",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7775471",
+     "date": "2026-11-10"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Paris Adot",
+     "in": true,
+     "other": "Ponferradina",
+     "type": "transfer",
+     "v": 0.05,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The amount appears only in Galician Wikipedia's table.",
+      "he": "הסכום מופיע רק בטבלה של ויקיפדיה הגליסית."
+     },
+     "src": [
+      {
+       "title": "Tempada 2023/24 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7775471",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Germán",
+     "in": true,
+     "other": "Ibiza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Balenziaga",
+     "in": true,
+     "other": "Athletic Club",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Vázquez",
+     "in": true,
+     "other": "FC Cartagena",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Davo",
+     "in": true,
+     "other": "Eupen",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Barbero",
+     "in": true,
+     "other": "Osasuna Promesas",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "José Ángel",
+     "in": true,
+     "other": "Tenerife",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Ximo Navarro",
+     "in": true,
+     "other": "Fortuna Sittard",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Valcarce",
+     "in": true,
+     "other": "Burgos",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Berto Cayarga",
+     "in": true,
+     "other": "Radomiak Radom",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Salva Sevilla",
+     "in": true,
+     "other": "Alavés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Muñoz",
+     "in": true,
+     "other": "Rayo Vallecano",
+     "type": "transfer",
+     "v": 0.2,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The amount appears only in Galician Wikipedia's table.",
+      "he": "הסכום מופיע רק בטבלה של ויקיפדיה הגליסית."
+     },
+     "src": [
+      {
+       "title": "Tempada 2023/24 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7775471",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Hugo Rama",
+     "in": true,
+     "other": "Real Oviedo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Eric Puerto",
+     "in": true,
+     "other": "Antequera",
+     "type": "transfer",
+     "v": 0.02,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The amount appears only in Galician Wikipedia's table.",
+      "he": "הסכום מופיע רק בטבלה של ויקיפדיה הגליסית."
+     },
+     "src": [
+      {
+       "title": "Tempada 2023/24 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7775471",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Raúl Alcaina",
+     "in": true,
+     "other": "Alcoyano",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Luis Quintero",
+     "in": true,
+     "other": "Amorebieta",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Bergantiños",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Retired.",
+      "he": "פרש."
+     },
+     "src": []
+    },
+    {
+     "player": "Quiles",
+     "in": false,
+     "other": "Albacete",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Antoñito",
+     "in": false,
+     "other": "Recreativo de Huelva",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Lapeña",
+     "in": false,
+     "other": "Córdoba",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Edu Sousa",
+     "in": false,
+     "other": "Pontevedra",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Kike Saverio",
+     "in": false,
+     "other": "Aris Salónica",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Lebedenko",
+     "in": false,
+     "other": "Vizela",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mario Soriano",
+     "in": false,
+     "other": "Eibar",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Pablo Brea",
+     "in": false,
+     "other": "Arenteiro",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Olabe",
+     "in": false,
+     "other": "Ibiza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Trilli",
+     "in": false,
+     "other": "Barça Atlètic",
+     "type": "transfer",
+     "v": 0.2,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "His release clause.",
+      "he": "סעיף השחרור שלו."
+     },
+     "src": [
+      {
+       "title": "Barcelona set to complete signing of promising Spanish youngster for bargain price of €200k",
+       "publisher": "Football España",
+       "url": "https://www.football-espana.net/2023/07/11/barcelona-set-to-complete-signing-of-promising-spanish-youngster-for-bargain-price-of-e200k",
+       "date": "2023-07-11"
+      },
+      {
+       "title": "Tempada 2023/24 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7775471",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Arturo",
+     "in": false,
+     "other": "UCAM Murcia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Narro",
+     "in": false,
+     "other": "Lugo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Kuki Zalazar",
+     "in": false,
+     "other": "Córdoba",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Isi",
+     "in": false,
+     "other": "Real Murcia",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Ian Mackay",
+     "in": false,
+     "other": "Eldense",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Pablo Muñoz",
+     "in": false,
+     "other": "Atlético Baleares",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Retu",
+     "in": false,
+     "other": "Hércules",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    }
+   ]
+  },
+  "2024-25": {
+   "complete": true,
+   "src": [
+    {
+     "title": "Tempada 2024/25 do Deportivo da Coruña",
+     "publisher": "Galipedia (Wikipedia)",
+     "url": "https://gl.wikipedia.org/w/index.php?oldid=7611160",
+     "date": "2026-08-14"
+    },
+    {
+     "title": "2024–25 Deportivo de La Coruña season",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388509264",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Mercado Segunda División 2024-2025: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2024-2025/altas-bajas",
+     "date": null
+    }
+   ],
+   "deals": [
+    {
+     "player": "Chacón",
+     "in": true,
+     "other": "Arenteiro",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Petxarroman",
+     "in": true,
+     "other": "Andorra",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mfulu",
+     "in": true,
+     "other": "Las Palmas",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Helton Leite",
+     "in": true,
+     "other": "Antalyaspor",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Obrador",
+     "in": true,
+     "other": "Real Madrid Castilla",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Patiño",
+     "in": true,
+     "other": "Arsenal",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Bouldini",
+     "in": true,
+     "other": "Levante",
+     "type": "transfer",
+     "v": 0.5,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The amount appears only in Galician Wikipedia's table.",
+      "he": "הסכום מופיע רק בטבלה של ויקיפדיה הגליסית."
+     },
+     "src": [
+      {
+       "title": "Tempada 2024/25 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7611160",
+       "date": "2026-08-14"
+      }
+     ]
+    },
+    {
+     "player": "Gauto",
+     "in": true,
+     "other": "Basel",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Herrera",
+     "in": true,
+     "other": "Las Palmas",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Zakaria Eddahchouri",
+     "in": true,
+     "other": "Telstar",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Only an asking price of about €0.3m was reported, not the final fee.",
+      "he": "דווח רק מחיר מבוקש של כ־0.3 מ׳ אירו, לא הסכום הסופי."
+     },
+     "src": [
+      {
+       "title": "Zakaria Eddahchouri wechselt zu Deportivo La Coruna - FCM geht leer aus",
+       "publisher": "Magdeburg-Fussball",
+       "url": "https://magdeburg-fussball.de/transfer-geruechte/fc-magdeburg-zakaria-eddahchouri-deportivo-la-coruna-transfer-3991727",
+       "date": "2025-01-31"
+      },
+      {
+       "title": "Tempada 2024/25 do Deportivo da Coruña",
+       "publisher": "Galipedia (Wikipedia)",
+       "url": "https://gl.wikipedia.org/w/index.php?oldid=7611160",
+       "date": "2026-08-14"
+      }
+     ]
+    },
+    {
+     "player": "Denis Genreau",
+     "in": true,
+     "other": "Toulouse",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Nemanja Tošić",
+     "in": true,
+     "other": "Zürich",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Balenziaga",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Retired.",
+      "he": "פרש."
+     },
+     "src": []
+    },
+    {
+     "player": "Salva Sevilla",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Paris Adot",
+     "in": false,
+     "other": "Algeciras",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Brea",
+     "in": false,
+     "other": "San Sebastián de los Reyes",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Pablo Valcarce",
+     "in": false,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Pablo Muñoz",
+     "in": false,
+     "other": "Marbella",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Berto Cayarga",
+     "in": false,
+     "other": "Real Unión",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Iano Simão",
+     "in": false,
+     "other": "Arenteiro",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Rubén López",
+     "in": false,
+     "other": "Barcelona Atlètic",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Raúl Alcaina",
+     "in": false,
+     "other": "Real Murcia",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Chacón",
+     "in": false,
+     "other": "Cultural Leonesa",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Lucas",
+     "in": false,
+     "other": "PSV Eindhoven",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": []
+    },
+    {
+     "player": "Eric Puerto",
+     "in": false,
+     "other": "Marbella",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Davo",
+     "in": false,
+     "other": "Real Murcia",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Davo",
+     "in": true,
+     "other": "Eupen",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": 0.3,
+     "note": {
+      "en": "Bought after his loan. Onda Cero: under €300,000, in two instalments.",
+      "he": "נרכש אחרי ההשאלה. אונדה סרו: פחות מ-300 אלף אירו, בשני תשלומים."
+     },
+     "src": [
+      {
+       "title": "2024–25 Deportivo de La Coruña season",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1388509264",
+       "date": "2026-11-28"
+      },
+      {
+       "title": "Deportivo pagará por Davo menos de 300.000 euros en dos plazos (title read from the address; page would not open)",
+       "publisher": "Onda Cero",
+       "url": "https://www.ondacero.es/emisoras/galicia/coruna/onda-deportiva/deportivo-pagara-davo-menos-300000-euros-dos-plazos-brigthon-tienta-david-mella_2024062066742317901ca9000180d8f7.html",
+       "date": "2024-06-20"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Escudero",
+     "in": true,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Mercado Segunda División 2024-2025: altas y bajas",
+       "publisher": "Fichajes.com",
+       "url": "https://www.fichajes.com/espana/segunda-division/2024-2025/altas-bajas",
+       "date": null
+      }
+     ]
+    },
+    {
+     "player": "Diego Gómez",
+     "in": false,
+     "other": "Arenteiro",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Mercado Segunda División 2024-2025: altas y bajas",
+       "publisher": "Fichajes.com",
+       "url": "https://www.fichajes.com/espana/segunda-division/2024-2025/altas-bajas",
+       "date": null
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "racing": {
+  "2020-21": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Cedric Omoigui",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384585570",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "Álvaro Bustos",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384580696",
+     "date": "2026-11-09"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Ismael Benktib",
+     "in": true,
+     "other": "Elche Ilicitano",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Ismael Benktib",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384797677",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Bustos",
+     "in": true,
+     "other": "Pontevedra",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álvaro Bustos",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384580696",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Patrick Soko",
+     "in": true,
+     "other": "Mineros de Zacatecas",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Patrick Soko",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385254474",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Cedric Omoigui",
+     "in": true,
+     "other": "Royal Excel Mouscron",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Cedric Omoigui",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384585570",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Bernardo Matić",
+     "in": true,
+     "other": "Široki Brijeg",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Bernardo Matić",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382920432",
+       "date": "2026-10-31"
+      }
+     ]
+    },
+    {
+     "player": "Isaac Nana",
+     "in": true,
+     "other": "Cornellà",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Isaac Nana Asare",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385570335",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Pablo Andrade",
+     "in": true,
+     "other": "Ourense CF",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Pablo Andrade",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384928197",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Adrián Balboa",
+     "in": true,
+     "other": "Belgrano",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Adrián Balboa",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384696482",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Riki",
+     "in": true,
+     "other": "Real Oviedo",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Riki (footballer, born 1997)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384820514",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Luan Capanni",
+     "in": true,
+     "other": "AC Milan",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Luan Capanni",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385233237",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Lars Gerson",
+     "in": true,
+     "other": "IFK Norrköping",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Lars Gerson",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392393526",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Traver",
+     "in": true,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Álvaro Traver",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385014318",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Isma López",
+     "in": true,
+     "other": "Dinamo București",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Isma López",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385570653",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Ruiz",
+     "in": false,
+     "other": "Charlotte FC",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": 0.913,
+     "note": {
+      "en": "Charlotte paid his release clause; ESPN does not state the amount. Racing's accounts put all income from player sales and training rights that season at €912,772.",
+      "he": "שארלוט שילמה את סעיף השחרור; ESPN לא מציינת את הסכום. לפי דוחות ראסינג, כל ההכנסות ממכירת שחקנים ומזכויות הכשרה באותה עונה היו 912,772 אירו."
+     },
+     "src": [
+      {
+       "title": "Sergio Ruiz, primer fichaje del Charlotte, club que debutará en la MLS en la temporada 2021",
+       "publisher": "ESPN Deportes",
+       "url": "https://espndeportes.espn.com/futbol/mls/nota/_/id/7136844/sergio-ruiz-primer-fichaje-charlotte-debutara-mls-temporada-2021",
+       "date": "2020-07-08"
+      },
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Sergio Ruiz (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384617563",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Aitor Buñuel",
+     "in": false,
+     "other": "Almería",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Aitor Buñuel",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385247662",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Nico Hidalgo",
+     "in": false,
+     "other": "Extremadura",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Nico Hidalgo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385432928",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Iñaki Olaortua",
+     "in": false,
+     "other": "Atlético Baleares",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Iñaki Olaortua",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385215566",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Rafa Tresaco",
+     "in": false,
+     "other": "Marbella",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Rafa Tresaco",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385439114",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Nando García",
+     "in": false,
+     "other": "AEK Larnaca",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Nando García",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385247469",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Guillermo Fernández",
+     "in": false,
+     "other": "Burgos",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Guillermo Fernández (footballer, born 1993)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385870972",
+       "date": "2026-11-15"
+      }
+     ]
+    },
+    {
+     "player": "David Rodríguez",
+     "in": false,
+     "other": "Racing de Ferrol",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "David Rodríguez (footballer, born 1986)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382581802",
+       "date": "2026-10-29"
+      }
+     ]
+    },
+    {
+     "player": "Abraham Minero",
+     "in": false,
+     "other": "Lleida Esportiu",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Abraham Minero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1381520508",
+       "date": "2026-10-23"
+      }
+     ]
+    },
+    {
+     "player": "Mario Ortiz",
+     "in": false,
+     "other": "Córdoba",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Mario Ortiz (Spanish footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382237634",
+       "date": "2026-10-27"
+      }
+     ]
+    },
+    {
+     "player": "Ritchie Kitoko",
+     "in": false,
+     "other": "Apollon Smyrnis",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Ritchie Kitoko",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384615565",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Juan Gutiérrez",
+     "in": false,
+     "other": "CD Ebro",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juan Gutiérrez (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385412882",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Miguel Goñi",
+     "in": false,
+     "other": "Laredo",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Miguel Goñi",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384924016",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Ismael Benktib",
+     "in": false,
+     "other": "Maghreb de Fez",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Ismael Benktib",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384797677",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Javier Siverio",
+     "in": false,
+     "other": "Las Palmas Atlético",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Javier Siverio",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1388678943",
+       "date": "2026-11-29"
+      }
+     ]
+    }
+   ]
+  },
+  "2021-22": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Cuentas anuales 2021-2022",
+     "publisher": "Real Racing Club de Santander",
+     "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+     "date": null
+    },
+    {
+     "title": "Pablo Bobadilla",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384613691",
+     "date": "2026-11-09"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Fausto Tienza",
+     "in": true,
+     "other": "Panathinaikos",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Fausto Tienza",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384905980",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Carlos Castro",
+     "in": true,
+     "other": "Dinamo Tbilisi",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Carlos Castro (footballer, born 1995)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392901613",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "player": "Miquel Parera",
+     "in": true,
+     "other": "Mallorca",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Miquel Parera",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384610775",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Pablo Bobadilla",
+     "in": true,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Pablo Bobadilla",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384613691",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Marcos",
+     "in": true,
+     "other": "Cultural Leonesa",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Sergio Marcos",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384933947",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Unai Medina",
+     "in": true,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Unai Medina",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384937347",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Eneko Satrústegui",
+     "in": true,
+     "other": "Castellón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Eneko Satrústegui",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383888893",
+       "date": "2026-11-05"
+      }
+     ]
+    },
+    {
+     "player": "Borja Domínguez",
+     "in": true,
+     "other": "Lugo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Borja Domínguez",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385374816",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Pol Moreno",
+     "in": true,
+     "other": "Cornellà",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Pol Moreno",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385437544",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Arturo Molina",
+     "in": true,
+     "other": "Fuenlabrada",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Arturo Molina (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384582693",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Jack Harper",
+     "in": true,
+     "other": "Getafe",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jack Harper (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391514622",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "player": "Manu Justo",
+     "in": true,
+     "other": "Elche",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Manu Justo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385582993",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Javi Vázquez",
+     "in": true,
+     "other": "UD Ibiza",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Javi Vázquez (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385408150",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Bernardo Matić",
+     "in": false,
+     "other": "Istra 1961",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Bernardo Matić",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382920432",
+       "date": "2026-10-31"
+      }
+     ]
+    },
+    {
+     "player": "Isaac Nana",
+     "in": false,
+     "other": "Cornellà",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Isaac Nana Asare",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385570335",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Iván Crespo",
+     "in": false,
+     "other": "Algeciras",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Iván Crespo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384911534",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Jordi Figueras",
+     "in": false,
+     "other": "Algeciras",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Jordi Figueras",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391187271",
+       "date": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "player": "Jon Ander",
+     "in": false,
+     "other": "SD Logroñés",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Jon Ander (footballer, born 1990)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385410424",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Óscar Gil",
+     "in": false,
+     "other": "Amorebieta",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Óscar Gil (footballer, born 1995)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385252720",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Martín Solar",
+     "in": false,
+     "other": "Granada",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Martín Solar",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385239401",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Lars Gerson",
+     "in": false,
+     "other": "SK Brann",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Lars Gerson",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392393526",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Traver",
+     "in": false,
+     "other": "Alzira",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Álvaro Traver",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385014318",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Miguel Goñi",
+     "in": false,
+     "other": "Laredo",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Miguel Goñi",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384924016",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Cejudo",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Retired.",
+      "he": "פרש."
+     },
+     "src": [
+      {
+       "title": "Álvaro Cejudo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382477991",
+       "date": "2026-10-28"
+      }
+     ]
+    }
+   ]
+  },
+  "2022-23": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Mercado Segunda División 2022-2023: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2022-2023/altas-bajas",
+     "date": null
+    },
+    {
+     "title": "Cuentas anuales 2022-2023",
+     "publisher": "Real Racing Club de Santander",
+     "url": "https://statics-maker.llt-services.com/rac/documents/2024/02/05/0a7c512d-22ff-44d0-a7ee-87e818646c72-385.pdf",
+     "date": null
+    }
+   ],
+   "deals": [
+    {
+     "player": "Iñigo Vicente",
+     "in": true,
+     "other": "Athletic Club",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Iñigo Vicente",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385038257",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Jokin Ezkieta",
+     "in": true,
+     "other": "Athletic Club",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2022-2023",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2024/02/05/0a7c512d-22ff-44d0-a7ee-87e818646c72-385.pdf",
+       "date": null
+      },
+      {
+       "title": "Jokin Ezkieta",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385410409",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Aritz Aldasoro",
+     "in": true,
+     "other": "Real Sociedad B",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Aritz Aldasoro",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385016383",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Peque Fernández",
+     "in": true,
+     "other": "Barcelona B",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Gerard Fernández",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391005113",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "player": "Dani Fernández",
+     "in": true,
+     "other": "Badajoz",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Dani Fernández (footballer, born 1997)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1389627930",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "player": "Rubén Alves",
+     "in": true,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Rubén Alves",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385442204",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Saúl García",
+     "in": true,
+     "other": "Alavés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Saúl García (footballer, born 1994)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385265954",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Germán Sánchez",
+     "in": true,
+     "other": "Granada",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2022-2023",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2024/02/05/0a7c512d-22ff-44d0-a7ee-87e818646c72-385.pdf",
+       "date": null
+      },
+      {
+       "title": "Germán Sánchez (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383219849",
+       "date": "2026-11-01"
+      }
+     ]
+    },
+    {
+     "player": "Jorge Pombo",
+     "in": true,
+     "other": "Cádiz",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jorge Pombo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392371648",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "player": "Matheus Aiás",
+     "in": true,
+     "other": "Orlando City",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "The club's accounts say no player was signed for a fee this season.",
+      "he": "בדוחות של המועדון כתוב שאף שחקן לא נרכש בתשלום בעונה הזאת."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2022-2023",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2024/02/05/0a7c512d-22ff-44d0-a7ee-87e818646c72-385.pdf",
+       "date": null
+      },
+      {
+       "title": "Matheus Aiás",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390991637",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "player": "Marco Sangalli",
+     "in": true,
+     "other": "Real Oviedo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Marco Sangalli",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385425690",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Jordi Mboula",
+     "in": true,
+     "other": "Mallorca",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jordi Mboula",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387597688",
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "player": "Sekou Gassama",
+     "in": true,
+     "other": "Valladolid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Sekou Gassama",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385084315",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Alfon González",
+     "in": true,
+     "other": "Celta",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "List of Spanish football transfers summer 2022",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1376286509",
+       "date": "2026-09-23"
+      }
+     ]
+    },
+    {
+     "player": "Juergen Elitim",
+     "in": true,
+     "other": "Watford",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juergen Elitim",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385576014",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Roko Baturina",
+     "in": true,
+     "other": "Ferencváros",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Roko Baturina",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392043939",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "player": "Pablo Torre",
+     "in": false,
+     "other": "Barcelona",
+     "type": "transfer",
+     "v": 5.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Fixed fee before tax, from Racing's accounts; add-ons are extra.",
+      "he": "סכום קבוע לפני מס, מתוך דוחות ראסינג; יש גם תוספות."
+     },
+     "src": [
+      {
+       "title": "Cuentas anuales 2021-2022",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2023/05/17/83b4a093-106d-4808-88d0-3b60ed268cd4-317.pdf",
+       "date": null
+      },
+      {
+       "title": "Cuentas anuales 2022-2023",
+       "publisher": "Real Racing Club de Santander",
+       "url": "https://statics-maker.llt-services.com/rac/documents/2024/02/05/0a7c512d-22ff-44d0-a7ee-87e818646c72-385.pdf",
+       "date": null
+      },
+      {
+       "title": "Pablo Torre (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385591260",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Patrick Soko",
+     "in": false,
+     "other": "Huesca",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Patrick Soko",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385254474",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Bustos",
+     "in": false,
+     "other": "Alcorcón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álvaro Bustos",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384580696",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Marcos",
+     "in": false,
+     "other": "Hércules",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Sergio Marcos",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384933947",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Borja Domínguez",
+     "in": false,
+     "other": "Pontevedra",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Borja Domínguez",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385374816",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Lucas Díaz",
+     "in": false,
+     "other": "Atlético Baleares",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Lucas Díaz",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385053266",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Marco Camus",
+     "in": false,
+     "other": "Córdoba",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Marco Camus",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384440885",
+       "date": "2026-11-08"
+      }
+     ]
+    },
+    {
+     "player": "Juan Gutiérrez",
+     "in": false,
+     "other": "Ceuta",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juan Gutiérrez (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385412882",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Marcos Bustillo",
+     "in": false,
+     "other": "La Nucía",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Marcos Bustillo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383409894",
+       "date": "2026-11-02"
+      }
+     ]
+    },
+    {
+     "player": "Saúl García Darriba",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Iván Alonso",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Simón Luca Pérez",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Daniel Salas",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    }
+   ]
+  },
+  "2023-24": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Mercado Segunda División 2023-2024: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2023-2024/altas-bajas",
+     "date": null
+    },
+    {
+     "title": "List of Spanish football transfers winter 2023–24",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356658101",
+     "date": "2026-05-29"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Lago Junior",
+     "in": true,
+     "other": "Málaga",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Lago Junior",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385579218",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Ekain Zenitagoia",
+     "in": true,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Ekain Zenitagoia",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384590201",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Clément Grenier",
+     "in": true,
+     "other": "Mallorca",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Clément Grenier",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391128504",
+       "date": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Santamaría",
+     "in": true,
+     "other": "Sporting B",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álvaro Santamaría (footballer, born 2001)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385174276",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Jordi Mboula",
+     "in": true,
+     "other": "Hellas Verona",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jordi Mboula",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387597688",
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "player": "Manu Hernando",
+     "in": true,
+     "other": "Amorebieta",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Manu Hernando",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385236738",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Iván Morante",
+     "in": true,
+     "other": "UD Ibiza",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Iván Morante",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384911645",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Juan Carlos Arana",
+     "in": true,
+     "other": "Eibar",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juan Carlos Arana",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385045732",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Andrés Martín",
+     "in": true,
+     "other": "Rayo Vallecano",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Andrés Martín (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385548973",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Roko Baturina",
+     "in": true,
+     "other": "Gil Vicente",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Roko Baturina",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392043939",
+       "date": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "player": "Adrián Corral",
+     "in": true,
+     "other": null,
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Jorge Pombo",
+     "in": false,
+     "other": "FC Andorra",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jorge Pombo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392371648",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    {
+     "player": "Matheus Aiás",
+     "in": false,
+     "other": "Moreirense",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Matheus Aiás",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390991637",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "player": "Eneko Satrústegui",
+     "in": false,
+     "other": "Wisła Kraków",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Eneko Satrústegui",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383888893",
+       "date": "2026-11-05"
+      }
+     ]
+    },
+    {
+     "player": "Unai Medina",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Unai Medina",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384937347",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Fausto Tienza",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Fausto Tienza",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384905980",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Dalisson de Almeida",
+     "in": false,
+     "other": "Pontevedra",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Dalisson de Almeida",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386027999",
+       "date": "2026-11-16"
+      }
+     ]
+    },
+    {
+     "player": "Pablo Bobadilla",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Pablo Bobadilla",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384613691",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Arturo Molina",
+     "in": false,
+     "other": "Real Murcia",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Arturo Molina (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384582693",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Marco Camus",
+     "in": false,
+     "other": "Valencia Mestalla",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Marco Camus",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384440885",
+       "date": "2026-11-08"
+      }
+     ]
+    },
+    {
+     "player": "Ayoub Jabbari",
+     "in": false,
+     "other": "Paris FC",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Ayoub Jabbari",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385907221",
+       "date": "2026-11-15"
+      }
+     ]
+    },
+    {
+     "player": "Cedric Omoigui",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Cedric Omoigui",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384585570",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Yeray Cabanzón",
+     "in": false,
+     "other": "Ponferradina",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Yeray Cabanzón",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384939081",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Diego Mirapeix",
+     "in": false,
+     "other": null,
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    }
+   ]
+  },
+  "2024-25": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Mercado Segunda División 2024-2025: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2024-2025/altas-bajas",
+     "date": null
+    },
+    {
+     "title": "List of Spanish football transfers winter 2024–25",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356658360",
+     "date": "2026-05-29"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Juan Carlos Arana",
+     "in": true,
+     "other": "Eibar",
+     "type": "transfer",
+     "v": 1.5,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Purchase clause, exercised in May 2024.",
+      "he": "סעיף הרכישה, שהופעל במאי 2024."
+     },
+     "src": [
+      {
+       "title": "Arana culmina el plan del Racing a las puertas de un playoff histórico",
+       "publisher": "Qué!",
+       "url": "https://www.que.es/2024/05/28/arana-racing-de-santander-playoff/",
+       "date": "2024-05-28"
+      },
+      {
+       "title": "Juan Carlos Arana",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385045732",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Maguette Gueye",
+     "in": true,
+     "other": "Partizani",
+     "type": "transfer",
+     "v": 1.0,
+     "lo": 0.5,
+     "hi": null,
+     "note": {
+      "en": "Reported, not official; Fichajes.com lists €0.5m.",
+      "he": "לפי דיווח, לא רשמי; Fichajes.com רושם 0.5 מיליון."
+     },
+     "src": [
+      {
+       "title": "Maguette Gueye joins Racing de Santander from FK Partizani in €1 million transfer",
+       "publisher": "Africa Soccer",
+       "url": "https://africasoccer.com/?p=124965",
+       "date": null
+      },
+      {
+       "title": "Maguette Gueye",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384607489",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Suleiman Camara",
+     "in": true,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": null,
+     "lo": 0.4,
+     "hi": 0.5,
+     "note": {
+      "en": "Reported as between €400,000 and €500,000.",
+      "he": "דווח בין 400 ל-500 אלף אירו."
+     },
+     "src": [
+      {
+       "title": "El Racing hace oficial el traspaso de Suleiman Camara al Slovan Bratislava",
+       "publisher": "FútbolFantasy",
+       "url": "https://www.futbolfantasy.com/laliga/noticias/148220-el-racing-hace-oficial-el-traspaso-de-suleiman-camara-al-slovan-bratislava",
+       "date": "2026-08-03"
+      },
+      {
+       "title": "Suleiman Camara",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1389065505",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "player": "Andrés Martín",
+     "in": true,
+     "other": "Rayo Vallecano",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Fee undisclosed.",
+      "he": "הסכום לא פורסם."
+     },
+     "src": [
+      {
+       "title": "Andrés Martín (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385548973",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Clément Michelin",
+     "in": true,
+     "other": "Bordeaux",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Clément Michelin",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384435011",
+       "date": "2026-11-08"
+      }
+     ]
+    },
+    {
+     "player": "Javi Montero",
+     "in": true,
+     "other": "Beşiktaş",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Javi Montero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384799719",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Javier Castro",
+     "in": true,
+     "other": "Alcorcón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Javier Castro (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385572517",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Jon Karrikaburu",
+     "in": true,
+     "other": "Real Sociedad",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jon Karrikaburu",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384914365",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Unai Vencedor",
+     "in": true,
+     "other": "Athletic Club",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Unai Vencedor",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390408934",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "player": "Pablo Rodríguez",
+     "in": true,
+     "other": "Lecce",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Pablo Rodríguez (footballer, born 2001)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392289688",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "player": "Rober González",
+     "in": true,
+     "other": "NEC Nijmegen",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Rober (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385594861",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Víctor Meseguer",
+     "in": true,
+     "other": "Valladolid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Víctor Meseguer",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384937806",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Peque Fernández",
+     "in": false,
+     "other": "Sevilla",
+     "type": "transfer",
+     "v": 4.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Release clause.",
+      "he": "סעיף השחרור."
+     },
+     "src": [
+      {
+       "title": "Sevilla poised to complete €4m signing of former Barcelona youngster that scored 19 goals last season",
+       "publisher": "Football España (Yahoo Sports)",
+       "url": "https://ca.sports.yahoo.com/news/sevilla-poised-complete-4m-signing-172700485.html",
+       "date": "2024-07-10"
+      }
+     ]
+    },
+    {
+     "player": "Rubén Alves",
+     "in": false,
+     "other": "Tenerife",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Rubén Alves",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385442204",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Germán Sánchez",
+     "in": false,
+     "other": "San Fernando",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Germán Sánchez (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383219849",
+       "date": "2026-11-01"
+      }
+     ]
+    },
+    {
+     "player": "Dani Fernández",
+     "in": false,
+     "other": "Khimki",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Dani Fernández (footballer, born 1997)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1389627930",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "player": "Cedric Omoigui",
+     "in": false,
+     "other": "Fuenlabrada",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Cedric Omoigui",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384585570",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Santamaría",
+     "in": false,
+     "other": "Real Avilés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álvaro Santamaría (footballer, born 2001)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385174276",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Diego Campo",
+     "in": false,
+     "other": "Gimnástica de Torrelavega",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Diego Campo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385386582",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Juan Gutiérrez",
+     "in": false,
+     "other": "Mirandés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juan Gutiérrez (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385412882",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Marcos Bustillo",
+     "in": false,
+     "other": "Sestao River",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Marcos Bustillo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383409894",
+       "date": "2026-11-02"
+      }
+     ]
+    },
+    {
+     "player": "Diego Mirapeix",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Germán Fernández Hidalgo",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mario Jorrín",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Jordi Mboula",
+     "in": false,
+     "other": "Gil Vicente",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jordi Mboula",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1387597688",
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "player": "Jorge Delgado",
+     "in": false,
+     "other": "Valladolid Promesas",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jorge Delgado (footballer, born 2002)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385222711",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Clément Grenier",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Clément Grenier",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391128504",
+       "date": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "player": "Yeray Cabanzón",
+     "in": false,
+     "other": "Ponferradina",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Yeray Cabanzón",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384939081",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Neco Celorio",
+     "in": false,
+     "other": null,
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    }
+   ]
+  }
+ },
+ "malaga": {
+  "2021-22": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Mercado Segunda División 2021-2022: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2021-2022/altas-bajas",
+     "date": null
+    }
+   ],
+   "deals": [
+    {
+     "player": "Brandon Thomas",
+     "in": true,
+     "other": "Osasuna",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Brandon Thomas (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390987683",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "player": "Mathieu Peybernes",
+     "in": true,
+     "other": "Almería",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Mathieu Peybernes",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385585245",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Genaro Rodríguez",
+     "in": true,
+     "other": "Mirandés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Genaro Rodríguez",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385397681",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Javi Jiménez",
+     "in": true,
+     "other": "Mirandés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Javi Jiménez (footballer, born 1996)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385219186",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Jozabed",
+     "in": true,
+     "other": "Celta",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "List of Spanish football transfers summer 2021",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1368991061",
+       "date": "2026-08-12"
+      },
+      {
+       "title": "Jozabed",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383266512",
+       "date": "2026-11-01"
+      }
+     ]
+    },
+    {
+     "player": "Paulino de la Fuente",
+     "in": true,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Paulino de la Fuente",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385254900",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Adrián López",
+     "in": true,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Víctor Gómez",
+     "in": true,
+     "other": "Espanyol",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Víctor Gómez (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385602082",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Antoñín",
+     "in": true,
+     "other": "Granada",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Antoñín",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385177069",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Dani Martín",
+     "in": true,
+     "other": "Real Betis",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Dani Martín (footballer, born 1998)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385557145",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Braian Cufré",
+     "in": true,
+     "other": "Mallorca",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Braian Cufré",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385181926",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Sekou Gassama",
+     "in": true,
+     "other": "Valladolid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Sekou Gassama",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385084315",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Ismael Gutiérrez",
+     "in": true,
+     "other": "Atlético Madrid",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Ismael Gutiérrez",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385570564",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Aleix Febas",
+     "in": true,
+     "other": "Mallorca",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Aleix Febas",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384893791",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Vadillo",
+     "in": true,
+     "other": "Espanyol",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álvaro Vadillo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382352083",
+       "date": "2026-10-28"
+      }
+     ]
+    },
+    {
+     "player": "Juan Cruz",
+     "in": false,
+     "other": "Real Betis",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juan Cruz (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385045840",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Kellyan",
+     "in": false,
+     "other": "El Palo",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Kellyan",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385415576",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Guerrero",
+     "in": false,
+     "other": "Atlético Madrid B",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Sergio Guerrero (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384617517",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Mohamed Benkhemassa",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Stefan Šćepović",
+     "in": false,
+     "other": "AEL Limassol",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Stefan Šćepović",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1388269976",
+       "date": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "player": "Eugenio Gutiérrez Gallar",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Alexander González",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Alexander González (footballer, born 1992)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391493760",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "player": "Iván Calero",
+     "in": false,
+     "other": "Alcorcón",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Iván Calero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386702744",
+       "date": "2026-11-20"
+      }
+     ]
+    },
+    {
+     "player": "Gonzalo Crettaz",
+     "in": false,
+     "other": "Badajoz",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Gonzalo Crettaz",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384594668",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Cristo Romero",
+     "in": false,
+     "other": "Real Sociedad B",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Cristo Romero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384435181",
+       "date": "2026-11-08"
+      }
+     ]
+    }
+   ]
+  },
+  "2023-24": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Alfonso Herrero",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392554549",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Juanpe (footballer, born 1996)",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385046183",
+     "date": "2026-11-11"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Alfonso Herrero",
+     "in": true,
+     "other": "Mirandés",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Alfonso Herrero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392554549",
+       "date": "2026-12-20"
+      }
+     ]
+    },
+    {
+     "player": "Juanpe",
+     "in": true,
+     "other": "Lugo",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juanpe (footballer, born 1996)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385046183",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Jokin Gabilondo",
+     "in": true,
+     "other": "Real Sociedad B",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Jokin Gabilondo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384914037",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Einar Galilea",
+     "in": true,
+     "other": "Istra 1961",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Einar Galilea",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386401084",
+       "date": "2026-11-18"
+      }
+     ]
+    },
+    {
+     "player": "Juan Hernández",
+     "in": true,
+     "other": "Burgos",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Juan Hernández (footballer, born 1994)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384803396",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Víctor García",
+     "in": true,
+     "other": "Śląsk Wrocław",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Víctor García (footballer, born May 1994)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385452554",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Dani Sánchez",
+     "in": true,
+     "other": "Numancia",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Dani Sánchez (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385766386",
+       "date": "2026-11-15"
+      }
+     ]
+    },
+    {
+     "player": "Nélson Monte",
+     "in": true,
+     "other": "Dnipro-1",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Nélson Monte",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385248174",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Dioni",
+     "in": true,
+     "other": "Atlético Baleares",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Dioni",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1388725668",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "player": "Luca Sangalli",
+     "in": true,
+     "other": "FC Cartagena",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Luca Sangalli",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385053170",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Manu Molina",
+     "in": true,
+     "other": "Real Zaragoza",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Manu Molina",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385425063",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "David Ferreiro",
+     "in": true,
+     "other": "FC Cartagena",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "David Ferreiro",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386035375",
+       "date": "2026-11-16"
+      }
+     ]
+    },
+    {
+     "player": "Javier Avilés",
+     "in": true,
+     "other": "Leganés",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Javier Avilés",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385219112",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Cristian Gutiérrez",
+     "in": false,
+     "other": "Eibar",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": 1.0,
+     "note": {
+      "en": "The club says it can reach €1m with variables and that it kept a share of a future sale; the fixed part is not given.",
+      "he": "לפי המועדון, הסכום יכול להגיע למיליון אירו כולל משתנים, ונשמר לו חלק ממכירה עתידית; החלק הקבוע לא פורסם."
+     },
+     "src": [
+      {
+       "title": "Cristian, traspasado a la SD Eibar",
+       "publisher": "Málaga CF",
+       "url": "https://www.malagacf.com/en/news/cristian-traspasado-a-la-sd-eibar",
+       "date": null
+      },
+      {
+       "title": "Cristian Gutiérrez (footballer, born 2000)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385188936",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Álex Calvo",
+     "in": false,
+     "other": "FC Andorra",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": 1.5,
+     "note": {
+      "en": "The club says it can reach €1.5m, fixed and variable together, plus 20% of a future sale; the fixed part is not given.",
+      "he": "לפי המועדון, הסכום יכול להגיע ל-1.5 מיליון אירו, קבוע ומשתנים יחד, ועוד 20% ממכירה עתידית; החלק הקבוע לא פורסם."
+     },
+     "src": [
+      {
+       "title": "Álex Calvo, traspasado al FC Andorra",
+       "publisher": "Málaga CF",
+       "url": "https://www.malagacf.com/en/news/alex-calvo-traspasado-al-fc-andorra",
+       "date": null
+      },
+      {
+       "title": "Álex Calvo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385172964",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Lago Junior",
+     "in": false,
+     "other": "Racing de Santander",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Mercado Segunda División 2023-2024: altas y bajas",
+       "publisher": "Fichajes.com",
+       "url": "https://www.fichajes.com/espana/segunda-division/2023-2024/altas-bajas",
+       "date": null
+      },
+      {
+       "title": "Lago Junior",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385579218",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Loren Zúñiga",
+     "in": false,
+     "other": "Real Madrid C",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended early by agreement.",
+      "he": "החוזה הסתיים מוקדם בהסכמה."
+     },
+     "src": [
+      {
+       "title": "Málaga CF and Loren Zúñiga reach a separation agreement",
+       "publisher": "Málaga CF",
+       "url": "https://www.malagacf.com/en/news/malaga-cf-and-loren-zuniga-reach-a-separation-agreement",
+       "date": null
+      },
+      {
+       "title": "Loren Zúñiga",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382727732",
+       "date": "2026-10-29"
+      }
+     ]
+    },
+    {
+     "player": "Pablo Chavarría",
+     "in": false,
+     "other": "Belgrano",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Pablo Chavarría",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391893566",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "player": "Rubén Castro",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Rubén Castro",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384581306",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Rubén Yáñez",
+     "in": false,
+     "other": "Sporting Gijón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left through an exit clause after relegation; joined Sporting as a free agent.",
+      "he": "עזב דרך סעיף יציאה אחרי הירידה; הצטרף לספורטינג כשחקן חופשי."
+     },
+     "src": [
+      {
+       "title": "Rubén Yáñez",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385081286",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Luis Muñoz",
+     "in": false,
+     "other": "FC Cartagena",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Luis Muñoz (footballer, born 1997)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384606975",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Aleix Febas",
+     "in": false,
+     "other": "Elche",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Aleix Febas",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384893791",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Esteban Burgos",
+     "in": false,
+     "other": "América Mineiro",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Esteban Burgos",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392258563",
+       "date": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "player": "Jonás Ramalho",
+     "in": false,
+     "other": "Ohod Club",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Jonás Ramalho",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382619577",
+       "date": "2026-10-29"
+      }
+     ]
+    },
+    {
+     "player": "Julián Delmás",
+     "in": false,
+     "other": "Racing de Ferrol",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Julián Delmás",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386838155",
+       "date": "2026-11-20"
+      }
+     ]
+    },
+    {
+     "player": "Unai Bustinza",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Unai Bustinza",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382657563",
+       "date": "2026-10-29"
+      }
+     ]
+    },
+    {
+     "player": "Álex Gallar",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Left after activating an exit clause following relegation; no fee reported.",
+      "he": "עזב אחרי שהפעיל סעיף יציאה בעקבות הירידה; לא דווח סכום."
+     },
+     "src": [
+      {
+       "title": "Álex Gallar",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385173050",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Alberto Escassi",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Alberto Escassi",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386371400",
+       "date": "2026-11-18"
+      }
+     ]
+    },
+    {
+     "player": "Javi Jiménez",
+     "in": false,
+     "other": "UD Ibiza",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Javi Jiménez (footballer, born 1996)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385219186",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Jozabed",
+     "in": false,
+     "other": "Lugo",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Jozabed",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383266512",
+       "date": "2026-11-01"
+      }
+     ]
+    },
+    {
+     "player": "Issa Fomba",
+     "in": false,
+     "other": "Leganés B",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Issa Fomba",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384911421",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Lumor Agbenyenu",
+     "in": false,
+     "other": "Kifisia",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Lumor Agbenyenu",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385582086",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Víctor Olmo",
+     "in": false,
+     "other": "Linense",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Víctor Olmo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384826789",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Manolo Reina",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Manolo Reina",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384921039",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Alfred N'Diaye",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Alfred N'Diaye",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1389392206",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "player": "Andrés Caro",
+     "in": false,
+     "other": "Betis Deportivo",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Andrés Caro",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385548937",
+       "date": "2026-11-13"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "espanyol": {
+  "2020-21": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Mercado Segunda División 2020-2021: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2020-2021/altas-bajas",
+     "date": null
+    },
+    {
+     "title": "List of Spanish football transfers summer 2020",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390398871",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "List of Spanish football transfers winter 2020–21",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356656671",
+     "date": "2026-05-29"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Óscar Gil",
+     "in": true,
+     "other": "Elche",
+     "type": "transfer",
+     "v": 0.5,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Release clause.",
+      "he": "סעיף השחרור."
+     },
+     "src": [
+      {
+       "title": "List of Spanish football transfers summer 2020",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390398871",
+       "date": "2026-12-09"
+      },
+      {
+       "title": "Óscar Gil (footballer, born 1998)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1389953332",
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    {
+     "player": "Keidi Bare",
+     "in": true,
+     "other": "Málaga",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Fee undisclosed.",
+      "he": "הסכום לא פורסם."
+     },
+     "src": [
+      {
+       "title": "Keidi Bare, new signing of Espanyol",
+       "publisher": "RCD Espanyol",
+       "url": "https://www.rcdespanyol.com/en/new/keidi-bare,-new-signing-of-espanyol/11578",
+       "date": "2020-09-22"
+      },
+      {
+       "title": "Keidi Bare",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391710018",
+       "date": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "player": "Fran Mérida",
+     "in": true,
+     "other": "Osasuna",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "List of Spanish football transfers summer 2020",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390398871",
+       "date": "2026-12-09"
+      },
+      {
+       "title": "Fran Mérida",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383823017",
+       "date": "2026-11-05"
+      }
+     ]
+    },
+    {
+     "player": "Oier Olazábal",
+     "in": true,
+     "other": "Levante",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Oier Olazábal",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382757436",
+       "date": "2026-10-30"
+      }
+     ]
+    },
+    {
+     "player": "Nabil Touaizi",
+     "in": true,
+     "other": "Manchester City (youth)",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Nabil Touaizi",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384816498",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Miguelón",
+     "in": true,
+     "other": "Villarreal",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Miguelón (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385586754",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Álvaro Vadillo",
+     "in": true,
+     "other": "Celta",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álvaro Vadillo",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1382352083",
+       "date": "2026-10-28"
+      }
+     ]
+    },
+    {
+     "player": "Landry Dimata",
+     "in": true,
+     "other": "Anderlecht",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Landry Dimata",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386834524",
+       "date": "2026-11-20"
+      }
+     ]
+    },
+    {
+     "player": "Marc Roca",
+     "in": false,
+     "other": "Bayern Munich",
+     "type": "transfer",
+     "v": 15.0,
+     "lo": 9.0,
+     "hi": null,
+     "note": {
+      "en": "ESPN: €15m plus up to €5m. Kicker, through AP: €9m. betevé: about €10m plus €5m. The clubs gave no figure.",
+      "he": "ESPN: ‏15 מיליון ועוד עד 5 מיליון. קיקר, דרך AP: ‏9 מיליון. betevé: כ-10 מיליון ועוד 5. המועדונים לא פרסמו סכום."
+     },
+     "src": [
+      {
+       "title": "Bayern Munich agree €15m deal to sign Marc Roca from Espanyol - sources",
+       "publisher": "ESPN",
+       "url": "https://africa.espn.com/football/soccer-transfers/story/4198425/bayern-munich-agree-15m-deal-to-sign-marc-roca-from-espanyol-sources",
+       "date": null
+      },
+      {
+       "title": "Bayern Munich signs midfielder Marc Roca from Espanyol",
+       "publisher": "FOX Sports (AP)",
+       "url": "https://www.foxsports.com/articles/soccer/bayern-munich-signs-midfielder-marc-roca-from-espanyol",
+       "date": "2020-10-04"
+      },
+      {
+       "title": "Marc Roca, traspassat al Bayern de Munic",
+       "publisher": "betevé",
+       "url": "https://beteve.cat/esports/marc-roca-traspassat-bayern-munic/",
+       "date": "2020-10-04"
+      },
+      {
+       "title": "Marc Roca",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390280531",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "player": "Pipa",
+     "in": false,
+     "other": "Huddersfield Town",
+     "type": "transfer",
+     "v": 0.55,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Believed to be about £500,000, converted at £0.90 per euro; Huddersfield did not disclose it.",
+      "he": "לפי ההערכה כ-500 אלף ליש״ט, לפי שער של 0.90 ליש״ט לאירו; האדרספילד לא פרסמה סכום."
+     },
+     "src": [
+      {
+       "title": "Pipa on verge of Huddersfield Town exit as Olympiacos close in on transfer",
+       "publisher": "Yorkshire Live",
+       "url": "https://examinerlive.co.uk/sport/football/transfer-news/pipa-verge-huddersfield-town-exit-24270074",
+       "date": "2022-06-20"
+      },
+      {
+       "title": "Pipa (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384929626",
+       "date": "2026-11-10"
+      }
+     ]
+    },
+    {
+     "player": "Víctor Campuzano",
+     "in": false,
+     "other": "Sporting Gijón",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "List of Spanish football transfers winter 2020–21",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1356656671",
+       "date": "2026-05-29"
+      },
+      {
+       "title": "Víctor Campuzano",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1386754063",
+       "date": "2026-11-20"
+      }
+     ]
+    },
+    {
+     "player": "Álex López",
+     "in": false,
+     "other": "Mirandés",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Álex López (footballer, born 1997)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385173260",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Javi López",
+     "in": false,
+     "other": "Adelaide United",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Javi López (footballer, born 1986)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391575965",
+       "date": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "player": "Víctor Sánchez",
+     "in": false,
+     "other": "Western United",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Víctor Sánchez (footballer, born 1987)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385452673",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Naldo",
+     "in": false,
+     "other": "Antalyaspor",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Naldo (footballer, born 1988)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385067517",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Esteban Granero",
+     "in": false,
+     "other": "Marbella",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Esteban Granero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391860463",
+       "date": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "player": "Ander Iturraspe",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Contract ended; he then retired.",
+      "he": "החוזה הסתיים, ואז פרש."
+     },
+     "src": [
+      {
+       "title": "Ander Iturraspe",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1381678547",
+       "date": "2026-10-24"
+      }
+     ]
+    },
+    {
+     "player": "Andrés Prieto",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Alejandro Salto",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Alberto Fernández",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Ignacio González",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Damià Sabater",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Víctor Gómez",
+     "in": false,
+     "other": "Mirandés",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Víctor Gómez (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385602082",
+       "date": "2026-11-14"
+      }
+     ]
+    },
+    {
+     "player": "Moha",
+     "in": false,
+     "other": "Mirandés",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Moha (footballer, born 1997)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1384610933",
+       "date": "2026-11-09"
+      }
+     ]
+    },
+    {
+     "player": "Adrián López Garrote",
+     "in": false,
+     "other": null,
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    }
+   ]
+  }
+ },
+ "rayo": {
+  "2020-21": {
+   "complete": false,
+   "src": [
+    {
+     "title": "Mercado Segunda División 2020-2021: altas y bajas",
+     "publisher": "Fichajes.com",
+     "url": "https://www.fichajes.com/espana/segunda-division/2020-2021/altas-bajas",
+     "date": null
+    },
+    {
+     "title": "List of Spanish football transfers summer 2020",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390398871",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "List of Spanish football transfers winter 2020–21",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1356656671",
+     "date": "2026-05-29"
+    }
+   ],
+   "deals": [
+    {
+     "player": "Luca Zidane",
+     "in": true,
+     "other": "Real Madrid",
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "List of Spanish football transfers summer 2020",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1390398871",
+       "date": "2026-12-09"
+      },
+      {
+       "title": "Luca Zidane",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385291138",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Miguel Ángel Guerrero",
+     "in": true,
+     "other": "Nottingham Forest",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Fee undisclosed.",
+      "he": "הסכום לא פורסם."
+     },
+     "src": [
+      {
+       "title": "List of Spanish football transfers winter 2020–21",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1356656671",
+       "date": "2026-05-29"
+      },
+      {
+       "title": "Miguel Ángel Guerrero",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385063852",
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "player": "Fran García",
+     "in": true,
+     "other": "Real Madrid Castilla",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Fran García (footballer, born 1999)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1392747431",
+       "date": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "player": "Antoñín",
+     "in": true,
+     "other": "Granada",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Antoñín",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385177069",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Iván Martos",
+     "in": true,
+     "other": "Almería",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Iván Martos",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385216898",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Abdoulaye Ba",
+     "in": false,
+     "other": "Dinamo București",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Abdoulaye Ba",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385544868",
+       "date": "2026-11-13"
+      }
+     ]
+    },
+    {
+     "player": "Roberto Santamaría",
+     "in": false,
+     "other": "UD Logroñés",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Roberto Santamaría (footballer, born 1985)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385260791",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Jordi Amat",
+     "in": false,
+     "other": "Eupen",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "Compulsory purchase after a loan; fee not reported.",
+      "he": "רכישת חובה אחרי השאלה; הסכום לא דווח."
+     },
+     "src": [
+      {
+       "title": "Jordi Amat (footballer)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1388702557",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "player": "Federico Piovaccari",
+     "in": false,
+     "other": "Córdoba",
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": {
+      "en": "From the career table on Wikipedia, which gives only the year.",
+      "he": "לפי טבלת הקריירה בוויקיפדיה, שמציינת רק שנה."
+     },
+     "src": [
+      {
+       "title": "Federico Piovaccari",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385205121",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    {
+     "player": "Tito",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": 0.0,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Tito (footballer, born July 1985)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1383375655",
+       "date": "2026-11-02"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Benito",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Mario de Luis",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Javier Rubio",
+     "in": false,
+     "other": null,
+     "type": "transfer",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": []
+    },
+    {
+     "player": "Lass Bangoura",
+     "in": false,
+     "other": "Emelec",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Lass Bangoura",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1391538811",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "player": "Sergio Moreno",
+     "in": false,
+     "other": "Mirandés",
+     "type": "loan",
+     "v": null,
+     "lo": null,
+     "hi": null,
+     "note": null,
+     "src": [
+      {
+       "title": "Sergio Moreno (footballer, born 1999)",
+       "publisher": "Wikipedia",
+       "url": "https://en.wikipedia.org/w/index.php?oldid=1385084951",
+       "date": "2026-11-11"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

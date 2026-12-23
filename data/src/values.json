@@ -9081,6 +9081,159 @@
 "en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
 "he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
 }
+},
+"kervin arriaga": {
+"v": 1.3,
+"lo": 0.61,
+"hi": 3.3,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"nobel mendy": {
+"v": 11.0,
+"lo": 3.1,
+"hi": 32.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"iker benito": {
+"v": 1.2,
+"lo": 0.46,
+"hi": 3.6,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"ismael sierra": {
+"v": 0.79,
+"lo": 0.3,
+"hi": 3.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"mateo flores": {
+"v": 1.3,
+"lo": 0.34,
+"hi": 4.9,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"jon karrikaburu": {
+"v": 1.5,
+"lo": 0.56,
+"hi": 4.3,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"juanlu sanchez": {
+"v": 9.6,
+"lo": 2.8,
+"hi": 29.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"unai gomez": {
+"v": 5.5,
+"lo": 1.3,
+"hi": 14.0,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
+},
+"urko izeta": {
+"v": 1.0,
+"lo": 0.44,
+"hi": 2.4,
+"kind": "estimate",
+"date": "2026-12-21",
+"src": [
+"v-own"
+],
+"used": [
+"tm"
+],
+"note": {
+"en": "Likely sale price today, our model trained on fees really paid. Valuations used: a public dataset (June 2026). Contract length is not included.",
+"he": "מחיר מכירה סביר היום, לפי מודל שלנו שלמד ממחירים ששולמו בפועל. ההערכות שנכללו: מאגר ציבורי (יוני 2026). אורך החוזה לא נכלל."
+}
 }
 }
 }

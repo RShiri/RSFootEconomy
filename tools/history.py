@@ -22,20 +22,28 @@ def fb(text):
 def read(y, name):
     rec = P.load(f"{y} {name} season"); own = P.SEASON[name]
     if not rec: return None
-    text = rec["text"]; refs = Refs(text); out = []
+    text = rec["text"]; refs = Refs(text)
     m = re.search(r"^==+\s*Transfers", text, re.M | re.I); text = text[m.start():] if m else text              # an unclosed table higher up would swallow the first one
-    text = fb(text)
+    return {"src": P.wiki(rec), "deals": parse(fb(text), refs, own, y)}
+
+def parse(text, refs, own, y):
+    out = []
     for off, head, rows in tables(text):
         H = [x.lower().strip() for x in head]; h = plain((re.findall(r"^=+\s*(.*?)\s*=+\s*$", text[:off], re.M) or [""])[-1]).lower()
         pi = next((i for i, x in enumerate(H) if x in ("player", "name")), None)
         ci = next((i for i, x in enumerate(H) if re.fullmatch(r"(transferred |transfer |loaned |moving )?(from|to)( club)?|club", x)), None)
         if pi is None or ci is None or re.search(r"return|ended|squad|players$", h): continue
+        both = [i for i, x in enumerate(H) if x in ("moving from", "moving to")]          # one table for the whole window
         inn = H[ci].endswith(("from", "from club")) if H[ci] != "club" else h.endswith("in")
         if re.search(r"\bout\b", h): inn = False
         loan = "loan" in h; fi = [i for i, x in enumerate(H) if x in ("fee", "type", "notes") or (x == "" and i > ci)]; di = next((i for i, x in enumerate(H) if x.endswith("date")), None)
         for r in rows:
             r = r + [""] * (len(H) - len(r)); player = re.sub(r"\s*\(.*?\)", "", plain(r[pi]))
             if not player or len({plain(x) for x in r[:4]}) == 1 or re.match(r"(spending|income|total|summer|winter)", plain(r[0]).lower()): continue
+            if len(both) == 2:
+                E = [(lambda L, x: P.club(L[0][1], L[0][0]) if L else P.club(plain(x)))(links(REF.sub("", r[i])), REF.sub("", r[i])) for i in both]
+                if own not in (E[0]["id"], E[1]["id"]) or E[0]["id"] == E[1]["id"]: continue
+                inn = E[1]["id"] == own; ci = both[0] if inn else both[1]
             L = links(REF.sub("", r[ci])); other = P.club(L[0][1], L[0][0]) if L else P.club(plain(r[ci]))
             if other["id"] == own: continue                                              # promoted from the B team
             ft = " ".join(plain(r[i]) for i in fi); low = ft.lower(); m = next((x for x in (P.money(r[i]) for i in fi) if x), None)
@@ -53,7 +61,33 @@ def read(y, name):
         k = (fold(d["p"]), d["in"]); q = seen.get(k)
         if q is None or (q["ty"] != d["ty"]): seen[k] = d; l.append(d)
         elif q["v"] is None or (d["v"] or 0) > q["v"]: q.update(v=d["v"], note=d["note"], ref=d["ref"])
-    return {"src": P.wiki(rec), "deals": l}
+    return l
+
+NAMES = {"betis": "Real Betis|Betis", "deportivo": "Deportivo La Coruña|Deportivo A Coruña"}
+def lists(c, y):
+    """a club's season read from Wikipedia's lists of Spanish transfers, for the seasons its own article does not cover -> (deals, windows found)"""
+    a = int(y[:4]); out, got, src = [], [], []
+    for w in (f"summer {a}", f"winter {y}"):
+        rec = P.load(f"List of Spanish football transfers {w}")
+        if not rec: continue
+        text, refs = rec["text"], Refs(rec["text"]); W = P.wiki(rec); l = []
+        if re.search(r"\{\{\s*fs player", text, re.I):
+            P.DEALS.clear(); P.fs_list(f"List of Spanish football transfers {w}", w); seen = any((x["from"].get("id") == c or x["to"].get("id") == c) for x in P.DEALS)
+            own = re.search(r"^===\s*(\[\[[^\]]*\|)?(" + NAMES.get(c, re.escape(P.EN[c]) + ("|Athletic Bilbao" if c == "athletic" else "")) + r")(\]\])?\s*===", text, re.M)
+            for x in P.DEALS:
+                if x["type"] not in ("transfer", "loan", "free", "release", "option"): continue
+                inn = x["to"].get("id") == c
+                if not inn and x["from"].get("id") != c or x["from"].get("id") == x["to"].get("id"): continue
+                o = x["from"] if inn else x["to"]
+                l.append({"p": x["player"], "in": inn, "o": o.get("name"), "oid": o.get("id"), "ty": "loan" if x["type"] == "loan" else "transfer", "v": 0 if x["type"] in ("free", "release") else None, "note": None, "ref": [k for k in x["src"] if k != W][:2]})
+            P.DEALS.clear(); ok = bool(own)
+        elif "Moving from" in text: l = parse(text, refs, c, y); ok = bool(l)
+        else:
+            m = re.search(r"^(==+)\s*(\[\[[^\]]*\|)?(" + NAMES.get(c, re.escape(P.EN[c]) + ("|Athletic Bilbao" if c == "athletic" else "")) + r")(\]\])?\s*==+\s*$", text, re.M); ok = bool(m)
+            if m:
+                e = re.search(r"^" + m[1] + r"(?!=)", text[m.end():], re.M); l = parse(text[m.end():m.end() + e.start() if e else None], refs, c, y)
+        if ok: got.append(w); src.append(W); out += [dict(d, w=W) for d in l]
+    return out, got, src
 
 ALIAS = {"Samu Aghehowa": "Samu Omorodion", "Papu Gómez": "Alejandro Gómez", "Chimy Ávila": "Ezequiel Ávila"}      # the name the club-season article uses
 def hand(A):
@@ -78,6 +112,29 @@ def main():
         for n, c in P.SEASON.items():
             r = read(y, n)
             if r and len(r["deals"]) >= 5: A.setdefault(c, {})[y.replace("–", "-")] = r
+    for c in CLUBS:
+        for y in SEASONS:
+            k = y.replace("–", "-"); l, got, src = lists(c, y); h = A.get(c, {}).get(k)
+            if h is None:
+                if l and got and got[0].startswith("summer"): A.setdefault(c, {})[k] = {"src": src[0], "deals": l, "list": 1}
+                print("from the lists:" if l else "nothing:", c, k, len(l), got); continue
+            for d in l:                                                                 # the club's own article wins; the lists only fill a missing fee
+                q = next((x for x in h["deals"] if x["in"] == d["in"] and P.same_player(x["p"], d["p"])), None)
+                if q and q["v"] is None and d["v"] and q["ty"] == d["ty"]: q.update(v=d["v"], note=d["note"], ref=d["ref"] + [d["w"]]); print("  filled", c, k, d["p"], d["v"])
+    f = ROOT / "sources/history_lists.json"                                             # lists gathered by hand from the press
+    for c, ys in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}).items():
+        for y, r in ys.items():
+            if not r["deals"]: continue
+            S = lambda l: [P.source(s["title"], s["publisher"], s["url"], s.get("date")) for s in l]
+            h = A.setdefault(c, {}).setdefault(y, {"src": S(r["src"])[0] if r["src"] else S(r["deals"][0]["src"])[0], "deals": [], "list": 1})
+            if r.get("complete"): h.pop("list", None)
+            for x in r["deals"]:
+                o = P.club(x["other"] or ""); own = S(x["src"]); d = {"p": x["player"], "in": x["in"], "o": o["name"] or None, "oid": o["id"], "ty": x["type"], "v": x["v"], "note": x.get("note"), "ref": own or S(r["src"])[:2], "own": 1}
+                if o["id"] == c: continue
+                if x.get("lo") is not None or x.get("hi") is not None: d.update(lo=x["lo"] if x.get("lo") is not None else x["v"], hi=x["hi"] if x.get("hi") is not None else x["v"])
+                q = next((q for q in h["deals"] if q["in"] == x["in"] and P.same_player(q["p"], x["player"])), None)
+                if q is None: h["deals"].append(d)
+                elif q["v"] is None and d["v"] is not None: q.update(d)
     for c, ys in A.items():                                                             # a deal between two of the 20: one article's fee fills the other's gap
         for y, r in ys.items():
             for d in r["deals"]:
@@ -85,6 +142,14 @@ def main():
                     q = next((x for x in A[d["oid"]][y]["deals"] if x["in"] != d["in"] and x["oid"] == c and P.same_player(x["p"], d["p"]) and x["v"] is not None), None)
                     if q: d["v"], d["note"], d["ref"] = q["v"], q["note"], q["ref"] + [A[d["oid"]][y]["src"]]
     hand(A)
+    T = json.loads((ROOT / "data/src/transfers.json").read_text(encoding="utf-8"))["transfers"]
+    for c, ys in A.items():                                                             # agreed in one season, done in the next: count it once, in the later one
+        late = {y: [(d["p"], d["in"], d["v"]) for d in r["deals"] if d["v"]] for y, r in ys.items()}
+        late["2025-26"] = [(t["player"], t["to"].get("id") == c, t["fee"]["v"]) for t in T if t["window"] in ("2025-summer", "2026-winter") and c in (t["from"].get("id"), t["to"].get("id")) and (t.get("fee") or {}).get("v")]
+        for y, r in ys.items():
+            z = late.get(f"{int(y[:4]) + 1}-{int(y[:4]) + 2 - 2000}", [])
+            twice = [d for d in r["deals"] if d["v"] and any(q[1] == d["in"] and abs(q[2] - d["v"]) <= .15 * d["v"] and P.same_player(q[0], d["p"]) for q in z)]
+            for d in twice: r["deals"].remove(d); print("counted a season later:", c, y, d["p"], d["v"])
     if "--check" in sys.argv: check(A)
     used = {s for ys in A.values() for r in ys.values() for s in [r["src"]] + [x for d in r["deals"] if d["v"] for x in d["ref"]]}
     (ROOT / "data/src/history.json").write_text(json.dumps({"sources": {k: v for k, v in P.SOURCES.items() if k in used}, "clubs": A}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

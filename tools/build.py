@@ -111,6 +111,11 @@ def main():
         if len(hit) == 1: return hit[0]["pid"]
         return str(pid) if pid else None
     for t in T.get("transfers", []): t["pid"] = link(t["player"], t.get("pid"), {t["from"].get("id"), t["to"].get("id")} - {None})
+    pl = {p["pid"]: p for p in R.get("players", [])}                                    # sold for good this season but still in the season's squad list: not the club's any more
+    for t in T.get("transfers", []):
+        p = pl.get(t["pid"])
+        if p and t["window"].endswith("2026-summer") and t["type"] in ("transfer", "free", "release", "option") and t["from"].get("id") == p["club"] != t["to"].get("id"): p["left"] = t["to"].get("name") or "?"
+    print("left the club this season:", ", ".join(p["name"] for p in pl.values() if p.get("left")))
     for p in C.get("players", []):
         p["pid"] = link(p["player"], p.get("pid"), {p["club"]})
         if p["club"] in CLUBS and p["pid"] not in ids: miss.append(f"{p['player']} ({p['club']})")

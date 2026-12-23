@@ -1,0 +1,1830 @@
+[
+ {
+  "window": "2026-winter",
+  "player": "Alex Freeman",
+  "v": 3.2,
+  "date": "2026-01-29",
+  "max": 5.2,
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Alex Freeman",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2026/01/30/villarreal/1249168-alex-freeman-nuevo-talento-de-norteamerica-para-el-villarreal.html",
+    "date": "2026-01-30"
+   },
+   {
+    "title": "Fox Sports: Alex Freeman",
+    "publisher": "Fox Sports",
+    "url": "https://www.foxsports.com/articles/soccer/villarreal-announce-signing-of-usmnt-right-back-alex-freeman-from-orlando-city-on-six-year-deal",
+    "date": "2026-01-29"
+   },
+   {
+    "title": "FútbolFantasy: Alex Freeman",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-villarreal-altas-bajas/invierno-2026",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "€3.2m plus €2m in add-ons, citing Marca; US media say about $4m, rising above $7m.",
+   "he": "3.2 מיליון ועוד 2 מיליון בונוסים, לפי מארקה; בתקשורת האמריקאית כ-4 מיליון דולר, עד יותר מ-7 מיליון."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Tadeo Allende",
+  "v": 5,
+  "date": "2026-01-19",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Claro Sports: Tadeo Allende",
+    "publisher": "Claro Sports",
+    "url": "https://www.clarosports.com/futbol/mls/inter-miami-compra-a-tadeo-allende-al-celta-de-vigo/",
+    "date": "2026-01-19"
+   },
+   {
+    "title": "Cadena 3: Tadeo Allende",
+    "publisher": "Cadena 3",
+    "url": "https://www.cadena3.com/noticia/futbol/celta-vende-a-tadeo-allende-a-inter-miami-y-en-instituto-festejan_506561",
+    "date": "2026-01-19"
+   },
+   {
+    "title": "FútbolFantasy: Tadeo Allende",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-celta-altas-bajas/invierno-2026",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "About €5m; he had been on loan in Miami.",
+   "he": "כ-5 מיליון; הוא כבר שיחק במיאמי בהשאלה."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Umar Sadiq",
+  "v": 4,
+  "date": "2026-01-08",
+  "lo": 3,
+  "hi": 5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Umar Sadiq",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-valencia-altas-bajas/invierno-2026",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "El Gol Digital: Umar Sadiq",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/real-sociedad/traspaso-umar-sadiq-real-sociedad-valencia-2026/",
+    "date": "2026-01-07"
+   }
+  ],
+  "note": {
+   "en": "About €4m; reports range from €3m to €5m.",
+   "he": "כ-4 מיליון; הדיווחים נעים בין 3 ל-5 מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Alemão",
+  "v": 5.5,
+  "date": "2025-09-01",
+  "lo": 4.5,
+  "hi": 5.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Alemão",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/132524-acuerdo-entre-rayo-y-grupo-pachuca-por-el-traspaso-de-alemao",
+    "date": "2025-08-31"
+   },
+   {
+    "title": "VAVEL: Alemão",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2025/09/02/rayo-vallecano/1232462-alemao-nuevo-jugador-del-rayo-vallecano.html",
+    "date": "2025-09-02"
+   }
+  ],
+  "note": {
+   "en": "€5.5m by most reports, €4.5m by VAVEL. Pachuca keep 20% of a future profit.",
+   "he": "5.5 מיליון לפי רוב הדיווחים, 4.5 מיליון לפי VAVEL. פצ׳וקה שמרה 20% מרווח עתידי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Clemens Riedel",
+  "v": 2,
+  "date": "2025-08-25",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Yahoo Sports: Clemens Riedel",
+    "publisher": "Yahoo Sports",
+    "url": "https://ca.sports.yahoo.com/news/official-riedel-departs-darmstadt-rcd-170600971.html",
+    "date": "2025-08-25"
+   },
+   {
+    "title": "La Grada: Clemens Riedel",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/clemens-riedel-espanyol-darmstadt-mercado-fichajes/",
+    "date": "2025-08-25"
+   },
+   {
+    "title": "FútbolFantasy: Clemens Riedel",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-espanyol-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "About €2m plus add-ons of unstated size; Darmstadt keep 10% of a resale.",
+   "he": "כ-2 מיליון ועוד בונוסים שגובהם לא פורסם; דרמשטאדט שמרה 10% ממכירה עתידית."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Fran Pérez",
+  "v": 1,
+  "date": "2025-08-15",
+  "max": 1.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Valencia Plaza: Fran Pérez",
+    "publisher": "Valencia Plaza",
+    "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/valenciacf/el-valencia-cf-acepta-la-oferta-del-rayo-por-fran-perez",
+    "date": "2025-08-15"
+   },
+   {
+    "title": "El Desmarque: Fran Pérez",
+    "publisher": "El Desmarque",
+    "url": "https://www.eldesmarque.com/futbol/20250815/oficial-fran-perez-fichaje-rayo-vallecano_18_017283896.html",
+    "date": "2025-08-15"
+   },
+   {
+    "title": "Tribuna Deportiva: Fran Pérez",
+    "publisher": "Tribuna Deportiva",
+    "url": "https://tribunadeportivavalencia.com/fran-perez-traspasado-al-rayo-vallecano/",
+    "date": "2025-08-15"
+   }
+  ],
+  "note": {
+   "en": "€1m plus €0.5m in add-ons. Valencia keep 20–25% of a future sale.",
+   "he": "מיליון ועוד חצי מיליון בונוסים. ולנסיה שמרה 20-25% ממכירה עתידית."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Romain Perraud",
+  "v": 3,
+  "date": "2025-08-08",
+  "kind": "press",
+  "src": [
+   {
+    "title": "MundoBetis: Romain Perraud",
+    "publisher": "MundoBetis",
+    "url": "https://mundobetis.com/2025/08/08/el-real-betis-traspasa-a-perraud-al-lille-y-recupera-lo-invertido/",
+    "date": "2025-08-08"
+   },
+   {
+    "title": "El Desmarque: Romain Perraud",
+    "publisher": "El Desmarque",
+    "url": "https://www.eldesmarque.com/futbol/real-betis/20250808/romain-perraud-despedida-betis_300729958.html",
+    "date": "2025-08-08"
+   }
+  ],
+  "note": {
+   "en": "About €3m plus add-ons of unstated size.",
+   "he": "כ-3 מיליון ועוד בונוסים שגובהם לא פורסם."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Filip Ugrinić",
+  "v": 3.7,
+  "date": "2025-08-08",
+  "max": 4.7,
+  "lo": 3,
+  "hi": 3.7,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Filip Ugrinić",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/131340-filip-ugrinic-es-oficialmente-nuevo-jugador-del-valencia",
+    "date": "2025-08-08"
+   },
+   {
+    "title": "El Desmarque: Filip Ugrinić",
+    "publisher": "El Desmarque",
+    "url": "https://www.eldesmarque.com/futbol/valencia-cf/20250807/detalles-precio-fichaje-filip-ugrinic-valencia-cf-cerrado_300729766.html",
+    "date": "2025-08-07"
+   },
+   {
+    "title": "Valencia Capital Radio: Filip Ugrinić",
+    "publisher": "Valencia Capital Radio",
+    "url": "https://valenciacapital.es/el-valencia-cf-cierra-a-filip-ugrinic-y-cenk-se-marcha-a-alemania/",
+    "date": "2025-08-08"
+   }
+  ],
+  "note": {
+   "en": "€3.7m by most reports (€3m by one), plus up to €1m in add-ons.",
+   "he": "3.7 מיליון לפי רוב הדיווחים (3 מיליון לפי אחד), ועוד עד מיליון בונוסים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "José Manuel Copete",
+  "v": 3.7,
+  "date": "2025-07-28",
+  "max": 4,
+  "lo": 3.5,
+  "hi": 3.7,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Ultima Hora: José Manuel Copete",
+    "publisher": "Ultima Hora",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2025/07/28/2439327/oficial-copete-marcha-valencia.html",
+    "date": "2025-07-28"
+   },
+   {
+    "title": "Gol de Oro: José Manuel Copete",
+    "publisher": "Gol de Oro",
+    "url": "https://goldeoro.es/laliga/acuerdo-para-la-llegada-de-copete-al-valencia/",
+    "date": "2025-07-28"
+   }
+  ],
+  "note": {
+   "en": "€3.7m plus €0.3m in add-ons; another report says above €3.5m.",
+   "he": "3.7 מיליון ועוד 0.3 מיליון בונוסים; לפי דיווח אחר, יותר מ-3.5 מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Carles Aleñá",
+  "v": 1,
+  "date": "2025-07-24",
+  "lo": 0,
+  "hi": 1,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Carles Aleñá",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-alaves-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "FútbolFantasy: Carles Aleñá",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-getafe-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Noticias de Álava: Carles Aleñá",
+    "publisher": "Noticias de Álava",
+    "url": "https://www.noticiasdealava.eus/alaves/2025/07/24/alena-sexto-fichaje-alaves-alena-sexto-fichaje-del-alaves-vitoria-gasteiz-9918123.html",
+    "date": "2025-07-24"
+   }
+  ],
+  "note": {
+   "en": "€1m in one market table; Noticias de Álava wrote that, in principle, no fee was paid.",
+   "he": "מיליון לפי טבלת העברות אחת; לפי Noticias de Álava, ככל הנראה לא שולם סכום."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Iván Barbero",
+  "v": 0.3,
+  "date": "2025-07-16",
+  "max": 0.35,
+  "kind": "press",
+  "src": [
+   {
+    "title": "DXT Campeón: Iván Barbero",
+    "publisher": "DXT Campeón",
+    "url": "https://dxtcampeon.elidealgallego.com/articulo/depor/barbero-sale-depor-firma-fc-arouca-5367794",
+    "date": "2025-07-16"
+   }
+  ],
+  "note": {
+   "en": "About €300,000 plus €50,000 in add-ons; the clubs did not state it.",
+   "he": "כ-300 אלף ועוד 50 אלף בונוסים; המועדונים לא פרסמו."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Víctor Muñoz",
+  "v": 5,
+  "date": "2025-07-11",
+  "max": 6,
+  "kind": "official",
+  "src": [
+   {
+    "title": "CA Osasuna: Víctor Muñoz",
+    "publisher": "CA Osasuna",
+    "url": "https://www.osasuna.es/en/news/read/36628/el-club-atletico-osasuna-ficha-a-victor-munoz-para-las-proximas-cinco-temporadas",
+    "date": "2025-07-11"
+   }
+  ],
+  "note": {
+   "en": "Club statement: €5m for 50% of the rights, plus up to €1m. Real Madrid kept a buy-back option.",
+   "he": "הודעת המועדון: 5 מיליון תמורת 50% מהזכויות, ועוד עד מיליון. ריאל מדריד שמרה אופציה לרכישה חוזרת."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Tomás Conechny",
+  "v": 3,
+  "date": "2025-07-05",
+  "lo": 3,
+  "hi": 3.4,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Tomás Conechny",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-alaves-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Racing de Alma: Tomás Conechny",
+    "publisher": "Racing de Alma",
+    "url": "https://www.racingdealma.com.ar/conechny-refuerzo-de-racing-se-reencontrara-con-rojas/",
+    "date": "2025-07-05"
+   },
+   {
+    "title": "MDZ: Tomás Conechny",
+    "publisher": "MDZ",
+    "url": "https://www.mdzol.com/deportes/racing-ya-se-aseguro-al-reemplazante-maxi-salas-pagara-us-4000000-su-pase-n1285510",
+    "date": "2025-07-05"
+   }
+  ],
+  "note": {
+   "en": "€3m in a Spanish table; Argentine media say $3.5–4m for the whole registration (at most about €3.4m at $1.17 per euro). Part of it went to other clubs.",
+   "he": "3 מיליון לפי טבלה ספרדית; בארגנטינה דווח על 3.5-4 מיליון דולר עבור כל הכרטיס (עד כ-3.4 מיליון אירו לפי 1.17 דולר לאירו). חלק מהסכום הלך למועדונים אחרים."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Davinchi",
+  "v": 0.65,
+  "date": "2025-07-03",
+  "lo": 0.6,
+  "hi": 0.65,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Huelva24: Davinchi",
+    "publisher": "Huelva24",
+    "url": "https://www.huelva24.com/recreativo/getafe-oficial-fichaje-davinchi-recreativo-reclama-dinero-20250703152931-nth.html",
+    "date": "2025-07-03"
+   },
+   {
+    "title": "El Desmarque: Davinchi",
+    "publisher": "El Desmarque",
+    "url": "https://www.eldesmarque.com/futbol/20250702/recreativo-huelva-lleva-tribunales-fichaje-davinchi-getafe_18_017274310.html",
+    "date": "2025-07-02"
+   }
+  ],
+  "note": {
+   "en": "Release clause, reported as €600,000 or €650,000. Recreativo claimed €1.5m was due.",
+   "he": "סעיף שחרור, 600 או 650 אלף לפי הדיווחים. רקראטיבו טענה שמגיעים לה 1.5 מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Ricardo Visus",
+  "v": 0.6,
+  "date": "2025-07-02",
+  "lo": 0.4,
+  "hi": 0.6,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Sport1.pl: Ricardo Visus",
+    "publisher": "Sport1.pl",
+    "url": "https://sport1.pl/widzew-lodz-kupi-ricardo-visusa-to-juz-niemal-pewne/",
+    "date": "2025-06-30"
+   },
+   {
+    "title": "FútbolFantasy: Ricardo Visus",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-betis-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Reports range from €400,000 to €600,000.",
+   "he": "הדיווחים נעים בין 400 ל-600 אלף."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Augusto Batalla",
+  "v": 1.6,
+  "date": "2025-07-01",
+  "kind": "press",
+  "src": [
+   {
+    "title": "OneFootball: Augusto Batalla",
+    "publisher": "OneFootball",
+    "url": "https://onefootball.com/es/noticias/cuanto-dinero-recibio-river-por-augusto-batalla-40875118",
+    "date": "2025-03-23"
+   },
+   {
+    "title": "FútbolFantasy: Augusto Batalla",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-rayo-vallecano-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "€1.6m for 70% of the rights, agreed in March; River kept 30%.",
+   "he": "1.6 מיליון תמורת 70% מהזכויות, סוכם במרץ; ריבר שמרה 30%."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Borja Iglesias",
+  "v": 2,
+  "date": "2025-08-12",
+  "max": 3,
+  "lo": 1.5,
+  "hi": 2,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Sevilla Actualidad: Borja Iglesias",
+    "publisher": "Sevilla Actualidad",
+    "url": "https://www.sevillaactualidad.com/deportes/betis/577618-el-real-betis-acuerda-la-venta-de-borja-iglesias-al-celta-por-dos-millones-de-euros-fijos-mas-variables/",
+    "date": "2025-08-11"
+   },
+   {
+    "title": "FútbolFantasy: Borja Iglesias",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/131471-celta-y-betis-cierran-el-traspaso-definitivo-de-borja-iglesias",
+    "date": "2025-08-11"
+   }
+  ],
+  "note": {
+   "en": "€2m plus about €1m in add-ons; another report says €1.5m plus €1m.",
+   "he": "2 מיליון ועוד כמיליון בונוסים; לפי דיווח אחר 1.5 מיליון ועוד מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Roberto Fernández",
+  "v": 6.2,
+  "date": "2025-06-27",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Flashscore: Roberto Fernández",
+    "publisher": "Flashscore",
+    "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-oficial-roberto-fernandez-seguira-en-el-espanyol-que-compra-el-50-de-sus-derechos/txDSiezQ/",
+    "date": "2025-06-27"
+   },
+   {
+    "title": "La Grada: Roberto Fernández",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/espanyol-fichajes-verano-2025-garagarza-once-incorporaciones-pivote/",
+    "date": "2025-08-26"
+   }
+  ],
+  "note": {
+   "en": "€6.2m for 50% of the rights. Later purchases of the other half are not included.",
+   "he": "6.2 מיליון תמורת 50% מהזכויות. רכישה עתידית של החצי השני אינה כלולה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Juanmi",
+  "v": 1.2,
+  "date": "2025-06-11",
+  "kind": "press",
+  "src": [
+   {
+    "title": "MundoBetis: Juanmi",
+    "publisher": "MundoBetis",
+    "url": "https://mundobetis.com/2025/06/11/el-betis-oficializa-el-traspaso-de-juanmi-al-getafe/",
+    "date": "2025-06-11"
+   },
+   {
+    "title": "El Pespunte: Juanmi",
+    "publisher": "El Pespunte",
+    "url": "https://www.elpespunte.es/articulo/deportes/juanmi-saldra-del-betis-de-forma-definitiva-para-quedarse-en-el-getafe/20250519112428074484.html",
+    "date": "2025-05-19"
+   }
+  ],
+  "note": {
+   "en": "Purchase obligation from the loan, triggered when Getafe stayed up.",
+   "he": "חובת רכישה מההשאלה, שהופעלה כשחטאפה נשארה בליגה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Miguel Rodríguez",
+  "v": 1.5,
+  "date": "2025-04-15",
+  "lo": 1.25,
+  "hi": 1.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Miguel Rodríguez",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2025/04/15/celta-de-vigo/1220533-oficial-el-utrecht-ejerce-la-opcion-de-compra-de-miguel-rodriguez.html",
+    "date": "2025-04-15"
+   },
+   {
+    "title": "FútbolFantasy: Miguel Rodríguez",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-celta-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Option used in April; €1.5m, or €1.25m in another table. For 50% of the rights.",
+   "he": "האופציה מומשה באפריל; 1.5 מיליון, או 1.25 מיליון לפי טבלה אחרת. תמורת 50% מהזכויות."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Andrei Rațiu",
+  "v": 3.5,
+  "date": "2025-08-07",
+  "max": 5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Desmarque: Andrei Rațiu",
+    "publisher": "El Desmarque",
+    "url": "https://www.eldesmarque.com/futbol/rayo-vallecano/20250807/rayo-vallecano-compra-villarreal-derechos-andrei-ratiu-sin-comunicarselo_300729673.html",
+    "date": "2025-08-07"
+   },
+   {
+    "title": "Unión Rayo: Andrei Rațiu",
+    "publisher": "Unión Rayo",
+    "url": "https://unionrayo.com/rayo-vallecano-fichaje-ratiu-mercado-villarreal/",
+    "date": "2025-08-07"
+   }
+  ],
+  "note": {
+   "en": "For the remaining 50% of his rights: €3.5m plus €1.5m in add-ons, citing AS. He was already a Rayo player.",
+   "he": "תמורת 50% הנותרים מהזכויות: 3.5 מיליון ועוד 1.5 מיליון בונוסים, לפי AS. הוא כבר היה שחקן ראיו."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Charles Pickel",
+  "v": 2,
+  "date": "2025-08-27",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Charles Pickel",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/132262-espanyol-y-cremonese-cierran-el-traspaso-de-charles-pickel",
+    "date": "2025-08-27"
+   },
+   {
+    "title": "Pericos: Charles Pickel",
+    "publisher": "Pericos",
+    "url": "https://pericos.es/2025/08/27/el-espanyol-oficializa-el-fichaje-de-charles-pickel/",
+    "date": "2025-08-27"
+   }
+  ],
+  "note": {
+   "en": "About €2m, or slightly less.",
+   "he": "כ-2 מיליון, או מעט פחות."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Arnaut Danjuma",
+  "v": 0,
+  "date": "2025-08-10",
+  "max": 3.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Arnaut Danjuma",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/131431-arnaut-danjuma-es-oficialmente-nuevo-jugador-del-valencia",
+    "date": "2025-08-10"
+   },
+   {
+    "title": "OneFootball: Arnaut Danjuma",
+    "publisher": "OneFootball",
+    "url": "https://onefootball.com/es/noticias/el-alucinante-precio-del-ultimo-fichaje-del-valencia-cf-41499061",
+    "date": "2025-08-11"
+   }
+  ],
+  "note": {
+   "en": "No fixed fee, only payments by results: reports range from €75,000–350,000 a season to as much as €3.5m. Villarreal keep 50% of a future sale.",
+   "he": "בלי סכום קבוע, רק תשלומים לפי הישגים: הדיווחים נעים מ-75-350 אלף לעונה ועד 3.5 מיליון. ויאריאל שמרה 50% ממכירה עתידית."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Jozhua Vertrouwd",
+  "v": 1.25,
+  "date": "2025-08-12",
+  "max": 2,
+  "lo": 1.25,
+  "hi": 1.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Castellón Diario: Jozhua Vertrouwd",
+    "publisher": "Castellón Diario",
+    "url": "https://castellondiario.com/el-cd-castellon-cierra-el-traspaso-de-jozhua-vertrouwd-al-rayo-vallecano/",
+    "date": "2025-08-12"
+   },
+   {
+    "title": "Gol de Oro: Jozhua Vertrouwd",
+    "publisher": "Gol de Oro",
+    "url": "https://goldeoro.es/laliga/el-rayo-vallecano-tiene-atado-a-jozhua-vertrouwd/",
+    "date": "2025-08-12"
+   },
+   {
+    "title": "FútbolFantasy: Jozhua Vertrouwd",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-rayo-vallecano-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "€1.25m plus €0.75m in add-ons; one table says €1.5m.",
+   "he": "1.25 מיליון ועוד 0.75 מיליון בונוסים; לפי טבלה אחת 1.5 מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Gonzalo Petit",
+  "v": 6,
+  "date": "2025-07-31",
+  "kind": "press",
+  "src": [
+   {
+    "title": "MundoBetis: Gonzalo Petit",
+    "publisher": "MundoBetis",
+    "url": "https://mundobetis.com/2025/09/08/nacional-desvela-las-cifras-del-traspaso-de-petit-al-betis/",
+    "date": "2025-09-08"
+   },
+   {
+    "title": "FútbolFantasy: Gonzalo Petit",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-betis-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Nacional → Betis: $7.02m, a little under €6m, plus up to $2.8m in add-ons, from Nacional's own figures. Earlier reports said about $9m.",
+   "he": "נסיונל ← בטיס: 7.02 מיליון דולר, מעט פחות מ-6 מיליון אירו, ועוד עד 2.8 מיליון דולר בונוסים, לפי נתוני נסיונל. דיווחים מוקדמים דיברו על כ-9 מיליון דולר."
+  },
+  "not_loan": true
+ },
+ {
+  "window": "2025-summer",
+  "player": "Youssouf Sabaly",
+  "v": 2,
+  "date": "2025-06-12",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Desmarque: Youssouf Sabaly",
+    "publisher": "El Desmarque",
+    "url": "https://www.eldesmarque.com/futbol/real-betis/20250612/youssouf-sabaly-venta-betis-al-duhail-qatar_300690558.html",
+    "date": "2025-06-12"
+   },
+   {
+    "title": "FútbolFantasy: Youssouf Sabaly",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-betis-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "About €2m.",
+   "he": "כ-2 מיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Álex Collado",
+  "v": 2.5,
+  "date": "2025-06-18",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Álex Collado",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/laliga/noticias/129464-el-betis-hace-oficial-la-venta-de-collado-al-al-shamal-por-25",
+    "date": "2025-06-18"
+   },
+   {
+    "title": "MundoBetis: Álex Collado",
+    "publisher": "MundoBetis",
+    "url": "https://mundobetis.com/2025/06/02/el-betis-muy-cerca-de-cerrar-el-traspaso-de-alex-collado-a-un-club-qatari/",
+    "date": "2025-06-02"
+   }
+  ],
+  "note": {
+   "en": "€2.5m, of which €0.5m goes to Barcelona.",
+   "he": "2.5 מיליון, מהם חצי מיליון לברצלונה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Souleymane Faye",
+  "v": 0.6,
+  "date": "2025-07-08",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Fondo Segunda: Souleymane Faye",
+    "publisher": "Fondo Segunda",
+    "url": "https://fondosegunda.com/un-mercado-valiente-del-granada-y-un-reto-dificl-para-pacheta/",
+    "date": "2025-09-05"
+   },
+   {
+    "title": "Granada en Juego: Souleymane Faye",
+    "publisher": "Granada en Juego",
+    "url": "https://www.granadaenjuego.com/Granada-CF/los-refuerzos-del-granada-para-la-temporada-2526--una-plantilla-corta-y-joven",
+    "date": "2025-09-09"
+   }
+  ],
+  "note": {
+   "en": "About €600,000.",
+   "he": "כ-600 אלף."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Jorge Pascual",
+  "v": 0.5,
+  "date": "2025-07-30",
+  "lo": 0,
+  "hi": 0.5,
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Jorge Pascual",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-villarreal-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Granada en Juego: Jorge Pascual",
+    "publisher": "Granada en Juego",
+    "url": "https://www.granadaenjuego.com/Granada-CF/los-refuerzos-del-granada-para-la-temporada-2526--una-plantilla-corta-y-joven",
+    "date": "2025-09-09"
+   }
+  ],
+  "note": {
+   "en": "€0.5m in one market table; two local reviews of the market say no fee was paid.",
+   "he": "חצי מיליון לפי טבלת העברות אחת; לפי שני סיכומים מקומיים לא שולם סכום."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Rachad Fettal",
+  "v": 0.9,
+  "date": "2025-07-11",
+  "lo": 0.9,
+  "hi": 6,
+  "kind": "press",
+  "src": [
+   {
+    "title": "Marcador Almería: Rachad Fettal",
+    "publisher": "Marcador Almería",
+    "url": "https://www.marcadoralmeria.com/2025/07/12/rachad-fettal-se-marcha-al-real-madrid-por-900-000-euros-fijos-muy-lejos-de-las-cifras-que-apuntaban-desde-el-entorno-del-ceo-de-la-uda/",
+    "date": "2025-07-12"
+   },
+   {
+    "title": "Tribuna: Rachad Fettal",
+    "publisher": "Tribuna",
+    "url": "https://tribuna.com/es/news/2025-07-11-el-almeria-anuncia-el-traspaso-de-rachad-fettal-al-real-madrid/",
+    "date": "2025-07-11"
+   }
+  ],
+  "note": {
+   "en": "Fixed €900,000 according to the local press; earlier reports said about €6m. The clubs did not state it.",
+   "he": "900 אלף קבועים לפי העיתונות המקומית; דיווחים מוקדמים דיברו על כ-6 מיליון. המועדונים לא פרסמו."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Helton Leite",
+  "v": 0.3,
+  "date": "2025-08-05",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Lance!: Helton Leite",
+    "publisher": "Lance!",
+    "url": "https://www.lance.com.br/fortaleza/goleiro-ex-botafogo-e-o-novo-reforco-do-fortaleza.html",
+    "date": "2025-08-05"
+   },
+   {
+    "title": "Infobae / EFE: Helton Leite",
+    "publisher": "Infobae / EFE",
+    "url": "https://www.infobae.com/espana/agencias/2025/08/08/hidalgo-la-salida-de-helton-fue-una-situacion-inesperada/",
+    "date": "2025-08-08"
+   }
+  ],
+  "note": {
+   "en": "Release clause of €300,000.",
+   "he": "סעיף שחרור של 300 אלף."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Luismi Cruz",
+  "v": 0.9,
+  "date": "2025-07-11",
+  "max": 1.15,
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Luismi Cruz",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/fichajes-deportivo-luismi-cruz-bordalas-getafe/",
+    "date": "2026-09-06"
+   },
+   {
+    "title": "Galiciapress: Luismi Cruz",
+    "publisher": "Galiciapress",
+    "url": "https://www.galiciapress.es/articulo/deportes/2025-07-13/5364211-frentes-depor-realizar-fichajes",
+    "date": "2025-07-13"
+   }
+  ],
+  "note": {
+   "en": "€0.9m plus €0.25m for promotion; at the time about €1m was reported.",
+   "he": "0.9 מיליון ועוד 0.25 מיליון על עלייה לליגה הראשונה; בזמן העסקה דווח על כמיליון."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Miguel Loureiro",
+  "v": 0.5,
+  "date": "2025-08-01",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Diario de Huesca: Miguel Loureiro",
+    "publisher": "El Diario de Huesca",
+    "url": "https://www.eldiariodehuesca.com/deportes/huesca-hace-oficial-traspaso-loureiro-depor-se-va-con-carino-gratitud-hacia-entidad-oscense_34886_102.html",
+    "date": "2025-08-01"
+   }
+  ],
+  "note": {
+   "en": "Reported only as more than half a million euros; half goes to Lugo.",
+   "he": "דווח רק שמדובר ביותר מחצי מיליון; מחצית הלכה ללוגו."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Nélson Monte",
+  "v": 0.4,
+  "date": "2025-07-21",
+  "kind": "press",
+  "src": [
+   {
+    "title": "TransferFeed: Nélson Monte",
+    "publisher": "TransferFeed",
+    "url": "https://www.transferfeed.com/transfers/nelson-monte-malaga-almeria/12826438",
+    "date": "2025-07-21"
+   }
+  ],
+  "note": {
+   "en": "Nearly €400,000, citing Marca.",
+   "he": "כמעט 400 אלף, לפי מארקה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Adrián Niño",
+  "v": 0.4,
+  "date": "2025-07-31",
+  "kind": "press",
+  "src": [
+   {
+    "title": "El Gol Digital: Adrián Niño",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/atletico-de-madrid/adrian-nino-atletico-opcion-compra-cambio-2026/",
+    "date": "2026-07-02"
+   }
+  ],
+  "note": {
+   "en": "About €400,000 for 50% of the rights; Atlético kept buy-back options.",
+   "he": "כ-400 אלף תמורת 50% מהזכויות; אתלטיקו שמרה אופציות לרכישה חוזרת."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Junior Firpo",
+  "v": 0,
+  "date": "2025-07-17",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Sevilla Actualidad: Junior Firpo",
+    "publisher": "Sevilla Actualidad",
+    "url": "https://www.sevillaactualidad.com/deportes/betis/576735-el-real-betis-oficializa-la-vuelta-de-junior-firpo/",
+    "date": "2025-07-17"
+   },
+   {
+    "title": "FútbolFantasy: Junior Firpo",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-betis-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Álvaro Valles",
+  "v": 0,
+  "date": "2025-06-17",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Betisweb: Álvaro Valles",
+    "publisher": "Betisweb",
+    "url": "https://www.betisweb.com/web/alvaro-valles-primer-fichaje-del-real-betis-temporada-2025-2026/",
+    "date": "2025-06-17"
+   },
+   {
+    "title": "FútbolFantasy: Álvaro Valles",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-betis-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed as a free agent after leaving Las Palmas.",
+   "he": "חתם כשחקן חופשי אחרי שעזב את לאס פלמאס."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Pau López",
+  "v": 0,
+  "date": "2025-07-16",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Pau López",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-betis-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "El Pespunte: Pau López",
+    "publisher": "El Pespunte",
+    "url": "https://www.elpespunte.es/articulo/deportes/pau-lopez-muy-cerca-de-romper-con-toluca-para-volver-al-betis-como-agente-libre/20250713174113076248.html",
+    "date": "2025-07-13"
+   }
+  ],
+  "note": {
+   "en": "No fee: he ended his spell at Toluca, on loan from Marseille, and joined as a free agent.",
+   "he": "בלי דמי העברה: סיים את תקופתו בטולוקה, שם שיחק בהשאלה ממארסיי, והגיע כשחקן חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Fran Vieites",
+  "v": 0,
+  "date": "2025-09-06",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Tribuna: Fran Vieites",
+    "publisher": "Tribuna",
+    "url": "https://tribuna.com/en/news/2025-09-06-leicester-sign-free-agent-goalkeeper-fran-vieites/",
+    "date": "2025-09-06"
+   }
+  ],
+  "note": {
+   "en": "Free agent: Betis ended his contract by agreement in August.",
+   "he": "שחקן חופשי: בטיס סיימה את חוזהו בהסכמה באוגוסט."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Hugo Pérez",
+  "v": 0,
+  "date": "2025-06-10",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "La Grada: Hugo Pérez",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/espanyol-fichajes-verano-2025-garagarza-once-incorporaciones-pivote/",
+    "date": "2025-08-26"
+   },
+   {
+    "title": "FútbolFantasy: Hugo Pérez",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-espanyol-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  },
+  "not_loan": true
+ },
+ {
+  "window": "2025-summer",
+  "player": "Marcos Fernández",
+  "v": 0,
+  "date": "2025-06-10",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "La Grada: Marcos Fernández",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/espanyol-fichajes-verano-2025-garagarza-once-incorporaciones-pivote/",
+    "date": "2025-08-26"
+   },
+   {
+    "title": "FútbolFantasy: Marcos Fernández",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-espanyol-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  },
+  "not_loan": true
+ },
+ {
+  "window": "2025-summer",
+  "player": "Miguel Rubio",
+  "v": 0,
+  "date": "2025-06-16",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "La Grada: Miguel Rubio",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/espanyol-fichajes-verano-2025-garagarza-once-incorporaciones-pivote/",
+    "date": "2025-08-26"
+   },
+   {
+    "title": "FútbolFantasy: Miguel Rubio",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-espanyol-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Marko Dmitrović",
+  "v": 0,
+  "date": "2025-06-19",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "La Grada: Marko Dmitrović",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/espanyol-fichajes-verano-2025-garagarza-once-incorporaciones-pivote/",
+    "date": "2025-08-26"
+   },
+   {
+    "title": "FútbolFantasy: Marko Dmitrović",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-espanyol-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Kike García",
+  "v": 0,
+  "date": "2025-06-20",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "La Grada: Kike García",
+    "publisher": "La Grada",
+    "url": "https://lagrada.org/espanyol-fichajes-verano-2025-garagarza-once-incorporaciones-pivote/",
+    "date": "2025-08-26"
+   },
+   {
+    "title": "FútbolFantasy: Kike García",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-espanyol-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Dani Raba",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Dani Raba",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-valencia-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Eric Bailly",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Eric Bailly",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-real-oviedo-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "FútbolFantasy: Eric Bailly",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-villarreal-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Valentin Rosier",
+  "v": 0,
+  "date": "2025-05-28",
+  "type": "free",
+  "kind": "official",
+  "src": [
+   {
+    "title": "CA Osasuna: Valentin Rosier",
+    "publisher": "CA Osasuna",
+    "url": "https://www.osasuna.es/en/news/read/36571/osasuna-alcanza-un-acuerdo-con-valentin-rosier-para-las-proximas-tres-temporadas",
+    "date": "2025-05-28"
+   }
+  ],
+  "note": {
+   "en": "Club statement: joins as a free agent when his Leganés contract ends.",
+   "he": "הודעת המועדון: מגיע כשחקן חופשי בתום החוזה בלגאנס."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Yvan Neyou",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Yvan Neyou",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-getafe-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Javi Muñoz",
+  "v": 0,
+  "date": "2025-07-04",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Javi Muñoz",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-getafe-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Abdel Abqar",
+  "v": 0,
+  "date": "2025-07-29",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Abdel Abqar",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-getafe-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Kiko Femenía",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Kiko Femenía",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-getafe-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Álex Sancris",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Álex Sancris",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-getafe-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Denis Suárez",
+  "v": 0,
+  "date": "2025-08-30",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Denis Suárez",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2025/09/02/alaves/1232520-las-nuevas-caras-del-deportivo-alaves.html",
+    "date": "2025-09-02"
+   },
+   {
+    "title": "FútbolFantasy: Denis Suárez",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-alaves-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Jonny Otto",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Jonny Otto",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2025/09/02/alaves/1232520-las-nuevas-caras-del-deportivo-alaves.html",
+    "date": "2025-09-02"
+   },
+   {
+    "title": "FútbolFantasy: Jonny Otto",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-alaves-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Pablo Ibáñez",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Pablo Ibáñez",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2025/09/02/alaves/1232520-las-nuevas-caras-del-deportivo-alaves.html",
+    "date": "2025-09-02"
+   },
+   {
+    "title": "FútbolFantasy: Pablo Ibáñez",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-alaves-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Raúl Fernández",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "VAVEL: Raúl Fernández",
+    "publisher": "VAVEL",
+    "url": "https://www.vavel.com/es/futbol/2025/09/02/alaves/1232520-las-nuevas-caras-del-deportivo-alaves.html",
+    "date": "2025-09-02"
+   },
+   {
+    "title": "FútbolFantasy: Raúl Fernández",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-alaves-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Rubén Peña",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Rubén Peña",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-osasuna-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "José Arnaiz",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Granada en Juego: José Arnaiz",
+    "publisher": "Granada en Juego",
+    "url": "https://www.granadaenjuego.com/Granada-CF/los-refuerzos-del-granada-para-la-temporada-2526--una-plantilla-corta-y-joven",
+    "date": "2025-09-09"
+   },
+   {
+    "title": "FútbolFantasy: José Arnaiz",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-osasuna-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Diego Hormigo",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Granada en Juego: Diego Hormigo",
+    "publisher": "Granada en Juego",
+    "url": "https://www.granadaenjuego.com/Granada-CF/los-refuerzos-del-granada-para-la-temporada-2526--una-plantilla-corta-y-joven",
+    "date": "2025-09-09"
+   }
+  ],
+  "note": {
+   "en": "Free transfer.",
+   "he": "מעבר חופשי."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Ignasi Miquel",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Ignasi Miquel",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-levante-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Andrés Fernández",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Andrés Fernández",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-levante-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Ángel Algobia",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Ángel Algobia",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-levante-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Álvaro García Pascual",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Álvaro García Pascual",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-sevilla-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Víctor Mollejo",
+  "v": 0,
+  "date": "2025-07-01",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "FútbolFantasy: Víctor Mollejo",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-atletico-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Listed with a fee of zero.",
+   "he": "מופיע עם סכום אפס."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Adrián Suárez",
+  "v": 0,
+  "date": "2025-06-18",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "RTVC: Adrián Suárez",
+    "publisher": "RTVC",
+    "url": "https://rtvc.es/adrian-suarez-nuevo-portero-ud-las-palmas-18-junio-2025/",
+    "date": "2025-06-18"
+   }
+  ],
+  "note": {
+   "en": "Signed after the contract ended; no fee.",
+   "he": "חתם אחרי תום החוזה, בלי דמי העברה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Reinier Jesus",
+  "v": 0,
+  "date": "2025-08-03",
+  "type": "free",
+  "kind": "press",
+  "src": [
+   {
+    "title": "ESPN: Reinier Jesus",
+    "publisher": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/45925256/real-madrid-transfers-reinier-atletico-mineiro-free",
+    "date": "2025-08-03"
+   }
+  ],
+  "note": {
+   "en": "No fee; Real Madrid keep 50% of a future sale.",
+   "he": "בלי דמי העברה; ריאל מדריד שמרה 50% ממכירה עתידית."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Batista Mendy",
+  "v": 0.25,
+  "date": "2025-09-01",
+  "max": 0.5,
+  "kind": "official",
+  "src": [
+   {
+    "title": "Trabzonspor (KAP): Batista Mendy",
+    "publisher": "Trabzonspor (KAP)",
+    "url": "https://www.kap.org.tr/tr/Bildirim/1484715",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Loan fee, from Trabzonspor's stock-exchange filing: €250,000 plus a €250,000 conditional bonus. The €7m purchase option is not included.",
+   "he": "דמי השאלה, לפי דיווח טרבזונספור לבורסה: 250 אלף ועוד 250 אלף בונוס מותנה. אופציית הרכישה ב-7 מיליון אינה כלולה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Nico González",
+  "v": 1,
+  "date": "2025-09-01",
+  "kind": "official",
+  "src": [
+   {
+    "title": "Juventus: Nico González",
+    "publisher": "Juventus",
+    "url": "https://www.juventus.com/it/news/articoli/ufficiale-nico-gonzalez-all-atletico-madrid",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Loan fee, from Juventus' statement. The conditional purchase obligation is not included.",
+   "he": "דמי השאלה, לפי הודעת יובנטוס. חובת הרכישה המותנית אינה כלולה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Lucas Beltrán",
+  "v": 1,
+  "date": "2025-09-01",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Tuttomercatoweb: Lucas Beltrán",
+    "publisher": "Tuttomercatoweb",
+    "url": "https://www.tuttomercatoweb.com/serie-a/beltran-saluta-la-fiorentina-e-la-serie-a-il-i-vikingo-i-va-in-prestito-secco-al-valencia-2141664",
+    "date": "2025-09-01"
+   },
+   {
+    "title": "Yardbarker: Lucas Beltrán",
+    "publisher": "Yardbarker",
+    "url": "https://www.yardbarker.com/soccer/articles/fiorentina_loan_beltran_to_valencia_for_1m_fee/s1_17344_42672952",
+    "date": "2025-09-01"
+   }
+  ],
+  "note": {
+   "en": "Loan fee; no purchase option.",
+   "he": "דמי השאלה; בלי אופציית רכישה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Rafa Marín",
+  "v": 1,
+  "date": "2025-07-03",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Forza Azzurri: Rafa Marín",
+    "publisher": "Forza Azzurri",
+    "url": "https://www.forzazzurri.net/villarreal-ufficiale-larrivo-di-rafa-marin-definita-la-formula-dellaccordo/",
+    "date": "2025-07-03"
+   },
+   {
+    "title": "FútbolFantasy: Rafa Marín",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-villarreal-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Loan fee of about €1m; the purchase option is not included.",
+   "he": "דמי השאלה של כמיליון; אופציית הרכישה אינה כלולה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Bryan Zaragoza",
+  "v": 1,
+  "date": "2025-07-31",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Tribal Football: Bryan Zaragoza",
+    "publisher": "Tribal Football",
+    "url": "https://www.tribalfootball.com/article/soccer-laliga-done-deal-zaragoza-joins-celta-vigo-from-bayern-munich-a3ae93e2-d9e7-44c9-b9d2-470e88f3e4f4",
+    "date": "2025-07-31"
+   },
+   {
+    "title": "FútbolFantasy: Bryan Zaragoza",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-celta-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Loan fee; the purchase option is not included.",
+   "he": "דמי השאלה; אופציית הרכישה אינה כלולה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Matías Moreno",
+  "v": 0.5,
+  "date": "2025-07-11",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Fiorentinanews: Matías Moreno",
+    "publisher": "Fiorentinanews",
+    "url": "https://www.fiorentinanews.com/news/460010196486/ufficiale-moreno-ceduto-dalla-fiorentina-e-la-cifra-per-il-riscatto-e-davvero-considerevole",
+    "date": "2025-07-11"
+   },
+   {
+    "title": "FútbolFantasy: Matías Moreno",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-levante-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Loan fee; the purchase option is not included.",
+   "he": "דמי השאלה; אופציית הרכישה אינה כלולה."
+  }
+ },
+ {
+  "window": "2025-summer",
+  "player": "Alan Matturro",
+  "v": 0.5,
+  "date": "2025-07-09",
+  "kind": "press",
+  "src": [
+   {
+    "title": "Buon Calcio a Tutti: Alan Matturro",
+    "publisher": "Buon Calcio a Tutti",
+    "url": "https://www.buoncalcioatutti.it/2025/06/30/calciomercato-genoa-matturro-in-prestito-al-levante-formula-e-cifre/",
+    "date": "2025-06-30"
+   },
+   {
+    "title": "FútbolFantasy: Alan Matturro",
+    "publisher": "FútbolFantasy",
+    "url": "https://www.futbolfantasy.com/mercado-de-fichajes-del-levante-altas-bajas/verano-2025",
+    "date": "2026-12-23"
+   }
+  ],
+  "note": {
+   "en": "Loan fee of about €500,000; the purchase option is not included.",
+   "he": "דמי השאלה של כ-500 אלף; אופציית הרכישה אינה כלולה."
+  }
+ },
+ {
+  "window": "2026-winter",
+  "player": "Endrick",
+  "v": 1,
+  "date": "2026-01-01",
+  "lo": 0,
+  "hi": 1,
+  "kind": "press",
+  "src": [
+   {
+    "title": "beIN Sports: Endrick",
+    "publisher": "beIN Sports",
+    "url": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/the-figures-behind-endrick-s-loan-move-to-lyon-2026-01-07",
+    "date": "2026-01-07"
+   },
+   {
+    "title": "Sports Illustrated: Endrick",
+    "publisher": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/why-real-madrid-might-not-paid-endrick-loan-fee",
+    "date": "2026-01-07"
+   }
+  ],
+  "note": {
+   "en": "Loan fee of up to €1m; it falls by €200,000 for every five starts, down to zero after 25.",
+   "he": "דמי השאלה של עד מיליון; הסכום יורד ב-200 אלף על כל חמישה משחקים בהרכב, עד אפס אחרי 25."
+  }
+ }
+]

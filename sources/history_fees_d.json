@@ -1,0 +1,390 @@
+[
+ {
+  "club": "atletico",
+  "season": "2021-22",
+  "in": false,
+  "player": "Javi Montero",
+  "other": "Besiktas",
+  "v": 0.75,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee; Atlético keep 50% of the next sale.",
+   "he": "סכום מדווח; אתלטיקו שומרת 50% מהמכירה הבאה."
+  },
+  "src": [
+   {
+    "title": "Son dakika | Beşiktaş transferi açıkladı! Francisco Montero, yeniden Beşiktaş'ta!",
+    "publisher": "Fanatik",
+    "url": "https://www.fanatik.com.tr/son-dakika-besiktas-transferi-acikladi-francisco-montero-yeniden-besiktasta-2239433",
+    "date": "2021-09-01"
+   }
+  ]
+ },
+ {
+  "club": "celta",
+  "season": "2022-23",
+  "in": true,
+  "player": "Agustín Marchesín",
+  "other": "Porto",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €1m, reported in Portugal.",
+   "he": "כמיליון אירו, לפי דיווח בפורטוגל."
+  },
+  "src": [
+   {
+    "title": "FC Porto vai ao mercado para substituir Marchesín",
+    "publisher": "Rádio Renascença",
+    "url": "https://rr.pt/bola-branca/noticia/porto/2022/08/02/fc-porto-vai-ao-mercado-para-substituir-marchesin/294435/",
+    "date": "2022-08-02"
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2021-22",
+  "in": true,
+  "player": "Johan Mojica",
+  "other": "Girona",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "A little over €1m; figure from an article a year later.",
+   "he": "קצת יותר ממיליון אירו; הסכום מכתבה שנה מאוחר יותר."
+  },
+  "src": [
+   {
+    "title": "El Elche ficha al central Federico Fernández y al carrilero Fernández Mercau, tras traspasar a Mojica",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/elche-federico-fernandez-nicolas-fernandez-johan-mojica",
+    "date": "2022-09-01"
+   }
+  ]
+ },
+ {
+  "club": "elche",
+  "season": "2021-22",
+  "in": false,
+  "player": "Lucas Pérez",
+  "other": "Cádiz",
+  "v": 1.0,
+  "lo": 0.2,
+  "hi": null,
+  "note": {
+   "en": "Reports disagree: €1m or €200,000; both from later articles.",
+   "he": "הדיווחים חלוקים: מיליון אירו או 200 אלף אירו; שניהם מכתבות מאוחרות יותר."
+  },
+  "src": [
+   {
+    "title": "El Dépor y Lucas Pérez se dan el 'sí, quiero', un reencuentro que depende del Cádiz",
+    "publisher": "Soccerway News",
+    "url": "https://es.soccerway.com/noticias/el-depor-y-lucas-perez-se-dan-el-si-quiero-un-reencuentro-que-depende-del-cadiz/YZer68Sg",
+    "date": "2022-12-13"
+   },
+   {
+    "title": "Former Arsenal striker pays 50% of own transfer fee, scores brace",
+    "publisher": "Daily Cannon",
+    "url": "https://dailycannon.com/2023/01/arsenal-lucas-perez/",
+    "date": "2023-01-10"
+   }
+  ]
+ },
+ {
+  "club": "getafe",
+  "season": "2024-25",
+  "in": false,
+  "player": "Nabil Aberdin",
+  "other": "Sochi",
+  "v": 0.2,
+  "lo": null,
+  "hi": 0.3,
+  "note": {
+   "en": "€200,000 plus 15% of the next sale; another report spoke of a €300,000 offer.",
+   "he": "200 אלף אירו ועוד 15% מהמכירה הבאה; דיווח אחר דיבר על הצעה של 300 אלף אירו."
+  },
+  "src": [
+   {
+    "title": "DONE DEAL: Getafe sell Aberdin to FC Sochi",
+    "publisher": "Tribal Football",
+    "url": "https://www.tribalfootball.com/article/soccer-laliga-done-deal-getafe-sell-aberdin-to-fc-sochi-eebf4d2f-347c-44da-84a7-da674ad09e54",
+    "date": null
+   },
+   {
+    "title": "Getafe recibe dinero inesperado y Bordalás no pierde tiempo: fichajes a la vista",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/getafe-cf/getafe-cf-recibe-ingresos-extra-y-bordalas-pide-fichajes-libres/",
+    "date": "2025-02-08"
+   }
+  ]
+ },
+ {
+  "club": "levante",
+  "season": "2022-23",
+  "in": true,
+  "player": "Fabrício (Fabri)",
+  "other": "Grêmio",
+  "v": 0.1,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "€100,000 for 50% of the rights, shared by Grêmio and Brasil de Pelotas (25% each).",
+   "he": "100 אלף אירו עבור 50% מהזכויות, מגרמיו ומברזיל דה פלוטס (25% כל אחת)."
+  },
+  "src": [
+   {
+    "title": "Ex-Grêmio, brasileiro do Levante vira alvo de times da La Liga",
+    "publisher": "Trivela",
+    "url": "https://trivela.com.br/espanha/fabricio-levante-valencia-rayo-vallecano/",
+    "date": "2024-06-09"
+   }
+  ]
+ },
+ {
+  "club": "levante",
+  "season": "2023-24",
+  "in": false,
+  "player": "Marcelo Saracchi",
+  "other": "Boca Juniors",
+  "v": 1.8,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "For 70% of the rights; some reports give the 1.8m in US dollars, not euros.",
+   "he": "עבור 70% מהזכויות; חלק מהדיווחים נוקבים ב-1.8 מיליון דולר ולא אירו."
+  },
+  "src": [
+   {
+    "title": "Marcelo Saracchi se hizo la revisión y firmó contrato con Boca",
+    "publisher": "El Ancasti",
+    "url": "https://www.elancasti.com.ar/deportes/marcelo-saracchi-se-hizo-la-revision-y-firmo-contrato-boca-n531243",
+    "date": null
+   },
+   {
+    "title": "Boca: Marcelo Saracchi completó la revisión médica y fue oficializado como refuerzo",
+    "publisher": "Elonce",
+    "url": "https://www.elonce.com/uid-765435",
+    "date": "2023-08-02"
+   }
+  ]
+ },
+ {
+  "club": "malaga",
+  "season": "2020-21",
+  "in": false,
+  "player": "Tete Morente",
+  "other": "Elche",
+  "v": 0.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Release clause paid; figure from a later article.",
+   "he": "שולם סעיף השחרור; הסכום מכתבה מאוחרת יותר."
+  },
+  "src": [
+   {
+    "title": "La cotización de 'Tete' Morente se dispara a un mes de que tenga libertad para fichar por otro club",
+    "publisher": "Alicante Plaza",
+    "url": "https://alicanteplaza.es/la-cotizacion-de-tete-morente-se-dispara-a-un-mes-de-que-tenga-libertad-para-fichar-por-otro-club",
+    "date": "2023-12-04"
+   }
+  ]
+ },
+ {
+  "club": "osasuna",
+  "season": "2023-24",
+  "in": false,
+  "player": "Darko Brašanac",
+  "other": "Leganés",
+  "v": 0.2,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Paid on Leganés' promotion; another €200,000 was due only if they stayed up.",
+   "he": "שולם עם העלייה של לגאנס; 200 אלף אירו נוספים הובטחו רק אם תישאר בליגה."
+  },
+  "src": [
+   {
+    "title": "Osasuna cobra 200.000 euros por el ascenso del Leganés",
+    "publisher": "Noticias de Navarra",
+    "url": "https://www.noticiasdenavarra.com/osasuna/2024/06/02/osasuna-cobra-200-000-euros-8310398.html",
+    "date": "2024-06-02"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2022-23",
+  "in": false,
+  "player": "Víctor Chust",
+  "other": "Cádiz",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee (citing Marca); Real Madrid keep 50% of the rights.",
+   "he": "סכום מדווח (לפי מארקה); ריאל מדריד שומרת 50% מהזכויות."
+  },
+  "src": [
+   {
+    "title": "Real Madrid allow highly-rated central defender to leave for Cadiz",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2022/07/06/real-madrid-allow-highly-rated-central-defender-to-leave-for-cadiz",
+    "date": "2022-07-06"
+   }
+  ]
+ },
+ {
+  "club": "real-madrid",
+  "season": "2023-24",
+  "in": true,
+  "player": "Joselu",
+  "other": "Espanyol",
+  "v": 1.5,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Buy option used on 27 June 2024, before the sale to Al-Gharafa.",
+   "he": "אופציית הרכישה מומשה ב-27 ביוני 2024, לפני המכירה לאל-ע'ראפה."
+  },
+  "src": [
+   {
+    "title": "Real Madrid activate buy option from Espanyol for Joselu Mato",
+    "publisher": "Football España (Yahoo Sports)",
+    "url": "https://ca.sports.yahoo.com/news/real-madrid-activate-buy-option-124200066.html",
+    "date": "2024-06-27"
+   },
+   {
+    "title": "Madrid flip Joselu to Qatari team after activating reported €1.5M buy option",
+    "publisher": "theScore (AFP)",
+    "url": "https://thescore.com/liga/news/2932824",
+    "date": "2024-06-28"
+   }
+  ]
+ },
+ {
+  "club": "sevilla",
+  "season": "2022-23",
+  "in": true,
+  "player": "Federico Gattoni",
+  "other": "San Lorenzo",
+  "v": 1.3,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Bought in February 2023; stayed on loan at San Lorenzo until June.",
+   "he": "נרכש בפברואר 2023; נשאר בהשאלה בסן לורנסו עד יוני."
+  },
+  "src": [
+   {
+    "title": "San Lorenzo vendió a Federico Gattoni al Sevilla, pero se queda hasta junio",
+    "publisher": "ESPN Deportes",
+    "url": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/11628046/san-lorenzo-federico-gattoni-sevilla-vendio-pase-prestamo-junio",
+    "date": "2023-02-15"
+   }
+  ]
+ },
+ {
+  "club": "espanyol",
+  "season": "2021-22",
+  "in": true,
+  "player": "Sergi Gómez",
+  "other": "Sevilla",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee.",
+   "he": "סכום מדווח."
+  },
+  "src": [
+   {
+    "title": "RC Celta muy favorecido tras fichaje de Sergi Gómez por el Espanyol",
+    "publisher": "El Gol Digital",
+    "url": "https://www.elgoldigital.com/futbol/rc-celta-de-vigo/rc-celta-muy-favorecido-tras-fichaje-de-sergi-gomez-por-el-espanyol/",
+    "date": "2021-07-28"
+   }
+  ]
+ },
+ {
+  "club": "villarreal",
+  "season": "2022-23",
+  "in": true,
+  "player": "Kiko Femenía",
+  "other": "Watford",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "About €1m; the clubs did not publish the fee.",
+   "he": "כמיליון אירו; המועדונים לא פרסמו את הסכום."
+  },
+  "src": [
+   {
+    "title": "Villarreal announce departure of club legend and then replacement hours apart",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2022/07/28/villarreal-announce-departure-of-club-legend-and-then-replacement-hours-apart",
+    "date": "2022-07-28"
+   },
+   {
+    "title": "Player has 'accepted the challenge' at Watford – Two year deal agreed",
+    "publisher": "Sport Witness",
+    "url": "https://sportwitness.co.uk/player-accepted-challenge-watford-two-year-deal-agree-hornets-man-going-way/",
+    "date": "2022-07-23"
+   }
+  ]
+ },
+ {
+  "club": "valencia",
+  "season": "2022-23",
+  "in": false,
+  "player": "Jasper Cillessen",
+  "other": "NEC",
+  "v": 1.0,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee; a Dutch football site believed it was less than €1m.",
+   "he": "סכום מדווח; אתר כדורגל הולנדי העריך שפחות ממיליון אירו."
+  },
+  "src": [
+   {
+    "title": "Jasper Cillessen leaves Valencia and returns to Netherlands after 6 years in Spain",
+    "publisher": "Football España",
+    "url": "https://www.football-espana.net/2022/08/08/jasper-cillessen-leaves-valencia-and-returns-to-netherlands-after-6-years-in-spain",
+    "date": "2022-08-08"
+   },
+   {
+    "title": "NEC confirms Cillessen arrival",
+    "publisher": "Football Oranje",
+    "url": "https://www.football-oranje.com/nec-confirms-cillessen-arrival/",
+    "date": "2022-08-08"
+   }
+  ]
+ },
+ {
+  "club": "real-sociedad",
+  "season": "2024-25",
+  "in": false,
+  "player": "Robert Navarro",
+  "other": "Mallorca",
+  "v": 0.85,
+  "lo": null,
+  "hi": null,
+  "note": {
+   "en": "Reported fee.",
+   "he": "סכום מדווח."
+  },
+  "src": [
+   {
+    "title": "Oficial | La Real Sociedad traspasa a Robert Navarro al Mallorca",
+    "publisher": "Soccerway News",
+    "url": "https://es.soccerway.com/noticias/futbol-laliga-ea-sports-oficial-la-real-sociedad-traspasa-a-robert-navarro-al-mallorca/r9hYOmO8",
+    "date": "2024-08-29"
+   }
+  ]
+ }
+]
