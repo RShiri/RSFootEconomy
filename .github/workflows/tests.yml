@@ -1,0 +1,15 @@
+name: Check the data
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions: { contents: read }
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: python tests/test_data.py          # standard library only; tests/test_home.py needs a browser and runs by hand
+      - run: for f in site/js/*.js site/data/*.js; do node --check "$f"; done
