@@ -13,19 +13,19 @@ X.bars = function (rows) { // {id, f, label, sub: under the name, end: html unde
   var mx = Math.max.apply(null, rows.map(function (r) { return r.f.v || 0; }));
   return '<ul class="bars one">' + rows.map(function (r) { return "<li>" + X.clubLink(r.id, null, r.sub) + '<div class="bar plotc" dir="ltr">' + (X.has(r.f) ? '<i style="width:' + (r.f.v / mx * 100).toFixed(2) + '%"></i>' : "") + '</div><div class="end">' + X.fig(r.f, { label: X.cname(r.id) + ", " + r.label, sub: r.end }) + "</div></li>"; }).join("") + "</ul>";
 };
-/* scatter: {pts: [{x, y, name, lines: [text], href, img, tag: draw the name}], xlog, ylog, xt, yt, refs: [{m, label}], label, h} */
+/* scatter: {pts: [{x, y, name, lines: [text], href, img, tag: draw the name}], xlog, ylog: true = ratio scale, "root" = square root scale, which can start at 0, xt, yt, refs: [{m, label}], label, h} */
 var SC = [];
 X.scatterReset = function () { SC = []; };
 X.scatter = function (o) { SC.push(o); return '<div class="chart" data-sc="' + (SC.length - 1) + '" tabindex="0" role="group" aria-roledescription="chart" aria-label="' + esc(o.label + ". " + t("sc_keys")) + '"><div class="cv"></div><div class="tip" aria-live="polite" hidden></div></div>'; };
 function ticks(lo, hi, log, max) {
-  var r = [], i; if (log) { [[1, 2, 5], [1, 3], [1]].some(function (st) { r = []; for (i = -3; i < 5; i++) st.forEach(function (s) { var v = s * Math.pow(10, i); if (v >= lo * .999 && v <= hi * 1.001) r.push(+v.toPrecision(2)); }); return r.length <= max; }); return r; }
+  var r = [], i; if (log === "root") return [0, 5, 20, 50, 100, 200, 300, 400, 600, 800, 1000].filter(function (v) { return v <= hi && !(max < 9 && (v === 5 || v === 300)); }); if (log) { [[1, 2, 5], [1, 3], [1]].some(function (st) { r = []; for (i = -3; i < 5; i++) st.forEach(function (s) { var v = s * Math.pow(10, i); if (v >= lo * .999 && v <= hi * 1.001) r.push(+v.toPrecision(2)); }); return r.length <= max; }); return r; }
   var st = [1, 2, 5, 10, 20, 50, 100].filter(function (s) { return (hi - lo) / s <= max; })[0] || 200; for (i = Math.ceil(lo / st) * st; i <= hi; i += st) r.push(i); return r;
 }
-function dom(v, log) { var a = Math.min.apply(null, v), b = Math.max.apply(null, v); if (log) return [a / 1.6, b * 1.5]; return [Math.max(0, a - 3), b + 3]; }
+function dom(v, log) { var a = Math.min.apply(null, v), b = Math.max.apply(null, v); if (log === "root") return [0, b * 1.12]; if (log) return [a / 1.6, b * 1.5]; return [Math.max(0, a - 3), b + 3]; }
 function draw(el) {
   var o = SC[+el.dataset.sc], W = Math.round(el.clientWidth); if (!o || !W || o.w === W) return; o.w = W;
   var H = o.h || (W < 600 ? 380 : 500), L = 48, R = 14, T = 40, B = 50, sm = W < 600, dx = dom(o.pts.map(function (p) { return p.x; }), o.xlog), dy = dom(o.pts.map(function (p) { return p.y; }), o.ylog);
-  var f = function (d, log, a, b) { var g = log ? Math.log : Number; return function (v) { return a + (g(v) - g(d[0])) / (g(d[1]) - g(d[0]) || 1) * (b - a); }; }, sx = f(dx, o.xlog, L, W - R), sy = f(dy, o.ylog, H - B, T);
+  var f = function (d, log, a, b) { var g = log === "root" ? Math.sqrt : log ? Math.log : Number; return function (v) { return a + (g(v) - g(d[0])) / (g(d[1]) - g(d[0]) || 1) * (b - a); }; }, sx = f(dx, o.xlog, L, W - R), sy = f(dy, o.ylog, H - B, T);
   var s = "<title>" + esc(o.label) + "</title>";
   ticks(dx[0], dx[1], o.xlog, sm ? 6 : 11).forEach(function (v) { s += '<path class="gr" d="M' + sx(v) + " " + T + "V" + (H - B) + '"/><text class="ax" x="' + sx(v) + '" y="' + (H - B + 19) + '" text-anchor="middle">' + v.toLocaleString("en-US") + "</text>"; });
   ticks(dy[0], dy[1], o.ylog, 9).forEach(function (v) { s += '<path class="gr" d="M' + L + " " + sy(v) + "H" + (W - R) + '"/><text class="ax" x="' + (L - 7) + '" y="' + (sy(v) + 4) + '" text-anchor="end">' + v.toLocaleString("en-US") + "</text>"; });

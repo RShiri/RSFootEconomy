@@ -23,6 +23,13 @@ No build step, no fetch, no modules: `site/index.html` also works from a double 
 No `?league=` opens all leagues together (`site/js/home.js`, data `site/data/all.js` from `tools/build_home.py`, always built after the leagues). La Liga is `?league=laliga`; an old address such as `#/club/betis` still means La Liga.
 A deal between two leagues is taken once, from the buyer's file. `py tests/test_home.py` compares every sum with the league pages. In the money table only the likely number is written (`num`), the range is in the slip.
 
+## Who sold well, and what we could find
+Both are on the opening page only (`sold`, `seen` in `site/js/home.js`) and read `all.seen` and `all.usual` from `all.js`.
+Who sold well sets fees received against fees spent, with a league filter kept in the address (`#/home?lg=epl`). Missing fees are never filled in. The balance is tested instead: every missing fee on the side that could turn the answer is taken as a high one of its kind (`usual.p90`: about nine in ten paid fees are lower), and then as a middle one (`p50`).
+"Complete" = nothing is missing on that side, "Holds" = the sign stays with high fees, "Likely" = it stays with middle ones, "Open" = it does not. The test starts from the low end of the balance, and always works against the answer. It says nothing about how right the fees we did find are.
+Its scatter uses square root axes (`xlog: "root"`), so zero has a place and the small clubs do not pile up.
+What we could find is one bar per league, by who gave the fee, with the missing transfers and missing loans apart. A deal between two leagues is in both leagues' bars and once in the total.
+
 ## Rights in players already sold
 `site/data/assets.js` (`tools/build_assets.py`) feeds one table near the top of the opening page and of every league page: shares of the next sale and buy-back rights, both from `future_sales.py`. A buy-back is worth our value minus the agreed price, never below zero.
 The two columns are not added together, because a club can use only one of them. After any change under `site/` run `py tools/stamp.py`: it versions the scripts, or browsers show the old ones for ten minutes.
